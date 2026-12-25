@@ -1,6 +1,7 @@
 // A printer's CAD model, moved by a recording of its real firmware on a simulated board, or by hand.
 //   ?sim=NAME      ../sims/NAME/      a recorded print
 //   ?model=NAME    ../models/NAME/    only the machine, with a slider for each axis
+//   &theme=light|dark|auto   (theme.js)
 //   &embed=1       inside another page: panels start closed      &t=SECONDS &speed=N   where and how fast to start
 import * as THREE from "three"; import {OrbitControls} from "orbit"; import {RoomEnvironment} from "room";
 const $=s=>document.querySelector(s), q=new URLSearchParams(location.search), clamp=(v,a,b)=>Math.min(b,Math.max(a,v)), el=(h)=>{const t=document.createElement("template"); t.innerHTML=h.trim(); return t.content.firstChild}, esc=s=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));

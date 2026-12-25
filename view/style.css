@@ -1,5 +1,5 @@
 :root{--bg:#dde3ea;--bg2:#f3f6f9;--card:#fff;--ink:#17202b;--dim:#5a6675;--line:#d3dae2;--soft:#eef2f6;--on:#0b8a47;--bad:#b3261e;--acc:#1f62c4;--hot:#d9480f;--cur:#fff0e2;color-scheme:light}
-@media(prefers-color-scheme:dark){:root{--bg:#12171e;--bg2:#26303c;--card:#1a212a;--ink:#e8edf3;--dim:#9ba9b9;--line:#313c49;--soft:#232c37;--on:#4fd08a;--bad:#ff8a80;--acc:#7fb1ff;--hot:#ff8c42;--cur:#43301f;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#12171e;--bg2:#26303c;--card:#1a212a;--ink:#e8edf3;--dim:#9ba9b9;--line:#313c49;--soft:#232c37;--on:#4fd08a;--bad:#ff8a80;--acc:#7fb1ff;--hot:#ff8c42;--cur:#43301f;color-scheme:dark}
 *{box-sizing:border-box}html,body{margin:0;height:100%}body{overflow:hidden;background:var(--bg);color:var(--ink);font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
 button,select{font:inherit;color:inherit}[hidden]{display:none!important}:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 #app{height:100dvh;display:grid;grid-template:"left stage right" minmax(0,1fr) "bar bar bar" auto/auto minmax(0,1fr) auto}
@@ -38,7 +38,7 @@ input[type=range]{accent-color:var(--acc)}#seek{flex:1;min-width:0;height:28px;m
 .tog{display:flex;gap:6px}.icon{width:40px;height:40px;padding:0;justify-content:center}.icon svg{width:20px;height:20px}.icon[aria-pressed=true]{color:var(--acc);border-color:var(--acc)}.icon[aria-pressed=true]::before{content:none}
 #load{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;pointer-events:none}#load div{width:200px;height:6px;border-radius:3px;background:var(--line);margin:10px auto 0;overflow:hidden}#load i{display:block;height:100%;width:0;background:var(--acc)}
 #badge{position:absolute;left:12px;top:12px;display:none;max-width:calc(100% - 24px)}#app:not(.L) #badge{display:block}#app.F #badge{display:none!important}#badge small{display:block;color:var(--dim)}
-a{color:var(--acc)}.foot{font-size:12px;color:var(--dim);line-height:1.45}.foot a{white-space:nowrap}.back{text-decoration:none;display:inline-block;margin-bottom:8px}
+a{color:var(--acc)}.foot{font-size:12px;color:var(--dim);line-height:1.45}.foot a{white-space:nowrap}.top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}.back{text-decoration:none}
 #live{display:flex;flex-wrap:wrap;gap:6px;grid-column:1/-2}
 body.model .steps,body.model #clock,body.model #seek,body.model #marks,body.model #speed,body.model #right,body.model #tR,body.live .steps,body.live #clock,body.live #seek,body.live #marks,body.live #speed{display:none}
 /* tight: only one panel fits beside the printer */

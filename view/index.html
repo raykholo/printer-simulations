@@ -1,8 +1,8 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Printer simulation</title><link rel="stylesheet" href="style.css">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Printer simulation</title><link rel="stylesheet" href="style.css"><script src="theme.js"></script>
 <script type="importmap">{"imports":{"three":"./lib/three.module.js","orbit":"./lib/OrbitControls.js","room":"./lib/RoomEnvironment.js"}}</script></head><body>
 <div id="app">
  <aside class="panel" id="left" aria-label="Printer"><div class="in">
-  <header><a class="back" href="../">All simulations</a><h1 id="title"></h1><div id="phase"><i></i><span></span></div></header>
+  <header><div class="top"><a class="back" href="../">All simulations</a><span class="theme"></span></div><h1 id="title"></h1><div id="phase"><i></i><span></span></div></header>
   <section id="heaters"><h2>Heater</h2><div></div></section><section id="fans"><h2>Fans</h2><div class="fans"></div></section>
   <section id="axes"><h2>Motors and position</h2><div></div></section><section id="switches"><h2>End switches, last 30 seconds</h2><div></div></section>
   <section><h2>Show</h2><div class="chips" id="show"></div></section><section><h2>Look at</h2><div class="chips" id="views"></div></section>
