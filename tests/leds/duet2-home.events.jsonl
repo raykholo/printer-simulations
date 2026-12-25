@@ -1,0 +1,44 @@
+{"t": 0.0000, "kind": "signal", "name": "xstop", "value": 0.000}
+{"t": 0.0000, "kind": "signal", "name": "ystop", "value": 0.000}
+{"t": 0.0000, "kind": "signal", "name": "zstop", "value": 1.000}
+{"t": 0.0000, "kind": "signal", "name": "e1stop", "value": 1.000}
+{"t": 0.0000, "kind": "signal", "name": "bedheat", "value": 1.000}
+{"t": 0.0000, "kind": "signal", "name": "e0heat", "value": 1.000}
+{"t": 0.0000, "kind": "signal", "name": "e1heat", "value": 1.000}
+{"t": 0.0000, "kind": "signal", "name": "diag", "value": 0.000}
+{"t": 0.0000, "kind": "signal", "name": "rail:VIN", "value": 1}
+{"t": 0.0000, "kind": "signal", "name": "rail:5V", "value": 1}
+{"t": 0.0000, "kind": "signal", "name": "rail:3V3", "value": 1}
+{"t": 0.0000, "kind": "signal", "name": "rail:USB", "value": 1}
+{"t": 6.9454, "kind": "endstop", "name": "Y", "pressed": true, "at": -0.001}
+{"t": 6.9454, "kind": "signal", "name": "ystop", "value": 1.000}
+{"t": 8.0251, "kind": "endstop", "name": "X", "pressed": true, "at": -0.000}
+{"t": 8.0251, "kind": "signal", "name": "xstop", "value": 1.000}
+{"t": 8.0924, "kind": "endstop", "name": "X", "pressed": false, "at": 0.002}
+{"t": 8.0924, "kind": "signal", "name": "xstop", "value": 0.000}
+{"t": 8.0924, "kind": "endstop", "name": "Y", "pressed": false, "at": 0.001}
+{"t": 8.0924, "kind": "signal", "name": "ystop", "value": 0.000}
+{"t": 9.1281, "kind": "endstop", "name": "X", "pressed": true, "at": -0.003}
+{"t": 9.1281, "kind": "signal", "name": "xstop", "value": 1.000}
+{"t": 10.0422, "kind": "endstop", "name": "Y", "pressed": true, "at": -0.003}
+{"t": 10.0422, "kind": "signal", "name": "ystop", "value": 1.000}
+{"t": 10.1117, "kind": "endstop", "name": "X", "pressed": false, "at": 0.002}
+{"t": 10.1117, "kind": "signal", "name": "xstop", "value": 0.000}
+{"t": 10.1117, "kind": "endstop", "name": "Y", "pressed": false, "at": 0.001}
+{"t": 10.1117, "kind": "signal", "name": "ystop", "value": 0.000}
+{"t": 15.3338, "kind": "endstop", "name": "X", "pressed": true, "at": -0.000}
+{"t": 15.3338, "kind": "signal", "name": "xstop", "value": 1.000}
+{"t": 17.1844, "kind": "endstop", "name": "X", "pressed": false, "at": 0.002}
+{"t": 17.1844, "kind": "signal", "name": "xstop", "value": 0.000}
+{"t": 17.3846, "kind": "endstop", "name": "probe", "note": "picked up from the dock"}
+{"t": 35.6177, "kind": "endstop", "name": "probe", "pressed": true, "x": 157.94, "y": 187.50, "z": 8.1442}
+{"t": 35.7036, "kind": "endstop", "name": "probe", "pressed": false, "x": 157.94, "y": 187.50, "z": 8.1448}
+{"t": 36.9143, "kind": "endstop", "name": "probe", "pressed": true, "x": 157.94, "y": 187.50, "z": 8.1442}
+{"t": 36.9926, "kind": "endstop", "name": "probe", "pressed": false, "x": 157.94, "y": 187.50, "z": 8.1448}
+{"t": 38.2227, "kind": "endstop", "name": "probe", "pressed": true, "x": 157.94, "y": 187.50, "z": 8.1442}
+{"t": 38.3021, "kind": "endstop", "name": "probe", "pressed": false, "x": 157.94, "y": 187.50, "z": 8.1448}
+{"t": 48.8158, "kind": "endstop", "name": "X", "pressed": true, "at": -0.003}
+{"t": 48.8158, "kind": "signal", "name": "xstop", "value": 1.000}
+{"t": 49.2410, "kind": "endstop", "name": "probe", "note": "left in the dock"}
+{"t": 50.1500, "kind": "endstop", "name": "X", "pressed": false, "at": 0.002}
+{"t": 50.1500, "kind": "signal", "name": "xstop", "value": 0.000}
