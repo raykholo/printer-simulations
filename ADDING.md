@@ -1,0 +1,55 @@
+# Add a printer or a print
+
+Two folders and a line in `simulations.json`, in a pull request.
+
+## 1. The model: `models/NAME/`
+
+| File | What |
+|---|---|
+| `model.glb.gz` | gzipped glTF binary, one node per part |
+| `motion.json` | the machine's axes and one rule per part |
+| `picture.jpg` | square, 480 x 480 |
+
+`motion.json` has `machine` and `parts`. All lengths are in the CAD's millimetres, Z up.
+
+- `machine.axes.x` (also `y`, `z`): `dir` the direction the part slides, `zero` the joint's value when the firmware says 0, `sign` 1 or -1, `limits` of the joint, `deg_per_mm` the motor pulley's or screw's turn, `start` the position when switched on. `e` has only `deg_per_mm`.
+- `machine.nozzle`: the nozzle tip with every joint at 0. The bed slides along Y.
+- `machine.fans`, `heaters`, `show` (groups that can be hidden: a regular expression on part names), `credit`.
+- `parts[]`: `n` node, `name`, `m` its place (16 numbers, column by column), `slide` the axes it slides with, `spin` `{by, axis, at, rate}` if it also turns.
+
+`tools/build_model.py` writes both files. It needs the machine exported at home and once more with each motor turned a little (`tools/poses.py` does that with [SolidCraft](https://solidcraft.org)), finds each part's rule from the difference and checks it against the CAD's own places. Any other CAD program that exports GLB works the same way.
+
+## 2. The print: `sims/NAME/`
+
+| File | What |
+|---|---|
+| `run.json.gz`, `print.gcode.gz` | made by `tools/pack_run.py EVENTS.jsonl PRINT.gcode sims/NAME` |
+| `sim.json` | `title`, `model`, `about`, `speed`, `colour` of the filament |
+| `picture.jpg` | 960 x 600 |
+
+`EVENTS.jsonl` has one JSON object per line, from any simulator, or logged from a real printer:
+
+```
+{"t": 12.34, "kind": "axis", "axis": "x", "pos": 41.02}
+{"t": 12.34, "kind": "heater", "heater": "extruder", "temp": 205.1, "duty": 0.4}
+{"t": 12.34, "kind": "fan", "name": "part", "duty": 1}
+{"t": 12.34, "kind": "endstop", "name": "x", "pressed": 1}
+{"t": 12.34, "kind": "motor", "motor": "x", "on": 1}
+{"t": 12.34, "kind": "serial", "dir": "from", "text": "ok"}
+```
+
+Positions every 15 to 40 ms make a smooth picture. The tool prints how far the motors were from the G-code; more than a few tenths of a millimetre means the recording and the file don't belong together.
+
+## 3. Look at it
+
+```
+python3 -m http.server
+```
+
+Then open `http://localhost:8000/view/?sim=NAME`.
+
+## Before you send it
+
+- You may publish the CAD files, and `credit` says whose they are and under which licence.
+- No Wi-Fi passwords, addresses or names in the G-code or the messages.
+- No meshes from part catalogues that forbid sharing. `replace` in `machine.json` swaps them for plain shapes.

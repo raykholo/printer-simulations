@@ -1,0 +1,360 @@
+{
+ "title": "Printrbot Play",
+ "axes": {
+  "x": {
+   "zero": -50.92,
+   "sign": 1,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "limits": [
+    -50.92,
+    48.86
+   ],
+   "deg_per_mm": 9.0,
+   "start": 41
+  },
+  "y": {
+   "zero": 48.05,
+   "sign": -1,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "limits": [
+    -51.95,
+    50.79
+   ],
+   "deg_per_mm": 9.0,
+   "start": 33
+  },
+  "z": {
+   "zero": -126.6,
+   "sign": 1,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "limits": [
+    -126.6,
+    9.32
+   ],
+   "deg_per_mm": -226.7717,
+   "start": 12
+  },
+  "e": {
+   "deg_per_mm": 45,
+   "start": 0
+  }
+ },
+ "zero_why": "x 0 = arm end at the switch; y 100 = the bed's end at the Y switch; z 0 = nozzle tip on the bed plate, all from the CAD model. Where the real switches trip is not measured.",
+ "nozzle": [
+  -0.339,
+  -31.555,
+  152.315
+ ],
+ "belongs_to_z": [
+  "X belt:1/X belt#1"
+ ],
+ "lever": {
+  "match": "X end switch lever",
+  "per_mm": -3.9,
+  "offset": -187.863,
+  "max": 12
+ },
+ "button": {
+  "match": "X end switch button",
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "per_deg": 0.085,
+  "offset": -0.527,
+  "max": 1
+ },
+ "motors": {
+  "x": "X motor pulley",
+  "y": "Y motor pulley",
+  "z": "Z screw"
+ },
+ "show": {
+  "Wires": {
+   "names": "\\b(lead|loom)\\b(?! ?plug)",
+   "on": false,
+   "label": "Cables"
+  },
+  "Covers": {
+   "names": "Side-[RL] v|Play Top v|Mini Shroud|^(Panel|Shroud) screw|^S-M3-1ZI$",
+   "on": true
+  }
+ },
+ "credit": "CAD of the printer: Printrbot, CC BY-SA 3.0, with screws, wires, belts, spring and fans added and joints made. Same licence.",
+ "fans": {
+  "hotend": {
+   "by": "fan-hotend",
+   "label": "Hot end fan",
+   "rotor": "Hot end fan rotor"
+  },
+  "part": {
+   "by": "fan-part",
+   "label": "Part cooling fan",
+   "rotor": "Part fan rotor"
+  }
+ },
+ "heaters": {
+  "extruder": {
+   "label": "Nozzle",
+   "max": 260
+  }
+ },
+ "replace": [
+  {
+   "match": "94639A340 \\(\\d\\)",
+   "name": "Spacer",
+   "axis": 2,
+   "rings": [
+    [
+     -1.6,
+     2.1
+    ],
+    [
+     1.6,
+     2.1
+    ],
+    [
+     1.6,
+     3.97
+    ],
+    [
+     -1.6,
+     3.97
+    ]
+   ]
+  },
+  {
+   "match": "94100A130",
+   "name": "Insert nut",
+   "axis": 2,
+   "rings": [
+    [
+     -3.5,
+     2
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4.3
+    ],
+    [
+     -1,
+     4.3
+    ],
+    [
+     -1,
+     2.8
+    ],
+    [
+     -3.5,
+     2.8
+    ]
+   ]
+  },
+  {
+   "match": "90380A108",
+   "name": "Small screw",
+   "axis": 2,
+   "rings": [
+    [
+     -4.7,
+     0
+    ],
+    [
+     4.9,
+     0
+    ],
+    [
+     6.7,
+     0
+    ],
+    [
+     6.7,
+     1.2
+    ],
+    [
+     4.9,
+     2.78
+    ],
+    [
+     4.9,
+     1.25
+    ],
+    [
+     -4.7,
+     1.25
+    ]
+   ]
+  },
+  {
+   "match": "S-M2-1ZI",
+   "name": "Press-in nut",
+   "axis": 0,
+   "rings": [
+    [
+     0,
+     1
+    ],
+    [
+     2.4,
+     1
+    ],
+    [
+     2.4,
+     3.1
+    ],
+    [
+     0,
+     3.1
+    ]
+   ]
+  },
+  {
+   "match": "S-M3-1ZI",
+   "name": "Press-in nut",
+   "axis": 0,
+   "rings": [
+    [
+     0,
+     1.5
+    ],
+    [
+     2.4,
+     1.5
+    ],
+    [
+     2.4,
+     3.1
+    ],
+    [
+     0,
+     3.1
+    ]
+   ]
+  },
+  {
+   "match": "S-M3-2ZI",
+   "name": "Press-in nut",
+   "axis": 0,
+   "rings": [
+    [
+     0,
+     1.5
+    ],
+    [
+     2.8,
+     1.5
+    ],
+    [
+     2.8,
+     3.1
+    ],
+    [
+     0,
+     3.1
+    ]
+   ]
+  },
+  {
+   "match": "S-M4-1ZI",
+   "name": "Press-in nut",
+   "axis": 0,
+   "rings": [
+    [
+     0,
+     2
+    ],
+    [
+     2.9,
+     2
+    ],
+    [
+     2.9,
+     3.9
+    ],
+    [
+     0,
+     3.9
+    ]
+   ]
+  },
+  {
+   "match": "SO-43.1-12ZI",
+   "name": "Press-in standoff",
+   "axis": 0,
+   "rings": [
+    [
+     -11.5,
+     1.5
+    ],
+    [
+     0.5,
+     1.5
+    ],
+    [
+     0.5,
+     2.7
+    ],
+    [
+     -0.8,
+     2.7
+    ],
+    [
+     -0.8,
+     2.1
+    ],
+    [
+     -11.5,
+     2.1
+    ]
+   ]
+  },
+  {
+   "match": "BSO-M3-22ZI",
+   "name": "Press-in standoff",
+   "axis": 0,
+   "rings": [
+    [
+     -21.5,
+     1.5
+    ],
+    [
+     0.5,
+     1.5
+    ],
+    [
+     0.5,
+     2.7
+    ],
+    [
+     -0.8,
+     2.7
+    ],
+    [
+     -0.8,
+     2.1
+    ],
+    [
+     -21.5,
+     2.1
+    ]
+   ]
+  }
+ ]
+}

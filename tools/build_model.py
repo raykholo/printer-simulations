@@ -1,0 +1,106 @@
+#!/usr/bin/env python3
+"""build_model.py POSES_DIR MACHINE.json OUT_DIR: a model for the viewer, from the CAD program's own answers.
+
+POSES_DIR has model.glb (the machine at home) and poses.json (tools/poses.py made both: every part's place with each motor turned a bit).
+Writes OUT_DIR/model.glb.gz and OUT_DIR/motion.json (one rule per part: which axis slides it, which motor spins it) and checks every rule
+against the CAD program's own places. Parts in "replace" get a plain shape of our own instead of the mesh. Needs numpy."""
+import json,struct,sys,collections,gzip,re
+from pathlib import Path
+import numpy as np
+D,MF,OUT=Path(sys.argv[1]),sys.argv[2],Path(sys.argv[3]); P=json.loads((D/"poses.json").read_text()); M=json.load(open(MF))
+b=(D/"model.glb").read_bytes(); n=struct.unpack("<I",b[12:16])[0]; G=json.loads(b[20:20+n]); BIN=b[28+n:]; N=G["nodes"]
+def mat(x):
+    if "matrix" in x: return np.array(x["matrix"],float).reshape(4,4).T
+    a,b,c,w=x.get("rotation",[0,0,0,1]); m=np.eye(4)
+    m[:3,:3]=[[1-2*(b*b+c*c),2*(a*b-c*w),2*(a*c+b*w)],[2*(a*b+c*w),1-2*(a*a+c*c),2*(b*c-a*w)],[2*(a*c-b*w),2*(b*c+a*w),1-2*(a*a+b*b)]]
+    m[:3,:3]*=np.array(x.get("scale",[1,1,1])); m[:3,3]=x.get("translation",[0,0,0]); return m
+def worlds(N):
+    "path of names -> (index, place in mm, Z up); node 0 only turns the model for glTF"
+    up={c:i for i,x in enumerate(N) for c in x.get("children",[])}; W={0:np.eye(4)}; seen=collections.Counter(); out={}
+    def w(i):
+        if i not in W: W[i]=w(up[i])@mat(N[i])
+        return W[i]
+    for i in range(1,len(N)):
+        p=[]; j=i
+        while j in up: p.append(N[j]["name"]); j=up[j]
+        k="/".join(reversed(p)); seen[k]+=1; out[f"{k}#{seen[k]}"]=(i,w(i))
+    return out
+H=worlds(N); poses=[(p["axis"],p["v"],worlds(p["nodes"])) for p in P["poses"] if p["v"]]
+def vec(R):
+    a=np.arccos(np.clip((np.trace(R)-1)/2,-1,1)); v=np.array([R[2,1]-R[1,2],R[0,2]-R[2,0],R[1,0]-R[0,1]]); return np.degrees(a),v/np.linalg.norm(v)
+def turn(d):
+    g,u=vec(d[:3,:3]); t=d[:3,3]; t=t-u*(t@u); return g,u.round(9).tolist(),((t+np.cross(u,t)/np.tan(np.radians(g)/2))/2).round(5).tolist()
+parts=[]; worst=0; count=collections.Counter(); names={}
+for k,(i,W0) in H.items():
+    if "mesh" not in N[i]: continue
+    name=N[i]["name"]; r={"n":i,"name":name,"m":[round(float(v),6) for v in W0.T.ravel()],"slide":[]}
+    if name.startswith(("Fan rotor","Fan frame")): r["name"]=name=k.split("/")[-3].split(":")[0]+name[3:9]      # the library fan: PLACE/Fan rotor:1/Fan rotor
+    for f in M.get("fans",{}).values():                  # a rotor turns round its own Z (the export doesn't show joints inside a linked part)
+        if f["rotor"]==name: r["spin"]={"by":f["by"],"axis":W0[:3,2].round(9).tolist(),"at":W0[:3,3].round(5).tolist(),"rate":1}
+    lever=M.get("lever",{}).get("match")==name; button=M.get("button",{}).get("match")==name
+    if button: r["button"]=1
+    drawn=k in M.get("belongs_to_z",[])                  # redrawn by the CAD at each pose, not moved (a belt)
+    if drawn: r["slide"]=["z"]
+    for a,v,w in poses:
+        if k not in w: continue
+        d=w[k][1]@np.linalg.inv(W0); t=not np.allclose(d[:3,:3],np.eye(3),atol=1e-5)
+        if not t and a in M["axes"] and a!="e" and np.abs(d[:3,3]).max()>.01 and a not in r["slide"] and not button: r["slide"].append(a)
+        if t and v==5 and not lever:
+            g,u,c=turn(d); r["spin"]={"by":a,"axis":u,"at":c,"rate":round(g/5,6)}
+    if lever:
+        a,v,w=next(p for p in poses if p[0]=="x" and p[1]<0 and not np.allclose(p[2][k][1],W0,atol=1e-5)); g,u,c=turn(w[k][1]@np.linalg.inv(W0)); r["spin"]={"by":"lever","axis":u,"at":c,"rate":1}; r["slide"]=["z"]
+    if button: r["slide"]=["z"]
+    parts.append(r); count["+".join(r["slide"])+("/spin "+r["spin"]["by"] if "spin" in r else "")]+=1
+    for a,v,w in poses:                                  # this rule against the CAD's own place at every pose
+        if k not in w or lever or button or drawn: continue
+        T=np.eye(4); s=r.get("spin")
+        if s and s["by"]==a:
+            th=np.radians(v*s["rate"]); u=np.array(s["axis"]); K=np.array([[0,-u[2],u[1]],[u[2],0,-u[0]],[-u[1],u[0],0]]); R=np.eye(3)+np.sin(th)*K+(1-np.cos(th))*K@K; c=np.array(s["at"]); T[:3,:3]=R; T[:3,3]=c-R@c
+        if a in r["slide"]: T[:3,3]+=np.array(M["axes"][a]["dir"])*v/M["axes"][a]["deg_per_mm"]
+        q=np.abs((T@W0-w[k][1])[:3,3]).max(); worst=max(worst,q)
+        if q>.02: print("differs",k,a,v,round(q,3))
+# ---- a clean file: only meshes, no names from the CAD, plain shapes of our own for the parts in "replace"
+def acc(i):
+    a=G["accessors"][i]; v=G["bufferViews"][a["bufferView"]]; T={5126:np.float32,5125:np.uint32,5123:np.uint16}[a["componentType"]]; k={"SCALAR":1,"VEC3":3}[a["type"]]
+    return np.frombuffer(BIN,T,a["count"]*k,v.get("byteOffset",0)+a.get("byteOffset",0)).reshape(-1,k)
+def lathe(axis,rings,seg=32):
+    "a closed turned shape; rings = (along the axis, radius) round its cross-section"
+    A=np.linspace(0,2*np.pi,seg,endpoint=False); o=[(axis+1)%3,(axis+2)%3]; pos=[]; nor=[]; idx=[]
+    for (z0,r0),(z1,r1) in zip(rings,rings[1:]+rings[:1]):
+        if abs(z0-z1)+abs(r0-r1)<1e-9 or (r0==0 and r1==0): continue
+        s=len(pos); nr,nz=(z1-z0),-(r1-r0); L=np.hypot(nr,nz); nr/=L; nz/=L
+        for z,r in ((z0,r0),(z1,r1)):
+            for a in A:
+                p=[0]*3; p[axis]=z; p[o[0]]=r*np.cos(a); p[o[1]]=r*np.sin(a); q=[0]*3; q[axis]=nz; q[o[0]]=nr*np.cos(a); q[o[1]]=nr*np.sin(a); pos.append(p); nor.append(q)
+        for j in range(seg):
+            a,b_=s+j,s+(j+1)%seg; idx+=[a,b_,b_+seg,a,b_+seg,a+seg]
+    return np.array(pos,np.float32),np.array(nor,np.float32),np.array(idx,np.uint32)
+out=bytearray(); g2={"asset":{"version":"2.0","generator":"printer-simulations"},"scene":0,"scenes":[{"nodes":[]}],"nodes":[],"meshes":[],"materials":[],"accessors":[],"bufferViews":[],"buffers":[]}
+for m in G["materials"]: m=dict(m); m.pop("name",None); g2["materials"].append(m)
+def put(x,target,typ):
+    while len(out)%4: out.append(0)
+    g2["bufferViews"].append({"buffer":0,"byteOffset":len(out),"byteLength":x.nbytes,"target":target}); a={"bufferView":len(g2["bufferViews"])-1,"componentType":{"float32":5126,"uint32":5125,"uint16":5123}[str(x.dtype)],"count":len(x) if x.ndim>1 else x.size,"type":typ}
+    if target==34962 and typ=="VEC3": a["min"]=[float(v) for v in x.min(0)]; a["max"]=[float(v) for v in x.max(0)]
+    out.extend(x.tobytes()); g2["accessors"].append(a); return len(g2["accessors"])-1
+cache={}; replaced=collections.Counter()
+for p in parts:
+    me=N[p["n"]]["mesh"]; rule=next((r for r in M.get("replace",[]) if re.fullmatch(r["match"],p["name"])),None)
+    if rule: p["name"]=rule["name"]; replaced[rule["name"]]+=1
+    if me not in cache:
+        prims=[]
+        for q in G["meshes"][me]["primitives"]:
+            if rule: x,nn,ix=lathe(rule["axis"],[tuple(z) for z in rule["rings"]])
+            else: x,nn,ix=acc(q["attributes"]["POSITION"]),acc(q["attributes"]["NORMAL"]),acc(q["indices"]).ravel()
+            if ix.max()<65536: ix=ix.astype(np.uint16)
+            prims.append({"attributes":{"POSITION":put(x,34962,"VEC3"),"NORMAL":put(nn,34962,"VEC3")},"indices":put(ix,34963,"SCALAR"),"material":q.get("material",0)})
+            if rule: break
+        g2["meshes"].append({"primitives":prims}); cache[me]=len(g2["meshes"])-1
+    g2["nodes"].append({"name":p["name"],"mesh":cache[me],"matrix":p["m"]}); p["n"]=len(g2["nodes"])-1
+up=[1,0,0,0, 0,0,-1,0, 0,1,0,0, 0,0,0,1]; scale=[v*(.001 if k<12 else 1) for k,v in enumerate(up)]      # glTF wants metres, Y up
+g2["nodes"].append({"name":M["title"],"matrix":scale,"children":list(range(len(parts)))}); g2["scenes"][0]["nodes"]=[len(g2["nodes"])-1]
+while len(out)%4: out.append(0)
+g2["buffers"]=[{"byteLength":len(out)}]; j=json.dumps(g2,separators=(",",":")).encode(); j+=b" "*(-len(j)%4)
+glb=struct.pack("<4sII",b"glTF",2,28+len(j)+len(out))+struct.pack("<I4s",len(j),b"JSON")+j+struct.pack("<I4s",len(out),b"BIN\0")+bytes(out)
+OUT.mkdir(parents=True,exist_ok=True); (OUT/"model.glb.gz").write_bytes(gzip.compress(glb,9,mtime=0)); M2={k:v for k,v in M.items() if k not in("replace",)}
+(OUT/"motion.json").write_text(json.dumps({"machine":M2,"parts":parts},separators=(",",":")))
+print(dict(count)); print(f"{len(parts)} parts, {len(poses)} poses; largest difference from the CAD {worst:.4f} mm; own shapes: {dict(replaced)}; {len(glb)/1e6:.1f} MB, packed {(OUT/'model.glb.gz').stat().st_size/1e6:.1f} MB")

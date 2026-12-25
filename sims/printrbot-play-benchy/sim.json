@@ -1,0 +1,8 @@
+{
+ "title": "3DBenchy on a Printrbot Play",
+ "model": "printrbot-play",
+ "about": "Klipper on an SKR Mini E3 V2, simulated down to the processor of the board. The model moves only by the pulses that the firmware sent to the motors.",
+ "speed": 20,
+ "start": 0,
+ "colour": "#e8792b"
+}

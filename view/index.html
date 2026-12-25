@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Printer simulation</title><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./lib/three.module.js","orbit":"./lib/OrbitControls.js","room":"./lib/RoomEnvironment.js"}}</script></head><body>
+<div id="app">
+ <aside class="panel" id="left" aria-label="Printer"><div class="in">
+  <header><a class="back" href="../">All simulations</a><h1 id="title"></h1><div id="phase"><i></i><span></span></div></header>
+  <section id="heaters"><h2>Heater</h2><div></div></section><section id="fans"><h2>Fans</h2><div class="fans"></div></section>
+  <section id="axes"><h2>Motors and position</h2><div></div></section><section id="switches"><h2>End switches, last 30 seconds</h2><div></div></section>
+  <section><h2>Show</h2><div class="chips" id="show"></div></section><section><h2>Look at</h2><div class="chips" id="views"></div></section>
+  <p class="warn" id="warn" hidden></p><footer class="foot" id="foot"></footer></div></aside>
+ <main id="stage"><div id="badge"><h1></h1><small></small></div><div id="load"><span><span id="what">Loading the printer</span><div><i></i></div></span></div></main>
+ <aside class="panel" id="right" aria-label="G-code"><div class="tabs" role="tablist"><button role="tab" id="t1" aria-selected="true">G-code</button><button role="tab" id="t2" aria-selected="false">Firmware</button><span class="grow"></span><button class="btn" id="full">Full height</button></div>
+  <div id="codebox"><div id="code" tabindex="0" aria-label="G-code lines"><div id="tall"></div><div id="rows"></div></div><button class="btn" id="follow" hidden>Follow the print</button></div><div id="say" hidden></div></aside>
+ <div id="bar"><button id="pp" aria-label="Pause"></button><div id="clock" class="num"></div><div id="seekbox"><input id="seek" type="range" min="0" max="1" step="0.1" value="0" aria-label="Time in the print"><div id="marks" class="num"><span></span><span></span></div></div>
+  <label id="speed"><span class="dim">Speed</span><input type="range" min="0" max="8" step="1" aria-label="Playback speed"><output class="num"></output></label>
+  <div class="tog"><button class="chip icon" id="tL" aria-label="Printer panel" title="Printer panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg></button><button class="chip icon" id="tR" aria-label="G-code panel" title="G-code panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h9M3 6h.01M3 12h.01M3 18h.01"/></svg></button></div></div>
+</div><script type="module" src="viewer.js"></script></body></html>
