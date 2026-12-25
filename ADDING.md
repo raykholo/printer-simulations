@@ -12,10 +12,11 @@ Two folders and a line in `simulations.json`, in a pull request.
 
 `motion.json` has `machine` and `parts`. All lengths are in the CAD's millimetres, Z up.
 
-- `machine.axes.x` (also `y`, `z`): `dir` the direction the part slides, `zero` the joint's value when the firmware says 0, `sign` 1 or -1, `limits` of the joint, `deg_per_mm` the motor pulley's or screw's turn, `start` the position when switched on. `e` has only `deg_per_mm`.
-- `machine.nozzle`: the nozzle tip with every joint at 0. The bed slides along Y.
-- `machine.fans`, `heaters`, `show` (groups that can be hidden: a regular expression on part names), `credit`.
-- `parts[]`: `n` node, `name`, `m` its place (16 numbers, column by column), `slide` the axes it slides with, `spin` `{by, axis, at, rate}` if it also turns.
+- `machine.axes.x` (also `y`, `z`): `dir` the direction the part slides, `zero` the joint's value when the firmware says 0, `sign` 1 or -1, `limits` of the joint, `deg_per_mm` the motor pulley's or screw's turn, `start` the position when switched on. `e` has only `deg_per_mm`; with `limits` it gets a slider too.
+- `machine.nozzle`: the nozzle tip with every joint at 0 (leave it out if there is none). `head`: the axes that move the nozzle, `["x", "z"]` if not given; the others move the bed. `follow`: another text for the "Follow the nozzle" button. `front`: degrees to turn the views if the front doesn't face -Y.
+- `machine.fans`, `heaters`, `show` (groups that can be hidden: `names`, a regular expression on part names, or `paths`, one on the assembly path), `credit`, `note`. Empty groups don't show.
+- Only for the tool: `replace` (plain shapes for parts you may not share) and `paint` (colours for CAD that has none).
+- `parts[]`: `n` node, `name`, `m` its place (16 numbers, column by column), `slide` the axes it slides with, `spin` `{by, axis, at, rate}` if it also turns, with `also` `{axis: rate}` if a second axis turns it too (CoreXY).
 
 `tools/build_model.py` writes both files. It needs the machine exported at home and once more with each motor turned a little (`tools/poses.py` does that with [SolidCraft](https://solidcraft.org)), finds each part's rule from the difference and checks it against the CAD's own places. Any other CAD program that exports GLB works the same way.
 

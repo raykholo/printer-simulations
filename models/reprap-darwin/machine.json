@@ -1,0 +1,113 @@
+{
+ "paint": [
+  {
+   "paths": "(?i)/[^/]*(-|^)belt$",
+   "colour": "#1c1e21"
+  },
+  {
+   "paths": "(?i)(copper-jacket)$",
+   "colour": "#b87042",
+   "metal": 0.7,
+   "rough": 0.4
+  },
+  {
+   "paths": "/Nozzle$",
+   "colour": "#c8a24c",
+   "metal": 0.7,
+   "rough": 0.4
+  },
+  {
+   "paths": "(?i)stepper-motor-nema|motor-stepper",
+   "colour": "#2b2d31",
+   "rough": 0.5
+  },
+  {
+   "paths": "(?i)pcb$|board|stepper-motor-driver|extruder-controller",
+   "colour": "#1f6e3f"
+  },
+  {
+   "paths": "(?i)usb-female|xlr-female|optoswitch-rs|/Fan-PC$",
+   "colour": "#26282c"
+  },
+  {
+   "paths": "(?i)/[^/]*bearing$(?<!housing)|/m\\d[^/]*(nut|washer|cap|capx\\d+|boltx\\d+|nylock|grub)$|/stud|studding-(base|side|drive|idler)$|/((x|y|z|xy)-)?(frame-)?bar(-(long|short|slide|drive|idler))?$|circlip|filament-reel-pin",
+   "colour": "#b9bec4",
+   "metal": 0.75,
+   "rough": 0.35
+  },
+  {
+   "paths": "(?i)Bed-MDF$|/bed2?$|/base-sheet|/y-chassis2?$|motherboard-plate$|stepper-plate$|/(purge-plate)$",
+   "colour": "#c39a63",
+   "rough": 0.8
+  },
+  {
+   "paths": "/filament-reel$|umbilical",
+   "colour": "#e9e6de"
+  },
+  {
+   "paths": ".",
+   "colour": "#6f9f3a",
+   "rough": 0.55
+  }
+ ],
+ "title": "RepRap Darwin",
+ "credit": "CAD: Ed Sells and the RepRap project, GPL 2.0 or later. Joints added by the Printer Museum. Same licence.",
+ "note": "X and Y move 50 mm per motor turn, worked out from the firmware's settings. The project's file has no extruder, power supply or wiring. The belts stand still. The CAD has no colours; these are ours.",
+ "axes": {
+  "x": {
+   "zero": 101.105,
+   "sign": -1,
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "limits": [
+    -77.168,
+    101.105
+   ],
+   "deg_per_mm": 7.2,
+   "start": 101.11
+  },
+  "y": {
+   "zero": -75.772,
+   "sign": 1,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "limits": [
+    -75.772,
+    148.797
+   ],
+   "deg_per_mm": -7.2,
+   "start": 75.77
+  },
+  "z": {
+   "zero": -26.984,
+   "sign": 1,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "limits": [
+    -26.984,
+    125.044
+   ],
+   "deg_per_mm": 288.0,
+   "start": 26.98
+  }
+ },
+ "nozzle": [
+  -198,
+  -120,
+  393
+ ],
+ "follow": "Follow the carriage",
+ "head": [
+  "x",
+  "y"
+ ]
+}

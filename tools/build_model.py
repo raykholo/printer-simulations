@@ -25,11 +25,27 @@ def worlds(N):
         while j in up: p.append(N[j]["name"]); j=up[j]
         k="/".join(reversed(p)); seen[k]+=1; out[f"{k}#{seen[k]}"]=(i,w(i))
     return out
-H=worlds(N); poses=[(p["axis"],p["v"],worlds(p["nodes"])) for p in P["poses"] if p["v"]]
+H=worlds(N); poses=[(p["axis"],p["v"],worlds(p["nodes"])) for p in P["poses"] if p["v"]]; first={}
+for a,v,_ in poses: first.setdefault(a,v)               # the small turn that shows each turning axis; the others check it
 def vec(R):
     a=np.arccos(np.clip((np.trace(R)-1)/2,-1,1)); v=np.array([R[2,1]-R[1,2],R[0,2]-R[2,0],R[1,0]-R[0,1]]); return np.degrees(a),v/np.linalg.norm(v)
 def turn(d):
     g,u=vec(d[:3,:3]); t=d[:3,3]; t=t-u*(t@u); return g,u.round(9).tolist(),((t+np.cross(u,t)/np.tan(np.radians(g)/2))/2).round(5).tolist()
+def spun(s,d):
+    "the place after turning d degrees round this rule's axis"
+    th=np.radians(d); u=np.array(s["axis"]); K=np.array([[0,-u[2],u[1]],[u[2],0,-u[0]],[-u[1],u[0],0]]); R=np.eye(3)+np.sin(th)*K+(1-np.cos(th))*K@K; c=np.array(s["at"]); T=np.eye(4); T[:3,:3]=R; T[:3,3]=c-R@c; return T
+def moved(a,v): T=np.eye(4); T[:3,3]=np.array(M["axes"][a]["dir"])*v/M["axes"][a]["deg_per_mm"] if a!="e" else 0; return T
+def rolling(k,W0,a):
+    "the rule of a part that turns with axis a: standing still or riding along (a roller on its carriage), whichever fits the CAD at every pose"
+    L=[(v,w[k][1]@np.linalg.inv(W0)) for b,v,w in poses if b==a and k in w]; best=None
+    for ride in ([False,True] if a!="e" else [False]):
+        D=[(v,np.linalg.inv(moved(a,v))@d if ride else d) for v,d in L]; g,u,c=turn(D[0][1]); s={"by":a,"axis":u,"at":c,"rate":g/D[0][0]}
+        for v,d in sorted(D[1:],key=lambda t:abs(t[0])):  # a longer turn gives the ratio more exactly
+            f=s["rate"]*v; R=spun(s,f)[:3,:3].T@d[:3,:3]; rest=np.degrees(np.arctan2(np.dot([R[2,1]-R[1,2],R[0,2]-R[2,0],R[1,0]-R[0,1]],u)/2,(np.trace(R)-1)/2)); s["rate"]=(f+rest)/v
+        s["rate"]=round(float(s["rate"]),9); e=max(np.abs((spun(s,v*s["rate"])@W0-d@W0)[:3,3]).max()+np.abs((spun(s,v*s["rate"])-d)[:3,:3]).max()*5 for v,d in D)
+        if best is None or e<best[0]-1e-3: best=(e,s,ride)
+    return best[1:]
+print("each axis moves, per unit of its joint:",{a:next((((w[k][1]-W0)[:3,3]/v).round(6).tolist() for k,(i,W0) in H.items() if "mesh" in N[i] and k in w and np.allclose(w[k][1][:3,:3],W0[:3,:3],atol=1e-5) and np.abs((w[k][1]-W0)[:3,3]).max()>.01),None) for a,v,w in poses if v==first[a]})
 parts=[]; worst=0; count=collections.Counter(); names={}
 for k,(i,W0) in H.items():
     if "mesh" not in N[i]: continue
@@ -45,19 +61,22 @@ for k,(i,W0) in H.items():
         if k not in w: continue
         d=w[k][1]@np.linalg.inv(W0); t=not np.allclose(d[:3,:3],np.eye(3),atol=1e-5)
         if not t and a in M["axes"] and a!="e" and np.abs(d[:3,3]).max()>.01 and a not in r["slide"] and not button: r["slide"].append(a)
-        if t and v==5 and not lever:
-            g,u,c=turn(d); r["spin"]={"by":a,"axis":u,"at":c,"rate":round(g/5,6)}
+        if t and v==first[a] and not lever:
+            s,ride=rolling(k,W0,a)
+            if ride and a not in r["slide"]: r["slide"].append(a)
+            if "spin" in r: r["spin"].setdefault("also",{})[a]=round(s["rate"]*float(np.sign(np.dot(s["axis"],r["spin"]["axis"]))),9)   # turned by a second axis too (CoreXY)
+            else: r["spin"]=s
     if lever:
         a,v,w=next(p for p in poses if p[0]=="x" and p[1]<0 and not np.allclose(p[2][k][1],W0,atol=1e-5)); g,u,c=turn(w[k][1]@np.linalg.inv(W0)); r["spin"]={"by":"lever","axis":u,"at":c,"rate":1}; r["slide"]=["z"]
     if button: r["slide"]=["z"]
-    parts.append(r); count["+".join(r["slide"])+("/spin "+r["spin"]["by"] if "spin" in r else "")]+=1
+    path=re.sub(r"( ?\(\d+\)|[:#]\d+)+(?=/|$)","",k)      # without copy numbers
+    if any("paths" in g for g in M.get("show",{}).values()): r["show"]=[n for n,g in M["show"].items() if re.search(g["paths"],path)]
+    r["path"]=path; parts.append(r); count["+".join(r["slide"])+("/spin "+r["spin"]["by"] if "spin" in r else "")]+=1
     for a,v,w in poses:                                  # this rule against the CAD's own place at every pose
-        if k not in w or lever or button or drawn: continue
-        T=np.eye(4); s=r.get("spin")
-        if s and s["by"]==a:
-            th=np.radians(v*s["rate"]); u=np.array(s["axis"]); K=np.array([[0,-u[2],u[1]],[u[2],0,-u[0]],[-u[1],u[0],0]]); R=np.eye(3)+np.sin(th)*K+(1-np.cos(th))*K@K; c=np.array(s["at"]); T[:3,:3]=R; T[:3,3]=c-R@c
-        if a in r["slide"]: T[:3,3]+=np.array(M["axes"][a]["dir"])*v/M["axes"][a]["deg_per_mm"]
-        q=np.abs((T@W0-w[k][1])[:3,3]).max(); worst=max(worst,q)
+        if k not in w or lever or button or drawn or a not in M["axes"]: continue
+        s=r.get("spin"); n8=s and (s["rate"] if s["by"]==a else s.get("also",{}).get(a)); T=spun(s,v*n8) if n8 else np.eye(4)
+        if a in r["slide"]: T=moved(a,v)@T
+        q=np.abs((T@W0-w[k][1])@np.array([[0,5,0,0],[0,0,5,0],[0,0,0,5],[1,1,1,1]]))[:3].max(); worst=max(worst,q)     # its own zero point and 5 mm out along each side
         if q>.02: print("differs",k,a,v,round(q,3))
 # ---- a clean file: only meshes, no names from the CAD, plain shapes of our own for the parts in "replace"
 def acc(i):
@@ -77,6 +96,9 @@ def lathe(axis,rings,seg=32):
     return np.array(pos,np.float32),np.array(nor,np.float32),np.array(idx,np.uint32)
 out=bytearray(); g2={"asset":{"version":"2.0","generator":"printer-simulations"},"scene":0,"scenes":[{"nodes":[]}],"nodes":[],"meshes":[],"materials":[],"accessors":[],"bufferViews":[],"buffers":[]}
 for m in G["materials"]: m=dict(m); m.pop("name",None); g2["materials"].append(m)
+def linear(h): return [round((c/12.92 if c<=.04045 else ((c+.055)/1.055)**2.4),4) for c in (int(h[i:i+2],16)/255 for i in (1,3,5))]
+PAINT=[]                                                 # "paint" gives colours to a CAD file that has none: the first rule whose path matches
+for c in M.get("paint",[]): PAINT.append((re.compile(c["paths"]),len(g2["materials"]))); g2["materials"].append({"pbrMetallicRoughness":{"baseColorFactor":linear(c["colour"])+[c.get("alpha",1)],"metallicFactor":c.get("metal",0),"roughnessFactor":c.get("rough",.6)}})
 def put(x,target,typ):
     while len(out)%4: out.append(0)
     g2["bufferViews"].append({"buffer":0,"byteOffset":len(out),"byteLength":x.nbytes,"target":target}); a={"bufferView":len(g2["bufferViews"])-1,"componentType":{"float32":5126,"uint32":5125,"uint16":5123}[str(x.dtype)],"count":len(x) if x.ndim>1 else x.size,"type":typ}
@@ -84,23 +106,23 @@ def put(x,target,typ):
     out.extend(x.tobytes()); g2["accessors"].append(a); return len(g2["accessors"])-1
 cache={}; replaced=collections.Counter()
 for p in parts:
-    me=N[p["n"]]["mesh"]; rule=next((r for r in M.get("replace",[]) if re.fullmatch(r["match"],p["name"])),None)
+    me=N[p["n"]]["mesh"]; ink=next((i for x,i in PAINT if x.search(p["path"])),None); rule=next((r for r in M.get("replace",[]) if re.fullmatch(r["match"],p["name"]) and re.search(r.get("path",""),p["path"])),None); p.pop("path")
     if rule: p["name"]=rule["name"]; replaced[rule["name"]]+=1
-    if me not in cache:
+    if (me,ink) not in cache:
         prims=[]
         for q in G["meshes"][me]["primitives"]:
             if rule: x,nn,ix=lathe(rule["axis"],[tuple(z) for z in rule["rings"]])
             else: x,nn,ix=acc(q["attributes"]["POSITION"]),acc(q["attributes"]["NORMAL"]),acc(q["indices"]).ravel()
             if ix.max()<65536: ix=ix.astype(np.uint16)
-            prims.append({"attributes":{"POSITION":put(x,34962,"VEC3"),"NORMAL":put(nn,34962,"VEC3")},"indices":put(ix,34963,"SCALAR"),"material":q.get("material",0)})
+            prims.append({"attributes":{"POSITION":put(x,34962,"VEC3"),"NORMAL":put(nn,34962,"VEC3")},"indices":put(ix,34963,"SCALAR"),"material":q.get("material",0) if ink is None else ink})
             if rule: break
-        g2["meshes"].append({"primitives":prims}); cache[me]=len(g2["meshes"])-1
-    g2["nodes"].append({"name":p["name"],"mesh":cache[me],"matrix":p["m"]}); p["n"]=len(g2["nodes"])-1
+        g2["meshes"].append({"primitives":prims}); cache[me,ink]=len(g2["meshes"])-1
+    g2["nodes"].append({"name":p["name"],"mesh":cache[me,ink],"matrix":p["m"]}); p["n"]=len(g2["nodes"])-1
 up=[1,0,0,0, 0,0,-1,0, 0,1,0,0, 0,0,0,1]; scale=[v*(.001 if k<12 else 1) for k,v in enumerate(up)]      # glTF wants metres, Y up
 g2["nodes"].append({"name":M["title"],"matrix":scale,"children":list(range(len(parts)))}); g2["scenes"][0]["nodes"]=[len(g2["nodes"])-1]
 while len(out)%4: out.append(0)
 g2["buffers"]=[{"byteLength":len(out)}]; j=json.dumps(g2,separators=(",",":")).encode(); j+=b" "*(-len(j)%4)
 glb=struct.pack("<4sII",b"glTF",2,28+len(j)+len(out))+struct.pack("<I4s",len(j),b"JSON")+j+struct.pack("<I4s",len(out),b"BIN\0")+bytes(out)
-OUT.mkdir(parents=True,exist_ok=True); (OUT/"model.glb.gz").write_bytes(gzip.compress(glb,9,mtime=0)); M2={k:v for k,v in M.items() if k not in("replace",)}
+OUT.mkdir(parents=True,exist_ok=True); (OUT/"model.glb.gz").write_bytes(gzip.compress(glb,9,mtime=0)); M2={k:v for k,v in M.items() if k not in("replace","paint")}
 (OUT/"motion.json").write_text(json.dumps({"machine":M2,"parts":parts},separators=(",",":")))
 print(dict(count)); print(f"{len(parts)} parts, {len(poses)} poses; largest difference from the CAD {worst:.4f} mm; own shapes: {dict(replaced)}; {len(glb)/1e6:.1f} MB, packed {(OUT/'model.glb.gz').stat().st_size/1e6:.1f} MB")

@@ -3,6 +3,11 @@
   {"sim": "printrbot-play-benchy", "title": "3DBenchy on a Printrbot Play", "printer": "Printrbot Play", "firmware": "Klipper", "board": "SKR Mini E3 V2", "length": "1 h 43 min print", "by": "raykholo"}
  ],
  "models": [
-  {"model": "printrbot-play", "title": "Printrbot Play", "about": "Move X, Y and Z by hand"}
+  {"model": "printrbot-play", "title": "Printrbot Play", "about": "Move X, Y and Z by hand"},
+  {"model": "ultimaker-original", "title": "Ultimaker Original", "about": "Move X, Y, Z and the feeder by hand"},
+  {"model": "e3d-toolchanger", "title": "E3D ToolChanger", "about": "CoreXY with four tools, move X, Y and Z by hand"},
+  {"model": "reprap-darwin", "title": "RepRap Darwin", "about": "The first RepRap, move X, Y and Z by hand"},
+  {"model": "reprap-mendel", "title": "RepRap Mendel", "about": "Move X, Y and Z by hand"},
+  {"model": "reprap-huxley", "title": "RepRap Huxley", "about": "The small Mendel, move X, Y and Z by hand"}
  ]
 }

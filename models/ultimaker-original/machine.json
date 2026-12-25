@@ -1,0 +1,158 @@
+{
+ "paint": [
+  {
+   "paths": "/Red( Wire)?$|Red Wire/Sweep",
+   "colour": "#c03028"
+  },
+  {
+   "paths": "/Blue( Wire)?$|Blue Wire/Sweep",
+   "colour": "#2a56b0"
+  },
+  {
+   "paths": "/Green$",
+   "colour": "#2c8a48"
+  },
+  {
+   "paths": "/Black$|Black (Short|Long) Wire/Sweep|Timing Belt",
+   "colour": "#1c1e21"
+  },
+  {
+   "paths": "Bowden",
+   "colour": "#f0efe9"
+  },
+  {
+   "paths": "Build Platform Acryllic",
+   "colour": "#cfe3ea",
+   "alpha": 0.55,
+   "rough": 0.35
+  },
+  {
+   "paths": "motor body|Fan 12VDC|Fan 24VDC|Limit Switch|Knob",
+   "colour": "#2b2d31"
+  },
+  {
+   "paths": "Print Head Fan|Thermocouple Transmitter|Shield 1.5.7/Main|Arduino|Stepper Driver|Ultipanel",
+   "colour": "#1f5f8a"
+  },
+  {
+   "paths": "Circuit boards",
+   "colour": "#3a3d42"
+  },
+  {
+   "paths": "Nozzle 0|Lead Nut/|Sintered Bushing|Isolator Coupler",
+   "colour": "#c8a24c",
+   "metal": 0.7,
+   "rough": 0.4
+  },
+  {
+   "paths": "PEEK",
+   "colour": "#b98a55"
+  },
+  {
+   "paths": "Hot End Isolator Tube|Spacer, White",
+   "colour": "#eeece6"
+  },
+  {
+   "paths": "Cabinet/100|Sliding Block|Print Table|Feeder (Base|Middle)|Print Head (Left|Front|Right|Back|Top|Bottom)|Feeder (Clamp|Lever|U bar)|Reel Holder|Side Controller|Cap (Inside|Outside|Top)|Lead Nut Holder",
+   "colour": "#d8b581",
+   "rough": 0.8
+  },
+  {
+   "paths": "Feeder Big Gear|Feeder Small Gear|Controller",
+   "colour": "#2f6fb5"
+  },
+  {
+   "paths": ".",
+   "colour": "#b9bec4",
+   "metal": 0.7,
+   "rough": 0.38
+  }
+ ],
+ "title": "Ultimaker Original",
+ "credit": "CAD: Ultimaker, CC BY-NC 3.0, not for commercial use. Joints added by the Printer Museum. Same licence.",
+ "note": "The belts, the filament tube and the wires to the head stand still. X and Y stop where the end switches are drawn. The CAD has no colours; these are ours.",
+ "axes": {
+  "x": {
+   "zero": -46.94,
+   "sign": 1,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "limits": [
+    -46.94,
+    142.053
+   ],
+   "deg_per_mm": 8.858268,
+   "start": 46.94
+  },
+  "y": {
+   "zero": -46.795,
+   "sign": 1,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "limits": [
+    -46.795,
+    154.991
+   ],
+   "deg_per_mm": 8.858268,
+   "start": 46.8
+  },
+  "z": {
+   "zero": -32.626,
+   "sign": 1,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "limits": [
+    -32.626,
+    166.925
+   ],
+   "deg_per_mm": 120.0,
+   "start": 32.63
+  },
+  "e": {
+   "zero": 0,
+   "sign": 1,
+   "limits": [
+    0,
+    60
+   ],
+   "deg_per_mm": 94.05,
+   "start": 0,
+   "label": "Feeder"
+  }
+ },
+ "nozzle": [
+  53.9,
+  -380.6,
+  323.9
+ ],
+ "head": [
+  "x",
+  "y"
+ ],
+ "show": {
+  "Housing": {
+   "paths": "Cabinet/10(02|04|05|06) ",
+   "on": true,
+   "label": "Front, sides and top"
+  },
+  "Cables": {
+   "paths": "Wire|Motor.*/(Black|Green|Red|Blue)|Bowden",
+   "on": true,
+   "label": "Wires and tube"
+  },
+  "Spool": {
+   "paths": "Spool holder",
+   "on": true,
+   "label": "Spool holder"
+  }
+ }
+}

@@ -1,0 +1,257 @@
+{
+ "title": "E3D ToolChanger",
+ "credit": "CAD: E3D-Online (parts) and EdwardMakesThings (assembly), GPL 3.0 or later. Joints added by the Printer Museum, catalogue hardware replaced by plain shapes. Same licence.",
+ "note": "X and Y both turn both motors (CoreXY). The file has no belts, and the drag chain and carriage cable stand still. With Y fully back, the carriage can meet the Z upright.",
+ "axes": {
+  "x": {
+   "zero": -256.947,
+   "sign": 1,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "limits": [
+    -256.947,
+    107.039
+   ],
+   "deg_per_mm": 1.0,
+   "start": 256.95
+  },
+  "y": {
+   "zero": -101.997,
+   "sign": 1,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "limits": [
+    -101.997,
+    189.298
+   ],
+   "deg_per_mm": 1.0,
+   "start": 102.0
+  },
+  "z": {
+   "zero": -90.003,
+   "sign": 1,
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "limits": [
+    -90.003,
+    215.189
+   ],
+   "deg_per_mm": 1.0,
+   "start": 90.0
+  }
+ },
+ "nozzle": [
+  131.9,
+  -139,
+  455
+ ],
+ "follow": "Follow the carriage",
+ "head": [
+  "x",
+  "y"
+ ],
+ "show": {
+  "Panels": {
+   "paths": "Frame/MS-(SIDE|REAR|ELEC)-PANEL|Top Plate",
+   "on": true,
+   "label": "Panels and top"
+  },
+  "Cables": {
+   "paths": "Dragchain|Cables",
+   "on": true,
+   "label": "Cables and chain"
+  },
+  "Tools": {
+   "paths": "V6 Tool/",
+   "on": true,
+   "label": "Tools"
+  }
+ },
+ "replace": [
+  {
+   "match": "91239A222( \\(\\d+\\))*",
+   "path": "M6 Button",
+   "name": "Screw M6",
+   "axis": 2,
+   "rings": [
+    [
+     -12.75,
+     0
+    ],
+    [
+     0.35,
+     0
+    ],
+    [
+     0.35,
+     2.4
+    ],
+    [
+     -0.8,
+     4.2
+    ],
+    [
+     -2.2,
+     5.25
+    ],
+    [
+     -2.75,
+     5.25
+    ],
+    [
+     -2.75,
+     3
+    ],
+    [
+     -12.75,
+     3
+    ]
+   ]
+  },
+  {
+   "match": "91239A222( \\(\\d+\\))*",
+   "path": "M5 Button",
+   "name": "Screw M5",
+   "axis": 2,
+   "rings": [
+    [
+     -12.75,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     -1,
+     3.8
+    ],
+    [
+     -2.2,
+     4.75
+    ],
+    [
+     -2.75,
+     4.75
+    ],
+    [
+     -2.75,
+     2.5
+    ],
+    [
+     -12.75,
+     2.5
+    ]
+   ]
+  },
+  {
+   "match": "90592A090( \\(\\d+\\))*",
+   "path": "",
+   "name": "Nut",
+   "axis": 2,
+   "rings": [
+    [
+     -1.6,
+     1.55
+    ],
+    [
+     1.6,
+     1.55
+    ],
+    [
+     1.6,
+     3.7
+    ],
+    [
+     -1.6,
+     3.7
+    ]
+   ]
+  },
+  {
+   "match": "94868A750( \\(\\d+\\))*",
+   "path": "",
+   "name": "Standoff",
+   "axis": 2,
+   "rings": [
+    [
+     -11,
+     1.55
+    ],
+    [
+     1,
+     1.55
+    ],
+    [
+     1,
+     3.2
+    ],
+    [
+     -11,
+     3.2
+    ]
+   ]
+  },
+  {
+   "match": "90326A125( \\(\\d+\\))*",
+   "path": "",
+   "name": "Thin nut",
+   "axis": 1,
+   "rings": [
+    [
+     -3,
+     5.2
+    ],
+    [
+     3,
+     5.2
+    ],
+    [
+     3,
+     10
+    ],
+    [
+     -3,
+     10
+    ]
+   ]
+  },
+  {
+   "match": "90768A103( \\(\\d+\\))*",
+   "path": "",
+   "name": "Retaining ring",
+   "axis": 2,
+   "rings": [
+    [
+     -0.58,
+     1.6
+    ],
+    [
+     0.02,
+     1.6
+    ],
+    [
+     0.02,
+     3.4
+    ],
+    [
+     -0.58,
+     3.4
+    ]
+   ]
+  }
+ ]
+}
