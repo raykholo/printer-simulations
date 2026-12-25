@@ -391,5 +391,18 @@
   "Y motor lead": [],
   "Z motor lead": [],
   "Y stop lead": []
- }
+ },
+ "lamps": [
+  {
+   "part": "Z Sensor",
+   "at": [
+    19.679,
+    -34.558,
+    210.706
+   ],
+   "radius": 1.75,
+   "switch": "z",
+   "colour": "#ff2414"
+  }
+ ]
 }
