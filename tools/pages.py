@@ -1,0 +1,26 @@
+#!/usr/bin/env python3
+"""pages.py [--check]: every simulation and every model gets its own page, sims/NAME/ and models/NAME/, so a link to it shows its own picture and
+title in Discord, Slack and the like (those read the page without running it, so ?sim=NAME can't do that). The start page and the viewer get
+the site's card. Written from simulations.json and view/index.html: run it after changing either, or a card. --check only says what is out of date.
+The pictures, card.jpg, come from tools/cards.mjs."""
+import hashlib,html,json,re,sys
+from pathlib import Path
+R=Path(__file__).resolve().parent.parent; SITE="https://raykholo.github.io/printer-simulations/"; J=json.loads((R/"simulations.json").read_text()); view=(R/"view/index.html").read_text(); stale=[]; A,Z="<!--card-->","<!--/card-->"
+def card(title,about,url,pic):
+    f=R/pic; v=hashlib.sha1(f.read_bytes()).hexdigest()[:8] if f.exists() else sys.exit(f"{pic} is missing: run tools/cards.mjs"); e=lambda s:html.escape(s,quote=True); p=f"{SITE}{pic}?v={v}"      # a new picture gets a new address, else the old one stays cached
+    m=[("name","description",about),("property","og:type","website"),("property","og:site_name","Printer simulations"),("property","og:title",title),("property","og:description",about),("property","og:url",SITE+url),("property","og:image",p),("property","og:image:type","image/jpeg"),("property","og:image:width","1200"),("property","og:image:height","630"),("property","og:image:alt",title),("name","twitter:card","summary_large_image"),("name","twitter:title",title),("name","twitter:description",about),("name","twitter:image",p),("name","theme-color","#e8792b")]
+    return A+"".join(f'<meta {k}="{n}" content="{e(c)}">' for k,n,c in m)+f'<link rel="canonical" href="{SITE+url}">'+Z
+def put(path,text):
+    f=R/path
+    if f.exists() and f.read_text()==text: return
+    stale.append(path)
+    if "--check" not in sys.argv: f.write_text(text)
+def withcard(s,c): return re.sub(re.escape(A)+".*?"+re.escape(Z),lambda _:c,s,flags=re.S) if A in s else s.replace("</title>","</title>"+c,1)
+HOME=("Printer simulations","3D printers in their own CAD, moved by their real firmware. Watch a print, turn the printer around and take its covers off, in your browser.","","card.jpg")
+put("index.html",withcard((R/"index.html").read_text(),card(*HOME))); view=withcard(view,card(*HOME)); put("view/index.html",view)
+def page(kind,name,title,about):
+    d=f"{kind}s/{name}/"; s=withcard(view,card(title,about,d,d+"card.jpg")); s=re.sub("<title>.*?</title>",lambda _:f"<title>{html.escape(title)}</title>",s,count=1)
+    put(d+"index.html",s.replace('<meta charset="utf-8">','<meta charset="utf-8"><base href="../../view/">',1).replace('<link rel="stylesheet"',f"<script>window.SIM_PAGE={json.dumps({kind:name})}</script><link rel=\"stylesheet\"",1))
+for s in J["simulations"]: page("sim",s["sim"],s.get("card",s["title"]),f"{s['firmware']} on {s['board']}, simulated down to the motor pulses. {s['length']}. Play it, turn the printer around, take the covers off.")
+for m in J["models"]: page("model",m["model"],m["title"],f"{m['about'].rstrip('.')}. The whole printer in CAD, in your browser.")
+print("out of date: "+", ".join(stale) if stale and "--check" in sys.argv else f"{len(stale)} pages written" if stale else "all pages up to date"); sys.exit(bool(stale) and "--check" in sys.argv)

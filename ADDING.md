@@ -57,6 +57,8 @@ python3 -m http.server
 
 Then open `http://localhost:8000/view/?sim=NAME`.
 
+Each simulation and model has its own page, `sims/NAME/` or `models/NAME/`, so that a link to it shows its own picture. After adding yours to `simulations.json`, with the server still running: `node tools/cards.mjs http://localhost:8000 NAME`, then `python3 tools/pages.py`.
+
 ## Before you send it
 
 - You may publish the CAD files, and `credit` says whose they are and under which licence.

@@ -1,7 +1,7 @@
 {
  "simulations": [
   {"sim": "printrbot-play-benchy-stock", "title": "3DBenchy on a Printrbot Play", "printer": "Printrbot Play", "firmware": "Printrbot's own firmware", "board": "its Printrboard", "length": "1 h 32 min print", "by": "raykholo"},
-  {"sim": "printrbot-play-benchy", "title": "The same print with Klipper", "printer": "Printrbot Play", "firmware": "Klipper", "board": "SKR Mini E3 V2", "length": "1 h 43 min print", "by": "raykholo"}
+  {"sim": "printrbot-play-benchy", "title": "The same print with Klipper", "card": "3DBenchy on a Printrbot Play, with Klipper", "printer": "Printrbot Play", "firmware": "Klipper", "board": "SKR Mini E3 V2", "length": "1 h 43 min print", "by": "raykholo"}
  ],
  "models": [
   {"model": "printrbot-play", "title": "Printrbot Play", "about": "Move X, Y and Z by hand"},

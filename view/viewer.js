@@ -1,15 +1,16 @@
 // A printer's CAD model, moved by a recording of its real firmware on a simulated board, or by hand.
 //   ?sim=NAME      ../sims/NAME/      a recorded print
 //   ?model=NAME    ../models/NAME/    only the machine, with a slider for each axis
+//   The pages sims/NAME/ and models/NAME/ (tools/pages.py) are this viewer with the name set, and a link card of their own; the rest goes after a ?
 //   &theme=light|dark|auto   (theme.js)
 //   &clear=1       starts with a clear view of the nozzle
 //   &embed=1       inside another page: panels start closed      &t=SECONDS &speed=N   where and how fast to start
 import * as THREE from "three"; import {OrbitControls} from "orbit"; import {RoomEnvironment} from "room";
 const $=s=>document.querySelector(s), q=new URLSearchParams(location.search), clamp=(v,a,b)=>Math.min(b,Math.max(a,v)), el=(h)=>{const t=document.createElement("template"); t.innerHTML=h.trim(); return t.content.firstChild}, esc=s=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
-const LIVE=window.SIM_LIVE||null, word=s=>/^[\w.-]+$/.test(s||"")&&!s.includes("..")?s:null, simName=word(q.get("sim")), embed=q.get("embed")==="1", app=$("#app"); document.body.classList.toggle("embed",embed);
+const LIVE=window.SIM_LIVE||null, word=s=>/^[\w.-]+$/.test(s||"")&&!s.includes("..")?s:null, PAGE=window.SIM_PAGE||{}, simName=word(q.get("sim")||!q.get("model")&&PAGE.sim), embed=q.get("embed")==="1", app=$("#app"); document.body.classList.toggle("embed",embed);
 const fail=m=>{$("#load").hidden=false; $("#what").textContent=m; $("#load div").hidden=true; throw new Error(m)};
 let got=0; async function packed(u,kind){const r=await fetch(u); if(!r.ok) fail(`Could not load ${u.split("/").slice(-2).join("/")} (${r.status}).`); const b=await new Response(r.body.pipeThrough(new DecompressionStream("gzip")))[kind](); $("#load i").style.width=(got+=33)+"%"; return b}
-const meta=LIVE||(simName?await fetch(`../sims/${simName}/sim.json`).then(r=>r.ok?r.json():fail("There is no simulation with this name.")):{model:word(q.get("model"))}); if(!meta.model) fail("This address names no simulation. Go back to the list and pick one.");
+const meta=LIVE||(simName?await fetch(`../sims/${simName}/sim.json`).then(r=>r.ok?r.json():fail("There is no simulation with this name.")):{model:word(q.get("model")||PAGE.model)}); if(!meta.model) fail("This address names no simulation. Go back to the list and pick one.");
 const base=`../models/${meta.model}/`, motion=await fetch(base+"motion.json").then(r=>r.ok?r.json():fail("There is no model with this name.")), mm=motion.machine, AX=mm.axes, MODEL=!simName&&!LIVE, XYZ=["x","y","z"].filter(a=>AX[a]), HEAD=mm.head||["x","z"], BED=XYZ.filter(a=>!HEAD.includes(a));      // the axes that move the nozzle; the others move the bed
 const [glb,run,gtext]=await Promise.all([packed(base+"model.glb.gz","arrayBuffer").then(b=>new Uint8Array(b)),simName?packed(`../sims/${simName}/run.json.gz`,"json"):null,simName?packed(`../sims/${simName}/print.gcode.gz`,"text"):null]);
 document.body.classList.toggle("model",MODEL); document.body.classList.toggle("live",!!LIVE);
