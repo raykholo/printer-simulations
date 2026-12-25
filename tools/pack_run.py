@@ -1,24 +1,57 @@
 #!/usr/bin/env python3
-"""pack_run.py EVENTS.jsonl PRINT.gcode OUT_DIR: a recorded run for the viewer.
+"""pack_run.py EVENTS.jsonl PRINT.gcode OUT_DIR [--e-scale F] [--on FAN]: a recorded run for the viewer.
 
 EVENTS.jsonl: one JSON object a line from the simulator, "t" in seconds and "kind":
   axis {axis: x|y|z|e, pos}   heater {heater, temp, duty}   fan {name, duty}   endstop {name, pressed}   motor {motor, on}   serial {dir: to|from, text}
-Writes run.json.gz (motor positions, states, and the time of every G-code line) and print.gcode.gz.
+Writes run.json.gz (motor positions, states, screen pictures (tools/SCREENS.md), and the time of every G-code line) and print.gcode.gz.
+The 8-bit simulator's log (axes "X", "closed" switches, every serial line) is read too.
+--e-scale: the firmware's E steps/mm over the machine's own, if they differ (the motor then turns more than the file says).
+--on: a fan wired to the power, turning from the start.
 A line's time is when the nozzle reached its end: the extruder motor tells roughly when, the X, Y and Z motors tell exactly. Needs numpy."""
 import json,sys,gzip,re
 from pathlib import Path
 import numpy as np
 EV,GC,OUT=map(Path,sys.argv[1:4]); tr={a:([],[]) for a in "xyze"}; ev=[]
+opt=dict(zip(sys.argv[4::2],sys.argv[5::2])); ESC=float(opt.get("--e-scale",1))
+if "--on" in opt: ev.append([0.0,"fan",opt["--on"],1.0])
+SW={"x_min":"x","x_max":"x","y_min":"y","y_max":"y","z_probe":"z","z_min":"z"}; said={}; heat={}; screens={}
+def eight_bit(e):
+    "one event of the 8-bit simulator in the names used below, or None"
+    k=e["kind"]; t=e["t"]
+    if k=="axis" and "axis" in e: e["axis"]=e["axis"].lower()
+    elif k=="motor" and "axis" in e: e["motor"]=e["axis"].lower()
+    elif k=="endstop" and "closed" in e: e["name"],e["pressed"]=SW.get(e["name"],e["name"]),e["closed"]
+    elif k=="heater" and "power" in e:
+        e["heater"]={"nozzle":"extruder"}.get(e["name"],e["name"]); e["duty"]=min(1.0,e["power"])
+        was=heat.get(e["heater"])
+        if was and abs(was[0]-e["temp"])<.5 and (was[1]>0)==(e["duty"]>0): return None
+        heat[e["heater"]]=(e["temp"],e["duty"])
+    elif k=="serial" and "line" in e:
+        text=e["line"].strip(); d={"in":"to","out":"from"}.get(e["dir"])
+        if d=="to":
+            m=re.match(r"M10[49] S([\d.]+)",text)
+            if m: ev.append([t,"target","extruder",float(m[1])])
+            if not text or re.match(r"(G0|G1|G92|M105)\b|;",text): return None
+        elif text=="ok" or re.match(r"(ok )?T:|echo:  |echo:[A-Z][A-Za-z ()/]*[:=]",text): return None
+        if d is None: return None
+        said[d]=said.get(d,0)+1; e["dir"],e["text"]=d,text
+    return e
 for e in map(json.loads,open(EV)):
+    e=eight_bit(e)
+    if e is None: continue
     k=e["kind"]; t=e["t"]
     if k=="axis" and e["axis"] in tr: q=tr[e["axis"]]; q[0].append(t); q[1].append(e["pos"])
     elif k=="heater": ev.append([t,"heater",e["heater"],round(e["temp"],1),round(e.get("duty",0),2)])
     elif k=="fan": ev.append([t,"fan",e["name"],round(e["duty"],2)])
     elif k=="endstop": ev.append([t,"switch",e["name"],int(e["pressed"])])
     elif k=="motor": ev.append([t,"motor",e["motor"],int(e["on"])])
+    elif k=="screen" and "frame" in e:
+        q=screens.setdefault(e["name"],{**{x:e[x] for x in ("w","h","cell") if x in e},"frames":[]}); q["frames"].append([round(t,2),e["frame"]])
+    elif k=="beep": ev.append([t,"beep",int(e["on"]),e["hz"]])
     elif k=="serial" and e["dir"]!="check":
         m=re.match(r"T0:[\d.]+ /([\d.]+)",e["text"])
         ev.append([t,"target","extruder",float(m[1])] if m else [t,"say",e["dir"],e["text"][:300]])
+ev.sort(key=lambda e:e[0])
 tr={a:(np.array(q[0]),np.array(q[1])) for a,q in tr.items()}; tend=max(q[0][-1] for q in tr.values())
 def hold(q):
     "the axis stood still between two reports far apart: say so with a point"
@@ -61,12 +94,12 @@ for i,l in enumerate(L):
         de=0
         if "E" in w: v=float(w["E"]); de=v if rel or relE else v-e; e=e+de
         acc+=de; d=0 if None in(a["X"],a["Y"]) else float(np.hypot(st["X"]-a["X"],st["Y"]-a["Y"])+abs((st["Z"] or 0)-(a["Z"] or 0))); mv.append((i,de,acc,d,st["X"],st["Y"],st["Z"]))
-A=np.array([m[2] for m in mv]); T,E=tr["e"]; hw=np.maximum.accumulate(E); off=hw[-1]-A.max()
+A=np.array([m[2] for m in mv])*ESC; T,E=tr["e"]; hw=np.maximum.accumulate(E); off=hw[-1]-A.max()
 # the most filament ever pushed only grows, in the file and at the motor: no retraction can lead the match astray
 W=off+np.maximum.accumulate(A); new=np.concatenate([[W[0]>off+.004],np.diff(W)>1e-6])
 up=np.concatenate([[True],np.diff(hw)>1e-9]); up[1:]|=np.concatenate([up[2:],[True]]); HT,HE=T[up],hw[up]+np.arange(up.sum())*1e-12
 def when(w): return np.interp(w,HE,HT)
-de=np.array([m[1] for m in mv]).clip(1e-6); t1,t0=when(W-np.minimum(.001,.2*de)),when(W-np.minimum(.015,.7*de)); t1=np.where(t1-t0>.4,t0+.01,t1)            # its last bit came after a pause only because a report missed the peak
+de=(np.array([m[1] for m in mv])*ESC).clip(1e-6); t1,t0=when(W-np.minimum(.001,.2*de)),when(W-np.minimum(.015,.7*de)); t1=np.where(t1-t0>.4,t0+.01,t1)            # its last bit came after a pause only because a report missed the peak
 prev0=float(T[np.flatnonzero(E>off+.02)[0]])-2
 tl=[float(t1[k]) if new[k] and mv[k][1]>0 else None for k in range(len(mv))]; now=prev0
 for k in range(len(tl)):
@@ -107,5 +140,6 @@ ms=np.round(out*1000).astype(int); D=lambda v:[int(v[0]),*np.diff(v).astype(int)
 pack={"v":1,"end":round(float(tend),2),"print":[round(float(out[first]),2),round(float(out[-1]),2)],"start":start,"lines":D(ms),"axes":{},"events":[[round(e[0],2),*e[1:]] for e in ev]}
 for a,q in tr.items():
     x,y=thin(*q,.012); pack["axes"][a]=[D(np.round(x*1000)),D(np.round(y*100))]; print(a,len(q[0]),"->",len(x))
+if screens: pack["screens"]=screens; print({n:len(q["frames"]) for n,q in screens.items()},"screen pictures")
 OUT.mkdir(parents=True,exist_ok=True); (OUT/"run.json.gz").write_bytes(gzip.compress(json.dumps(pack,separators=(",",":")).encode(),9,mtime=0)); (OUT/"print.gcode.gz").write_bytes(gzip.compress("\n".join(L).encode(),9,mtime=0))
 print({f.name:round(f.stat().st_size/1e6,2) for f in OUT.iterdir()},"MB")

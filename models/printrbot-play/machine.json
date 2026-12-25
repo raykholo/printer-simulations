@@ -505,6 +505,26 @@
    "radius": 1.75,
    "switch": "z",
    "colour": "#ff2414"
+  },
+  {
+   "part": "ELECTRONICS BOARD",
+   "at": [
+    108.7,
+    -26.4,
+    -22.775
+   ],
+   "up": [
+    0,
+    0,
+    -1
+   ],
+   "colour": "#a6ff1f",
+   "signal": "ELECTRONICS BOARD/LED 5V",
+   "size": [
+    1.25,
+    2.0,
+    0.7
+   ]
   }
  ],
  "switches": [
@@ -548,5 +568,39 @@
     "max": 1
    }
   }
- ]
+ ],
+ "boards": [
+  {
+   "part": "ELECTRONICS BOARD",
+   "board": "printrboard-f5",
+   "place": [
+    0,
+    -1,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    134.696,
+    50.05,
+    -20.425,
+    1
+   ]
+  }
+ ],
+ "views": {
+  "Board": {
+   "part": "ELECTRONICS BOARD",
+   "dir": [
+    0.25,
+    -0.35,
+    -1
+   ]
+  }
+ }
 }
