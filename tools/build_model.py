@@ -108,6 +108,14 @@ def put(x,target,typ):
     g2["bufferViews"].append({"buffer":0,"byteOffset":len(out),"byteLength":x.nbytes,"target":target}); a={"bufferView":len(g2["bufferViews"])-1,"componentType":{"float32":5126,"uint32":5125,"uint16":5123}[str(x.dtype)],"count":len(x) if x.ndim>1 else x.size,"type":typ}
     if target==34962 and typ=="VEC3": a["min"]=[float(v) for v in x.min(0)]; a["max"]=[float(v) for v in x.max(0)]
     out.extend(x.tobytes()); g2["accessors"].append(a); return len(g2["accessors"])-1
+# "join": the many small bodies of a bought part (a control board, a plug) become one part named by the rule's group; "keep" stays apart (an LED)
+JOIN=M.get("join"); joined={}
+if JOIN:
+    rest=[]
+    for p in parts:
+        g=re.search(JOIN["paths"],p["path"]); ok=g and p["name"] not in JOIN.get("keep",[]) and not p["slide"] and "spin" not in p
+        (joined.setdefault(g[1],[]) if ok else rest).append(p)
+    parts[:]=rest
 cache={}; replaced=collections.Counter()
 for p in parts:
     me=N[p["n"]]["mesh"]; ink=next((i for x,i in PAINT if x.search(p["path"])),None); rule=next((r for r in M.get("replace",[]) if re.fullmatch(r["match"],p["name"]) and re.search(r.get("path",""),p["path"])),None); p.pop("path")
@@ -122,11 +130,22 @@ for p in parts:
             if rule: break
         g2["meshes"].append({"primitives":prims}); cache[me,ink]=len(g2["meshes"])-1
     g2["nodes"].append({"name":p["name"],"mesh":cache[me,ink],"matrix":p["m"]}); p["n"]=len(g2["nodes"])-1
+for name,ps in joined.items():
+    by=collections.OrderedDict()
+    for p in ps:
+        T=np.array(p["m"]).reshape(4,4).T
+        for q in G["meshes"][N[p["n"]]["mesh"]]["primitives"]:
+            x,nn,ix=acc(q["attributes"]["POSITION"]),acc(q["attributes"]["NORMAL"]),acc(q["indices"]).ravel(); L=by.setdefault(q.get("material",0),[[],[],[],0])
+            L[0].append((x@T[:3,:3].T+T[:3,3]).astype(np.float32)); L[1].append((nn@T[:3,:3].T).astype(np.float32)); L[2].append(ix.astype(np.uint32)+L[3]); L[3]+=len(x)
+    prims=[{"attributes":{"POSITION":put(np.vstack(x),34962,"VEC3"),"NORMAL":put(np.vstack(nn),34962,"VEC3")},"indices":put((lambda i:i.astype(np.uint16) if i.max()<65536 else i)(np.concatenate(ix)),34963,"SCALAR"),"material":k} for k,(x,nn,ix,_) in by.items()]
+    g2["meshes"].append({"primitives":prims}); I=np.eye(4).ravel().tolist(); g2["nodes"].append({"name":name,"mesh":len(g2["meshes"])-1,"matrix":I}); r={"n":len(g2["nodes"])-1,"name":name,"m":I,"slide":[]}
+    if "show" in ps[0]: r["show"]=ps[0]["show"]
+    parts.append(r)
 up=[1,0,0,0, 0,0,-1,0, 0,1,0,0, 0,0,0,1]; scale=[v*(.001 if k<12 else 1) for k,v in enumerate(up)]      # glTF wants metres, Y up
 g2["nodes"].append({"name":M["title"],"matrix":scale,"children":list(range(len(parts)))}); g2["scenes"][0]["nodes"]=[len(g2["nodes"])-1]
 while len(out)%4: out.append(0)
 g2["buffers"]=[{"byteLength":len(out)}]; j=json.dumps(g2,separators=(",",":")).encode(); j+=b" "*(-len(j)%4)
 glb=struct.pack("<4sII",b"glTF",2,28+len(j)+len(out))+struct.pack("<I4s",len(j),b"JSON")+j+struct.pack("<I4s",len(out),b"BIN\0")+bytes(out)
-OUT.mkdir(parents=True,exist_ok=True); (OUT/"model.glb.gz").write_bytes(gzip.compress(glb,9,mtime=0)); M2={k:v for k,v in M.items() if k not in("replace","paint","rides")}
+OUT.mkdir(parents=True,exist_ok=True); (OUT/"model.glb.gz").write_bytes(gzip.compress(glb,9,mtime=0)); M2={k:v for k,v in M.items() if k not in("replace","paint","rides","join")}
 (OUT/"motion.json").write_text(json.dumps({"machine":M2,"parts":parts,**({"cables":CAB} if CAB else {})},separators=(",",":")))
 print(dict(count)); print(f"{len(parts)} parts, {len(poses)} poses; largest difference from the CAD {worst:.4f} mm; own shapes: {dict(replaced)}; {len(glb)/1e6:.1f} MB, packed {(OUT/'model.glb.gz').stat().st_size/1e6:.1f} MB")

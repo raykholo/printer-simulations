@@ -67,7 +67,7 @@
  },
  "show": {
   "Wires": {
-   "names": "\\b(lead|loom|sleeve)\\b(?! ?plug)",
+   "names": "\\b(lead|loom|[Ss]leeve|wire|Wire|Cable tie|Tinned|Solder|connector)\\b",
    "on": true,
    "label": "Cables"
   },
@@ -345,9 +345,6 @@
    "x",
    "z"
   ],
-  "Sleeve elbow at the X motor": [
-   "z"
-  ],
   "Sleeve at the X motor": [
    "z"
   ],
@@ -365,6 +362,10 @@
   ],
   "Rubber grommet, upper lip": [],
   "Rubber grommet, lower lip": [],
+  "Probe lead, heat shrink joint": [
+   "x",
+   "z"
+  ],
   "Extruder motor lead, blue": [
    "x",
    "z"
@@ -409,11 +410,27 @@
    "x",
    "z"
   ],
+  "Upper fan lead behind the connector, red": [
+   "x",
+   "z"
+  ],
+  "Upper fan lead behind the connector, black": [
+   "x",
+   "z"
+  ],
   "Lower fan lead, red": [
    "x",
    "z"
   ],
   "Lower fan lead, black": [
+   "x",
+   "z"
+  ],
+  "Lower fan lead behind the connector, red": [
+   "x",
+   "z"
+  ],
+  "Lower fan lead behind the connector, black": [
    "x",
    "z"
   ],
@@ -435,24 +452,42 @@
   "X stop lead, yellow": [
    "z"
   ],
-  "Y stop lead, black": [],
-  "Y stop lead, yellow": [],
-  "Wires to the board, wire 1": [],
-  "Wires to the board, wire 2": [],
-  "Wires to the board, wire 3": [],
-  "Wires to the board, wire 4": [],
-  "Wires to the board, wire 5": [],
-  "Wires to the board, wire 6": [],
-  "Wires to the board, wire 7": [],
-  "Wires to the board, wire 8": [],
-  "Y motor lead, wire 1": [],
-  "Y motor lead, wire 2": [],
-  "Y motor lead, wire 3": [],
-  "Y motor lead, wire 4": [],
-  "Z motor lead, wire 1": [],
-  "Z motor lead, wire 2": [],
-  "Z motor lead, wire 3": [],
-  "Z motor lead, wire 4": []
+  "Extruder motor wire, red": [],
+  "Extruder motor wire, green": [],
+  "Extruder motor wire, yellow": [],
+  "Extruder motor wire, blue": [],
+  "Thermistor wire, white": [],
+  "Thermistor wire, black": [],
+  "Part fan wire, red": [],
+  "Part fan wire, black": [],
+  "Hot end fan wire, black": [],
+  "Hot end fan wire, red": [],
+  "Heater wire, black": [],
+  "Heater wire, red": [],
+  "Probe wire, black": [],
+  "Probe wire, brown": [],
+  "Probe wire, blue": [],
+  "X switch wire, yellow": [],
+  "X switch wire, black": [],
+  "X motor wire, blue": [],
+  "X motor wire, yellow": [],
+  "X motor wire, green": [],
+  "X motor wire, red": [],
+  "Z motor wire, blue": [],
+  "Z motor wire, yellow": [],
+  "Z motor wire, green": [],
+  "Z motor wire, red": [],
+  "Y motor wire, blue": [],
+  "Y motor wire, yellow": [],
+  "Y motor wire, green": [],
+  "Y motor wire, red": [],
+  "Y switch wire, yellow": [],
+  "Y switch wire, black": [],
+  "Cable tie on the bundle 1": [],
+  "Cable tie on the bundle 2": [],
+  "Cable tie on the bundle 3": [],
+  "Power wire, red": [],
+  "Power wire, black": []
  },
  "belts": [
   {
@@ -548,5 +583,48 @@
     "max": 1
    }
   }
- ]
+ ],
+ "join": {
+  "paths": "(Printrboard|[\\w-]+ plug)/",
+  "keep": [
+   "LED 5V"
+  ]
+ },
+ "boards": [
+  {
+   "part": "Printrboard",
+   "board": "printrboard-f5",
+   "place": [
+    0,
+    -1,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    134.7,
+    50.048,
+    -20.43,
+    1
+   ]
+  }
+ ],
+ "views": {
+  "Board": {
+   "part": "Printrboard",
+   "dir": [
+    0.25,
+    -0.35,
+    -1
+   ],
+   "hide": [
+    "Covers"
+   ]
+  }
+ }
 }
