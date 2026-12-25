@@ -20,6 +20,8 @@ Two folders and a line in `simulations.json`, in a pull request.
 
 `tools/build_model.py` writes both files. It needs the machine exported at home and once more with each motor turned a little (`tools/poses.py` does that with [SolidCraft](https://solidcraft.org)), finds each part's rule from the difference and checks it against the CAD's own places. Any other CAD program that exports GLB works the same way.
 
+Cables between moving parts: give the design a SolidCraft route with a length, then `tools/cables.py` saves its shape at 17 places of the axis as `cables.json` beside `machine.json`. The viewer blends between them. Leads that ride along whole go in `machine.json` under `rides`, with the axes that carry them.
+
 ## 2. The print: `sims/NAME/`
 
 | File | What |

@@ -84,12 +84,12 @@
  },
  "show": {
   "Wires": {
-   "names": "\\b(lead|loom)\\b(?! ?plug)",
-   "on": false,
+   "names": "\\b(lead|loom|sleeve)\\b(?! ?plug)",
+   "on": true,
    "label": "Cables"
   },
   "Covers": {
-   "names": "Side-[RL] v|Play Top v|Mini Shroud|^(Panel|Shroud) screw|^S-M3-1ZI$",
+   "names": "Side-[RL] v|Play Top v|Mini Shroud|^(Panel|Shroud) screw|^Panel nut$|[Ss]pool [Hh]older",
    "on": true
   }
  },
@@ -227,7 +227,7 @@
   },
   {
    "match": "S-M3-1ZI",
-   "name": "Press-in nut",
+   "name": "Panel nut",
    "axis": 0,
    "rings": [
     [
@@ -356,5 +356,40 @@
     ]
    ]
   }
- ]
+ ],
+ "rides": {
+  "Lower fan lead": [
+   "x",
+   "z"
+  ],
+  "Upper fan lead": [
+   "x",
+   "z"
+  ],
+  "Extruder lead": [
+   "x",
+   "z"
+  ],
+  "Probe lead": [
+   "x",
+   "z"
+  ],
+  "Heater lead": [
+   "x",
+   "z"
+  ],
+  "Sleeve on the X-Z plate": [
+   "z"
+  ],
+  "X motor lead": [
+   "z"
+  ],
+  "X stop lead": [
+   "z"
+  ],
+  "Sleeve on the base": [],
+  "Y motor lead": [],
+  "Z motor lead": [],
+  "Y stop lead": []
+ }
 }

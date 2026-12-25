@@ -27,23 +27,23 @@ h1{font-size:17px;margin:0;line-height:1.25;text-wrap:balance}h2{font-size:13px;
 #say{padding:8px 12px;white-space:pre-wrap;overflow-wrap:anywhere}#say p{margin:0 0 3px}#say p.to{color:var(--acc)}
 #follow{position:absolute;right:14px;bottom:14px;box-shadow:0 2px 8px #0003;background:var(--card)}#codebox{position:relative;flex:1;min-height:0;display:flex;flex-direction:column}
 /* bottom bar */
-#bar{grid-area:bar;background:var(--card);border-top:1px solid var(--line);padding:8px 14px 10px;display:grid;grid-template-columns:auto 1fr auto auto;gap:2px 16px;align-items:center}
-#pp{width:44px;height:44px;border-radius:50%;border:0;background:var(--acc);color:var(--card);cursor:pointer;display:grid;place-items:center}#pp svg{width:20px;height:20px}#clock{min-width:112px}#clock b{font-weight:600}
-input[type=range]{accent-color:var(--acc)}#seekbox{min-width:0;grid-column:1/-1;grid-row:1}#seek{width:100%;height:28px;margin:0;display:block}#marks{display:flex;justify-content:space-between;font-size:12px;color:var(--dim);gap:10px}#marks span{white-space:nowrap}
-#speed{display:flex;align-items:center;gap:8px}#speed input{width:112px;height:28px}#speed output{min-width:42px;font-weight:600}
+#bar{grid-area:bar;background:var(--card);border-top:1px solid var(--line);padding:6px 14px;display:flex;gap:14px;align-items:center}.tog{margin-left:auto;flex:none}
+#pp{width:40px;height:40px;flex:none;border-radius:50%;border:0;background:var(--acc);color:var(--card);cursor:pointer;display:grid;place-items:center}#pp svg{width:20px;height:20px}#clock,#marks{white-space:nowrap;font-size:13px}#marks{color:var(--dim)}#clock b{font-weight:600}
+input[type=range]{accent-color:var(--acc)}#seek{flex:1;min-width:0;height:28px;margin:0;display:block}
+#speed{flex:none;font:600 13px/1 inherit;font-family:inherit;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:8px;height:34px;padding:0 4px 0 8px;cursor:pointer}
 .tog{display:flex;gap:6px}.icon{width:40px;height:40px;padding:0;justify-content:center}.icon svg{width:20px;height:20px}.icon[aria-pressed=true]{color:var(--acc);border-color:var(--acc)}.icon[aria-pressed=true]::before{content:none}
 #load{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;pointer-events:none}#load div{width:200px;height:6px;border-radius:3px;background:var(--line);margin:10px auto 0;overflow:hidden}#load i{display:block;height:100%;width:0;background:var(--acc)}
 #badge{position:absolute;left:12px;top:12px;display:none;max-width:calc(100% - 24px)}#app:not(.L) #badge{display:block}#app.F #badge{display:none!important}#badge small{display:block;color:var(--dim)}
 a{color:var(--acc)}.foot{font-size:12px;color:var(--dim);line-height:1.45}.foot a{white-space:nowrap}.back{text-decoration:none;display:inline-block;margin-bottom:8px}
 #live{display:flex;flex-wrap:wrap;gap:6px;grid-column:1/-2}
-body.model #pp,body.model #clock,body.model #seekbox,body.model #speed,body.model #right,body.model #tR,body.live #pp,body.live #clock,body.live #seekbox,body.live #speed{display:none}body.model #bar{grid-template-columns:1fr auto}body.model #bar .tog{grid-column:2}
+body.model #pp,body.model #clock,body.model #seek,body.model #marks,body.model #speed,body.model #right,body.model #tR,body.live #pp,body.live #clock,body.live #seek,body.live #marks,body.live #speed{display:none}
 /* tight: only one panel fits beside the printer */
 @media(max-width:1150px){#left{width:264px}#right{width:320px}}
-@media(max-width:900px){#bar{grid-template-columns:auto minmax(0,1fr) auto;padding:6px 10px 8px}#clock{display:none}#seekbox{grid-column:2;grid-row:1}#speed{grid-row:2;grid-column:1/3}#speed input{flex:1;width:auto;max-width:260px}.tog{grid-column:3}#speed+.tog{grid-row:1}}
+@media(max-width:900px){#bar{padding:5px 10px;gap:10px}#marks,#clock .dim{display:none}}
 /* phone, upright: a sheet under the printer, which shrinks instead of being covered */
 @media(max-width:700px) and (orientation:portrait){#app{grid-template:"stage" minmax(0,1fr) "left" auto "right" auto "bar" auto/minmax(0,1fr)}#left,#right{width:auto;border:0;border-top:1px solid var(--line);height:44dvh}#app.F #left,#app.F #right{height:calc(100dvh - 210px)}.panel{position:relative}}
 /* phone on its side: little height, so narrow panels and a one-line bar */
-@media(max-height:480px){#left{width:240px}#right{width:300px}#left .in{gap:12px;padding:10px 12px}#bar{grid-template-columns:auto minmax(0,1fr) auto auto;padding:4px 10px}#seekbox{grid-row:1;grid-column:2}#clock{display:none}#speed{grid-row:1;grid-column:3}#speed input{width:80px;flex:none}.tog{grid-column:4}#marks{display:none}#pp{width:36px;height:36px}}
+@media(max-height:480px){#left{width:240px}#right{width:300px}#left .in{gap:12px;padding:10px 12px}#bar{padding:3px 10px;gap:10px}#marks{display:none}#pp{width:34px;height:34px}}
 #full{display:none}@media(max-width:700px) and (orientation:portrait){#full{display:inline-flex}}
 body.embed .back{display:none}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}

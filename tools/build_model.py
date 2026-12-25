@@ -46,10 +46,13 @@ def rolling(k,W0,a):
         if best is None or e<best[0]-1e-3: best=(e,s,ride)
     return best[1:]
 print("each axis moves, per unit of its joint:",{a:next((((w[k][1]-W0)[:3,3]/v).round(6).tolist() for k,(i,W0) in H.items() if "mesh" in N[i] and k in w and np.allclose(w[k][1][:3,:3],W0[:3,:3],atol=1e-5) and np.abs((w[k][1]-W0)[:3,3]).max()>.01),None) for a,v,w in poses if v==first[a]})
+CAB=Path(MF).with_name("cables.json"); CAB=json.loads(CAB.read_text()) if CAB.exists() else []; live={c["name"] for c in CAB}   # cables that bend (tools/cables.py): the viewer draws them
 parts=[]; worst=0; count=collections.Counter(); names={}
 for k,(i,W0) in H.items():
     if "mesh" not in N[i]: continue
-    name=N[i]["name"]; r={"n":i,"name":name,"m":[round(float(v),6) for v in W0.T.ravel()],"slide":[]}
+    name=N[i]["name"]; rides=M.get("rides",{}).get(name)   # a lead the CAD redraws at each pose, tied to what moves with these axes
+    if name in live: continue
+    r={"n":i,"name":name,"m":[round(float(v),6) for v in W0.T.ravel()],"slide":[]}
     if name.startswith(("Fan rotor","Fan frame")): r["name"]=name=k.split("/")[-3].split(":")[0]+name[3:9]      # the library fan: PLACE/Fan rotor:1/Fan rotor
     for f in M.get("fans",{}).values():                  # a rotor turns round its own Z (the export doesn't show joints inside a linked part)
         if f["rotor"]==name: r["spin"]={"by":f["by"],"axis":W0[:3,2].round(9).tolist(),"at":W0[:3,3].round(5).tolist(),"rate":1}
@@ -57,8 +60,9 @@ for k,(i,W0) in H.items():
     if button: r["button"]=1
     drawn=k in M.get("belongs_to_z",[])                  # redrawn by the CAD at each pose, not moved (a belt)
     if drawn: r["slide"]=["z"]
+    if rides is not None: r["slide"]=list(rides); drawn=True
     for a,v,w in poses:
-        if k not in w: continue
+        if k not in w or rides is not None: continue
         d=w[k][1]@np.linalg.inv(W0); t=not np.allclose(d[:3,:3],np.eye(3),atol=1e-5)
         if not t and a in M["axes"] and a!="e" and np.abs(d[:3,3]).max()>.01 and a not in r["slide"] and not button: r["slide"].append(a)
         if t and v==first[a] and not lever:
@@ -123,6 +127,6 @@ g2["nodes"].append({"name":M["title"],"matrix":scale,"children":list(range(len(p
 while len(out)%4: out.append(0)
 g2["buffers"]=[{"byteLength":len(out)}]; j=json.dumps(g2,separators=(",",":")).encode(); j+=b" "*(-len(j)%4)
 glb=struct.pack("<4sII",b"glTF",2,28+len(j)+len(out))+struct.pack("<I4s",len(j),b"JSON")+j+struct.pack("<I4s",len(out),b"BIN\0")+bytes(out)
-OUT.mkdir(parents=True,exist_ok=True); (OUT/"model.glb.gz").write_bytes(gzip.compress(glb,9,mtime=0)); M2={k:v for k,v in M.items() if k not in("replace","paint")}
-(OUT/"motion.json").write_text(json.dumps({"machine":M2,"parts":parts},separators=(",",":")))
+OUT.mkdir(parents=True,exist_ok=True); (OUT/"model.glb.gz").write_bytes(gzip.compress(glb,9,mtime=0)); M2={k:v for k,v in M.items() if k not in("replace","paint","rides")}
+(OUT/"motion.json").write_text(json.dumps({"machine":M2,"parts":parts,**({"cables":CAB} if CAB else {})},separators=(",",":")))
 print(dict(count)); print(f"{len(parts)} parts, {len(poses)} poses; largest difference from the CAD {worst:.4f} mm; own shapes: {dict(replaced)}; {len(glb)/1e6:.1f} MB, packed {(OUT/'model.glb.gz').stat().st_size/1e6:.1f} MB")
