@@ -648,5 +648,11 @@
    ],
    "back": 1.15
   }
+ },
+ "clear": {
+  "hide": [
+   "Covers"
+  ],
+  "names": "^Lower fan|^Part fan (frame|rotor)"
  }
 }
