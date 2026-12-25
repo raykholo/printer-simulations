@@ -540,6 +540,27 @@
    "radius": 1.75,
    "switch": "z",
    "colour": "#ff2414"
+  },
+  {
+   "part": "Printrboard",
+   "at": [
+    108.665,
+    -26.406,
+    -22.78
+   ],
+   "up": [
+    0,
+    0,
+    -1
+   ],
+   "colour": "#a6ff1f",
+   "off": "#f3efc8",
+   "signal": "Printrboard/LED 5V",
+   "size": [
+    1.25,
+    2.0,
+    0.7
+   ]
   }
  ],
  "switches": [
@@ -624,7 +645,8 @@
    ],
    "hide": [
     "Covers"
-   ]
+   ],
+   "back": 1.15
   }
  }
 }
