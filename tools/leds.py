@@ -147,7 +147,9 @@ def lamp(led, c, board, name):
     col = lambda i: p[4 * i:4 * i + 3]
     put = lambda v: [round(sum(col(j)[i] * v[j] for j in range(3)) + col(3)[i], 3) for i in range(3)]
     q = led["at"]; out = {"part": board["part"], "at": put([q[0], q[1], q[2] - h / 2]), "up": [round(x, 3) for x in col(2)],
-                          "colour": c["on"]["color"], "signal": name}
+                          "colour": c["on"]["color"], "off": led["off"]["color"], "signal": name}
+    if c["on"].get("strength", 1) != 1: out["strength"] = c["on"]["strength"]
+    if c["net"] == c["rail"] or c["lit_when"] == "always": out["rest"] = 1      # a power LED is on where nothing runs, too
     if size:
         w = [size[1], size[0], h] if round((led.get("rotation_deg") or 0) / 90) % 2 else size
         out["size"] = [round(sum(abs(col(j)[i]) * w[j] for j in range(3)), 3) for i in range(3)]
@@ -158,21 +160,31 @@ def lamp(led, c, board, name):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("events"); ap.add_argument("machine"); ap.add_argument("--vitamins", default=HERE.parent.parent / "3d-printer-vitamins")
+    ap.add_argument("--model", help="models/NAME: write the lamps into its machine.json and motion.json (lamps on an end switch stay)")
     ap.add_argument("--run", help="a run.json.gz to add the leds to"); ap.add_argument("--out", help="write leds and lamps here")
     a = ap.parse_args()
     sys.path.insert(0, str(Path(a.vitamins) / "tools")); import board_data
     machine = json.loads(Path(a.machine).read_text()); machine = machine.get("machine", machine)
     sig, ev, end = read_run(a.events)
-    leds, lamps = {}, []
+    leds, lamps, parts = {}, [], {}
+    if a.model:                                                     # a board without "place" sits where its part does
+        for p in json.loads((Path(a.model) / "motion.json").read_text())["parts"]: parts.setdefault(p["name"], p["m"])
     for board in machine.get("boards", []):
         path = board_data.find(board["board"]); data = board_data.load(path)
         np = path.with_name(f"{board['board']}.sim-nets.json"); nets = json.loads(np.read_text()) if np.exists() else {}
+        if a.model and board["part"] not in parts: raise SystemExit(f"{a.model} has no part {board['part']!r}")
+        if not board.get("place") and board["part"] in parts: board = {**board, "place": parts[board["part"]]}
         got, unknown = resolve(data, nets, board, sig, ev, end)
         for name, (led, c, points) in got.items():
             leds[name] = points
             if board.get("place") and led["at"] and c["on"]: lamps.append(lamp(led, c, board, name))
             print(f"{name:40} {c['color']:8} {len(points):6} points" + ("   unknown: dark" if name in unknown else ""))
     if a.out: Path(a.out).write_text(json.dumps({"leds": leds, "lamps": lamps}, separators=(",", ":")) + "\n")
+    if a.model:
+        for name, indent in (("machine.json", 1), ("motion.json", None)):
+            f = Path(a.model) / name; d = json.loads(f.read_text()); m = d["machine"] if name == "motion.json" else d
+            m["lamps"] = [l for l in m.get("lamps", []) if "signal" not in l] + lamps
+            f.write_text(json.dumps(d, indent=indent, ensure_ascii=False, separators=None if indent else (",", ":")) + ("\n" if indent else ""))
     if a.run:
         r = Path(a.run); run = json.loads(gzip.decompress(r.read_bytes())); run["leds"] = {**run.get("leds", {}), **leds}
         r.write_bytes(gzip.compress(json.dumps(run, separators=(",", ":")).encode(), 9, mtime=0))

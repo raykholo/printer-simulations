@@ -13,14 +13,14 @@ How a board's LEDs get from a design and a simulator run into the viewer, and ho
 
 `tools/leds.py` turns layers 1 to 3 plus a simulator's events into layer 4 and the `lamps` entries. Its head has the file format.
 
-    python3 tools/leds.py events.jsonl sims/NAME/sim.json --run sims/NAME/run.json.gz --out leds.json
+    python3 tools/leds.py events.jsonl models/PRINTER/machine.json --model models/PRINTER --run sims/NAME/run.json.gz
+
+`--model` writes the lamps, `--run` their brightness over time. Run it after `build_model.py` and `pack_run.py`, which start both files anew.
 
 ## From light to picture
 
 - `light` is linear: a 40 % PWM duty is 0.4. Linear colour = `light * strength * on.color` (decoded from sRGB), then the renderer's sRGB output curve.
   That makes 50 % look about three quarters as bright, which is how the eye sees it. **No other gamma.**
-  `view/viewer.js` now does `vL = pow(lit, .45)` and then applies the sRGB curve again in the halo, pool and lens shaders, so dim values read too bright:
-  use `vL = lit` wherever the result still goes through `colorspace_fragment`.
 - Faster than 60 Hz is already averaged in the data. Slower blinking is real on and off.
   Faster than real time, a lamp shows its mean over the time one frame covers (the viewer's 60 ms window does this: at 500x a blink shows its mean).
 - On and off are instant.
