@@ -4,7 +4,7 @@
 EVENTS.jsonl: one JSON object a line from the simulator, "t" in seconds and "kind":
   axis {axis: x|y|z|e, pos}   heater {heater, temp, duty}   fan {name, duty}   endstop {name, pressed}   motor {motor, on}   serial {dir: to|from, text}
 Writes run.json.gz (motor positions, states, and the time of every G-code line) and print.gcode.gz.
-A line's time is when the simulated extruder motor had pushed that line's filament. Needs numpy."""
+A line's time is when the nozzle reached its end: the extruder motor tells roughly when, the X, Y and Z motors tell exactly. Needs numpy."""
 import json,sys,gzip,re
 from pathlib import Path
 import numpy as np
@@ -80,8 +80,23 @@ while n<len(mv):
     end=tl[m] if m<len(mv) else min(tend,prev+3); ds=[mv[k][3]+.01 for k in range(n,m)]; own=mv[m][3] if m<len(mv) else 0; tot=sum(ds)+own; s=0
     for k in range(n,m): s+=ds[k-n]; tl[k]=prev+(end-prev)*s/tot
     n=m
+def ends(name):
+    Xs,Ys=(np.interp(tl,*tr[a]) for a in "xy"); ok=[k for k in range(len(mv)) if mv[k][1]>0 and mv[k][3]>0]; err=np.array([np.hypot(Xs[k]-mv[k][4],Ys[k]-mv[k][5]) for k in ok]); print(f"{name}: {len(ok)} printed lines; nozzle from the line's end at its end time: median {np.median(err):.3f}, 95 % within {np.percentile(err,95):.3f}, 99.9 % within {np.percentile(err,99.9):.2f}, worst {err.max():.2f} mm"); return ok,err
+ends("by the extruder motor")
+# ---- the nozzle's own path: for every line the moment it passes the line's end, all of them in order (the best rising row of times within WIN seconds of the extruder's)
+STEP,WIN,VMAX=.004,1.6,250; t0=min(tl)-WIN-1; g=np.arange(t0,tend+WIN+1,STEP); N=[np.interp(g,*tr[a]) for a in "xyz"]; H=int(WIN/STEP); W2=2*H+1; pen=1e-3*(np.arange(-H,H+1)*STEP)**2
+c0=[int(round((t-t0)/STEP)) for t in tl]; back=np.empty((len(mv),W2),np.int16); idx=np.arange(W2); best=None
+for k,m in enumerate(mv):
+    a=slice(c0[k]-H,c0[k]+H+1); cost=pen.copy()
+    if None not in(m[4],m[5],m[6]): cost+=np.minimum((N[0][a]-m[4])**2+(N[1][a]-m[5])**2+25*(N[2][a]-m[6])**2,400)
+    if best is None: best=cost; back[k]=0; continue
+    lo=np.minimum.accumulate(best); at=np.maximum.accumulate(np.where(best<=lo,idx,0)); gap=max(int(m[3]/VMAX/STEP),1 if m[3]>.05 else 0); j=np.clip(idx+c0[k]-c0[k-1]-gap,-1,W2-1); back[k]=np.where(j<0,0,at[j]); best=cost+np.where(j<0,1e9,lo[j])
+i=int(best.argmin()); edge=0
+for k in range(len(mv)-1,-1,-1): tl[k]=t0+(c0[k]-H+i)*STEP; edge+=i<2 or i>W2-3; i=int(back[k][i])
+if edge: print("  at the edge of the search:",edge,"lines")
 # ---- does the machine stand where the G-code says, at those times?
-Xs,Ys=(np.interp(tl,*tr[a]) for a in "xy"); ok=[k for k in range(len(mv)) if mv[k][1]>0 and mv[k][3]>0]; err=np.array([np.hypot(Xs[k]-mv[k][4],Ys[k]-mv[k][5]) for k in ok]); print(f"{len(ok)} printed lines; motors against G-code at their ends: median {np.median(err):.3f}, 95 % within {np.percentile(err,95):.3f}, 99.9 % within {np.percentile(err,99.9):.2f}, worst {err.max():.2f} mm"); [print('  far off: line',mv[ok[k]][0]+1,'at',round(tl[ok[k]],2),'s,',round(float(err[k]),1),'mm') for k in np.argsort(-err)[:4] if err[k]>2]
+ok,err=ends("by the nozzle's path"); [print('  far off: line',mv[ok[k]][0]+1,'at',round(tl[ok[k]],2),'s,',round(float(err[k]),1),'mm') for k in np.argsort(-err)[:4] if err[k]>2]
+print("printed lines longer than 0.05 mm that share a time with the one before:",sum(1 for k in ok if k and mv[k][3]>.05 and tl[k]-tl[k-1]<.001))
 line=np.full(len(L),np.nan)
 for k,m in enumerate(mv): line[m[0]]=tl[k]
 first=next(i for i in range(len(L)) if not np.isnan(line[i])); cur=line[first]; out=np.zeros(len(L))
