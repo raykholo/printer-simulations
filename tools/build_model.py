@@ -56,8 +56,8 @@ for k,(i,W0) in H.items():
     if name.startswith(("Fan rotor","Fan frame")): r["name"]=name=k.split("/")[-3].split(":")[0]+name[3:9]      # the library fan: PLACE/Fan rotor:1/Fan rotor
     for f in M.get("fans",{}).values():                  # a rotor turns round its own Z (the export doesn't show joints inside a linked part)
         if f["rotor"]==name: r["spin"]={"by":f["by"],"axis":W0[:3,2].round(9).tolist(),"at":W0[:3,3].round(5).tolist(),"rate":1}
-    lever=M.get("lever",{}).get("match")==name; button=M.get("button",{}).get("match")==name
-    if button: r["button"]=1
+    SW=M.get("switches",[]); lever=next((s for s in SW if s["lever"]==name),None); button=next((s for s in SW if s["button"]==name),None)
+    if button: r["button"]=SW.index(button)
     drawn=k in M.get("belongs_to_z",[])                  # redrawn by the CAD at each pose, not moved (a belt)
     if drawn: r["slide"]=["z"]
     if rides is not None: r["slide"]=list(rides); drawn=True
@@ -71,8 +71,8 @@ for k,(i,W0) in H.items():
             if "spin" in r: r["spin"].setdefault("also",{})[a]=round(s["rate"]*float(np.sign(np.dot(s["axis"],r["spin"]["axis"]))),9)   # turned by a second axis too (CoreXY)
             else: r["spin"]=s
     if lever:
-        a,v,w=next(p for p in poses if p[0]=="x" and p[1]<0 and not np.allclose(p[2][k][1],W0,atol=1e-5)); g,u,c=turn(w[k][1]@np.linalg.inv(W0)); r["spin"]={"by":"lever","axis":u,"at":c,"rate":1}; r["slide"]=["z"]
-    if button: r["slide"]=["z"]
+        a,v,w=next(p for p in poses if p[0]==lever["axis"] and p[1]<0 and not np.allclose(p[2][k][1],W0,atol=1e-5)); g,u,c=turn(w[k][1]@np.linalg.inv(W0)); r["spin"]={"by":f"lever{SW.index(lever)}","axis":u,"at":c,"rate":1}; r["slide"]=lever["rides"]
+    if button: r["slide"]=button["rides"]
     path=re.sub(r"( ?\(\d+\)|[:#]\d+)+(?=/|$)","",k)      # without copy numbers
     if any("paths" in g for g in M.get("show",{}).values()): r["show"]=[n for n,g in M["show"].items() if re.search(g["paths"],path)]
     r["path"]=path; parts.append(r); count["+".join(r["slide"])+("/spin "+r["spin"]["by"] if "spin" in r else "")]+=1

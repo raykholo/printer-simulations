@@ -7,10 +7,18 @@ SolidCraft solves each shape; this traces the middle of the tube it draws. Needs
 import json,subprocess,sys,tempfile
 import numpy as np,trimesh
 sc,jobs,out=sys.argv[1:4]; N,STEPS=49,17; UNIT={"x":0,"y":1,"z":2}; res=[]
+def ring(s,t):
+    "of all closed cuts through the plane (a looped cable is cut more than once), the one round the point t"
+    K,i=np.unique(s.reshape(-1,3).round(4),axis=0,return_inverse=True); i=i.reshape(-1,2); from_=np.arange(len(K))
+    while True:                                          # segments that share an end belong to one cut
+        lo=np.minimum(from_[i[:,0]],from_[i[:,1]]); new=from_.copy(); np.minimum.at(new,i[:,0],lo); np.minimum.at(new,i[:,1],lo); new=new[new]
+        if (new==from_).all(): break
+        from_=new
+    g=from_[i[:,0]]; return min((s[g==k] for k in np.unique(g)),key=lambda q:np.linalg.norm(q.mean((0,1))-t))
 def trace(f,p,d,end,L,near):
     m=trimesh.load(f,force="mesh"); V=m.vertices*1000; m=trimesh.Trimesh(np.c_[V[:,0],-V[:,2],V[:,1]],m.faces); m.merge_vertices(); P=[p]; d=d/np.linalg.norm(d); run=0
     while run<L-2:                                       # cut the tube 1 mm further on, take the middle of the cut
-        t=P[-1]+d; s=trimesh.intersections.mesh_plane(m,d,t); s=s[np.linalg.norm(s.mean(1)-t,axis=1)<near] if len(s) else s
+        t=P[-1]+d; s=trimesh.intersections.mesh_plane(m,d,t); s=ring(s,t) if len(s) else s; s=s[np.linalg.norm(s.mean(1)-t,axis=1)<near] if len(s) else s
         if len(s)<4: raise SystemExit(f"{f}: lost the tube after {run:.0f} mm")
         w=np.linalg.norm(s[:,1]-s[:,0],axis=1); c=(s.mean(1)*w[:,None]).sum(0)/w.sum(); q=c-P[-1]; run+=np.linalg.norm(q); d=q/np.linalg.norm(q)*.7+d*.3; d/=np.linalg.norm(d); P.append(c)
     P=np.array(P+[end]); l=np.r_[0,np.cumsum(np.linalg.norm(np.diff(P,axis=0),axis=1))]

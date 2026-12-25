@@ -17,7 +17,7 @@
    "start": 41
   },
   "y": {
-   "zero": 48.05,
+   "zero": 46.05,
    "sign": -1,
    "dir": [
     0,
@@ -25,7 +25,7 @@
     0
    ],
    "limits": [
-    -51.95,
+    -53.95,
     50.79
    ],
    "deg_per_mm": 9.0,
@@ -51,7 +51,7 @@
    "start": 0
   }
  },
- "zero_why": "x 0 = arm end at the switch; y 100 = the bed's end at the Y switch; z 0 = nozzle tip on the bed plate, all from the CAD model. Where the real switches trip is not measured.",
+ "zero_why": "x 0 and y 100 = the arm's end and the bed's end have pressed their switch; z 0 = nozzle tip on the bed plate, all from the CAD model. Where the real switches trip is not measured.",
  "nozzle": [
   -0.339,
   -31.555,
@@ -60,23 +60,6 @@
  "belongs_to_z": [
   "X belt:1/X belt#1"
  ],
- "lever": {
-  "match": "X end switch lever",
-  "per_mm": -3.9,
-  "offset": -187.863,
-  "max": 12
- },
- "button": {
-  "match": "X end switch button",
-  "dir": [
-   -1,
-   0,
-   0
-  ],
-  "per_deg": 0.085,
-  "offset": -0.527,
-  "max": 1
- },
  "motors": {
   "x": "X motor pulley",
   "y": "Y motor pulley",
@@ -358,15 +341,43 @@
   }
  ],
  "rides": {
-  "Lower fan lead": [
+  "Sleeve on the strap": [
    "x",
    "z"
   ],
-  "Upper fan lead": [
+  "Sleeve elbow at the X motor": [
+   "z"
+  ],
+  "Sleeve at the X motor": [
+   "z"
+  ],
+  "Sleeve at the grommet": [],
+  "Cable tie on the strap": [
    "x",
    "z"
   ],
-  "Extruder lead": [
+  "Cable tie at the X motor": [
+   "z"
+  ],
+  "Cable tie under the motor": [
+   "x",
+   "z"
+  ],
+  "Rubber grommet, upper lip": [],
+  "Rubber grommet, lower lip": [],
+  "Extruder motor lead, blue": [
+   "x",
+   "z"
+  ],
+  "Extruder motor lead, yellow": [
+   "x",
+   "z"
+  ],
+  "Extruder motor lead, green": [
+   "x",
+   "z"
+  ],
+  "Extruder motor lead, red": [
    "x",
    "z"
   ],
@@ -374,24 +385,115 @@
    "x",
    "z"
   ],
-  "Heater lead": [
+  "Heater lead, red": [
    "x",
    "z"
   ],
-  "Sleeve on the X-Z plate": [
+  "Heater lead, black": [
+   "x",
    "z"
   ],
-  "X motor lead": [
+  "Thermistor lead, white": [
+   "x",
    "z"
   ],
-  "X stop lead": [
+  "Thermistor lead, black": [
+   "x",
    "z"
   ],
-  "Sleeve on the base": [],
-  "Y motor lead": [],
-  "Z motor lead": [],
-  "Y stop lead": []
+  "Upper fan lead, red": [
+   "x",
+   "z"
+  ],
+  "Upper fan lead, black": [
+   "x",
+   "z"
+  ],
+  "Lower fan lead, red": [
+   "x",
+   "z"
+  ],
+  "Lower fan lead, black": [
+   "x",
+   "z"
+  ],
+  "X motor lead, blue": [
+   "z"
+  ],
+  "X motor lead, yellow": [
+   "z"
+  ],
+  "X motor lead, green": [
+   "z"
+  ],
+  "X motor lead, red": [
+   "z"
+  ],
+  "X stop lead, black": [
+   "z"
+  ],
+  "X stop lead, yellow": [
+   "z"
+  ],
+  "Y stop lead, black": [],
+  "Y stop lead, yellow": [],
+  "Wires to the board, wire 1": [],
+  "Wires to the board, wire 2": [],
+  "Wires to the board, wire 3": [],
+  "Wires to the board, wire 4": [],
+  "Wires to the board, wire 5": [],
+  "Wires to the board, wire 6": [],
+  "Wires to the board, wire 7": [],
+  "Wires to the board, wire 8": [],
+  "Y motor lead, wire 1": [],
+  "Y motor lead, wire 2": [],
+  "Y motor lead, wire 3": [],
+  "Y motor lead, wire 4": [],
+  "Z motor lead, wire 1": [],
+  "Z motor lead, wire 2": [],
+  "Z motor lead, wire 3": [],
+  "Z motor lead, wire 4": []
  },
+ "belts": [
+  {
+   "name": "X belt",
+   "axis": "x",
+   "along": 0,
+   "across": 2,
+   "ends": [
+    [
+     -30,
+     20
+    ]
+   ],
+   "middle": 185.2,
+   "back": [
+    170,
+    186
+   ]
+  },
+  {
+   "name": "Y belt",
+   "axis": "y",
+   "along": 1,
+   "across": 0,
+   "ends": [
+    [
+     -93,
+     -84
+    ],
+    [
+     56,
+     66
+    ]
+   ],
+   "middle": -1,
+   "back": [
+    -13,
+    7
+   ]
+  }
+ ],
  "lamps": [
   {
    "part": "Z Sensor",
@@ -403,6 +505,48 @@
    "radius": 1.75,
    "switch": "z",
    "colour": "#ff2414"
+  }
+ ],
+ "switches": [
+  {
+   "axis": "x",
+   "lever": "X end switch lever",
+   "button": "X end switch button",
+   "rides": [
+    "z"
+   ],
+   "per_mm": -3.9,
+   "offset": -187.863,
+   "max": 12,
+   "press": {
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "per_deg": 0.085,
+    "offset": -0.527,
+    "max": 1
+   }
+  },
+  {
+   "axis": "y",
+   "lever": "Y end switch lever",
+   "button": "Y end switch button",
+   "rides": [],
+   "per_mm": -5.4,
+   "offset": -280.53,
+   "max": 12,
+   "press": {
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "per_deg": 0.085,
+    "offset": -0.527,
+    "max": 1
+   }
   }
  ]
 }
