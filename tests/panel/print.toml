@@ -1,0 +1,5 @@
+says = "Visit the menu, return to the status screen and print the entire small part from SD."
+machines = ["ender-3"]
+gcode = "small.gco"
+steps = ["boot", "sleep 2", "click", "sleep 1", "note knob turn 1", "turn 1", "sleep 1", "note knob turn -1", "turn -1", "sleep 1", "click", "sleep 1", "start-print", "print-done", "sleep 5", "send 10 M105", "sleep 1"]
+checks = ["file-read", "last-line", "heaters-off", "motors-off"]

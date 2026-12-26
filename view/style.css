@@ -59,3 +59,15 @@ body.model .steps,body.model #clock,body.model #line,body.model #marks,body.mode
 #full{display:none}@media(max-width:700px) and (orientation:portrait){#full{display:inline-flex}}
 body.embed .back{display:none}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+#sound[aria-pressed=false] .waves,#sound[aria-pressed=true] .mute{display:none}
+@media(max-width:540px){
+  #bar:has(#sound){gap:4px;padding-inline:5px}
+  #bar:has(#sound) .tog{gap:3px}
+  #bar:has(#sound) .icon{width:32px;height:36px}
+  #bar:has(#sound) #speed span{width:clamp(44px,calc(100vw - 325px),90px)}
+}
+@media(max-width:365px){
+  #bar:has(#sound) .st{width:21px}
+  #bar:has(#sound) #clock{font-size:11px}
+  #bar:has(#sound) #speed b{width:26px;font-size:10px}
+}

@@ -1,0 +1,22 @@
+{
+  "title": "LCD test printer",
+  "note": "Test geometry. White on blue, dot spacing, knob travel and active buzzer pitch are assumed.",
+  "axes": {
+    "x":{"dir":[1,0,0],"zero":0,"sign":1,"limits":[-2,85],"deg_per_mm":9,"start":50},
+    "y":{"dir":[0,1,0],"zero":0,"sign":1,"limits":[-2,85],"deg_per_mm":9,"start":40},
+    "z":{"dir":[0,0,1],"zero":0,"sign":1,"limits":[-2,50],"deg_per_mm":45,"start":6},
+    "e":{"deg_per_mm":12}
+  },
+  "head":["x","y","z"],
+  "nozzle":[0,0,0],
+  "heaters":{"extruder":{"label":"Nozzle","max":260},"bed":{"label":"Bed","max":100}},
+  "screens":[{
+    "name":"lcd","part":"LCD GLASS",
+    "corners":[[-39,-1,19.8],[39,-1,19.8],[39,-1,-19.8],[-39,-1,-19.8]],
+    "on":"#f0f6ff","off":"#183cc8","colourSource":"assumed","dot":0.92,"brightness":1
+  }],
+  "knob":{"part":"KNOB","axis":[0,-1,0],"at":[90,-23,-28],"degrees":-18,"travel":1.5},
+  "buzzerHz":2000,
+  "views":{"LCD":{"part":"LCD GLASS","dir":[0,-1,0],"back":1.04}},
+  "show":{"Control panel":{"on":true,"names":"^(LCD GLASS|KNOB|FASCIA)$"}}
+}

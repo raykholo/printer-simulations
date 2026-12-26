@@ -14,7 +14,7 @@ import numpy as np
 EV,GC,OUT=map(Path,sys.argv[1:4]); tr={a:([],[]) for a in "xyze"}; ev=[]
 opt=dict(zip(sys.argv[4::2],sys.argv[5::2])); ESC=float(opt.get("--e-scale",1))
 if "--on" in opt: ev.append([0.0,"fan",opt["--on"],1.0])
-SW={"x_min":"x","x_max":"x","y_min":"y","y_max":"y","z_probe":"z","z_min":"z"}; said={}; heat={}; screens={}
+SW={"x_min":"x","x_max":"x","y_min":"y","y_max":"y","z_probe":"z","z_min":"z"}; said={}; heat={}; screens={}; knob=[]; last_time=0
 def eight_bit(e):
     "one event of the 8-bit simulator in the names used below, or None"
     k=e["kind"]; t=e["t"]
@@ -37,6 +37,7 @@ def eight_bit(e):
         said[d]=said.get(d,0)+1; e["dir"],e["text"]=d,text
     return e
 for e in map(json.loads,open(EV)):
+    last_time=max(last_time,e["t"])
     e=eight_bit(e)
     if e is None: continue
     k=e["kind"]; t=e["t"]
@@ -46,7 +47,13 @@ for e in map(json.loads,open(EV)):
     elif k=="endstop": ev.append([t,"switch",e["name"],int(e["pressed"])])
     elif k=="motor": ev.append([t,"motor",e["motor"],int(e["on"])])
     elif k=="screen" and "frame" in e:
-        q=screens.setdefault(e["name"],{**{x:e[x] for x in ("w","h","cell") if x in e},"frames":[]}); q["frames"].append([round(t,2),e["frame"]])
+        if e["name"] not in screens:
+            palette={} if e.get("format")=="rgb565be" else dict(colourSource="assumed",on="#f0f6ff",off="#183cc8")
+            screens[e["name"]]={**{x:e[x] for x in ("w","h","cell","format") if x in e},
+                                **palette,"frames":[]}
+        screens[e["name"]]["frames"].append([t,e["frame"]])
+    elif k=="note" and e.get("text")=="knob pressed": knob.append([t,0])
+    elif k=="note" and re.fullmatch(r"knob turn -?[1-9]\d*",e.get("text","")): knob.append([t,int(e["text"].split()[-1])])
     elif k=="beep": ev.append([t,"beep",int(e["on"]),e["hz"]])
     elif k=="serial" and e["dir"]!="check":
         m=re.match(r"T0:[\d.]+ /([\d.]+)",e["text"])
@@ -137,9 +144,15 @@ for i in range(len(L)):
     if not np.isnan(line[i]): cur=line[i]
     out[i]=cur
 ms=np.round(out*1000).astype(int); D=lambda v:[int(v[0]),*np.diff(v).astype(int).tolist()]
-pack={"v":1,"end":round(float(tend),2),"print":[round(float(out[first]),2),round(float(out[-1]),2)],"start":start,"lines":D(ms),"axes":{},"events":[[round(e[0],2),*e[1:]] for e in ev]}
+pack={"v":1,"end":round(float(tend),2),"print":[round(float(out[first]),2),round(float(out[-1]),2)],"start":start,"lines":D(ms),"axes":{},"events":[e if e[1]=="beep" else [round(e[0],2),*e[1:]] for e in ev]}
 for a,q in tr.items():
     x,y=thin(*q,.012); pack["axes"][a]=[D(np.round(x*1000)),D(np.round(y*100))]; print(a,len(q[0]),"->",len(x))
-if screens: pack["screens"]=screens; print({n:len(q["frames"]) for n,q in screens.items()},"screen pictures")
+if knob: pack["knob"]=knob
+if screens:
+    pack["end"]=max(tend,last_time)
+    pack["screens"]=screens
+    for name,track in screens.items():
+        data=json.dumps(track,separators=(",",":")).encode()
+        print(f"{name}: {len(track['frames'])} pictures, {len(data)} -> {len(gzip.compress(data,9,mtime=0))} bytes gzipped")
 OUT.mkdir(parents=True,exist_ok=True); (OUT/"run.json.gz").write_bytes(gzip.compress(json.dumps(pack,separators=(",",":")).encode(),9,mtime=0)); (OUT/"print.gcode.gz").write_bytes(gzip.compress("\n".join(L).encode(),9,mtime=0))
 print({f.name:round(f.stat().st_size/1e6,2) for f in OUT.iterdir()},"MB")
