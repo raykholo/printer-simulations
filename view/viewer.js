@@ -26,15 +26,24 @@ const dv=new DataView(glb.buffer), jl=dv.getUint32(12,true), G=JSON.parse(new Te
 const arr=i=>{const a=G.accessors[i], v=G.bufferViews[a.bufferView], n={SCALAR:1,VEC3:3}[a.type], T={5126:Float32Array,5125:Uint32Array,5123:Uint16Array}[a.componentType], o=B0+(v.byteOffset||0)+(a.byteOffset||0); return new T(glb.buffer.slice(o,o+a.count*n*T.BYTES_PER_ELEMENT))};
 const mats=G.materials.map(m=>{const p=m.pbrMetallicRoughness||{}, c=p.baseColorFactor||[.6,.6,.6,1]; return new THREE.MeshStandardMaterial({color:new THREE.Color(c[0],c[1],c[2]),metalness:Math.min(.75,p.metallicFactor??0),roughness:clamp(p.roughnessFactor??.6,.32,.9),transparent:c[3]<1,opacity:c[3],side:THREE.DoubleSide})});
 const sets=[...Object.entries(mm.show||{}).map(([k,v])=>[k,v.names&&new RegExp(v.names)]),...(mm.clear?.names?[["~clear",new RegExp(mm.clear.names)]]:[])], groups=new Map(), prim=new Map(), box=new THREE.Box3();
+const artByPart = new Map();
+for (const board of mm.boards || []) {
+  if (!board.artwork) continue;
+  const {artwork} = await import("./board.js");
+  artByPart.set(board.part, await artwork(board, base));
+}
 const looked=new Set(Object.values(mm.views||{}).map(v=>v.part)), boxes={};
 if(!mm.switches) for(const p of motion.parts){if(p.spin?.by==="lever") p.spin.by="lever0"; if(p.button) p.button=0}      // a file from before both switches moved
 for(const p of motion.parts){const own=p.spin||p.button!==undefined||(mm.belts||[]).some(b=>b.name===p.name), vis=sets.filter(([k,r])=>p.show&&k!=="~clear"?p.show.includes(k):r?.test(p.name)).map(([k])=>k).join(), key=own?"p"+p.n:p.slide.join("+")+"|"+vis; let g=groups.get(key); if(!g) groups.set(key,g={...p,names:[],vis,by:new Map()}); g.names.push(p.name);
+  const art = artByPart.get(p.name);
+  if (art) (g.art ||= []).push(art.group);
   const seen=looked.has(p.name)?(boxes[p.name]??=new THREE.Box3()):null, home=new THREE.Matrix4().fromArray(p.m), nm=new THREE.Matrix3().getNormalMatrix(home), V=new THREE.Vector3();
   for(const pr of G.meshes[G.nodes[p.n].mesh].primitives){const id=pr.attributes.POSITION; if(!prim.has(id)) prim.set(id,[arr(id),arr(pr.attributes.NORMAL),arr(pr.indices)]); const [P,N,I]=prim.get(id), P2=new Float32Array(P.length), N2=new Float32Array(N.length);
-    for(let k=0;k<P.length;k+=3){V.fromArray(P,k).applyMatrix4(home).toArray(P2,k); box.expandByPoint(V); seen?.expandByPoint(V); V.fromArray(N,k).applyMatrix3(nm).normalize().toArray(N2,k)} const m=pr.material??0; if(!g.by.has(m)) g.by.set(m,[]); g.by.get(m).push([P2,N2,I])}}
+    for(let k=0;k<P.length;k+=3){V.fromArray(P,k).applyMatrix4(home).toArray(P2,k); box.expandByPoint(V); seen?.expandByPoint(V); V.fromArray(N,k).applyMatrix3(nm).normalize().toArray(N2,k)} const m=pr.material??0; if(art?.omit.has(m)) continue; if(!g.by.has(m)) g.by.set(m,[]); g.by.get(m).push([P2,N2,art ? art.indices(m,P2,I) : I])}}
 const moving=[], everything=[];
 for(const g of groups.values()){const o=new THREE.Group(); o.matrixAutoUpdate=false; for(const [m,L] of g.by){let np=0,ni=0; for(const [P,,I] of L){np+=P.length; ni+=I.length} const P=new Float32Array(np), N=new Float32Array(np), I=new Uint32Array(ni); let a=0,b=0; for(const [p,n,i] of L){P.set(p,a); N.set(n,a); for(let k=0;k<i.length;k++) I[b+k]=i[k]+a/3; a+=p.length; b+=i.length}
     const e=new THREE.BufferGeometry(); e.setAttribute("position",new THREE.BufferAttribute(P,3)); e.setAttribute("normal",new THREE.BufferAttribute(N,3)); e.setIndex(new THREE.BufferAttribute(I,1)); o.add(new THREE.Mesh(e,mats[m]))}
+  for (const layer of g.art || []) o.add(layer);
   S.add(o); everything.push({o,vis:g.vis.split(",").filter(Boolean),names:g.names}); if(g.slide.length||g.spin||g.button!==undefined) moving.push({o,name:g.name,names:g.names,slide:g.slide,button:g.button,by:g.spin?.by,rate:g.spin?.rate,also:Object.entries(g.spin?.also||{}),u:g.spin&&new THREE.Vector3(...g.spin.axis),c:g.spin&&new THREE.Vector3(...g.spin.at)})}
 prim.clear();
 // belts: the clamped ends go with the carriage or the bed, the rest runs round the pulleys. The teeth are drawn, 2 mm apart

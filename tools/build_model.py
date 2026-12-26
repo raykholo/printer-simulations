@@ -75,6 +75,7 @@ for k,(i,W0) in H.items():
         a,v,w=next(p for p in poses if p[0]==lever["axis"] and p[1]<0 and not np.allclose(p[2][k][1],W0,atol=1e-5)); g,u,c=turn(w[k][1]@np.linalg.inv(W0)); r["spin"]={"by":f"lever{SW.index(lever)}","axis":u,"at":c,"rate":1}; r["slide"]=lever["rides"]
     if button: r["slide"]=button["rides"]
     path=re.sub(r"( ?\(\d+\)|[:#]\d+)+(?=/|$)","",k)      # without copy numbers
+    if M.get("occurrence_names") and re.search(M["occurrence_names"],path): r["name"]=path.split("/")[-2]       # a shared body takes the name of its place: a screw of the removable fan and one of the frame
     if any("paths" in g for g in M.get("show",{}).values()): r["show"]=[n for n,g in M["show"].items() if re.search(g["paths"],path)]
     r["path"]=path; parts.append(r); count["+".join(r["slide"])+("/spin "+r["spin"]["by"] if "spin" in r else "")]+=1
     for a,v,w in poses:                                  # this rule against the CAD's own place at every pose
@@ -131,6 +132,12 @@ for p in parts:
             if rule: break
         g2["meshes"].append({"primitives":prims}); cache[me,ink]=len(g2["meshes"])-1
     g2["nodes"].append({"name":p["name"],"mesh":cache[me,ink],"matrix":p["m"]}); p["n"]=len(g2["nodes"])-1
+for board in M.get("boards",[]):                         # "artwork": copper, mask and print of a real board as pictures (view/board.js) instead of its flat faces; the colours' numbers change with every export
+    if not (art:=board.get("artwork")): continue
+    ids=lambda f:{q["material"] for p in joined[board["part"]] if f(p["name"]) for q in G["meshes"][N[p["n"]]["mesh"]]["primitives"]}
+    face,pad=("PCB","Silk"),("Gold pads",); surface,pads,rest_=ids(lambda n:n.startswith(face)),ids(lambda n:n.startswith(pad)),ids(lambda n:not n.startswith(face+pad))
+    if len(pads)!=1 or not surface or surface&(rest_|pads): sys.exit("artwork: the board's face, pads and components must have colours of their own")
+    art.update(replaceMaterials=sorted(surface),padMaterial=pads.pop())
 for name,ps in joined.items():
     by=collections.OrderedDict()
     for p in ps:
@@ -147,7 +154,7 @@ g2["nodes"].append({"name":M["title"],"matrix":scale,"children":list(range(len(p
 while len(out)%4: out.append(0)
 g2["buffers"]=[{"byteLength":len(out)}]; j=json.dumps(g2,separators=(",",":")).encode(); j+=b" "*(-len(j)%4)
 glb=struct.pack("<4sII",b"glTF",2,28+len(j)+len(out))+struct.pack("<I4s",len(j),b"JSON")+j+struct.pack("<I4s",len(out),b"BIN\0")+bytes(out)
-OUT.mkdir(parents=True,exist_ok=True); (OUT/"model.glb.gz").write_bytes(gzip.compress(glb,9,mtime=0)); M2={k:v for k,v in M.items() if k not in("replace","paint","rides","join","wires")}
+OUT.mkdir(parents=True,exist_ok=True); (OUT/"model.glb.gz").write_bytes(gzip.compress(glb,9,mtime=0)); M2={k:v for k,v in M.items() if k not in("replace","paint","rides","join","wires","occurrence_names")}
 (OUT/"motion.json").write_text(json.dumps({"machine":M2,"parts":parts,**({"cables":CAB} if CAB else {})},separators=(",",":")))
 print(dict(count)); print(f"{len(parts)} parts, {len(poses)} poses; largest difference from the CAD {worst:.4f} mm; own shapes: {dict(replaced)}; {len(glb)/1e6:.1f} MB, packed {(OUT/'model.glb.gz').stat().st_size/1e6:.1f} MB")
 sys.path.insert(0,str(Path(__file__).resolve().parent)); import wire_ends

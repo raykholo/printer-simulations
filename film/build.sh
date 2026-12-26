@@ -9,7 +9,7 @@ def swap(a,b):
     global s
     if s.count(a)!=1: sys.exit(f"viewer.js has changed: {a!r} is there {s.count(a)} times, build.sh expects it once")
     s=s.replace(a,b)
-swap("const own=p.spin||","const own=/Side-[RL] v|Play Top v|Mini Shroud|(Panel|Shroud|Spool holder) screw|Panel nut|Spool Holder/.test(p.name)||p.spin||")
+swap("const own=p.spin||","const own=/Side-[RL] v|Play Top v|Mini Shroud|(Panel|Shroud|Spool holder) screw|Panel nut|S-M3-1ZI|Spool Holder/.test(p.name)||p.spin||")
 swap("window.sim={","window.sim={S,everything,pose,bed,fanAngle,box,mats,shine,grow,count,beadT,tip,layers,AX,pm,plastic,beads,")
 open(p,"w",encoding="utf-8").write(s)
 P

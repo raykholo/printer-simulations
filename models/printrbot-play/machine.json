@@ -72,11 +72,11 @@
    "label": "Cables"
   },
   "Covers": {
-   "names": "Side-[RL] v|Play Top v|Mini Shroud|^(Panel|Shroud) screw|^Panel nut$|[Ss]pool [Hh]older",
+   "names": "Side-[RL] v|Play Top v|Mini Shroud|^(Panel|Shroud) screw|^S-M3-1ZI$|[Ss]pool [Hh]older",
    "on": true
   }
  },
- "credit": "CAD of the printer: Printrbot, CC BY-SA 3.0, with screws, wires, belts, spring and fans added and joints made. Same licence, except the USB and microSD connectors on the board: models by Amphenol Communications Solutions, part numbers 10118194-0001LF and 114-00841-68, from their product pages, Amphenol's copyright.",
+ "credit": "CAD of the printer: Printrbot, CC BY-SA 3.0, with screws, wires, belts, spring and fans added and joints made. Same licence, except the USB and microSD connectors on the board: models by Amphenol Communications Solutions, part numbers 10118194-0001LF and 114-00841-68, from their product pages, Amphenol's copyright. Printrboard artwork adapted from Printrbot, Laine Walker-Avina and contributors, https://github.com/Printrbot/Printrboard (CC BY-SA 3.0).",
  "fans": {
   "hotend": {
    "by": "fan-hotend",
@@ -95,251 +95,6 @@
    "max": 260
   }
  },
- "replace": [
-  {
-   "match": "94639A340 \\(\\d\\)",
-   "name": "Spacer",
-   "axis": 2,
-   "rings": [
-    [
-     -1.6,
-     2.1
-    ],
-    [
-     1.6,
-     2.1
-    ],
-    [
-     1.6,
-     3.97
-    ],
-    [
-     -1.6,
-     3.97
-    ]
-   ]
-  },
-  {
-   "match": "94100A130",
-   "name": "Insert nut",
-   "axis": 2,
-   "rings": [
-    [
-     -3.5,
-     2
-    ],
-    [
-     0,
-     2
-    ],
-    [
-     0,
-     4.3
-    ],
-    [
-     -1,
-     4.3
-    ],
-    [
-     -1,
-     2.8
-    ],
-    [
-     -3.5,
-     2.8
-    ]
-   ]
-  },
-  {
-   "match": "90380A108",
-   "name": "Small screw",
-   "axis": 2,
-   "rings": [
-    [
-     -4.7,
-     0
-    ],
-    [
-     4.9,
-     0
-    ],
-    [
-     6.7,
-     0
-    ],
-    [
-     6.7,
-     1.2
-    ],
-    [
-     4.9,
-     2.78
-    ],
-    [
-     4.9,
-     1.25
-    ],
-    [
-     -4.7,
-     1.25
-    ]
-   ]
-  },
-  {
-   "match": "S-M2-1ZI",
-   "name": "Press-in nut",
-   "axis": 0,
-   "rings": [
-    [
-     0,
-     1
-    ],
-    [
-     2.4,
-     1
-    ],
-    [
-     2.4,
-     3.1
-    ],
-    [
-     0,
-     3.1
-    ]
-   ]
-  },
-  {
-   "match": "S-M3-1ZI",
-   "name": "Panel nut",
-   "axis": 0,
-   "rings": [
-    [
-     0,
-     1.5
-    ],
-    [
-     2.4,
-     1.5
-    ],
-    [
-     2.4,
-     3.1
-    ],
-    [
-     0,
-     3.1
-    ]
-   ]
-  },
-  {
-   "match": "S-M3-2ZI",
-   "name": "Press-in nut",
-   "axis": 0,
-   "rings": [
-    [
-     0,
-     1.5
-    ],
-    [
-     2.8,
-     1.5
-    ],
-    [
-     2.8,
-     3.1
-    ],
-    [
-     0,
-     3.1
-    ]
-   ]
-  },
-  {
-   "match": "S-M4-1ZI",
-   "name": "Press-in nut",
-   "axis": 0,
-   "rings": [
-    [
-     0,
-     2
-    ],
-    [
-     2.9,
-     2
-    ],
-    [
-     2.9,
-     3.9
-    ],
-    [
-     0,
-     3.9
-    ]
-   ]
-  },
-  {
-   "match": "SO-43.1-12ZI",
-   "name": "Press-in standoff",
-   "axis": 0,
-   "rings": [
-    [
-     -11.5,
-     1.5
-    ],
-    [
-     0.5,
-     1.5
-    ],
-    [
-     0.5,
-     2.7
-    ],
-    [
-     -0.8,
-     2.7
-    ],
-    [
-     -0.8,
-     2.1
-    ],
-    [
-     -11.5,
-     2.1
-    ]
-   ]
-  },
-  {
-   "match": "BSO-M3-22ZI",
-   "name": "Press-in standoff",
-   "axis": 0,
-   "rings": [
-    [
-     -21.5,
-     1.5
-    ],
-    [
-     0.5,
-     1.5
-    ],
-    [
-     0.5,
-     2.7
-    ],
-    [
-     -0.8,
-     2.7
-    ],
-    [
-     -0.8,
-     2.1
-    ],
-    [
-     -21.5,
-     2.1
-    ]
-   ]
-  }
- ],
  "rides": {
   "Sleeve on the strap": [
    "x",
@@ -349,17 +104,6 @@
    "z"
   ],
   "Sleeve at the grommet": [],
-  "Cable tie on the strap": [
-   "x",
-   "z"
-  ],
-  "Cable tie at the X motor": [
-   "z"
-  ],
-  "Cable tie under the motor": [
-   "x",
-   "z"
-  ],
   "Rubber grommet, upper lip": [],
   "Rubber grommet, lower lip": [],
   "Probe lead, heat shrink joint": [
@@ -499,9 +243,6 @@
   "Y motor wire, red": [],
   "Y switch wire, yellow": [],
   "Y switch wire, black": [],
-  "Cable tie on the bundle 1": [],
-  "Cable tie on the bundle 2": [],
-  "Cable tie on the bundle 3": [],
   "Power wire, red": [],
   "Power wire, black": []
  },
@@ -648,7 +389,16 @@
     50.048,
     -20.43,
     1
-   ]
+   ],
+   "artwork": {
+    "folder": "F5",
+    "size": [
+     100.076,
+     60.96,
+     1.8
+    ],
+    "padHeight": 0.02
+   }
   }
  ],
  "views": {
@@ -671,6 +421,7 @@
   ],
   "names": "^Lower fan|^Part fan (frame|rotor)"
  },
+ "occurrence_names": "^(Upper fan|Lower fan|Z nut) screw #4-20/|^Drive gear set screw|^Cable tie ",
  "wires": {
   "are": "( wire| lead)\\b.*, (red|black|white|yellow|green|blue|brown)( \\d)?$|^Probe lead$",
   "gap": 0.5,
