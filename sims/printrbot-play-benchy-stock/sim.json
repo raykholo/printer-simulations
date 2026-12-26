@@ -2,7 +2,6 @@
  "title": "3DBenchy on a Printrbot Play, stock firmware",
  "model": "printrbot-play",
  "about": "The Play on its own board: Printrbot's stock firmware on a simulated Printrboard (AT90USB1286), its host sending the sliced file over USB. The model moves only by the pulses that the firmware sent to the motors, and the board's power LED is lit from the start.",
- "speed": 5,
  "start": 0,
  "colour": "#e8792b"
 }

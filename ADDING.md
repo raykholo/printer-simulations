@@ -17,8 +17,8 @@ Two folders and a line in `simulations.json`, in a pull request.
 - `machine.switches`: end switches with a lever that moves: `axis`, `lever` and `button` (part names), `rides` (axes that carry the switch), `per_mm`, `offset`, `max` (lever degrees = per_mm x joint + offset, from 0 to max), `press` `{dir, per_deg, offset, max}` (how far the lever pushes the button).
 - `machine.lamps`: lights on parts, such as a probe's or the LEDs of a board. `part`, `at` (the lens's centre with every joint at 0), `colour`, and `radius` for a round lens or `size` `[x, y, z]` for a chip. `up`, the way the board faces, lets it light the board round it. What turns it on: `switch` (`"z"`: lit while the firmware sees that switch pressed) or `signal`, a name in the run's `leds`, a list of `[seconds, brightness 0 to 1]` where each brightness lasts until the next. `off`: the lens's colour when dark; `strength`: 1 if not given. `rest`: the brightness on the model's own page, where nothing runs.
 - `machine.boards`: the control boards and how this printer is wired; `tools/leds.py` turns them and a run into `lamps` and the run's `leds`. See [tools/LEDS.md](tools/LEDS.md).
-- `machine.views`: more buttons under "Look at": `{"Board": {"part": "ELECTRONICS BOARD", "dir": [0.25, -0.35, -1], "hide": ["Covers"]}}`. `dir` points from the part to the eye, `hide` puts groups of `show` away.
-- `machine.clear`: the "Clear view of the nozzle" button: `{"hide": ["Covers"], "names": "^Lower fan"}`, the groups of `show` and the other parts that hide the nozzle on this printer. `tools/clear_view.py models/NAME` lists what stands in the way. Every printer with a print should have it; `&clear=1` in the address starts with it on.
+- `machine.views`: more buttons in the row that says where to look from: `{"Board": {"part": "ELECTRONICS BOARD", "dir": [0.25, -0.35, -1], "hide": ["Covers"]}}`. `dir` points from the part to the eye, `hide` puts groups of `show` away.
+- `machine.clear`: the "Clear nozzle view" tick box: `{"hide": ["Covers"], "names": "^Lower fan"}`, the groups of `show` and the other parts that hide the nozzle on this printer. `tools/clear_view.py models/NAME` lists what stands in the way. Every printer with a print should have it; `&clear=1` in the address starts with it on.
 - `machine.belts`: a belt clamped to the carriage or the bed. `name` (one part), `axis`, `along` and `across` (0, 1, 2 for X, Y, Z: the way it runs, and the way its two runs lie apart), `ends` (pieces `[from, to]` along it that are clamped and move with the axis), `middle` (between the two runs), `back` (`[from, to]` across, the run that goes the other way). The viewer draws the 2 mm teeth.
 - `machine.fans`, `heaters`, `show` (groups that can be hidden: `names`, a regular expression on part names, or `paths`, one on the assembly path), `credit`, `note`. Empty groups don't show.
 - Only for the tool: `replace` (plain shapes for parts you may not share) and `paint` (colours for CAD that has none).
@@ -33,7 +33,7 @@ Cables between moving parts: give the design a SolidCraft route with a length, t
 | File | What |
 |---|---|
 | `run.json.gz`, `print.gcode.gz` | made by `tools/pack_run.py EVENTS.jsonl PRINT.gcode sims/NAME` |
-| `sim.json` | `title`, `model`, `about`, `speed`, `colour` of the filament |
+| `sim.json` | `title`, `model`, `about`, `speed` (left out: real time), `colour` of the filament |
 | `picture.jpg` | 960 x 600 |
 
 `EVENTS.jsonl` has one JSON object per line, from any simulator, or logged from a real printer:
