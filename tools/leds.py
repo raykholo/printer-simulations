@@ -130,6 +130,7 @@ def resolve(data, nets, board, sig, ev, end):
                 level = [(0.0, 1.0)] + [(t, 1 - v) for t, v in ev[kind].get(wire[kind], [])]
             elif net is not None and net == c["rail"]:
                 level = [(0.0, 1.0 if c["lit_when"] == "high" else 0.0)]
+            if level is None and c["lit_when"] == "always": level = [(0.0, 1.0)]     # lit from its rail alone; the net may be unnamed
             rail = c["rail"]; short = (rails_map.get(rail) or f"rail:{rail}").split(":", 1)[1]
             forced = board.get("rails", {}).get(short, board.get("rails", {}).get(rail))
             power = [(0.0, float(forced))] if forced is not None else [(t, v) for t, v, _ in sig.get(f"rail:{short}", [])] or [(0.0, 1.0)]
