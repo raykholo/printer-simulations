@@ -3,5 +3,12 @@
  "model": "printrbot-play",
  "about": "An upgraded board: Klipper on an SKR Mini E3 V2 instead of the Play's Printrboard, simulated down to the processor, with faster settings: 4000 mm/s² and walls at 80 and 50 mm/s. Nobody has tried these settings on the real machine. The model moves only by the pulses that the firmware sent to the motors.",
  "start": 0,
- "colour": "#e8792b"
+ "colour": "#e8792b",
+ "body": "Hull",
+ "chapters": [
+  ["Deck", 8.45],
+  ["Cabin", 15.65],
+  ["Roof", 35.05],
+  ["Chimney", 40.45]
+ ]
 }
