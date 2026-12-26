@@ -25,7 +25,7 @@ Two folders and a line in `simulations.json`, in a pull request.
 - Only for the tool: `replace` (plain shapes for parts you may not share) and `paint` (colours for CAD that has none).
 - `parts[]`: `n` node, `name`, `m` its place (16 numbers, column by column), `slide` the axes it slides with, `spin` `{by, axis, at, rate}` if it also turns, with `also` `{axis: rate}` if a second axis turns it too (CoreXY).
 
-`tools/build_model.py` writes both files. It needs the machine exported at home and once more with each motor turned a little (`tools/poses.py` does that with [SolidCraft](https://solidcraft.org)), finds each part's rule from the difference and checks it against the CAD's own places. Any other CAD program that exports GLB works the same way.
+`tools/build_model.py` writes both files. It needs the machine exported at home and once more with each motor turned a little (`tools/poses.py` does that with [SolidCraft](https://solidcraft.io)), finds each part's rule from the difference and checks it against the CAD's own places. Any other CAD program that exports GLB works the same way.
 
 Cables between moving parts: give the design a SolidCraft route with a length, then `tools/cables.py` saves its shape at 17 places of the axis as `cables.json` beside `machine.json`. The viewer blends between them. Leads that ride along whole go in `machine.json` under `rides`, with the axes that carry them.
 
