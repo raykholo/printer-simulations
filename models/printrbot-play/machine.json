@@ -76,7 +76,7 @@
    "on": true
   }
  },
- "credit": "CAD of the printer: Printrbot, CC BY-SA 3.0, with screws, wires, belts, spring and fans added and joints made. Same licence.",
+ "credit": "CAD of the printer: Printrbot, CC BY-SA 3.0, with screws, wires, belts, spring and fans added and joints made. Same licence, except the USB and microSD connectors on the board: models by Amphenol Communications Solutions, part numbers 10118194-0001LF and 114-00841-68, from their product pages, Amphenol's copyright.",
  "fans": {
   "hotend": {
    "by": "fan-hotend",
@@ -386,19 +386,35 @@
    "x",
    "z"
   ],
-  "Heater lead, red": [
+  "Heater lead, black 1": [
    "x",
    "z"
   ],
-  "Heater lead, black": [
+  "Heater lead, black 2": [
    "x",
    "z"
   ],
-  "Thermistor lead, white": [
+  "Heater lead behind the connector, red": [
    "x",
    "z"
   ],
-  "Thermistor lead, black": [
+  "Heater lead behind the connector, black": [
+   "x",
+   "z"
+  ],
+  "Thermistor lead, white 1": [
+   "x",
+   "z"
+  ],
+  "Thermistor lead, white 2": [
+   "x",
+   "z"
+  ],
+  "Thermistor lead behind the connector, white": [
+   "x",
+   "z"
+  ],
+  "Thermistor lead behind the connector, black": [
    "x",
    "z"
   ],
@@ -654,5 +670,131 @@
    "Covers"
   ],
   "names": "^Lower fan|^Part fan (frame|rotor)"
+ },
+ "wires": {
+  "are": "( wire| lead)\\b.*, (red|black|white|yellow|green|blue|brown)( \\d)?$|^Probe lead$",
+  "gap": 0.5,
+  "ends": [
+   [
+    "^Head sleeve$",
+    "^Sleeve on the strap$",
+    "^Sleeve at the X motor$"
+   ],
+   [
+    "^Column sleeve$",
+    "^Sleeve at the X motor$",
+    "^Sleeve at the grommet$"
+   ],
+   [
+    "^Extruder motor lead",
+    "^1124090 \\(\\d\\)\\(3\\)$",
+    "^Sleeve on the strap$"
+   ],
+   [
+    "^X motor lead",
+    "^1124090 \\(\\d\\)\\(2\\)$",
+    "^Sleeve at the X motor$"
+   ],
+   [
+    "^X stop lead",
+    "^Tinned wire end",
+    "^Sleeve at the X motor$"
+   ],
+   [
+    "^Probe lead",
+    "^Z Sensor$",
+    "^Sleeve on the strap$"
+   ],
+   [
+    "^(Upper|Lower) fan lead behind",
+    "^(Upper|Lower) fan connector, plug",
+    "^Sleeve on the strap$"
+   ],
+   [
+    "^(Heater|Thermistor) lead behind",
+    "^(Heater|Thermistor) connector, plug",
+    "^Sleeve on the strap$"
+   ],
+   [
+    "^(Heater|Thermistor) lead",
+    "^Ubis Metal Hotend",
+    "^(Heater|Thermistor) connector, socket"
+   ],
+   [
+    "^Upper fan lead",
+    "^Hot end fan frame$",
+    "^Upper fan connector, socket"
+   ],
+   [
+    "^Lower fan lead",
+    "^Part fan frame$",
+    "^Lower fan connector, socket"
+   ],
+   [
+    "^Extruder motor wire",
+    "^Sleeve at the grommet$",
+    "^E-MOT plug$"
+   ],
+   [
+    "^X motor wire",
+    "^Sleeve at the grommet$",
+    "^X-MOT plug$"
+   ],
+   [
+    "^Y motor wire",
+    "^42HJB440-207 \\(\\d\\)\\(3\\)$",
+    "^Y-MOT plug$"
+   ],
+   [
+    "^Z motor wire",
+    "^42HJB440-207 \\(\\d\\)\\(2\\)$",
+    "^Z-MOT plug$"
+   ],
+   [
+    "^Thermistor wire",
+    "^Sleeve at the grommet$",
+    "^T-EXT plug$"
+   ],
+   [
+    "^Heater wire",
+    "^Sleeve at the grommet$",
+    "^HOTEND plug$"
+   ],
+   [
+    "^Part fan wire",
+    "^Sleeve at the grommet$",
+    "^FAN plug$"
+   ],
+   [
+    "^Hot end fan wire, black",
+    "^Sleeve at the grommet$",
+    "^ICSP plug$"
+   ],
+   [
+    "^Hot end fan wire, red",
+    "^Sleeve at the grommet$",
+    "^HOTEND plug$"
+   ],
+   [
+    "^Probe wire",
+    "^Sleeve at the grommet$",
+    "^Z-STOP plug$"
+   ],
+   [
+    "^X switch wire",
+    "^Sleeve at the grommet$",
+    "^X-STOP plug$"
+   ],
+   [
+    "^Y switch wire",
+    "^Tinned wire end",
+    "^Y-STOP plug$"
+   ],
+   [
+    "^Power wire",
+    "^(Barrel plug contacts|Power jack heat shrink)",
+    "^PWR plug$"
+   ]
+  ]
  }
 }

@@ -3,7 +3,8 @@
 
 POSES_DIR has model.glb (the machine at home) and poses.json (tools/poses.py made both: every part's place with each motor turned a bit).
 Writes OUT_DIR/model.glb.gz and OUT_DIR/motion.json (one rule per part: which axis slides it, which motor spins it) and checks every rule
-against the CAD program's own places. Parts in "replace" get a plain shape of our own instead of the mesh. Needs numpy."""
+against the CAD program's own places. Then tools/wire_ends.py looks whether every wire reaches its part at both ends ("wires" in machine.json); if one doesn't, there is no
+model.glb.gz, only model.glb.gz.refused, and the exit code is 1. Parts in "replace" get a plain shape of our own instead of the mesh. Needs numpy."""
 import json,struct,sys,collections,gzip,re
 from pathlib import Path
 import numpy as np
@@ -146,6 +147,9 @@ g2["nodes"].append({"name":M["title"],"matrix":scale,"children":list(range(len(p
 while len(out)%4: out.append(0)
 g2["buffers"]=[{"byteLength":len(out)}]; j=json.dumps(g2,separators=(",",":")).encode(); j+=b" "*(-len(j)%4)
 glb=struct.pack("<4sII",b"glTF",2,28+len(j)+len(out))+struct.pack("<I4s",len(j),b"JSON")+j+struct.pack("<I4s",len(out),b"BIN\0")+bytes(out)
-OUT.mkdir(parents=True,exist_ok=True); (OUT/"model.glb.gz").write_bytes(gzip.compress(glb,9,mtime=0)); M2={k:v for k,v in M.items() if k not in("replace","paint","rides","join")}
+OUT.mkdir(parents=True,exist_ok=True); (OUT/"model.glb.gz").write_bytes(gzip.compress(glb,9,mtime=0)); M2={k:v for k,v in M.items() if k not in("replace","paint","rides","join","wires")}
 (OUT/"motion.json").write_text(json.dumps({"machine":M2,"parts":parts,**({"cables":CAB} if CAB else {})},separators=(",",":")))
 print(dict(count)); print(f"{len(parts)} parts, {len(poses)} poses; largest difference from the CAD {worst:.4f} mm; own shapes: {dict(replaced)}; {len(glb)/1e6:.1f} MB, packed {(OUT/'model.glb.gz').stat().st_size/1e6:.1f} MB")
+sys.path.insert(0,str(Path(__file__).resolve().parent)); import wire_ends
+bad=wire_ends.check(OUT,M)
+if bad: (OUT/"model.glb.gz").rename(OUT/"model.glb.gz.refused"); sys.exit("REFUSED, wires that end in the air:\n"+"\n".join(bad))

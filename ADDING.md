@@ -28,6 +28,8 @@ Two folders and a line in `simulations.json`, in a pull request.
 
 Cables between moving parts: give the design a SolidCraft route with a length, then `tools/cables.py` saves its shape at 17 places of the axis as `cables.json` beside `machine.json`. The viewer blends between them. Leads that ride along whole go in `machine.json` under `rides`, with the axes that carry them.
 
+Every wire must reach its part at both ends. `machine.json` says under `wires` what each one ends in: `{"are": regex of the wires' names, "gap": 0.5, "ends": [[regex of wire names, regex of the parts at one end, regex of the parts at the other end], ...]}`. `tools/wire_ends.py MODEL_DIR` measures both ends of every wire in the packed model, in three places of the machine; `tools/build_model.py` runs it and gives no model if a wire ends in the air. `--list` shows the parts nearest to each end, to write the rules from.
+
 ## 2. The print: `sims/NAME/`
 
 | File | What |
