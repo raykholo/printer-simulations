@@ -76,7 +76,7 @@
    "on": true
   }
  },
- "credit": "CAD of the printer: Printrbot, CC BY-SA 3.0, with screws, wires, belts, spring and fans added and joints made. Same licence.",
+ "credit": "CAD of the printer: Printrbot, CC BY-SA 3.0, with screws, wires, belts, spring and fans added and joints made. Same licence, except the USB and microSD connectors on the board: models by Amphenol Communications Solutions, part numbers 10118194-0001LF and 114-00841-68, from their product pages, Amphenol's copyright.",
  "fans": {
   "hotend": {
    "by": "fan-hotend",
@@ -386,19 +386,35 @@
    "x",
    "z"
   ],
-  "Heater lead, red": [
+  "Heater lead, black 1": [
    "x",
    "z"
   ],
-  "Heater lead, black": [
+  "Heater lead, black 2": [
    "x",
    "z"
   ],
-  "Thermistor lead, white": [
+  "Heater lead behind the connector, red": [
    "x",
    "z"
   ],
-  "Thermistor lead, black": [
+  "Heater lead behind the connector, black": [
+   "x",
+   "z"
+  ],
+  "Thermistor lead, white 1": [
+   "x",
+   "z"
+  ],
+  "Thermistor lead, white 2": [
+   "x",
+   "z"
+  ],
+  "Thermistor lead behind the connector, white": [
+   "x",
+   "z"
+  ],
+  "Thermistor lead behind the connector, black": [
    "x",
    "z"
   ],
