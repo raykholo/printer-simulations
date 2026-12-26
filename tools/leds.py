@@ -11,6 +11,9 @@ MACHINE  the model's machine.json. Its "boards" list says which control boards t
                           "E0-": {"heater": "extruder"}, "OUT_1_NEG": {"fan": "part"}},
                 "rails": {"USB": 0}}]             a rail that differs from the run: no USB cable
 
+A board that carries others says which: "sockets": {"X": "stepstick-a4988", "E1": null}, as in boards/MODULES.md of the parts
+repo; an entry there may have its own "part", "wires", "rails". Signals and wiring reach a module's LEDs through the pins.
+
 Wiring belongs to the printer, never to the board. NC: the contact is closed at rest and opens when pressed. NO: the reverse.
 
 Where a level comes from, first hit: the run's own "signal" for the net (through <board>.sim-nets.json), else the printer's wiring
@@ -142,6 +145,34 @@ def resolve(data, nets, board, sig, ev, end):
     return out, unknown
 
 
+def stacked(top, board_data):
+    """A board and every board plugged into it, each with what reaches it from the others: simulator signals, wiring, rails, its place."""
+    if "sockets" not in top: return [top]
+    import sockets
+    s = sockets.Stack(top)
+    if s.problems: raise SystemExit("\n".join(f"{top['part']}: {p}" for p in s.problems))
+    own = {}
+    for path, n in s.nodes.items():
+        q = board_data.find(n["board"]); q = q.with_name(f"{n['board']}.sim-nets.json"); own[path] = json.loads(q.read_text()) if q.exists() else {}
+    out = []
+    for path, n in s.nodes.items():
+        e = n["entry"]; names = {c[k] for l in n["data"].get("leds", []) for c in l["channels"] for k in ("net", "rail") if c[k]}
+        got = {"nets": {}, "rails": {}}; wires, rails = dict(e.get("wires", {})), dict(e.get("rails", {}))
+        for net in names:
+            for there, other in s.same(path, net)[1:]:
+                for k in got:
+                    if other in own[there].get(k, {}): got[k].setdefault(net, own[there][k][other])
+                x = s.nodes[there]["entry"]
+                if other in x.get("wires", {}): wires.setdefault(net, x["wires"][other])
+                if other in x.get("rails", {}): rails.setdefault(net, x["rails"][other])
+        b = {"part": e.get("part") or f"{top['part']}/{path}", "board": n["board"], "wires": wires, "rails": rails, "reached": got}
+        if path and top.get("place") and n["m"]:                    # place and m: columns after each other against rows
+            p = [top["place"][i::4] for i in range(4)]; m = sockets.times(p, n["m"]); b["place"] = [m[i][j] for j in range(4) for i in range(4)]
+        elif not path and top.get("place"): b["place"] = top["place"]
+        out.append(b)
+    return out
+
+
 def lamp(led, c, board, name):
     """The viewer's lamp entry, from the board's place in the model."""
     p = board["place"]; size = SIZES.get(led["package"]); h = size[2] if size else 1.0
@@ -170,9 +201,10 @@ def main():
     leds, lamps, parts = {}, [], {}
     if a.model:                                                     # a board without "place" sits where its part does
         for p in json.loads((Path(a.model) / "motion.json").read_text())["parts"]: parts.setdefault(p["name"], p["m"])
-    for board in machine.get("boards", []):
+    for board in [b for top in machine.get("boards", []) for b in stacked(top, board_data)]:
         path = board_data.find(board["board"]); data = board_data.load(path)
         np = path.with_name(f"{board['board']}.sim-nets.json"); nets = json.loads(np.read_text()) if np.exists() else {}
+        nets = {k: {**board.get("reached", {}).get(k, {}), **nets.get(k, {})} for k in ("nets", "rails")}
         if a.model and board["part"] not in parts: raise SystemExit(f"{a.model} has no part {board['part']!r}")
         if not board.get("place") and board["part"] in parts: board = {**board, "place": parts[board["part"]]}
         got, unknown = resolve(data, nets, board, sig, ev, end)
