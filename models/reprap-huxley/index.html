@@ -3,10 +3,10 @@
 <div id="app">
  <aside class="panel" id="left" aria-label="Printer"><div class="in">
   <header><div class="top"><a class="back" href="../">All simulations</a><span class="theme"></span></div><h1 id="title"></h1><div id="phase"><i></i><span></span></div></header>
-  <section id="heaters"><h2>Heater</h2><div></div></section><section id="fans"><h2>Fans</h2><div class="fans"></div></section>
-  <section id="axes"><h2>Motors and position</h2><div></div></section><section id="switches"><h2>End switches, last 30 seconds</h2><div></div></section>
-  <section><h2>Show</h2><div class="chips" id="show"></div></section><section><h2>Look at</h2><div class="chips" id="views"></div></section>
-  <p class="warn" id="warn" hidden></p><footer class="foot" id="foot"></footer></div></aside>
+  <section id="heaters"><h2 class="vh">Heater</h2><div></div></section><section id="fans"><h2 class="vh">Fans</h2><div class="fans"></div></section>
+  <section id="axes"><h2 class="vh">Motors and position</h2><div></div></section><section id="switches"><h2>End switches, last 30 seconds</h2><div></div></section>
+  <section id="look"><h2 class="vh">Show and look at</h2><div class="checks" id="show"></div><div class="seg" id="views" role="group" aria-label="Look at"></div></section>
+  <p class="warn" id="warn" hidden></p><details id="more"><summary>Controls and credits</summary><p class="hint" id="hint"></p><footer class="foot" id="foot"></footer></details></div></aside>
  <main id="stage"><div id="badge"><h1></h1><small></small></div><div id="load"><span><span id="what">Loading the printer</span><div><i></i></div></span></div></main>
  <aside class="panel" id="right" aria-label="G-code"><div class="tabs" role="tablist"><button role="tab" id="t1" aria-selected="true">G-code</button><button role="tab" id="t2" aria-selected="false">Firmware</button><span class="grow"></span><button class="btn" id="full">Full height</button></div>
   <div id="codebox"><div id="code" tabindex="0" aria-label="G-code lines"><div id="tall"></div><div id="rows"></div></div><div id="calmbox" hidden><div id="calm"></div><p class="dim">Pause to read the G-code line by line.</p></div><button class="btn" id="follow" hidden>Follow the print</button></div><div id="say" hidden></div></aside>
