@@ -49,9 +49,23 @@ body.model .steps,body.model #clock,body.model #line,body.model #marks,body.mode
 /* tight: only one panel fits beside the printer */
 @media(max-width:1150px){#left{width:284px}#left .in{padding-inline:12px}#right{width:320px}}
 @media(max-width:900px){#left{width:284px}#left .in{padding:12px}#bar{padding:5px 10px;gap:10px}#marks,#clock .dim{display:none}#speed span{width:104px}}
-/* phone, upright: a sheet under the printer, which shrinks instead of being covered */
-@media(max-width:599px) and (orientation:portrait){#app{grid-template:"stage" minmax(0,1fr) "left" auto "right" auto "bar" auto/minmax(0,1fr)}#left,#right{width:auto;border:0;border-top:1px solid var(--line);height:44dvh}#app.F #left,#app.F #right{height:calc(100dvh - 210px)}.panel{position:relative}}
-@media(max-width:480px){#bar{position:relative;gap:5px;padding:8px 8px 5px}#line{position:absolute;left:8px;right:8px;top:-15px}.steps{gap:0}.st{width:23px}.tog{gap:4px}#speed{gap:4px}#speed span{width:58px}#speed b{width:30px;font-size:12px}#clock{font-size:12px}}
+#dock,#speed button{display:none}
+/* fingers: the speed has a minus and a plus instead of a small slider */
+@media(pointer:coarse),(max-width:599px) and (orientation:portrait){#speed{gap:0;cursor:default}#speed span{display:none!important}#speed b{width:42px!important;text-align:center;font-size:14px!important}#speed button{display:grid;place-items:center;width:42px;height:42px;padding:0;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--acc);font-size:22px;line-height:1;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none}#speed button:disabled{opacity:.35}}
+/* phone, upright: printer, open panel, player, dock. The dock never moves; the panel takes only the height it needs, and a second tap puts it away */
+@media(max-width:599px) and (orientation:portrait){
+#app{grid-template:"stage" minmax(0,1fr) "left" auto "right" auto "bar" auto "dock" auto/minmax(0,1fr)}
+#left,#right{width:auto;border:0;border-top:1px solid var(--line);position:relative}#left{max-height:46dvh}#right{height:40dvh}#app.F #right{height:calc(100dvh - 230px)}
+#dock{grid-area:dock;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+#dock button{flex:1;min-height:48px;border:0;border-top:2px solid transparent;background:none;color:var(--dim);font-size:14px;display:flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;touch-action:manipulation}#dock svg{width:20px;height:20px}#dock button[aria-pressed=true]{color:var(--acc);border-top-color:var(--acc);font-weight:600}
+#tL,#tR{display:none}#app:not(.V) #look,#app.V #left .in>:not(#look){display:none}
+#left .in{padding:10px 12px 0;gap:12px}#left .in::after{content:"";order:10;flex:none;height:6px}#left,#right{padding-bottom:16px}body.model #left{padding-bottom:4px}.theme button,.tabs button[role=tab],#full{min-width:44px;min-height:44px}#left header{order:9}#left header h1,#left #phase{display:none}#look{border:0;padding:0}
+.checks{grid-template-columns:1fr 1fr;gap:7px}.check{min-height:44px;padding:0 11px;font-size:14px;border:1px solid var(--line);border-radius:10px;background:var(--soft);touch-action:manipulation}.check[aria-pressed=true]{border-color:var(--acc)}.check::before{width:18px;height:18px;background-size:13px}.check[data-clear]{order:-3}.check[data-show]{order:-1}.check[data-show="Covers"]{order:-2}
+.seg{margin-top:8px}.seg button{min-height:44px;font-size:14px;touch-action:manipulation}
+#bar{position:relative;gap:8px;padding:13px 10px 7px}#line{position:absolute;left:8px;right:8px;top:-14px}.steps{gap:2px}.st{width:40px;height:44px}.st svg{width:22px;height:22px}#pp{width:46px;height:46px}#clock{font-size:14px;margin-right:auto}#marks,#clock .dim{display:none}.tog{margin:0}.icon{width:42px;height:42px}
+#app:not(.R) #back1,#app:not(.R) #fwd1,#app.R .chap{display:none}
+#badge,#app:not(.L) #badge{display:flex;left:0;right:0;top:0;max-width:none;padding:8px 12px;gap:10px;align-items:baseline;justify-content:space-between}#badge h1{font-size:14px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#badge small{flex:none;font-size:13px}
+body.model #bar{display:none}}
 /* a low window on a computer: closer together, so that it still fits without scrolling */
 @media(max-height:720px) and (min-width:600px){#left .in{gap:7px;padding:8px 16px}.top{margin-bottom:2px}.axis,.axis input{min-height:22px;height:22px}.axis>b{height:20px}.sw{min-height:20px}.fan svg{width:30px;height:30px}.fan b{font-size:13px;line-height:1.1}.fan span{line-height:1.15}#look{padding-top:6px}.seg{margin-top:4px}}
 /* phone on its side: little height, so narrow panels and a one-line bar */
@@ -63,11 +77,9 @@ body.embed .back{display:none}
 @media(max-width:540px){
   #bar:has(#sound){gap:4px;padding-inline:5px}
   #bar:has(#sound) .tog{gap:3px}
-  #bar:has(#sound) .icon{width:32px;height:36px}
-  #bar:has(#sound) #speed span{width:clamp(44px,calc(100vw - 325px),90px)}
 }
 @media(max-width:365px){
-  #bar:has(#sound) .st{width:21px}
+  #bar:has(#sound) .st{width:34px}
   #bar:has(#sound) #clock{font-size:11px}
-  #bar:has(#sound) #speed b{width:26px;font-size:10px}
+  #bar:has(#sound) #speed b{width:34px!important;font-size:12px!important}
 }
