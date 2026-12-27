@@ -105,3 +105,32 @@ the site. The worker compiles instructions into JavaScript functions.
 Run `npm run validate` to check the models and recordings and `npm test` for
 the panel, Play and LED tests. The Python LED suite looks for the sibling
 3d-printer-vitamins checkout or the folder in `VITAMINS`.
+
+### Suspended cables and routed belts
+
+For a two-axis cable, replace the top-level axis fields in a cables.py job with
+`"grid":[{"by":"x","from":0,"to":90,"joint":1,"deg_per_mm":1,"steps":7},{"by":"y","from":0,"to":80,"joint":2,"deg_per_mm":1,"steps":7}]`.
+The first axis selects rows, the second selects columns. Both displace
+the end selected by `start_moves`, unless overridden on the axis. Use
+`sign:-1` on an axis where increasing joint values move toward negative
+coordinates. Optional `samples` is a path pattern like `xy{i}.glb`
+for existing exports in row-major order, with named cable meshes in
+machine coordinates. The output stores the ticks under `grid[].at` and
+a polyline per cell in `lines`. The viewer and wire check use the same
+bilinear blend. Test lengths inside cells as well as at the samples.
+Run `node tests/routes.mjs` to compare Play cable geometry with the original.
+
+A `routedBelts` entry describes an open 6 mm GT2 belt. Provide `name`,
+`colour`, centre height `z`, pitch line `length`, tooth side `sign` (1
+for left, -1 for right) and `path`. Each point is [x,y,dx,dy] in mm
+with the last two values set to 1 for axes carrying that point and 0
+for fixed coordinates. Include the curves around idlers in the path.
+The two clamps must keep the total length constant.
+
+Use `spins` keyed by body name for an explicit spin rule in build_model.py
+when a rotor is part of its housing in CAD. A lamp with `always:true`
+and a unique signal name stays on in both model and recording views.
+
+For active-high recorded outputs, `pack_run.py --signals led1,led2,led3,led4,play`
+copies those named signal events to `run.leds`. A lamp with `heater` set to a
+heater name follows its duty when the run has no separate LED track.

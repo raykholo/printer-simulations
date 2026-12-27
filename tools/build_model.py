@@ -10,7 +10,7 @@ from pathlib import Path
 import numpy as np
 D,MF,OUT=Path(sys.argv[1]),sys.argv[2],Path(sys.argv[3]); P=json.loads((D/"poses.json").read_text()); M=json.load(open(MF))
 # no defaults: a guessed direction or ratio would look right and move wrong
-_bad=[f'axes.{k}: "{f}" is missing ({w})' for k,x in (M.get("axes") or {}).items() if k!="e" for f,w in (("dir","the direction the part slides, such as [1, 0, 0]"),("deg_per_mm","degrees the motor's pulley or screw turns per mm")) if not x.get(f)]
+_bad=[f'axes.{k}: "{f}" is missing ({w})' for k,x in (M.get("axes") or {}).items() if k!="e" for f,w in (("dir","the direction the part slides, such as [1, 0, 0]"),("deg_per_mm","degrees the motor's pulley or screw turns per mm")) if not x.get(f) and not (f=="deg_per_mm" and M.get("delta"))]
 if not M.get("axes"): _bad=['"axes" is missing (x, y and z, each with dir and deg_per_mm)']
 if _bad: sys.exit(f"{MF} isn't complete, see machine.axes in ADDING.md:\n  "+"\n  ".join(_bad))
 b=(D/"model.glb").read_bytes(); n=struct.unpack("<I",b[12:16])[0]; G=json.loads(b[20:20+n]); BIN=b[28+n:]; N=G["nodes"]
@@ -62,6 +62,9 @@ for k,(i,W0) in H.items():
     if name.startswith(("Fan rotor","Fan frame")): r["name"]=name=k.split("/")[-3].split(":")[0]+name[3:9]      # the library fan: PLACE/Fan rotor:1/Fan rotor
     for f in M.get("fans",{}).values():                  # a rotor turns round its own Z (the export doesn't show joints inside a linked part)
         if f["rotor"]==name: r["spin"]={"by":f["by"],"axis":W0[:3,2].round(9).tolist(),"at":W0[:3,3].round(5).tolist(),"rate":1}
+    # A known screw lead or a rotor split from a housing at export time.
+    explicit=M.get("spins",{}).get(name)
+    if explicit: r["spin"]=explicit
     SW=M.get("switches",[]); lever=next((s for s in SW if s["lever"]==name),None); button=next((s for s in SW if s["button"]==name),None)
     if button: r["button"]=SW.index(button)
     drawn=k in M.get("belongs_to_z",[])                  # redrawn by the CAD at each pose, not moved (a belt)
@@ -71,7 +74,7 @@ for k,(i,W0) in H.items():
         if k not in w or rides is not None: continue
         d=w[k][1]@np.linalg.inv(W0); t=not np.allclose(d[:3,:3],np.eye(3),atol=1e-5)
         if not t and a in M["axes"] and a!="e" and np.abs(d[:3,3]).max()>.01 and a not in r["slide"] and not button: r["slide"].append(a)
-        if t and v==first[a] and not lever:
+        if t and v==first[a] and not lever and not explicit:
             s,ride=rolling(k,W0,a)
             if ride and a not in r["slide"]: r["slide"].append(a)
             if "spin" in r: r["spin"].setdefault("also",{})[a]=round(s["rate"]*float(np.sign(np.dot(s["axis"],r["spin"]["axis"]))),9)   # turned by a second axis too (CoreXY)
@@ -178,7 +181,7 @@ g2["nodes"].append({"name":M["title"],"matrix":scale,"children":list(range(len(p
 while len(out)%4: out.append(0)
 g2["buffers"]=[{"byteLength":len(out)}]; j=json.dumps(g2,separators=(",",":")).encode(); j+=b" "*(-len(j)%4)
 glb=struct.pack("<4sII",b"glTF",2,28+len(j)+len(out))+struct.pack("<I4s",len(j),b"JSON")+j+struct.pack("<I4s",len(out),b"BIN\0")+bytes(out)
-OUT.mkdir(parents=True,exist_ok=True); (OUT/"model.glb.gz").write_bytes(gzip.compress(glb,9,mtime=0)); M2={k:v for k,v in M.items() if k not in("pack_normals","replace","paint","rides","ride_groups","join","wires","occurrence_names")}
+OUT.mkdir(parents=True,exist_ok=True); (OUT/"model.glb.gz").write_bytes(gzip.compress(glb,9,mtime=0)); M2={k:v for k,v in M.items() if k not in("spins","pack_normals","replace","paint","rides","ride_groups","join","wires","occurrence_names")}
 (OUT/"motion.json").write_text(json.dumps({"machine":M2,"parts":parts,**({"cables":CAB} if CAB else {})},separators=(",",":")))
 print(dict(count)); print(f"{len(parts)} parts, {len(poses)} poses; largest difference from the CAD {worst:.4f} mm; own shapes: {dict(replaced)}; {len(glb)/1e6:.1f} MB, packed {(OUT/'model.glb.gz').stat().st_size/1e6:.1f} MB")
 sys.path.insert(0,str(Path(__file__).resolve().parent)); import wire_ends

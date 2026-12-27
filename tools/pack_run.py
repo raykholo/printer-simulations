@@ -7,12 +7,14 @@ Writes run.json.gz (motor positions, states, screen pictures (tools/SCREENS.md),
 The 8-bit simulator's log (axes "X", "closed" switches, every serial line) is read too.
 --e-scale: the firmware's E steps/mm over the machine's own, if they differ (the motor then turns more than the file says).
 --on: a fan wired to the power, turning from the start.
+--signals: comma-separated names of active-high signal events to keep under run.leds.
 A line's time is when the nozzle reached its end: the extruder motor tells roughly when, the X, Y and Z motors tell exactly. Needs numpy."""
 import json,sys,gzip,re
 from pathlib import Path
 import numpy as np
 EV,GC,OUT=map(Path,sys.argv[1:4]); tr={a:([],[]) for a in "xyze"}; ev=[]
 opt=dict(zip(sys.argv[4::2],sys.argv[5::2])); ESC=float(opt.get("--e-scale",1))
+signals={name:[] for name in opt.get("--signals","").split(",") if name}
 if "--on" in opt: ev.append([0.0,"fan",opt["--on"],1.0])
 SW={"x_min":"x","x_max":"x","y_min":"y","y_max":"y","z_probe":"z","z_min":"z"}; said={}; heat={}; screens={}; knob=[]; last_time=0
 def eight_bit(e):
@@ -44,6 +46,8 @@ for e in map(json.loads,open(EV)):
     if k=="axis" and e["axis"] in tr: q=tr[e["axis"]]; q[0].append(t); q[1].append(e["pos"])
     elif k=="heater": ev.append([t,"heater",e["heater"],round(e["temp"],1),round(e.get("duty",0),2)])
     elif k=="fan": ev.append([t,"fan",e["name"],round(e["duty"],2)])
+    elif k=="signal" and e.get("name") in signals:
+        signals[e["name"]].append([t,max(0,min(1,float(e["value"])))])
     elif k=="endstop": ev.append([t,"switch",e["name"],int(e["pressed"])])
     elif k=="motor": ev.append([t,"motor",e["motor"],int(e["on"])])
     elif k=="screen" and "frame" in e:
@@ -148,6 +152,7 @@ pack={"v":1,"end":round(float(tend),2),"print":[round(float(out[first]),2),round
 for a,q in tr.items():
     x,y=thin(*q,.012); pack["axes"][a]=[D(np.round(x*1000)),D(np.round(y*100))]; print(a,len(q[0]),"->",len(x))
 if knob: pack["knob"]=knob
+if any(signals.values()): pack["leds"]={k:sorted(v,key=lambda x:x[0]) for k,v in signals.items() if v}
 if screens:
     pack["end"]=max(tend,last_time)
     pack["screens"]=screens

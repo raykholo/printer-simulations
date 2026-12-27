@@ -1,0 +1,479 @@
+{
+ "title": "Printrbot Simple Metal",
+ "axes": {
+  "x": {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "zero": 150.1838304988513,
+   "sign": -1,
+   "limits": [
+    0,
+    150.1838304988513
+   ],
+   "deg_per_mm": -9,
+   "start": 70
+  },
+  "y": {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "zero": -78.81917564354245,
+   "sign": 1,
+   "limits": [
+    -77.24989687403647,
+    73.18082435645755
+   ],
+   "deg_per_mm": 9,
+   "start": 90
+  },
+  "z": {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "zero": 0,
+   "sign": 1,
+   "limits": [
+    0,
+    150
+   ],
+   "deg_per_mm": -226.77165354330708,
+   "start": 8
+  },
+  "e": {
+   "deg_per_mm": 10.069557032176155,
+   "start": 0
+  }
+ },
+ "head": [
+  "y",
+  "z"
+ ],
+ "nozzle": [
+  10.107235,
+  -161.2208,
+  -11.76574
+ ],
+ "bed": {
+  "part": "014 Component73",
+  "top": -11.76574,
+  "slides": [
+   "x"
+  ]
+ },
+ "home": {
+  "x": 0,
+  "y": 152,
+  "z": 0
+ },
+ "zero_why": "Slider limits and ratios from M8 joints 578, 596, 570 and drives 550, 608, 564. X minimum and Y maximum correspond to full lever travel. The simulator homes Y at 152, so firmware Y zero is 1.5693 mm beyond the opposite stop. Z zero is nozzle contact. Power-on positions come from the simulator.",
+ "note": "The exact switch trip points are unknown. Feed rotation assumes no slip at the model\u2019s 5.69 mm knurl radius. Fan speed is illustrative. The power LED colour is assumed.",
+ "credit": "Printrbot Simple Metal 1403 and Printrboard Rev F4, adapted from Printrbot\u2019s designs under CC BY-SA 3.0. J1 and J3 use simplified socket shapes.",
+ "show": {
+  "Wires": {
+   "names": " wire | lead| trunk| wrap|^Head sleeve|^Y motor sleeve|^Wire | tin$| gland$| contact$| shell$|^Power |^Hotend |^Thermistor |^[XY] (yellow|black)| tie",
+   "on": true,
+   "label": "Cables"
+  },
+  "Covers": {
+   "names": "^167 PBSM Base|^177 PBSM X PLate|^243 SM Printed Fan Shroud|^Fan (nut|screw)",
+   "on": true
+  }
+ },
+ "views": {
+  "Board": {
+   "part": "PCB",
+   "dir": [
+    0,
+    -0.05,
+    -1
+   ],
+   "hide": [
+    "Covers"
+   ]
+  }
+ },
+ "clear": {
+  "hide": [
+   "Covers"
+  ],
+  "names": "^11[78] 40mm Fan|^Impeller|^Fan lead"
+ },
+ "fans": {
+  "part": {
+   "by": "fan-part",
+   "rotor": "118 40mm Fan (2)",
+   "label": "Part cooling fan"
+  }
+ },
+ "heaters": {
+  "extruder": {
+   "label": "Nozzle",
+   "max": 210
+  }
+ },
+ "belts": [
+  {
+   "name": "X GT2 belt",
+   "axis": "x",
+   "along": 0,
+   "across": 2,
+   "ends": [
+    [
+     -201,
+     -195
+    ],
+    [
+     52,
+     58
+    ]
+   ],
+   "middle": -28.89306,
+   "back": [
+    -35.87237,
+    -28.89306
+   ]
+  },
+  {
+   "name": "Y GT2 belt",
+   "axis": "y",
+   "along": 1,
+   "across": 2,
+   "ends": [
+    [
+     -105,
+     -99
+    ],
+    [
+     139,
+     145
+    ]
+   ],
+   "middle": 59.189098,
+   "back": [
+    52.2097,
+    59.189098
+   ]
+  }
+ ],
+ "lamps": [
+  {
+   "part": "LED1",
+   "at": [
+    27.77212,
+    -209.0685,
+    -44.08458
+   ],
+   "size": [
+    1.12,
+    1.45,
+    0.33
+   ],
+   "up": [
+    0,
+    0,
+    -1
+   ],
+   "colour": "#a6ff1f",
+   "off": "#f3efc8",
+   "signal": "F4/LED1",
+   "rest": 1
+  },
+  {
+   "part": "Probe indicator",
+   "at": [
+    38.33504,
+    -162.2208,
+    51.24426
+   ],
+   "radius": 1.133,
+   "switch": "z",
+   "colour": "#ff2414"
+  }
+ ],
+ "pack_normals": true,
+ "wires": {
+  "are": "^(?:Y\\ yellow|Thermistor\\ A|Thermistor\\ B|Hotend\\ live|Hotend\\ return|Probe\\ lead|Fan\\ lead|E\\ motor\\ lead|Z\\ motor\\ lead|X\\-STOP\\ wire\\ 1|X\\-STOP\\ wire\\ 3|Y\\-STOP\\ wire\\ 1|Y\\-STOP\\ wire\\ 3|Z\\-STOP\\ wire\\ 1|Z\\-STOP\\ wire\\ 2|Z\\-STOP\\ wire\\ 3|Power\\ red|Power\\ black|X\\ yellow|X\\ black|Y\\ black|X\\ motor\\ lead|X\\-MOT\\ wire\\ 1|X\\-MOT\\ wire\\ 2|X\\-MOT\\ wire\\ 3|X\\-MOT\\ wire\\ 4|Y\\-MOT\\ wire\\ 1|Y\\-MOT\\ wire\\ 2|Y\\-MOT\\ wire\\ 3|Y\\-MOT\\ wire\\ 4|Z\\-MOT\\ wire\\ 1|Z\\-MOT\\ wire\\ 2|Z\\-MOT\\ wire\\ 3|Z\\-MOT\\ wire\\ 4|E\\-MOT\\ wire\\ 1|E\\-MOT\\ wire\\ 2|E\\-MOT\\ wire\\ 3|E\\-MOT\\ wire\\ 4|HOTEND\\ wire\\ 2|HOTEND\\ wire\\ 3|T\\-EXT\\ wire\\ 1|T\\-EXT\\ wire\\ 2|FAN1\\ wire\\ 1|FAN1\\ wire\\ 2)$",
+  "ends": [
+   [
+    "^Y\\ yellow$",
+    "^Y\\ yellow\\ tin$",
+    "^Rear\\ wrap$"
+   ],
+   [
+    "^Thermistor\\ A$",
+    "^Wire\\ 1$",
+    "^Head\\ wrap$"
+   ],
+   [
+    "^Thermistor\\ B$",
+    "^Wire\\ 2$",
+    "^Head\\ wrap$"
+   ],
+   [
+    "^Hotend\\ live$",
+    "^Wire\\ 3$",
+    "^Head\\ wrap$"
+   ],
+   [
+    "^Hotend\\ return$",
+    "^Wire\\ 4$",
+    "^Head\\ wrap$"
+   ],
+   [
+    "^Probe\\ lead$",
+    "^Probe\\ cap$",
+    "^Head\\ wrap$"
+   ],
+   [
+    "^Fan\\ lead$",
+    "^117\\ 40mm\\ Fan$",
+    "^Head\\ wrap$"
+   ],
+   [
+    "^E\\ motor\\ lead$",
+    "^E\\ gland$",
+    "^Head\\ wrap$"
+   ],
+   [
+    "^Z\\ motor\\ lead$",
+    "^Z\\ gland$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^X\\-STOP\\ wire\\ 1$",
+    "^X\\-STOP\\ 1\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^X\\-STOP\\ wire\\ 3$",
+    "^X\\-STOP\\ 3\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^Y\\-STOP\\ wire\\ 1$",
+    "^Y\\-STOP\\ 1\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^Y\\-STOP\\ wire\\ 3$",
+    "^Y\\-STOP\\ 3\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^Z\\-STOP\\ wire\\ 1$",
+    "^Z\\-STOP\\ 1\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^Z\\-STOP\\ wire\\ 2$",
+    "^Z\\-STOP\\ 2\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^Z\\-STOP\\ wire\\ 3$",
+    "^Z\\-STOP\\ 3\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^Power\\ red$",
+    "^Power\\ red\\ tin$",
+    "^PWR\\ tin\\ 3$"
+   ],
+   [
+    "^Power\\ black$",
+    "^Power\\ black\\ tin$",
+    "^PWR\\ tin\\ 6$"
+   ],
+   [
+    "^X\\ yellow$",
+    "^X\\ yellow\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^X\\ black$",
+    "^X\\ black\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^Y\\ black$",
+    "^Y\\ black\\ tin$",
+    "^Rear\\ wrap$"
+   ],
+   [
+    "^X\\ motor\\ lead$",
+    "^X\\ gland$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^X\\-MOT\\ wire\\ 1$",
+    "^X\\-MOT\\ 1\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^X\\-MOT\\ wire\\ 2$",
+    "^X\\-MOT\\ 2\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^X\\-MOT\\ wire\\ 3$",
+    "^X\\-MOT\\ 3\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^X\\-MOT\\ wire\\ 4$",
+    "^X\\-MOT\\ 4\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^Y\\-MOT\\ wire\\ 1$",
+    "^Y\\-MOT\\ 1\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^Y\\-MOT\\ wire\\ 2$",
+    "^Y\\-MOT\\ 2\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^Y\\-MOT\\ wire\\ 3$",
+    "^Y\\-MOT\\ 3\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^Y\\-MOT\\ wire\\ 4$",
+    "^Y\\-MOT\\ 4\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^Z\\-MOT\\ wire\\ 1$",
+    "^Z\\-MOT\\ 1\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^Z\\-MOT\\ wire\\ 2$",
+    "^Z\\-MOT\\ 2\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^Z\\-MOT\\ wire\\ 3$",
+    "^Z\\-MOT\\ 3\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^Z\\-MOT\\ wire\\ 4$",
+    "^Z\\-MOT\\ 4\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^E\\-MOT\\ wire\\ 1$",
+    "^E\\-MOT\\ 1\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^E\\-MOT\\ wire\\ 2$",
+    "^E\\-MOT\\ 2\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^E\\-MOT\\ wire\\ 3$",
+    "^E\\-MOT\\ 3\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^E\\-MOT\\ wire\\ 4$",
+    "^E\\-MOT\\ 4\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^HOTEND\\ wire\\ 2$",
+    "^HOTEND\\ 2\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^HOTEND\\ wire\\ 3$",
+    "^HOTEND\\ 3\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^T\\-EXT\\ wire\\ 1$",
+    "^T\\-EXT\\ 1\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^T\\-EXT\\ wire\\ 2$",
+    "^T\\-EXT\\ 2\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^FAN1\\ wire\\ 1$",
+    "^FAN1\\ 1\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^FAN1\\ wire\\ 2$",
+    "^FAN1\\ 2\\ tin$",
+    "^Base\\ wrap$"
+   ],
+   [
+    "^Head sleeve$",
+    "^Head wrap$",
+    "^Head trunk$"
+   ],
+   [
+    "^Y motor sleeve$",
+    "^Rear wrap$",
+    "^Rear trunk$"
+   ]
+  ],
+  "gap": 0.5
+ },
+ "switches": [
+  {
+   "axis": "x",
+   "lever": "060 ENDSTOP (6)",
+   "button": "X switch button",
+   "rides": [],
+   "per_mm": 3.3677646219410056,
+   "offset": -503.76313236845135,
+   "max": 2.020658773164603,
+   "press": {
+    "dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "per_deg": 0.07853981633974483,
+    "offset": 0,
+    "max": 0.158702168929642
+   }
+  },
+  {
+   "axis": "y",
+   "lever": "160 ENDSTOP",
+   "button": "Y switch button",
+   "rides": [
+    "z"
+   ],
+   "per_mm": 3.3677646219410056,
+   "offset": -244.43513249899175,
+   "max": 2.020658773164603,
+   "press": {
+    "dir": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "per_deg": 0.07853981633974483,
+    "offset": 0,
+    "max": 0.158702168929642
+   }
+  }
+ ]
+}

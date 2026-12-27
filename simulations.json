@@ -1,9 +1,13 @@
 {
  "simulations": [
+  {"sim": "printrbot-lc-benchy", "title": "3DBenchy on a Printrbot LC", "printer": "Printrbot LC", "firmware": "Printrbot's firmware for the Simple Metal", "board": "a Printrboard", "length": "1 h 09 min print of 3DBenchy", "by": "Creative Tools and NTI Group"},
+  {"sim": "simple-metal-benchy", "title": "3DBenchy on a Printrbot Simple Metal", "printer": "Printrbot Simple Metal", "firmware": "Printrbot's own firmware", "board": "its Printrboard", "length": "1 h 05 min print of 3DBenchy", "by": "Creative Tools and NTI Group"},
   {"sim": "printrbot-play-benchy-stock", "title": "3DBenchy on a Printrbot Play", "printer": "Printrbot Play", "firmware": "Printrbot's own firmware", "board": "its Printrboard", "length": "1 h 32 min print", "by": "raykholo"},
   {"sim": "printrbot-play-benchy", "title": "The same boat, faster with Klipper", "card": "3DBenchy on a Printrbot Play, fast with Klipper", "printer": "Printrbot Play", "firmware": "Klipper", "board": "SKR Mini E3 V2", "length": "57 min print", "card_at": 2450, "by": "raykholo"}
  ],
  "models": [
+  {"model": "printrbot-lc", "title": "Printrbot LC", "about": "The wooden kit of 2013, move X, Y and Z by hand"},
+  {"model": "simple-metal", "title": "Printrbot Simple Metal", "about": "Slide the bed and move the arm by hand"},
   {"model": "printrbot-play", "title": "Printrbot Play", "about": "Move X, Y and Z by hand"},
   {"model": "ultimaker-original", "title": "Ultimaker Original", "about": "Move X, Y, Z and the feeder by hand"},
   {"model": "e3d-toolchanger", "title": "E3D ToolChanger", "about": "CoreXY with four tools, move X, Y and Z by hand"},

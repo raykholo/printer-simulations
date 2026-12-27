@@ -47,10 +47,27 @@ def inside(p,t):
     "is the point inside the part (how often its surface goes round the point; bodies of a joined part may overlap)"
     v=t-p; l=np.linalg.norm(v,axis=2); num=np.einsum("ij,ij->i",v[:,0],np.cross(v[:,1],v[:,2])); den=l.prod(1)+(v[:,0]*v[:,1]).sum(1)*l[:,2]+(v[:,1]*v[:,2]).sum(1)*l[:,0]+(v[:,2]*v[:,0]).sum(1)*l[:,1]
     return abs(np.arctan2(num,den).sum()/(2*np.pi))>.5
+def sample(c,at):
+    """Collapse the outer axis first, as in the viewer's bilinear blend."""
+    if "offsets" in c:      # a shape along one axis plus offsets along a second
+        return sum(np.array([[np.interp(at[k["by"]],k["at"],np.asarray(k["lines"],float)[:,j,x]) for x in range(3)] for j in range(len(k["lines"][0]))]) for k in (c,c["offsets"]))
+    line=np.asarray(c["lines"],float)
+    for a in c.get("grid",[c]):
+        ticks=a["at"]
+        v=np.clip(at[a["by"]],ticks[0],ticks[-1])
+        i=max(1,np.searchsorted(ticks,v))
+        f=(v-ticks[i-1])/(ticks[i]-ticks[i-1])
+        line=line[i-1]*(1-f)+line[i]*f
+    return line
+
 def check(d,machine,listing=False):
     "the faults, as lines of text"
     P,tri=load(d); W=machine.get("wires") or {}; are=re.compile(W.get("are",WIRE)); gap=W.get("gap",.5); rules=[[re.compile(x) for x in r] for r in W.get("ends",[])]
     ax={a:v for a,v in P["machine"]["axes"].items() if "dir" in v and "limits" in v}; places=[{a:v["limits"][0]*(1-f)+v["limits"][1]*f for a,v in ax.items()} for f in (0,.5,1)]
+    # Off-diagonal corners catch a wire accidentally following the other axis.
+    for axis in sorted({(c["grid"][1] if "grid" in c else c["offsets"])["by"] for c in P.get("cables",[]) if "grid" in c or "offsets" in c}):
+        for i in (0,2):
+            places.append({**places[i],axis:places[2-i][axis]})
     shift=lambda p,at: sum((np.array(ax[a]["dir"],float)*at[a] for a in p["slide"] if a in ax),np.zeros(3))
     wires=[p for p in P["parts"] if are.search(p["name"])]; rest=[p for p in P["parts"] if not are.search(p["name"])]; bad=[]; T={}; used=set(); worst=0; cables=0
     box={}; seen={}
@@ -75,6 +92,17 @@ def check(d,machine,listing=False):
             bound=np.linalg.norm(np.maximum(0,np.maximum(lo-point,point-hi)))-np.linalg.norm(rim-centre,axis=1).max()
             candidates.append((bound,p))
         best=(np.inf,"no such part")
+        # A strand can enter the cut end of a moving bundle.
+        for c in P.get("cables",[]):
+            if not pattern.search(c["name"]): continue
+            line=sample(c,at)+shift(c,at)-shift(w,at)
+            for i,k in ((0,1),(-1,-2)):
+                u=line[k]-line[i]
+                u/=np.linalg.norm(u)
+                delta=e[2]-line[i]
+                along=delta@u
+                outside=np.maximum(0,np.linalg.norm(delta-along[:,None]*u,axis=1)-c["radius"])
+                best=min(best,(float(np.hypot(outside,along).min()),c["name"]))
         for bound,p in sorted(candidates,key=lambda pair:pair[0]):
             if best[0]==0 or bound>best[0]: break
             best=min(best,(reach(w,e,p,at),p["name"]))
@@ -88,24 +116,24 @@ def check(d,machine,listing=False):
         k=next((i for i,x in enumerate(rules) if x[0].search(c["name"])),None)
         if listing: continue
         if k is None: bad.append(f"{c['name']}: machine.json has no rule for what it ends in (wires.ends)"); continue
-        used.add(k); L=np.array(c["lines"],float); cables+=1
+        used.add(k); cables+=1
         for i,at in enumerate(places):
-            now=np.array([np.interp(at[c["by"]],c["at"],L[:,j,x]) for j in (0,-1) for x in range(3)]).reshape(2,3); G=[]
+            line=sample(c,at); now=line[[0,-1]]; now[0,:2]+=[at["x"],at["y"]] if c.get("guide") else [0,0]; G=[]
             for j,m in enumerate(now):
                 rim=[m]
                 if c["name"] in W.get("hollow",[]):
                     # A hollow sleeve meets the next wall at the rim, not on its axis.
                     other=1 if j==0 else -2
-                    tangent=np.array([np.interp(at[c["by"]],c["at"],L[:,other,x]) for x in range(3)])-m
+                    tangent=line[other]-m
                     tangent/=np.linalg.norm(tangent)
                     u=np.cross(tangent,np.eye(3)[np.argmin(abs(tangent))])
                     u/=np.linalg.norm(u)
                     theta=np.arange(12)[:,None]*np.pi/6
                     rim=m+c["radius"]*(np.cos(theta)*u+np.sin(theta)*np.cross(tangent,u))
-                G.append([min(((0. if len(rim)==1 and inside(m+s,t) else float(distance(rim+s,t).min()),p["name"]) for p in rest if x.search(p["name"]) for t,s in [(tris(p),shift(c,at)-shift(p,at))]),default=(np.inf,"no such part")) for x in rules[k][1:]])
+                G.append([min(((0. if len(rim)==1 and inside(m+s,t) else float(distance(rim+s,t).min()),p["name"]) for p in P["parts"] if x.search(p["name"]) for t,s in [(tris(p),shift(c,at)-shift(p,at))]),default=(np.inf,"no such part")) for x in rules[k][1:]])
             pick=min(([G[0][0],G[1][1]],[G[0][1],G[1][0]]),key=lambda q:max(q[0][0],q[1][0])); worst=max(worst,*(g for g,_ in pick if g<=gap),0)
             for m,(g,n) in zip(now,pick):
-                if g>gap: bad.append(f"{c['name']}: its end at {np.round(m,1).tolist()} is {g:.1f} mm from {n} (place {i+1} of 3)")
+                if g>gap: bad.append(f"{c['name']}: its end at {np.round(m,1).tolist()} is {g:.1f} mm from {n} (place {i+1} of {len(places)})")
     for w in wires:
         r,E=ends(tris(w))
         if len(E)!=2: bad.append(f"{w['name']}: {len(E)} flat ends found instead of 2"); continue
@@ -119,9 +147,9 @@ def check(d,machine,listing=False):
         used.add(k); G=[[max(((nearest(w,e,at,x),i) for i,at in enumerate(places)),key=lambda q:q[0][0]) for x in rules[k][1:]] for e in E]
         pick=min(([G[0][0],G[1][1]],[G[0][1],G[1][0]]),key=lambda q:max(q[0][0][0],q[1][0][0])); worst=max(worst,*(q[0][0] for q in pick if q[0][0]<=gap),0)
         for e,((g,n),i) in zip(E,pick):
-            if g>gap: bad.append(f"{w['name']}: its end at {np.round(e[0],1).tolist()} is {g:.1f} mm from {n}"+(f" (place {i+1} of 3)" if i else ""))
+            if g>gap: bad.append(f"{w['name']}: its end at {np.round(e[0],1).tolist()} is {g:.1f} mm from {n}"+(f" (place {i+1} of {len(places)})" if i else ""))
     bad+=[f"wires.ends: no wire is called {r[0].pattern}" for i,r in enumerate(rules) if i not in used and not listing]
-    if not listing: print("wire ends: this model has no wires" if not wires and not cables else f"wire ends: {len(wires)} wires and {cables} bending cables, both ends, 3 places: "+(f"{len(bad)} faults" if bad else f"all reach their part, largest gap {worst:.2f} mm")+f" (allowed {gap})")
+    if not listing: print("wire ends: this model has no wires" if not wires and not cables else f"wire ends: {len(wires)} wires and {cables} bending cables, both ends, {len(places)} places: "+(f"{len(bad)} faults" if bad else f"all reach their part, largest gap {worst:.2f} mm")+f" (allowed {gap})")
     return bad
 if __name__=="__main__":
     a=[x for x in sys.argv[1:] if x!="--list"]; bad=check(a[0],json.loads(Path(a[1] if len(a)>1 else Path(a[0])/"machine.json").read_text()),"--list" in sys.argv); print("\n".join(bad)); sys.exit(1 if bad else 0)

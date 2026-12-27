@@ -1,0 +1,417 @@
+{
+ "title": "Printrbot LC (1308)",
+ "axes": {
+  "x": {
+   "zero": -51.39,
+   "sign": 1,
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "limits": [
+    -51.39,
+    77.04
+   ],
+   "deg_per_mm": 9,
+   "start": 51.39
+  },
+  "y": {
+   "zero": -52,
+   "sign": 1,
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "limits": [
+    -51.32,
+    93
+   ],
+   "deg_per_mm": -9,
+   "start": 52
+  },
+  "z": {
+   "zero": -6.405,
+   "sign": 1,
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "limits": [
+    -6.405,
+    164.97
+   ],
+   "deg_per_mm": -226.7716535433071,
+   "start": 6.405
+  },
+  "e": {
+   "start": 0,
+   "deg_per_mm": 50.19502051359776
+  }
+ },
+ "nozzle": [
+  -11.0,
+  -67.65,
+  112.4
+ ],
+ "head": [
+  "x",
+  "z"
+ ],
+ "bed": {
+  "centre": [
+   0.0,
+   -83.0,
+   105.79
+  ],
+  "size": [
+   156,
+   156
+  ]
+ },
+ "home": {
+  "x": 0,
+  "y": 145,
+  "z": 0
+ },
+ "note": "The CAD starts at joint zero. X and Z home low and the bed homes rearward at Y145. The switch stations, 1/4\u201316 screws, 12:41 feeder with 7.8 mm hob and Rev D board are reconstruction estimates. LED2 illustrates board power. Actual switch trips, feeder grip, LED colour and fan speed are unknown.",
+ "credit": "LC v2 1308 and Extruder drawings by Printrbot and Brook Drumm, adapted in 3D under CC BY-SA 4.0. Printrboard Rev D by Printrbot and Laine Walker-Avina, and Printrbot kit parts, CC BY-SA 3.0.",
+ "show": {
+  "Cables": {
+   "names": "wire|loom|lead$|bundle|splice|feed$| plug|return| tie|strain relief|Bed tail|Supply|Thermistor|spiral| inlet$| outlet$",
+   "on": true
+  },
+  "Covers": {
+   "names": "^Panel L(3|4|19|20|24)$",
+   "on": true
+  }
+ },
+ "clear": {
+  "hide": [
+   "Covers"
+  ],
+  "names": "fan|Fan"
+ },
+ "fans": {
+  "part": {
+   "by": "fan-part",
+   "label": "Cooling fan",
+   "rotor": "Axial fan 40 mm rotor"
+  }
+ },
+ "heaters": {
+  "extruder": {
+   "label": "Nozzle",
+   "max": 260
+  },
+  "bed": {
+   "label": "Bed",
+   "max": 100
+  }
+ },
+ "views": {
+  "Board": {
+   "part": "LED2 chip",
+   "dir": [
+    0.15,
+    -0.2,
+    -1
+   ],
+   "back": 65
+  }
+ },
+ "lamps": [
+  {
+   "part": "LED2 chip",
+   "at": [
+    47.364,
+    11.401,
+    55.78
+   ],
+   "size": [
+    1.32,
+    1.16,
+    0.62
+   ],
+   "up": [
+    0,
+    0,
+    -1
+   ],
+   "signal": "power",
+   "colour": "#65ec74",
+   "rest": 1
+  }
+ ],
+ "pack_normals": true,
+ "rides": {
+  "Head inlet": [
+   "x",
+   "z"
+  ],
+  "Gantry inlet": [
+   "z"
+  ],
+  "Bed inlet": [
+   "y"
+  ],
+  "Gantry outlet": [],
+  "X GT2": [
+   "z"
+  ],
+  "Y GT2": []
+ },
+ "wires": {
+  "are": "^(Fan\\ lead|E\\ loom|Head\\ return|X\\ loom|Heater\\ lead|Bed\\ tail|X\\ stop\\ wire\\ COM|X\\ stop\\ wire\\ NC|Gantry\\ return|Z\\ stop\\ wire\\ COM|Y\\ stop\\ wire\\ COM|X\\ stop\\ plug\\ COM|Z\\ stop\\ wire\\ NC|Y\\ stop\\ wire\\ NC|X\\ stop\\ plug\\ NC|Right\\ Z\\ loom|Left\\ Z\\ loom|Y\\ motor\\ loom|Supply|X\\ plug|E\\ plug|Fan\\ plug|Thermistor\\ pair|Heater\\ plug|Bed\\ return|Ubis\\ wire\\ 1\\ extension|Ubis\\ wire\\ 2\\ extension|Ubis\\ wire\\ 3\\ extension|Ubis\\ wire\\ 4\\ extension)$",
+  "gap": 0.8,
+  "ends": [
+   [
+    "^E loom$",
+    "E motor",
+    "Head inlet"
+   ],
+   [
+    "^Fan lead$",
+    "Fan tail",
+    "Head inlet"
+   ],
+   [
+    "^Heater lead$",
+    "Heater strain relief",
+    "Head inlet"
+   ],
+   [
+    "^Head return$",
+    "Head splice",
+    "Gantry inlet"
+   ],
+   [
+    "^X loom$",
+    "X motor",
+    "Gantry inlet"
+   ],
+   [
+    "^X stop wire .*$",
+    "X stop .* tin",
+    "Gantry inlet"
+   ],
+   [
+    "^Bed tail$",
+    "Bed tin",
+    "Bed inlet"
+   ],
+   [
+    "^Bed return$",
+    "Bed splice",
+    "Bed return 6 crimp"
+   ],
+   [
+    "^Gantry return$",
+    "Gantry splice",
+    "Gantry outlet"
+   ],
+   [
+    "^X plug$",
+    "Gantry outlet",
+    "X plug 4 crimp"
+   ],
+   [
+    "^E plug$",
+    "Gantry outlet",
+    "E plug 4 crimp"
+   ],
+   [
+    "^Fan plug$",
+    "Gantry outlet",
+    "Fan plug 4 crimp"
+   ],
+   [
+    "^Thermistor pair$",
+    "Gantry outlet",
+    "Thermistor pair 4 crimp"
+   ],
+   [
+    "^Heater plug$",
+    "Gantry outlet",
+    "Heater plug 4 crimp"
+   ],
+   [
+    "^X stop plug .*$",
+    "Gantry outlet",
+    "X stop plug .* 4 crimp"
+   ],
+   [
+    "^Y stop wire .*$",
+    "Y stop .* tin",
+    "Y stop wire .* crimp"
+   ],
+   [
+    "^Z stop wire .*$",
+    "Z stop .* tin",
+    "Z stop wire .* crimp"
+   ],
+   [
+    "^Right Z loom$",
+    "Right Z crimp",
+    "Right Z loom 5 crimp"
+   ],
+   [
+    "^Left Z loom$",
+    "Left Z crimp",
+    "Left Z loom 5 crimp"
+   ],
+   [
+    "^Y motor loom$",
+    "Y motor crimp",
+    "Y motor loom 5 crimp"
+   ],
+   [
+    "^Supply$",
+    "Supply crimp",
+    "Supply 4 crimp"
+   ],
+   [
+    "^Ubis wire 1 extension$",
+    "^Ubis wire 1$",
+    "Heater strain relief"
+   ],
+   [
+    "^Ubis wire 2 extension$",
+    "^Ubis wire 2$",
+    "Heater strain relief"
+   ],
+   [
+    "^Ubis wire 3 extension$",
+    "^Ubis wire 3$",
+    "Heater strain relief"
+   ],
+   [
+    "^Ubis wire 4 extension$",
+    "^Ubis wire 4$",
+    "Heater strain relief"
+   ],
+   [
+    "^Head bundle$",
+    "Head inlet",
+    "Head splice"
+   ],
+   [
+    "^Bed feed$",
+    "Bed inlet",
+    "Bed splice"
+   ],
+   [
+    "^Gantry bundle$",
+    "Gantry inlet",
+    "Gantry splice"
+   ]
+  ]
+ },
+ "belts": [
+  {
+   "name": "X GT2",
+   "axis": "x",
+   "along": 0,
+   "across": 2,
+   "ends": [
+    [
+     -22.41,
+     -22.39
+    ],
+    [
+     -12.09,
+     -12.07
+    ]
+   ],
+   "middle": 157,
+   "back": [
+    145,
+    154
+   ]
+  },
+  {
+   "name": "Y GT2",
+   "axis": "y",
+   "along": 1,
+   "across": 0,
+   "ends": [
+    [
+     126.86,
+     126.88
+    ],
+    [
+     -149.28,
+     -149.26
+    ]
+   ],
+   "middle": -7,
+   "back": [
+    -60,
+    -16
+   ]
+  }
+ ],
+ "switches": [
+  {
+   "axis": "x",
+   "lever": "X stop Lever",
+   "button": "X stop Button",
+   "rides": [
+    "z"
+   ],
+   "per_mm": -3.963732710371346,
+   "offset": -196.4029557989002,
+   "max": 13.8,
+   "press": {
+    "dir": [
+     -1.0,
+     -0.0,
+     -0.0
+    ],
+    "per_deg": 0.07246376811594203,
+    "offset": 0,
+    "max": 1
+   }
+  },
+  {
+   "axis": "y",
+   "lever": "Y stop Lever",
+   "button": "Y stop Button",
+   "rides": [],
+   "per_mm": 3.440707735567912,
+   "offset": -312.6925512207325,
+   "max": 13.8,
+   "press": {
+    "dir": [
+     -0.0,
+     1.0,
+     -0.0
+    ],
+    "per_deg": 0.07246376811594203,
+    "offset": 0,
+    "max": 1
+   }
+  },
+  {
+   "axis": "z",
+   "lever": "Z stop Lever",
+   "button": "Z stop Button",
+   "rides": [],
+   "per_mm": -6.341972336594165,
+   "offset": -33.32706462880234,
+   "max": 13.8,
+   "press": {
+    "dir": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "per_deg": 0.07246376811594203,
+    "offset": 0,
+    "max": 1
+   }
+  }
+ ]
+}
