@@ -2,6 +2,7 @@
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import {gunzipSync} from "node:zlib";
+import {createHash} from "node:crypto";
 import {attributeReader} from "../view/attributes.js";
 
 const read=file=>readFileSync(new URL("../"+file,import.meta.url));
@@ -20,6 +21,12 @@ assert.throws(()=>mesh(i=>i, {attributes:{POSITION:[0,0,0],NORMAL:[0,0,1]},indic
 for(const {model} of index.models) {
   const base="models/"+model+"/";
   const {machine,parts}=json(base+"motion.json");
+  // A model is a recreation (the maker's parts exactly as the maker made them) or a mod with a name on it. See ADDING.md, "Recreation or mod".
+  let origin; try{origin=json(base+"origin.json")}catch{throw Error(model+": no origin.json. Run the maker check first")}
+  assert.ok(["recreation","mod"].includes(origin.kind) && origin.title && origin.maker && origin.check, model+": origin.json is incomplete");
+  if(origin.kind==="mod") assert.ok(origin.of && origin.by, model+": a mod says whose, and of what");
+  assert.equal(createHash("sha256").update(read(base+"model.glb.gz")).digest("hex"),origin.check.model_sha256,model+": model.glb.gz changed after the maker check. Run it again");
+  for(const d of origin.check.differences) assert.ok(d.part && d.what && d.evidence, model+": a difference without evidence: "+d.part);
   const b=gunzipSync(read(base+"model.glb.gz"));
   assert.equal(b.toString("ascii",0,4),"glTF");
   assert.equal(b.readUInt32LE(8),b.length);

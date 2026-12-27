@@ -1,0 +1,15 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the RepRap Mendel by Ed Sells and the RepRap project",
+ "name": "RepRap Mendel",
+ "maker": "Ed Sells and the RepRap project",
+ "source": "RepRap project, printermuseum/archives mendel-factory.sc",
+ "check": {
+  "on": "2026-12-27",
+  "model_sha256": "8a2d1972d183c8ba8065d251e08b97a3db6a6db5e8c576836266cdedbe44aa5b",
+  "source_sha256": "aa8855350a64caf89e6ffd04bf453ab88920016b56634895f5d126b70e40d3aa",
+  "unchanged_parts": 776,
+  "bought_parts_replaced": 0,
+  "differences": []
+ }
+}

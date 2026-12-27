@@ -9,6 +9,7 @@ Two folders and a line in `simulations.json`, in a pull request.
 | `model.glb.gz` | gzipped glTF binary, one node per part |
 | `motion.json` | the machine's axes and one rule per part |
 | `picture.jpg` | square, 480 x 480 |
+| `origin.json` | recreation or mod, and what the check against the maker's files found |
 
 `motion.json` has `machine` and `parts`. All lengths are in the CAD's millimetres, Z up.
 
@@ -32,6 +33,15 @@ Cables between moving parts: give the design a SolidCraft route with a length, t
 `boards` can have `"artwork": {"folder", "size", "padHeight"}`: `top.webp` and `bottom.webp` in that folder (height, roughness, ink and coverage of a real board's copper, mask and print) take the place of the board's flat faces; `view/board.js` draws them. `occurrence_names` is a regex of paths whose parts take the name of their place instead of their body's, for shared screws and ties.
 
 Every wire must reach its part at both ends. `machine.json` says under `wires` what each one ends in: `{"are": regex of the wires' names, "gap": 0.5, "ends": [[regex of wire names, regex of the parts at one end, regex of the parts at the other end], ...]}`. `tools/wire_ends.py MODEL_DIR` measures both ends of every wire in the packed model, in three places of the machine; `tools/build_model.py` runs it and gives no model if a wire ends in the air. `--list` shows the parts nearest to each end, to write the rules from.
+
+### Recreation or mod
+
+A model is one of two things, and its page says which:
+
+- **Recreation:** every part of the maker has the maker's shape. Holes, slots, pockets and cuts the maker didn't make are not in it, also not to clear an overlap, seat a screw or pass a wire. If two parts of the maker's own file touch, write it down and leave it. Bought parts (screws, bearings, motors, boards, belts) may be truer than the maker drew them.
+- **Mod:** somebody's changes, with their name, on top of a recreation. The maker's name stays on the original.
+
+`origin.json` holds the result of measuring the published model against the maker's own files: how many of the maker's parts are unchanged, and for every difference what it is and the evidence for it (the maker's file, photo or text, the owner's photo, a datasheet). "We needed room" is not evidence. `tools/validate.mjs` and `tools/pages.py` refuse a model without it, and one that was changed after the check.
 
 ## 2. The print: `sims/NAME/`
 

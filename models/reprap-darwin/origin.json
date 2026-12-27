@@ -1,0 +1,15 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the RepRap Darwin by Ed Sells and the RepRap project",
+ "name": "RepRap Darwin",
+ "maker": "Ed Sells and the RepRap project",
+ "source": "RepRap project, printermuseum/archives darwin-factory.sc",
+ "check": {
+  "on": "2026-12-27",
+  "model_sha256": "350b3e00ac5b412ba6e286c746820c8bfdaea27294ea1ae48443066ecd6c1d3c",
+  "source_sha256": "76976bb40cca7e03aac291641363917944478e485c76884818dc61dd8f697d24",
+  "unchanged_parts": 459,
+  "bought_parts_replaced": 0,
+  "differences": []
+ }
+}

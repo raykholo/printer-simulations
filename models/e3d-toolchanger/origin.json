@@ -1,0 +1,15 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the E3D ToolChanger by E3D-Online",
+ "name": "E3D ToolChanger",
+ "maker": "E3D-Online",
+ "source": "E3D-Online (parts) and EdwardMakesThings (assembly)",
+ "check": {
+  "on": "2026-12-27",
+  "model_sha256": "25b538702dac546f90a056f8326858106ddd4562ff73a07e9b70e62acb45581b",
+  "source_sha256": "8b2e46e29d75201a4064550425880a7d5682e9d0917dd11a042a1b7d46345eca",
+  "unchanged_parts": 1442,
+  "bought_parts_replaced": 55,
+  "differences": []
+ }
+}

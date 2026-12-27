@@ -1,0 +1,15 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the RepRap Huxley by Ed Sells and the RepRap project",
+ "name": "RepRap Huxley",
+ "maker": "Ed Sells and the RepRap project",
+ "source": "RepRap project, printermuseum/archives huxley-factory.sc",
+ "check": {
+  "on": "2026-12-27",
+  "model_sha256": "18783536c8591f81110c8d1404cadaa5fa26342e44666b5126f58b57e8d7d75a",
+  "source_sha256": "06648387221884c4428c274f08df924cfa8bd4cdd9cc80c07b53b4daaea58ca8",
+  "unchanged_parts": 841,
+  "bought_parts_replaced": 0,
+  "differences": []
+ }
+}

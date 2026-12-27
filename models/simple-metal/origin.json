@@ -1,0 +1,61 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the Printrbot Simple Metal by Printrbot",
+ "name": "Printrbot Simple Metal",
+ "maker": "Printrbot",
+ "source": "Printrbot, Simple Metal STEP",
+ "check": {
+  "on": "2026-12-27",
+  "model_sha256": "6d089d4f76ff50eb5f6db7ca82e56ea828045c5a8932fc72b78c74a028880efa",
+  "source_sha256": "b93c7293e1a4cb6adee428dbdfd198c4b457bcc6bd024a1929d303b4f88e30de",
+  "unchanged_parts": 90,
+  "bought_parts_replaced": 151,
+  "differences": [
+   {
+    "part": "ELECTRONICS BOARD",
+    "what": "plain block; now the real Printrboard F4",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "ENDSTOP (2)",
+    "what": "button is a part of its own that moves, with its seat in the switch",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Z Rod Coupler",
+    "what": "the shared spiral coupler, 5 x 6.35, 19 x 25",
+    "evidence": "owner-photo"
+   },
+   {
+    "part": "Z Sensor",
+    "what": "probe with thread, cap, label and lead; drawn as a plain rod",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "UBIS HOT END",
+    "what": "heater drawn as a block; now the composite Ubis with its wrap and leads",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "UBIS HOT END (3)",
+    "what": "brass tip from the shared composite Ubis: same cone, finer mesh",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "UBIS HOT END (3)",
+    "what": "brass tip from the shared composite Ubis: same cone, finer mesh",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Machined Extruder V3",
+    "what": "drawn filament; the viewer draws its own",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Machined Extruder V3 (2)",
+    "what": "drive gear and collar as parts that turn",
+    "evidence": "maker-file"
+   }
+  ]
+ }
+}

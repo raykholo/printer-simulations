@@ -42,5 +42,11 @@ def page(kind,name,title,about):
     d=f"{kind}s/{name}/"; s=withcard(view,card(title,about,d,d+"card.jpg")); s=re.sub("<title>.*?</title>",lambda _:f"<title>{html.escape(title)}</title>",s,count=1)
     put(d+"index.html",s.replace('<meta charset="utf-8">','<meta charset="utf-8"><base href="../../view/">',1).replace('<link rel="stylesheet"',f"<script>window.SIM_PAGE={json.dumps({kind:name})}</script><link rel=\"stylesheet\"",1))
 for s in J["simulations"]: page("sim",s["sim"],s.get("card",s["title"]),f"{s['firmware']} on {s['board']}, simulated down to the motor pulses. {s['length']}. Play it, turn the printer around, take the covers off.")
-for m in J["models"]: page("model",m["model"],m["title"],f"{m['about'].rstrip('.')}. The whole printer in CAD, in your browser.")
+def origin(name):      # no page for a model nobody checked against the maker's own files (ADDING.md, "Recreation or mod")
+    f=R/"models"/name/"origin.json"
+    if not f.exists(): sys.exit(f"{name}: no origin.json. Run the maker check first")
+    o=json.loads(f.read_text())
+    if hashlib.sha256((R/"models"/name/"model.glb.gz").read_bytes()).hexdigest()!=o["check"]["model_sha256"]: sys.exit(f"{name}: model.glb.gz changed after the maker check. Run it again")
+    return o["title"]
+for m in J["models"]: page("model",m["model"],m["title"],f"{origin(m['model'])}. {m['about'].rstrip('.')}. The whole printer in CAD, in your browser.")
 print("out of date: "+", ".join(stale) if stale and "--check" in sys.argv else f"{len(stale)} pages written" if stale else "all pages up to date"); sys.exit(bool(stale) and "--check" in sys.argv)

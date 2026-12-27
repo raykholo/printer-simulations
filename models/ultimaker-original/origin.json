@@ -1,0 +1,15 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the Ultimaker Original by Ultimaker",
+ "name": "Ultimaker Original",
+ "maker": "Ultimaker",
+ "source": "Ultimaker, umo-m1-stock-import.sc",
+ "check": {
+  "on": "2026-12-27",
+  "model_sha256": "2d0b14eaa9fc482a4807692dbab9a36d385f5181e65cade911f80cccc3ba224c",
+  "source_sha256": "91bd2cc1a84d6c421e2a91158948d090761ff41dc88519a962ed125046f7ea8f",
+  "unchanged_parts": 798,
+  "bought_parts_replaced": 0,
+  "differences": []
+ }
+}

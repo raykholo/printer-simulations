@@ -21,8 +21,10 @@ const base=`../models/${meta.model}/`, motion=await fetch(base+"motion.json",{ca
 const delta=mm.delta&&(await import("./delta.js")).delta(THREE,mm.delta);      // three towers and tilting rods
 const [glb,run,gtext]=await Promise.all([packed(base+"model.glb.gz","arrayBuffer").then(b=>new Uint8Array(b)),simName?packed(`../sims/${simName}/run.json.gz`,"json"):null,simName?packed(`../sims/${simName}/print.gcode.gz`,"text"):null]);
 let MODEL=manual; document.body.classList.toggle("model",MODEL); document.body.classList.toggle("live",!!LIVE);
+const origin=LIVE?null:await fetch(base+"origin.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch(()=>null);      // recreation of the maker's machine, or somebody's mod of it
 const title=meta.title||mm.title; document.title=title; $("#title").textContent=$("#badge h1").textContent=title;
-$("#foot").innerHTML=[meta.about&&esc(meta.about),mm.note&&esc(mm.note),mm.credit&&esc(mm.credit),`<a href="https://github.com/raykholo/printer-simulations" target="_blank" rel="noopener">Source on GitHub</a>`].filter(Boolean).join("<br><br>");
+if(origin) $("#kind").textContent=origin.title;
+$("#foot").innerHTML=[origin&&esc(`${origin.title}. ${origin.check.unchanged_parts} of the maker's parts are measured to be unchanged.`)+(origin.check.differences.length?` <a href="${base}origin.json" target="_blank" rel="noopener">What differs, and why</a>`:""),meta.about&&esc(meta.about),mm.note&&esc(mm.note),mm.credit&&esc(mm.credit),`<a href="https://github.com/raykholo/printer-simulations" target="_blank" rel="noopener">Source on GitHub</a>`].filter(Boolean).join("<br><br>");
 // ---------- scene
 const stage=$("#stage"), R=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:"high-performance"}); R.setPixelRatio(Math.min(devicePixelRatio,innerWidth<800?1.6:2)); R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=1.05; stage.prepend(R.domElement);
 const S=new THREE.Scene(), pm=new THREE.PMREMGenerator(R); S.environment=pm.fromScene(new RoomEnvironment(),.04).texture; S.environmentIntensity=.62;

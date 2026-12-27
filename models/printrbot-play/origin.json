@@ -1,0 +1,126 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the Printrbot Play by Printrbot",
+ "name": "Printrbot Play",
+ "maker": "Printrbot",
+ "source": "Printrbot, PB_Play_v1.00.stp",
+ "check": {
+  "on": "2026-12-27",
+  "model_sha256": "d1663a92de7ea9f942b3207beb61ede78edc78a522475a6b7c4f668ed2a28972",
+  "source_sha256": "278892b494f57ff6ef4f4381e3385c450658da2b0361d8842ac5079737580552",
+  "unchanged_parts": 100,
+  "bought_parts_replaced": 174,
+  "differences": [
+   {
+    "part": "PB Mini X Cart v4",
+    "what": "a loose drawing surface without thickness; the plate itself stays",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Alu Extruder V2",
+    "what": "drawn as one body with the filament; now a gear and a filament, from its own faces",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Alu Extruder V2 (4)",
+    "what": "plain ring standing for the idler bearing; now a 624 bearing of the same 4 x 13 x 5",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Alu Extruder V2 (4)",
+    "what": "plain ring standing for the idler bearing; now a 624 bearing of the same 4 x 13 x 5",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Ubis Metal Hotend",
+    "what": "fins and bore; drawn as a plain cylinder",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Ubis Metal Hotend",
+    "what": "fins and bore; drawn as a plain cylinder",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Ubis Metal Hotend",
+    "what": "fins and bore; drawn as a plain cylinder",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Screw GB_T 70.1 M3 x 30",
+    "what": "screw of the right length with a drawn thread",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Screw GB_T 70.1 M3 x 20",
+    "what": "screw of the right length with a drawn thread",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Screw GB_T 70.1 M3 x 20",
+    "what": "screw of the right length with a drawn thread",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Screw GB_T 70.1 M3 x 20",
+    "what": "screw of the right length with a drawn thread",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Screw GB_T 70.1 M3 x 20",
+    "what": "screw of the right length with a drawn thread",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Screw GB_T 70.1 M3 x 20",
+    "what": "screw of the right length with a drawn thread",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Screw GB_T 70.1 M3 x 20",
+    "what": "screw of the right length with a drawn thread",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Screw GB_T 70.1 M3 x 20",
+    "what": "screw of the right length with a drawn thread",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "ENDSTOP (2)",
+    "what": "button is a part of its own that moves, with its seat in the switch",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Screw GB_T 70.1 M3 x 30",
+    "what": "screw of the right length with a drawn thread",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Synchronous Belt1",
+    "what": "belt with teeth that runs over the pulleys and moves; the drawn one was a closed ring through the carriage",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Solid Z Coupler v1",
+    "what": "the shared coupler in Printrbot's size 5 x 6.35, 17.78 x 25.4",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Solid Z Coupler v1",
+    "what": "the shared coupler in Printrbot's size 5 x 6.35, 17.78 x 25.4",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "ELECTRONICS BOARD",
+    "what": "plain block; now the real Printrboard F5",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "ENDSTOP (2)",
+    "what": "button is a part of its own that moves, with its seat in the switch",
+    "evidence": "maker-file"
+   }
+  ]
+ }
+}
