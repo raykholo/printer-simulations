@@ -69,3 +69,21 @@ Each simulation and model has its own page, `sims/NAME/` or `models/NAME/`, so t
 - You may publish the CAD files, and `credit` says whose they are and under which licence.
 - No Wi-Fi passwords, addresses or names in the G-code or the messages.
 - No meshes from part catalogues that forbid sharing. `replace` in `machine.json` swaps them for plain shapes.
+
+### Optional model settings
+
+- `pack_normals: true` stores normalized signed bytes with four-byte stride
+  (KHR_mesh_quantization). Positions stay float32. The viewer expands normals before
+  transforming them. Other models keep their original encoding.
+- `ride_groups` maps name patterns to axis lists for sets of wires. An exact
+  `rides` entry wins. A redraw in CAD need not have a moving node transform.
+- List hollow live cables by name under `wires.hollow` to test their end rims
+  against adjoining sleeves. Include inner strands among the possible contacts
+  for incoming leads.
+- In `boards[].artwork`, `faces` lists CAD body name prefixes for surfaces
+  replaced by artwork (default PCB and Silk). With `omit_faces: true`, those
+  triangles stay out of the download. Use only for exclusive surface materials.
+
+Run `npm run validate` to check the models and recordings and `npm test` for
+the panel, Play and LED tests. The Python LED suite looks for the sibling
+3d-printer-vitamins checkout or the folder in `VITAMINS`.

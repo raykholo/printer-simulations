@@ -1,0 +1,9 @@
+{
+  "name": "printer-simulations",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node tools/validate.mjs",
+    "test": "node tests/panel/check.mjs && node tests/play.mjs && python3 -B -m unittest discover -s tests"
+  }
+}

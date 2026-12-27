@@ -62,6 +62,23 @@ def check(d,machine,listing=False):
         t=tris(p); s=(shift(w,at)-shift(p,at)).round(6); m,_,rim=e; key=(w["n"],*m,p["n"],*s)
         if key not in seen: seen[key]=gauge(t,box[p["n"]],s,m,rim)
         return seen[key]
+    def nearest(w,e,at,pattern):
+        # When many strands enter one mouth, only measure meshes whose
+        # bounding box could improve the best rim-to-surface distance.
+        candidates=[]
+        for p in rest:
+            if not pattern.search(p["name"]): continue
+            tris(p)
+            lo,hi=box[p["n"]]
+            centre,_,rim=e
+            point=centre+shift(w,at)-shift(p,at)
+            bound=np.linalg.norm(np.maximum(0,np.maximum(lo-point,point-hi)))-np.linalg.norm(rim-centre,axis=1).max()
+            candidates.append((bound,p))
+        best=(np.inf,"no such part")
+        for bound,p in sorted(candidates,key=lambda pair:pair[0]):
+            if best[0]==0 or bound>best[0]: break
+            best=min(best,(reach(w,e,p,at),p["name"]))
+        return best
     def gauge(t,b,s,m,rim):
         lo,hi=b; far=np.linalg.norm(np.maximum(0,np.maximum(lo-m-s,m+s-hi)))
         if far>30: return far
@@ -74,7 +91,18 @@ def check(d,machine,listing=False):
         used.add(k); L=np.array(c["lines"],float); cables+=1
         for i,at in enumerate(places):
             now=np.array([np.interp(at[c["by"]],c["at"],L[:,j,x]) for j in (0,-1) for x in range(3)]).reshape(2,3); G=[]
-            for m in now: G.append([min(((0. if inside(m+s,t) else float(distance([m+s],t)[0]),p["name"]) for p in rest if x.search(p["name"]) for t,s in [(tris(p),shift(c,at)-shift(p,at))]),default=(np.inf,"no such part")) for x in rules[k][1:]])
+            for j,m in enumerate(now):
+                rim=[m]
+                if c["name"] in W.get("hollow",[]):
+                    # A hollow sleeve meets the next wall at the rim, not on its axis.
+                    other=1 if j==0 else -2
+                    tangent=np.array([np.interp(at[c["by"]],c["at"],L[:,other,x]) for x in range(3)])-m
+                    tangent/=np.linalg.norm(tangent)
+                    u=np.cross(tangent,np.eye(3)[np.argmin(abs(tangent))])
+                    u/=np.linalg.norm(u)
+                    theta=np.arange(12)[:,None]*np.pi/6
+                    rim=m+c["radius"]*(np.cos(theta)*u+np.sin(theta)*np.cross(tangent,u))
+                G.append([min(((0. if len(rim)==1 and inside(m+s,t) else float(distance(rim+s,t).min()),p["name"]) for p in rest if x.search(p["name"]) for t,s in [(tris(p),shift(c,at)-shift(p,at))]),default=(np.inf,"no such part")) for x in rules[k][1:]])
             pick=min(([G[0][0],G[1][1]],[G[0][1],G[1][0]]),key=lambda q:max(q[0][0],q[1][0])); worst=max(worst,*(g for g,_ in pick if g<=gap),0)
             for m,(g,n) in zip(now,pick):
                 if g>gap: bad.append(f"{c['name']}: its end at {np.round(m,1).tolist()} is {g:.1f} mm from {n} (place {i+1} of 3)")
@@ -88,7 +116,7 @@ def check(d,machine,listing=False):
             continue
         k=next((i for i,x in enumerate(rules) if x[0].search(w["name"])),None)
         if k is None: bad.append(f"{w['name']}: machine.json has no rule for what it ends in (wires.ends)"); continue
-        used.add(k); G=[[max(((min(((reach(w,e,p,at),p["name"]) for p in rest if x.search(p["name"])),default=(np.inf,"no such part")),i) for i,at in enumerate(places)),key=lambda q:q[0][0]) for x in rules[k][1:]] for e in E]
+        used.add(k); G=[[max(((nearest(w,e,at,x),i) for i,at in enumerate(places)),key=lambda q:q[0][0]) for x in rules[k][1:]] for e in E]
         pick=min(([G[0][0],G[1][1]],[G[0][1],G[1][0]]),key=lambda q:max(q[0][0][0],q[1][0][0])); worst=max(worst,*(q[0][0] for q in pick if q[0][0]<=gap),0)
         for e,((g,n),i) in zip(E,pick):
             if g>gap: bad.append(f"{w['name']}: its end at {np.round(e[0],1).tolist()} is {g:.1f} mm from {n}"+(f" (place {i+1} of 3)" if i else ""))

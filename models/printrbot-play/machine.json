@@ -244,7 +244,10 @@
   "Y switch wire, yellow": [],
   "Y switch wire, black": [],
   "Power wire, red": [],
-  "Power wire, black": []
+  "Power wire, black": [],
+  "Sleeve before X tie": [
+   "z"
+  ]
  },
  "belts": [
   {
@@ -397,7 +400,14 @@
      60.96,
      1.8
     ],
-    "padHeight": 0.02
+    "padHeight": 0.02,
+    "faces": [
+     "PCB",
+     "Silk",
+     "Masked copper",
+     "White print"
+    ],
+    "omit_faces": true
    }
   }
  ],
@@ -429,7 +439,7 @@
    [
     "^Head sleeve$",
     "^Sleeve on the strap$",
-    "^Sleeve at the X motor$"
+    "^Sleeve before X tie$|^Sleeve at the X motor$"
    ],
    [
     "^Column sleeve$",
@@ -439,32 +449,32 @@
    [
     "^Extruder motor lead",
     "^1124090 \\(\\d\\)\\(3\\)$",
-    "^Sleeve on the strap$"
+    "^Sleeve on the strap$| on strap$| at splice$"
    ],
    [
     "^X motor lead",
     "^1124090 \\(\\d\\)\\(2\\)$",
-    "^Sleeve at the X motor$"
+    "^Sleeve at the X motor$| at X tie$"
    ],
    [
     "^X stop lead",
     "^Tinned wire end",
-    "^Sleeve at the X motor$"
+    "^Sleeve at the X motor$| at X tie$"
    ],
    [
     "^Probe lead",
     "^Z Sensor$",
-    "^Sleeve on the strap$"
+    "^Sleeve on the strap$| on strap$| at splice$"
    ],
    [
     "^(Upper|Lower) fan lead behind",
     "^(Upper|Lower) fan connector, plug",
-    "^Sleeve on the strap$"
+    "^Sleeve on the strap$| on strap$| at splice$"
    ],
    [
     "^(Heater|Thermistor) lead behind",
     "^(Heater|Thermistor) connector, plug",
-    "^Sleeve on the strap$"
+    "^Sleeve on the strap$| on strap$| at splice$"
    ],
    [
     "^(Heater|Thermistor) lead",
@@ -483,12 +493,12 @@
    ],
    [
     "^Extruder motor wire",
-    "^Sleeve at the grommet$",
+    "^Sleeve at the grommet$| in base neck$",
     "^E-MOT plug$"
    ],
    [
     "^X motor wire",
-    "^Sleeve at the grommet$",
+    "^Sleeve at the grommet$| in base neck$",
     "^X-MOT plug$"
    ],
    [
@@ -503,37 +513,37 @@
    ],
    [
     "^Thermistor wire",
-    "^Sleeve at the grommet$",
+    "^Sleeve at the grommet$| in base neck$",
     "^T-EXT plug$"
    ],
    [
     "^Heater wire",
-    "^Sleeve at the grommet$",
+    "^Sleeve at the grommet$| in base neck$",
     "^HOTEND plug$"
    ],
    [
     "^Part fan wire",
-    "^Sleeve at the grommet$",
+    "^Sleeve at the grommet$| in base neck$",
     "^FAN plug$"
    ],
    [
     "^Hot end fan wire, black",
-    "^Sleeve at the grommet$",
+    "^Sleeve at the grommet$| in base neck$",
     "^ICSP plug$"
    ],
    [
     "^Hot end fan wire, red",
-    "^Sleeve at the grommet$",
+    "^Sleeve at the grommet$| in base neck$",
     "^HOTEND plug$"
    ],
    [
     "^Probe wire",
-    "^Sleeve at the grommet$",
+    "^Sleeve at the grommet$| in base neck$",
     "^Z-STOP plug$"
    ],
    [
     "^X switch wire",
-    "^Sleeve at the grommet$",
+    "^Sleeve at the grommet$| in base neck$",
     "^X-STOP plug$"
    ],
    [
@@ -546,6 +556,21 @@
     "^(Barrel plug contacts|Power jack heat shrink)",
     "^PWR plug$"
    ]
+  ],
+  "hollow": [
+   "Head sleeve",
+   "Column sleeve"
   ]
+ },
+ "pack_normals": true,
+ "ride_groups": {
+  " (on strap|at splice|at head start)$": [
+   "x",
+   "z"
+  ],
+  " (at head end|before tie|under tie|at X tie|in column start)$": [
+   "z"
+  ],
+  " (in column end|in base neck)$": []
  }
 }

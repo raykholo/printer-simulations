@@ -5,6 +5,7 @@
 //   &theme=light|dark|auto   (theme.js)
 //   &clear=1       starts with a clear view of the nozzle
 //   &embed=1       inside another page: starts with the left panel only      &t=SECONDS &speed=N   where and how fast to start
+import {attributeReader} from "./attributes.js";
 import {display,buzzer,knob,count} from "./screens.js";
 import * as THREE from "three"; import {OrbitControls} from "orbit"; import {RoomEnvironment} from "room";
 const $=s=>document.querySelector(s), q=new URLSearchParams(location.search), clamp=(v,a,b)=>Math.min(b,Math.max(a,v)), el=(h)=>{const t=document.createElement("template"); t.innerHTML=h.trim(); return t.content.firstChild}, esc=s=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
@@ -26,7 +27,7 @@ const cam=new THREE.PerspectiveCamera(32,1,5,6000); cam.up.set(0,0,1); const ctl
 S.add(new THREE.HemisphereLight(0xffffff,0x8a8f99,.55)); for(const [x,y,z,i] of [[350,-500,700,1.7],[-600,-150,250,.6]]){const l=new THREE.DirectionalLight(0xffffff,i); l.position.set(x,y,z); S.add(l)}
 // ---------- the machine: SolidCraft's export, parts that move alike in one mesh
 const dv=new DataView(glb.buffer), jl=dv.getUint32(12,true), G=JSON.parse(new TextDecoder().decode(glb.subarray(20,20+jl))), B0=28+jl;
-const arr=i=>{const a=G.accessors[i], v=G.bufferViews[a.bufferView], n={SCALAR:1,VEC3:3}[a.type], T={5126:Float32Array,5125:Uint32Array,5123:Uint16Array}[a.componentType], o=B0+(v.byteOffset||0)+(a.byteOffset||0); return new T(glb.buffer.slice(o,o+a.count*n*T.BYTES_PER_ELEMENT))};
+const arr=attributeReader(glb,G,B0);
 const mats=G.materials.map(m=>{const p=m.pbrMetallicRoughness||{}, c=p.baseColorFactor||[.6,.6,.6,1]; return new THREE.MeshStandardMaterial({color:new THREE.Color(c[0],c[1],c[2]),metalness:Math.min(.75,p.metallicFactor??0),roughness:clamp(p.roughnessFactor??.6,.32,.9),transparent:c[3]<1,opacity:c[3],side:THREE.DoubleSide})});
 const sets=[...Object.entries(mm.show||{}).map(([k,v])=>[k,v.names&&new RegExp(v.names)]),...(mm.clear?.names?[["~clear",new RegExp(mm.clear.names)]]:[])], groups=new Map(), prim=new Map(), box=new THREE.Box3();
 const artByPart = new Map();

@@ -57,6 +57,7 @@ for k,(i,W0) in H.items():
     if "mesh" not in N[i]: continue
     name=N[i]["name"]; rides=M.get("rides",{}).get(name)   # a lead the CAD redraws at each pose, tied to what moves with these axes
     if name in live: continue
+    if rides is None: rides=next((axes for pat,axes in M.get("ride_groups",{}).items() if re.search(pat,name)),None)
     r={"n":i,"name":name,"m":[round(float(v),6) for v in W0.T.ravel()],"slide":[]}
     if name.startswith(("Fan rotor","Fan frame")): r["name"]=name=k.split("/")[-3].split(":")[0]+name[3:9]      # the library fan: PLACE/Fan rotor:1/Fan rotor
     for f in M.get("fans",{}).values():                  # a rotor turns round its own Z (the export doesn't show joints inside a linked part)
@@ -90,7 +91,11 @@ for k,(i,W0) in H.items():
         if q>.02: print("differs",k,a,v,round(q,3))
 # ---- a clean file: only meshes, no names from the CAD, plain shapes of our own for the parts in "replace"
 def acc(i):
-    a=G["accessors"][i]; v=G["bufferViews"][a["bufferView"]]; T={5126:np.float32,5125:np.uint32,5123:np.uint16}[a["componentType"]]; k={"SCALAR":1,"VEC3":3}[a["type"]]
+    a=G["accessors"][i]; v=G["bufferViews"][a["bufferView"]]
+    if a["componentType"]==5120 and a.get("normalized") and a["type"]=="VEC3":
+        raw=np.ndarray((a["count"],3),np.int8,BIN,v.get("byteOffset",0)+a.get("byteOffset",0),(v["byteStride"],1))
+        return np.maximum(-1,raw.astype(np.float32)/127)
+    T={5121:np.uint8,5126:np.float32,5125:np.uint32,5123:np.uint16}[a["componentType"]]; k={"SCALAR":1,"VEC3":3}[a["type"]]
     return np.frombuffer(BIN,T,a["count"]*k,v.get("byteOffset",0)+a.get("byteOffset",0)).reshape(-1,k)
 def lathe(axis,rings,seg=32):
     "a closed turned shape; rings = (along the axis, radius) round its cross-section"
@@ -109,10 +114,21 @@ for m in G["materials"]: m=dict(m); m.pop("name",None); g2["materials"].append(m
 def linear(h): return [round((c/12.92 if c<=.04045 else ((c+.055)/1.055)**2.4),4) for c in (int(h[i:i+2],16)/255 for i in (1,3,5))]
 PAINT=[]                                                 # "paint" gives colours to a CAD file that has none: the first rule whose path matches
 for c in M.get("paint",[]): PAINT.append((re.compile(c["paths"]),len(g2["materials"]))); g2["materials"].append({"pbrMetallicRoughness":{"baseColorFactor":linear(c["colour"])+[c.get("alpha",1)],"metallicFactor":c.get("metal",0),"roughnessFactor":c.get("rough",.6)}})
-def put(x,target,typ):
+# Opt in per machine. Keep positions as floats for the viewer and wire measurements.
+pack_normals=M.get("pack_normals",False)
+if pack_normals:
+    g2["extensionsUsed"]=g2["extensionsRequired"]=["KHR_mesh_quantization"]
+def put(x,target,typ,normal=False):
     while len(out)%4: out.append(0)
-    g2["bufferViews"].append({"buffer":0,"byteOffset":len(out),"byteLength":x.nbytes,"target":target}); a={"bufferView":len(g2["bufferViews"])-1,"componentType":{"float32":5126,"uint32":5125,"uint16":5123}[str(x.dtype)],"count":len(x) if x.ndim>1 else x.size,"type":typ}
-    if target==34962 and typ=="VEC3": a["min"]=[float(v) for v in x.min(0)]; a["max"]=[float(v) for v in x.max(0)]
+    packed=normal and pack_normals
+    if packed:
+        # Normalized signed bytes, one padding byte per vertex (glTF alignment).
+        x=np.pad(np.rint(x.clip(-1,1)*127).astype("i1"),((0,0),(0,1)))
+    g2["bufferViews"].append({"buffer":0,"byteOffset":len(out),"byteLength":x.nbytes,"target":target}); a={"bufferView":len(g2["bufferViews"])-1,"componentType":{"int8":5120,"float32":5126,"uint32":5125,"uint16":5123}[str(x.dtype)],"count":len(x) if x.ndim>1 else x.size,"type":typ}
+    if packed:
+        g2["bufferViews"][-1]["byteStride"]=4
+        a["normalized"]=True
+    elif target==34962 and typ=="VEC3": a["min"]=[float(v) for v in x.min(0)]; a["max"]=[float(v) for v in x.max(0)]
     out.extend(x.tobytes()); g2["accessors"].append(a); return len(g2["accessors"])-1
 # "join": the many small bodies of a bought part (a control board, a plug) become one part named by the rule's group; "keep" stays apart (an LED)
 JOIN=M.get("join"); joined={}
@@ -132,24 +148,28 @@ for p in parts:
             if rule: x,nn,ix=lathe(rule["axis"],[tuple(z) for z in rule["rings"]])
             else: x,nn,ix=acc(q["attributes"]["POSITION"]),acc(q["attributes"]["NORMAL"]),acc(q["indices"]).ravel()
             if ix.max()<65536: ix=ix.astype(np.uint16)
-            prims.append({"attributes":{"POSITION":put(x,34962,"VEC3"),"NORMAL":put(nn,34962,"VEC3")},"indices":put(ix,34963,"SCALAR"),"material":q.get("material",0) if ink is None else ink})
+            prims.append({"attributes":{"POSITION":put(x,34962,"VEC3"),"NORMAL":put(nn,34962,"VEC3",normal=True)},"indices":put(ix,34963,"SCALAR"),"material":q.get("material",0) if ink is None else ink})
             if rule: break
         g2["meshes"].append({"primitives":prims}); cache[me,ink]=len(g2["meshes"])-1
     g2["nodes"].append({"name":p["name"],"mesh":cache[me,ink],"matrix":p["m"]}); p["n"]=len(g2["nodes"])-1
+baked={}
 for board in M.get("boards",[]):                         # "artwork": copper, mask and print of a real board as pictures (view/board.js) instead of its flat faces; the colours' numbers change with every export
     if not (art:=board.get("artwork")): continue
     ids=lambda f:{q["material"] for p in joined[board["part"]] if f(p["name"]) for q in G["meshes"][N[p["n"]]["mesh"]]["primitives"]}
-    face,pad=("PCB","Silk"),("Gold pads",); surface,pads,rest_=ids(lambda n:n.startswith(face)),ids(lambda n:n.startswith(pad)),ids(lambda n:not n.startswith(face+pad))
+    face,pad=tuple(art.pop("faces",["PCB","Silk"])),("Gold pads",); surface,pads,rest_=ids(lambda n:n.startswith(face)),ids(lambda n:n.startswith(pad)),ids(lambda n:not n.startswith(face+pad))
     if len(pads)!=1 or not surface or surface&(rest_|pads): sys.exit("artwork: the board's face, pads and components must have colours of their own")
+    if art.pop("omit_faces",False):
+        baked[board["part"]]=surface
     art.update(replaceMaterials=sorted(surface),padMaterial=pads.pop())
 for name,ps in joined.items():
     by=collections.OrderedDict()
     for p in ps:
         T=np.array(p["m"]).reshape(4,4).T
         for q in G["meshes"][N[p["n"]]["mesh"]]["primitives"]:
+            if name in baked and q["material"] in baked[name]: continue
             x,nn,ix=acc(q["attributes"]["POSITION"]),acc(q["attributes"]["NORMAL"]),acc(q["indices"]).ravel(); L=by.setdefault(q.get("material",0),[[],[],[],0])
             L[0].append((x@T[:3,:3].T+T[:3,3]).astype(np.float32)); L[1].append((nn@T[:3,:3].T).astype(np.float32)); L[2].append(ix.astype(np.uint32)+L[3]); L[3]+=len(x)
-    prims=[{"attributes":{"POSITION":put(np.vstack(x),34962,"VEC3"),"NORMAL":put(np.vstack(nn),34962,"VEC3")},"indices":put((lambda i:i.astype(np.uint16) if i.max()<65536 else i)(np.concatenate(ix)),34963,"SCALAR"),"material":k} for k,(x,nn,ix,_) in by.items()]
+    prims=[{"attributes":{"POSITION":put(np.vstack(x),34962,"VEC3"),"NORMAL":put(np.vstack(nn),34962,"VEC3",normal=True)},"indices":put((lambda i:i.astype(np.uint16) if i.max()<65536 else i)(np.concatenate(ix)),34963,"SCALAR"),"material":k} for k,(x,nn,ix,_) in by.items()]
     g2["meshes"].append({"primitives":prims}); I=np.eye(4).ravel().tolist(); g2["nodes"].append({"name":name,"mesh":len(g2["meshes"])-1,"matrix":I}); r={"n":len(g2["nodes"])-1,"name":name,"m":I,"slide":[]}
     if "show" in ps[0]: r["show"]=ps[0]["show"]
     parts.append(r)
@@ -158,7 +178,7 @@ g2["nodes"].append({"name":M["title"],"matrix":scale,"children":list(range(len(p
 while len(out)%4: out.append(0)
 g2["buffers"]=[{"byteLength":len(out)}]; j=json.dumps(g2,separators=(",",":")).encode(); j+=b" "*(-len(j)%4)
 glb=struct.pack("<4sII",b"glTF",2,28+len(j)+len(out))+struct.pack("<I4s",len(j),b"JSON")+j+struct.pack("<I4s",len(out),b"BIN\0")+bytes(out)
-OUT.mkdir(parents=True,exist_ok=True); (OUT/"model.glb.gz").write_bytes(gzip.compress(glb,9,mtime=0)); M2={k:v for k,v in M.items() if k not in("replace","paint","rides","join","wires","occurrence_names")}
+OUT.mkdir(parents=True,exist_ok=True); (OUT/"model.glb.gz").write_bytes(gzip.compress(glb,9,mtime=0)); M2={k:v for k,v in M.items() if k not in("pack_normals","replace","paint","rides","ride_groups","join","wires","occurrence_names")}
 (OUT/"motion.json").write_text(json.dumps({"machine":M2,"parts":parts,**({"cables":CAB} if CAB else {})},separators=(",",":")))
 print(dict(count)); print(f"{len(parts)} parts, {len(poses)} poses; largest difference from the CAD {worst:.4f} mm; own shapes: {dict(replaced)}; {len(glb)/1e6:.1f} MB, packed {(OUT/'model.glb.gz').stat().st_size/1e6:.1f} MB")
 sys.path.insert(0,str(Path(__file__).resolve().parent)); import wire_ends
