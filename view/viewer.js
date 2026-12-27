@@ -11,13 +11,14 @@ import * as THREE from "three"; import {OrbitControls} from "orbit"; import {Roo
 const $=s=>document.querySelector(s), q=new URLSearchParams(location.search), clamp=(v,a,b)=>Math.min(b,Math.max(a,v)), el=(h)=>{const t=document.createElement("template"); t.innerHTML=h.trim(); return t.content.firstChild}, esc=s=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
 // A browser can hold on to a page from before an update and pair it with this newer program (12-27: it stopped at "Loading the printer"). Such a page has no start.js: get the new page, once.
 if(!window.simStart&&!window.SIM_LIVE){let again=false; try{again=!sessionStorage.getItem("sim-again"); sessionStorage.setItem("sim-again","1")}catch{} if(again){await fetch(location.href,{cache:"reload"}).catch(()=>{}); location.reload(); await new Promise(()=>{})}}
-const LIVE=window.SIM_LIVE||null, word=s=>/^[\w.-]+$/.test(s||"")&&!s.includes("..")?s:null, PAGE=window.SIM_PAGE||{}, simName=word(q.get("sim")||!q.get("model")&&PAGE.sim), embed=q.get("embed")==="1", app=$("#app"); document.body.classList.toggle("embed",embed);
+let LIVE=window.SIM_LIVE||null;
+const word=s=>/^[\w.-]+$/.test(s||"")&&!s.includes("..")?s:null, PAGE=window.SIM_PAGE||{}, simName=word(q.get("sim")||!q.get("model")&&PAGE.sim), embed=q.get("embed")==="1", app=$("#app"); document.body.classList.toggle("embed",embed);
 const fail=m=>{$("#load").hidden=false; $("#what").textContent=m; $("#load div").hidden=true; throw new Error(m)};
 let got=0; async function packed(u,kind){const r=await fetch(u,{cache:"no-cache"}); if(!r.ok) fail(`Could not load ${u.split("/").slice(-2).join("/")} (${r.status}).`); const b=await new Response(r.body.pipeThrough(new DecompressionStream("gzip")))[kind](); $("#load i").style.width=(got+=33)+"%"; return b}
 const meta=LIVE||(simName?await fetch(`../sims/${simName}/sim.json`,{cache:"no-cache"}).then(r=>r.ok?r.json():fail("There is no simulation with this name.")):{model:word(q.get("model")||PAGE.model)}); if(!meta.model) fail("This address names no simulation. Go back to the list and pick one.");
-const base=`../models/${meta.model}/`, motion=await fetch(base+"motion.json",{cache:"no-cache"}).then(r=>r.ok?r.json():fail("There is no model with this name.")), mm=motion.machine, AX=mm.axes, MODEL=!simName&&!LIVE, XYZ=["x","y","z"].filter(a=>AX[a]), HEAD=mm.head||["x","z"], BED=XYZ.filter(a=>!HEAD.includes(a));      // the axes that move the nozzle; the others move the bed
+const base=`../models/${meta.model}/`, motion=await fetch(base+"motion.json",{cache:"no-cache"}).then(r=>r.ok?r.json():fail("There is no model with this name.")), mm=motion.machine, AX=mm.axes, manual=!simName&&!LIVE, available=!embed&&!LIVE&&meta.model==="printrbot-play", XYZ=["x","y","z"].filter(a=>AX[a]), HEAD=mm.head||["x","z"], BED=XYZ.filter(a=>!HEAD.includes(a));      // the axes that move the nozzle; the others move the bed
 const [glb,run,gtext]=await Promise.all([packed(base+"model.glb.gz","arrayBuffer").then(b=>new Uint8Array(b)),simName?packed(`../sims/${simName}/run.json.gz`,"json"):null,simName?packed(`../sims/${simName}/print.gcode.gz`,"text"):null]);
-document.body.classList.toggle("model",MODEL); document.body.classList.toggle("live",!!LIVE);
+let MODEL=manual; document.body.classList.toggle("model",MODEL); document.body.classList.toggle("live",!!LIVE);
 const title=meta.title||mm.title; document.title=title; $("#title").textContent=$("#badge h1").textContent=title;
 $("#foot").innerHTML=[meta.about&&esc(meta.about),mm.note&&esc(mm.note),mm.credit&&esc(mm.credit),`<a href="https://github.com/raykholo/printer-simulations" target="_blank" rel="noopener">Source on GitHub</a>`].filter(Boolean).join("<br><br>");
 // ---------- scene
@@ -101,7 +102,7 @@ const bar=()=>{const c=[[-.34,0],[-.5,.5],[-.34,1],[.34,1],[.5,.5],[.34,0]], P=[
 const plastic=new THREE.MeshStandardMaterial({color:meta.colour||"#e8792b",roughness:.42,side:THREE.DoubleSide}), pix={value:.001};
 // seen from far off a pixel covers several layers, and their edges make ripples and speckles. There each line is shaded like the whole surface: walls by the side that faces us, the rest upward
 plastic.onBeforeCompile=s=>{s.uniforms.pix=pix; s.vertexShader="attribute float wall; uniform float pix;\n"+s.vertexShader.replace("#include <project_vertex>",`#include <project_vertex>
-  {vec3 side=normalize(normalMatrix*(mat3(instanceMatrix)*vec3(0.,1.,0.))), up=normalize(normalMatrix*vec3(0.,0.,1.)); side*=sign(dot(side,-mvPosition.xyz)); vNormal=normalize(mix(vNormal,wall>.5?side:up,smoothstep(.025,.1,-mvPosition.z*pix)));}`)}; let beads=null, beadT=new Float32Array(0), lines=[], wallOf=[], moves=[], lineT=new Float64Array(0), layers=[], nlive=0;
+  {vec3 side=normalize(normalMatrix*(mat3(instanceMatrix)*vec3(0.,1.,0.))), up=normalize(normalMatrix*vec3(0.,0.,1.)); side*=sign(dot(side,-mvPosition.xyz)); vNormal=normalize(mix(vNormal,wall>.5?side:up,smoothstep(.025,.1,-mvPosition.z*pix)));}`)}; let beads=null, beadT=new Float32Array(0), lines=[], wallOf=[], moves=[], lineT=new Float64Array(0), layers=[];
 const beadAt=(A,C,w,h,M)=>{const dx=C.x-A.x, dy=C.y-A.y, l=Math.hypot(dx,dy), c=dx/l, s=dy/l, L=l+w*.55; M.set(c*L,-s*w,0,(A.x+C.x)/2, s*L,c*w,0,(A.y+C.y)/2, 0,0,h,(A.z+C.z)/2, 0,0,0,1)};
 if(run){lines=gtext.split("\n"); lineT=new Float64Array(run.lines.length); let c=0; run.lines.forEach((d,i)=>lineT[i]=(c+=d)/1000);
   const mv=[]; let x=null,y=null,z=0,e=0,w=.45,h=.2,rel=false,relE=false,wall=true; const n=lines.length;
@@ -116,7 +117,7 @@ beads.frustumCulled=false; beads.count=0; bed.add(beads);
 const now1=new THREE.InstancedMesh(beads.geometry.clone(),plastic,1), wall1=new THREE.InstancedBufferAttribute(new Float32Array([1]),1); now1.geometry.setAttribute("wall",wall1); now1.frustumCulled=false; now1.count=0; bed.add(now1); const pA=new THREE.Vector3(), pC=new THREE.Vector3();
 const grow=(k,t,P)=>{const m=moves[k]; now1.count=0; if(!m||t<=m[9]) return; const dx=m[3]-m[1], dy=m[4]-m[2], f=clamp(((P.x-m[1])*dx+(P.y-m[2])*dy)/(dx*dx+dy*dy),0,1); if(f*Math.hypot(dx,dy)<.02) return; place(m[1],m[2],m[5],pA); place(m[1]+dx*f,m[2]+dy*f,m[5],pC); beadAt(pA,pC,m[6],m[7],M1); now1.setMatrixAt(0,M1); now1.instanceMatrix.needsUpdate=true; if(wall1.array[0]!==m[8]){wall1.array[0]=m[8]; wall1.needsUpdate=true} now1.count=1};
 // ---------- what the firmware did
-const tr={}, ev=[]; let tEnd=0; for(const a in AX) tr[a]={t:[-1],p:[run?run.start[a]:AX[a].start]};
+const tr={}; let ev=[]; let tEnd=0; for(const a in AX) tr[a]={t:[-1],p:[run?run.start[a]:AX[a].start]};
 if(run){tEnd=run.end; const un=(L,k)=>{const o=new Float64Array(L.length); let c=0; L.forEach((d,i)=>o[i]=(c+=d)/k); return o}; for(const a in run.axes) tr[a]={t:un(run.axes[a][0],1000),p:un(run.axes[a][1],100)}; for(const e of run.events) if(e[1]!=="beep") ev.push(e)}
 const dialGroup=mm.knob && everything.find(g=>g.names.includes(mm.knob.part));
 const dial=dialGroup && knob(mm.knob,dialGroup.o,run?.knob||[]);
@@ -138,22 +139,14 @@ if(tones.length || LIVE && mm.screens?.length) {
   $(".tog").prepend(button);
   sound=buzzer(button,tones,mm.buzzerHz);
 }
-const at=(a,t)=>{const k=tr[a], i=count(k.t,t); if(!i) return k.p[0]; if(i>=k.t.length) return k.p[i-1]; const s=k.t[i]-k.t[i-1]; return k.p[i-1]+(k.p[i]-k.p[i-1])*(s>0?(t-k.t[i-1])/s:1)}, all=t=>Object.fromEntries(Object.keys(AX).map(a=>[a,at(a,t)]));
-let lastP=null, eMax=0; function live(e){tEnd=Math.max(tEnd,e.t); if(e.kind==="knob") dial?.append(e.t,e.turn);
-  else if(e.kind==="screen" && e.frame) {
-    const spec=mm.screens?.find(s=>s.name===e.name);
-    if(spec && !screens.has(e.name)) attach(spec,{...e,frames:[]});
-    screens.get(e.name)?.append(e);
-  } else if(e.kind==="beep") sound?.append(e);
-  else if(e.kind==="axis"&&tr[e.axis]){const k=tr[e.axis], n=k.t.length-1; if(e.t-k.t[n]>.15){k.t.push(e.t-.1); k.p.push(k.p[n])} k.t.push(e.t); k.p.push(e.pos); const P=all(e.t); if(lastP&&P.e>eMax+1e-4&&nlive<120000&&Math.abs(P.z-lastP.z)<.05){const A=place(lastP.x,lastP.y,P.z,new THREE.Vector3()), C=place(P.x,P.y,P.z,new THREE.Vector3()); if(A.distanceTo(C)>.02){beadAt(A,C,.45,.2,M1); beads.setMatrixAt(nlive++,M1); beads.instanceMatrix.needsUpdate=true; beads.count=nlive}} eMax=Math.max(eMax,P.e); lastP=P}
-  else if(e.kind==="heater") ev.push([e.t,"heater",e.heater,e.temp,e.duty||0]); else if(e.kind==="fan") ev.push([e.t,"fan",e.name,e.duty]); else if(e.kind==="endstop") {ev.push([e.t,"switch",e.name,e.pressed]); const k=sigs["switch "+e.name]; if(k) put1(k,e.t,+!!e.pressed)} else if(e.kind==="led"){const k=sigs[e.name]; if(k) put1(k,e.t,clamp(e.level,0,1))} else if(e.kind==="motor") ev.push([e.t,"motor",e.motor,e.on]); else if(e.kind==="serial"&&e.dir!=="check"){const m=/^T0:[\d.]+ \/([\d.]+)/.exec(e.text); ev.push(m?[e.t,"target","extruder",+m[1]]:[e.t,"say",e.dir,e.text])}}
+const at=(a,t)=>{if(LIVE?.latest) return LIVE.latest.position[a]??AX[a].start??0; const k=tr[a], i=count(k.t,t); if(!i) return k.p[0]; if(i>=k.t.length) return k.p[i-1]; const s=k.t[i]-k.t[i-1]; return k.p[i-1]+(k.p[i]-k.p[i-1])*(s>0?(t-k.t[i-1])/s:1)}, all=t=>Object.fromEntries(Object.keys(AX).map(a=>[a,at(a,t)]));
 // ---------- the state at a time, and the panel that shows it
 const st={heater:{},target:{},fan:{},switch:{},motor:{},say:[]}; let ei=0, rest=0; const names={switch:[],motor:[]}; const hist={};
-const reset=()=>{ei=0; for(const k of ["heater","target","fan","switch","motor"]) for(const n in st[k]) delete st[k][n]; for(const k in hist) hist[k]=[]; st.say=[]; for(const n of first) apply([-60,"switch",n,1])};
+const reset=()=>{ei=0; for(const k of ["heater","target","fan","switch","motor"]) for(const n in st[k]) delete st[k][n]; for(const k in hist) hist[k]=[]; st.say=[]; if(!LIVE) for(const n of first) apply([-60,"switch",n,1])};
 // a switch that was pressed from the start is only reported once the firmware asks for it
 const first=run?XYZ.filter(a=>{const e=run.events.find(e=>e[1]==="switch"&&e[2]===a); return e&&e[3]&&Math.abs(at(a,e[0])-at(a,0))<.03}):[];
 // how bright every lamp is: its own list of [time, brightness 0 to 1] in run.leds, or an end switch's signal. A brightness lasts until the next one
-const track=()=>({t:[-1e4],v:[0],s:[0]}), put1=(k,t,v)=>{const i=k.t.length-1; if(v===k.v[i]) return; k.s.push(k.s[i]+k.v[i]*(t-k.t[i])); k.t.push(t); k.v.push(v)}, area=(k,t)=>{const i=Math.max(0,count(k.t,t)-1); return k.s[i]+k.v[i]*(t-k.t[i])}, sigs={};
+const track=()=>({t:[-1e4],v:[0],s:[0]}), put1=(k,t,v)=>{const i=k.t.length-1; if(v===k.v[i]) return; k.s.push(k.s[i]+k.v[i]*(t-k.t[i])); k.t.push(t); k.v.push(v); if(LIVE?.latest && k.t.length>256) for(const a of [k.t,k.v,k.s]) a.splice(0,128)}, area=(k,t)=>{const i=Math.max(0,count(k.t,t)-1); return k.s[i]+k.v[i]*(t-k.t[i])}; let sigs={};
 for(const {l} of lampAll){const n=l.signal||"switch "+l.switch; if(sigs[n]) continue; const k=sigs[n]=track(); if(run?.leds?.[l.signal]) for(const [t,v] of run.leds[l.signal]) put1(k,t,clamp(v,0,1)); else if(l.switch){if(first.includes(l.switch)) put1(k,-60,1); for(const e of run?.events||[]) if(e[1]==="switch"&&e[2]===l.switch) put1(k,e[0],+!!e[3])} else if(!run) put1(k,-1,l.rest??0)}
 // played fast, a lamp shows its mean over the last 60 ms of our time, as an eye would: no flicker. Paused or stepped it shows that very moment
 function shine(t){const w=(play||LIVE)&&!MODEL?.06*(LIVE?1:rate):0; for(const q of lampAll){if(!q.set) continue; const k=sigs[q.l.signal||"switch "+q.l.switch]; let v=w?(area(k,t)-area(k,t-w))/w:k.v[Math.max(0,count(k.t,t)-1)]; v=v<.002?0:Math.min(1,v); if(Math.abs(v-q.v)<.001&&(v>0)===(q.v>0)) continue; q.v=v; q.set.lit.array[q.i]=v; q.set.lit.needsUpdate=true; const on=q.set.lit.array.some(x=>x>0); for(const m of q.set.glow) m.visible=on}}
@@ -170,7 +163,7 @@ let spinning=false;
    totalEmissiveRadiance+=vec3(.25,.55,1.)*on*.045*smoothstep(.6,1.,length(cross(vAt-mid,ax))/${(d/2).toFixed(3)});`)}}
   for(const k of [-1,1]){const h=new THREE.Mesh(new THREE.PlaneGeometry(d*1.24,d*1.24),new THREE.MeshBasicMaterial({map,transparent:true,depthWrite:false,side:THREE.DoubleSide,toneMapped:false})); h.raycast=()=>{}; h.quaternion.setFromUnitVectors(z,p.u); h.position.copy(mid).addScaledVector(p.u,k*(Math.min(deep,d*.4)/2+.4)); p.o.add(h); f.glow.push(v=>{h.visible=v>.004; h.material.opacity=v*.5})}}}
 const hand=Object.fromEntries(Object.keys(AX).map(a=>[a,AX[a].start||0])), rowsOf=MODEL?[...XYZ,...(AX.e?.limits?["e"]:[])]:XYZ; let dirty=true; const span=a=>AX[a].limits.map(l=>back(a,l)).sort((p,r)=>p-r);
-for(const a of rowsOf){const [lo,hi]=span(a), o=el(`<div class="axis"><b title="${esc(AX[a].label||"")}">${a.toUpperCase()}</b>${MODEL?`<input type="range" min="${lo.toFixed(1)}" max="${hi.toFixed(1)}" step="0.1" value="${hand[a]}" aria-label="${esc(AX[a].label||a.toUpperCase())} position">`:'<div class="rail"><i></i></div>'}<span class="num"></span></div>`); $("#axes div").append(o); X[a]={o,i:o.querySelector(".rail i"),n:o.querySelector("span"),lo,hi}; if(MODEL) o.querySelector("input").oninput=e=>{hand[a]=+e.target.value; dirty=true}}
+for(const a of rowsOf){const [lo,hi]=span(a), o=el(`<div class="axis"><b title="${esc(AX[a].label||"")}">${a.toUpperCase()}</b>${MODEL?`<input type="range" min="${lo.toFixed(1)}" max="${hi.toFixed(1)}" step="0.1" value="${hand[a]}" aria-label="${esc(AX[a].label||a.toUpperCase())} position">`:'<div class="rail"><i></i></div>'}<span class="num"></span></div>`); $("#axes div").append(o); X[a]={o,slider:o.querySelector("input"),i:o.querySelector(".rail i"),n:o.querySelector("span"),lo,hi}; if(MODEL) X[a].slider.oninput=e=>{hand[a]=+e.target.value; dirty=true}}
 if(!MODEL){const o=el(`<div class="axis"><b>E</b><span class="dim">Filament pushed</span><span class="num"></span></div>`); $("#axes div").append(o); X.e={o,n:o.querySelector(".num")}}
 if(MODEL){for(const h of document.querySelectorAll("#axes h2,#fans h2")) h.className=""; $("#axes h2").textContent="Move it"; $("#switches").hidden=$("#heaters").hidden=true; $("#phase").hidden=true; $("#fans h2").textContent="Fans, press to switch"}
 if(!Object.keys(H).length) $("#heaters").hidden=true; if(!Object.keys(F).length) $("#fans").hidden=true;
@@ -182,7 +175,7 @@ const lay=layers.map(l=>l[0]); let sayN=-1, cooling=false;
 function panel(t,P,j){while(ei<ev.length&&ev[ei][0]<=t+rest) apply(ev[ei++]); if(rest) cooling=chill(t+rest);
   for(const k in H){const h=st.heater[k]||[22,0], g=st.target[k]||0, o=H[k]; o.o.classList.toggle("on",h[1]>.02); put(o.b,`${Math.round(h[0])} °C`); put(o.d,h[1]>.005?`${g?`of ${Math.round(g)}, `:""}power ${Math.round(h[1]*100)} %`:rest&&cooling?`off, cooling, shown ${Math.max(rate,REST)}× as fast`:"off"); o.i.style.width=clamp(h[0]/o.max*100,0,100)+"%"; o.u.style.left=g/o.max*100+"%"; o.u.hidden=!g||h[1]<=.005}
   for(const k in F){const d=st.fan[k]||0; F[k].o.classList.toggle("on",d>0); put(F[k].b,d>0?`${Math.round(d*100)} %`:"off")}
-  for(const a of rowsOf){const o=X[a]; o.o.classList.toggle("on",MODEL||!!st.motor[a]); put(o.n,P[a].toFixed(a==="z"?2:1).replace(/^-(0\.?0*)$/,"$1")+" mm"); if(o.i) o.i.style.left=clamp((P[a]-o.lo)/(o.hi-o.lo)*100,0,100)+"%"} if(X.e&&!MODEL){X.e.o.classList.toggle("on",!!st.motor.e); put(X.e.n,P.e>=1000?(P.e/1000).toFixed(2)+" m":P.e.toFixed(1)+" mm")}
+  for(const a of rowsOf){const o=X[a]; o.o.classList.toggle("on",MODEL||!!st.motor[a]); put(o.n,P[a].toFixed(a==="z"?2:1).replace(/^-(0\.?0*)$/,"$1")+" mm"); if(o.slider&&LIVE) o.slider.value=P[a]; if(o.i) o.i.style.left=clamp((P[a]-o.lo)/(o.hi-o.lo)*100,0,100)+"%"} if(X.e&&!MODEL){X.e.o.classList.toggle("on",!!st.motor.e); put(X.e.n,P.e>=1000?(P.e/1000).toFixed(2)+" m":P.e.toFixed(1)+" mm")}
   if(!MODEL) for(const k of XYZ){if(!W[k]){const o=el(`<div class="sw"><i></i><span></span><svg viewBox="0 0 100 20" preserveAspectRatio="none"><path/></svg></div>`); $("#switches div").append(o); W[k]={o,n:o.querySelector("span"),p:o.querySelector("path")}} const on=!!st.switch[k]; W[k].o.classList.toggle("on",on); put(W[k].n,`${k.toUpperCase()} ${on?"on":"off"}`); W[k].p.setAttribute("d",wave(hist[k],t))}
   const out=XYZ.filter(a=>j[a]<AX[a].limits[0]-.1||j[a]>AX[a].limits[1]+.1).map(a=>`${a.toUpperCase()} is ${Math.max(AX[a].limits[0]-j[a],j[a]-AX[a].limits[1]).toFixed(1)} mm past the end of its travel in the CAD model.`).join(" "); $("#warn").hidden=!out; put($("#warn"),out);
   if(!MODEL){const [c,s]=phase(t); if($("#phase").className!==c) $("#phase").className=c; put($("#phase span"),s); put($("#badge small"),s)}
@@ -200,15 +193,22 @@ function list(t){if(!run||!app.classList.contains("R")||$("#codebox").hidden||co
   const a=Math.max(0,(code.scrollTop/LH|0)-3), b=Math.min(lines.length,a+Math.ceil(code.clientHeight/LH)+7), k=a+"/"+b+"/"+cur; if(k===shown) return; shown=k; let h=""; for(let i=a;i<b;i++) h+=`<div class="ln${i===cur?" cur":i<cur?" past":""}" data-i="${i}"><s>${i+1}</s><span>${paint(lines[i])}</span></div>`; rows.innerHTML=h; rows.style.transform=`translateY(${a*LH}px)`}
 const loose=()=>{follow=false; $("#follow").hidden=false}; for(const e of ["wheel","touchmove"]) code.addEventListener(e,loose,{passive:true}); code.addEventListener("pointerdown",e=>{if(e.target===code||e.target.id==="tall") loose()}); code.onkeydown=e=>{if(/^(Arrow|Page|Home|End)/.test(e.key)) loose()}; code.onscroll=()=>{shown=""; dirty=true};
 $("#follow").onclick=()=>{follow=true; $("#follow").hidden=true; dirty=true}; rows.onclick=e=>{const r=e.target.closest(".ln"); if(r){jump((lineT[+r.dataset.i-1]||0)+.001); $("#follow").onclick()}};
-const tab=n=>{$("#t1").setAttribute("aria-selected",n===1); $("#t2").setAttribute("aria-selected",n===2); $("#codebox").hidden=n!==1; $("#say").hidden=n!==2; sayN=-1; shown=""; dirty=true}; $("#t1").onclick=()=>tab(1); $("#t2").onclick=()=>tab(2); if(LIVE){$("#t1").hidden=true; tab(2)}
+const tab=n=>{$("#t1").setAttribute("aria-selected",n===1); $("#t2").setAttribute("aria-selected",n===2); $("#codebox").hidden=n!==1; $("#say").hidden=n!==2; sayN=-1; shown=""; dirty=true; fold()}; $("#t1").onclick=()=>tab(1); $("#t2").onclick=()=>tab(2);
 // ---------- panels: both on a wide screen, one on a middling one. A phone held upright has none: the printer keeps its size, everything else lies under it, and two parts unfold downwards
 const room=()=>{const w=innerWidth,h=innerHeight; return w<600&&h>w?"sheet":h<=480||w<900?"tight":w<1150?"one":"both"}, store={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}}};
 function open(k,on,keep){app.classList.toggle(k,on); if(on&&!["both","sheet"].includes(room())){const o=k==="L"?"R":"L"; app.classList.remove(o)} for(const s of ["L","R"]) $("#t"+s).setAttribute("aria-pressed",app.classList.contains(s)); fold(); if(keep) store.set("panels-"+room(),["L","R"].filter(s=>app.classList.contains(s)).join("")||"-"); shown=""; dirty=true}
-const fold=()=>{$("#fS").setAttribute("aria-expanded",app.classList.contains("L")); $("#fR").setAttribute("aria-expanded",app.classList.contains("R"))}; for(const [id,k] of [["#fS","L"],["#fR","R"]]) $(id).onclick=()=>open(k,!app.classList.contains(k),!embed);
-if(MODEL){$("#fR").hidden=true; $("#fS").textContent="Move it by hand"} if(LIVE) $("#fR").textContent="What the firmware says";
+const firmware=available?el('<button class="fold" id="fFirmware" aria-expanded="false">Firmware</button>'):null;
+function fold(){
+  const right=app.classList.contains("R");
+  $("#fS").setAttribute("aria-expanded",app.classList.contains("L"));
+  $("#fR").setAttribute("aria-expanded",right&&(!firmware||$("#say").hidden));
+  firmware?.setAttribute("aria-expanded",right&&!$("#say").hidden)
+}
+for(const [id,k] of [["#fS","L"],["#fR","R"]]) $(id).onclick=()=>open(k,!app.classList.contains(k),!embed);
+if(MODEL){$("#fR").hidden=true; $("#fS").textContent="Move it by hand"} if(LIVE){$("#fR").textContent="What the firmware says"; $("#t1").hidden=true; tab(2)}
 // inside another page the frame grows with what is unfolded: the page is told the height it needs, or 0 for "as you like"
 if(embed&&parent!==self){let last=-1; const tell=()=>{const n=room()==="sheet"?app.offsetHeight:0; if(n!==last) parent.postMessage({type:"viewer-height",height:last=n},"*")}; new ResizeObserver(tell).observe(app); addEventListener("resize",tell)}
-let was=null; const lay0=()=>{const r=room(); if(r===was) return; was=r;  const s=embed?null:store.get("panels-"+r), want=s??(embed&&r!=="sheet"?(innerWidth>=600&&innerHeight>480?"L":"-"):{both:"LR",one:"L",tight:"-",sheet:MODEL?"L":"-"}[r]); app.classList.remove("L","R"); for(const k of ["L","R"]) if(want.includes(k)&&!(MODEL&&k==="R")) open(k,true)}; $("#tL").onclick=()=>open("L",!app.classList.contains("L"),true); $("#tR").onclick=()=>open("R",!app.classList.contains("R"),true); $("#full").onclick=()=>{const f=app.classList.toggle("F"); $("#full").textContent=f?"Half height":"Full height"; shown=""};
+let was=null; const lay0=()=>{const r=room(); if(r===was) return; was=r;  const s=embed?null:store.get("panels-"+r), want=s??(embed&&r!=="sheet"?(innerWidth>=600&&innerHeight>480?"L":"-"):{both:"LR",one:"L",tight:"-",sheet:MODEL?"L":"-"}[r]); app.classList.remove("L","R"); for(const k of ["L","R"]) if(want.includes(k)&&!(MODEL&&!available&&k==="R")) open(k,true); fold()}; $("#tL").onclick=()=>open("L",!app.classList.contains("L"),true); $("#tR").onclick=()=>open("R",!app.classList.contains("R"),true); $("#full").onclick=()=>{const f=app.classList.toggle("F"); $("#full").textContent=f?"Half height":"Full height"; shown=""};
 // ---------- views: from as near as the whole box still fits
 const mid=box.getCenter(new THREE.Vector3()), size=box.getSize(new THREE.Vector3()), dist=(v="Whole printer")=>{const d=new THREE.Vector3(...VIEWS[v]).normalize(), u=new THREE.Vector3(0,0,1).addScaledVector(d,-d.z).normalize(), w=u.clone().cross(d), f=Math.tan(cam.fov*Math.PI/360)*.9, c=new THREE.Vector3(); let L=0; for(let i=0;i<8;i++){c.set(i&1?1:-1,i&2?1:-1,i&4?1:-1).multiply(size).multiplyScalar(.5); L=Math.max(L,c.dot(d)+Math.max(Math.abs(c.dot(u))/f,Math.abs(c.dot(w))/f/cam.aspect))} return L}; let chase=false, fly=null; const tipV=new THREE.Vector3(), tip0=new THREE.Vector3();
 const goto=(d,at,l,now)=>{const p=at.clone().addScaledVector(d.clone().normalize(),l); if(now||matchMedia("(prefers-reduced-motion:reduce)").matches){cam.position.copy(p); ctl.target.copy(at)} else fly={p0:cam.position.clone(),t0:ctl.target.clone(),p,t:at.clone(),k:0}};
@@ -247,7 +247,7 @@ const ppShow=()=>{$("#pp").innerHTML=`<svg viewBox="0 0 24 24" fill="currentColo
 const sp=$("#speed input"); rate=RATES.reduce((b,v)=>Math.abs(Math.log(v/rate))<Math.abs(Math.log(b/rate))?v:b); sp.max=RATES.length-1; sp.value=RATES.indexOf(rate); $("#speed i").innerHTML="<u></u>".repeat(RATES.length);
 const spShow=()=>{rate=RATES[+sp.value]; $("#speed b").textContent=rate+"×"; sp.setAttribute("aria-valuetext",rate+" times real speed"); $("#slower").disabled=+sp.value<=0; $("#faster").disabled=+sp.value>=RATES.length-1; $("#speed").querySelectorAll("u").forEach((u,i)=>u.classList.toggle("past",i<=+sp.value))}; sp.oninput=spShow; for(const [id,d] of [["#slower",-1],["#faster",1]]) $(id).onclick=e=>{e.preventDefault(); sp.value=+sp.value+d; spShow()}; spShow();
 // step by step: a tenth of a second for a click, on and on while held; Shift for a whole second
-{const by=d=>{if(!run) return; play=false; ppShow(); jump(Math.round((T+d)*10)/10)}; for(const [id,s] of [["#back1",-1],["#fwd1",1]]){const b=$(id); let h=0; const stop=()=>{clearTimeout(h); clearInterval(h); h=0}; b.onpointerdown=e=>{if(e.button) return; const d=s*(e.shiftKey?1:.1); by(d); stop(); h=setTimeout(()=>{h=setInterval(()=>by(d),100)},350)}; for(const n of ["pointerup","pointerleave","pointercancel","blur"]) b.addEventListener(n,stop); b.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault(); by(s*(e.shiftKey?1:.1))}}; b.oncontextmenu=e=>e.preventDefault()}
+{const by=d=>{if(LIVE||!run) return; play=false; ppShow(); jump(Math.round((T+d)*10)/10)}; for(const [id,s] of [["#back1",-1],["#fwd1",1]]){const b=$(id); let h=0; const stop=()=>{clearTimeout(h); clearInterval(h); h=0}; b.onpointerdown=e=>{if(e.button) return; const d=s*(e.shiftKey?1:.1); by(d); stop(); h=setTimeout(()=>{h=setInterval(()=>by(d),100)},350)}; for(const n of ["pointerup","pointerleave","pointercancel","blur"]) b.addEventListener(n,stop); b.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault(); by(s*(e.shiftKey?1:.1))}}; b.oncontextmenu=e=>e.preventDefault()}
  addEventListener("keydown",e=>{if(/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)) return; if(e.key===","||e.key==="<") by(e.shiftKey?-1:-.1); else if(e.key==="."||e.key===">") by(e.shiftKey?1:.1)})}
 function jump(t){sound?.stop(); T=clamp(t,0,tEnd); rest=0; cooling=false; reset(); dirty=true} const seek=$("#seek"); if(run){seek.max=tEnd; seek.oninput=()=>jump(+seek.value); T=q.has("t")?+q.get("t")||0:meta.start??0; reset()}
 // chapters: named in sim.json by the height where they begin, or else the quarters of the print
@@ -255,17 +255,56 @@ const CH=[]; if(run&&beadT.length){const L=lay.length, at=(n,i)=>{if(i>0&&i<L) C
 const chapter=t=>count(CH.map(c=>c[0]),t+.05)-1, skip=s=>{if(!CH.length) return; const c=chapter(T); if(s>0) jump(c+1<CH.length?CH[c+1][0]:tEnd); else jump(CH[Math.max(0,T-CH[c][0]>Math.max(2,rate*1.5)?c:c-1)][0])};
 $("#chB").onclick=()=>skip(-1); $("#chF").onclick=()=>skip(1); if(!CH.length) for(const b of document.querySelectorAll(".chap")) b.hidden=true;
 {const tip=$("#tip"); seek.addEventListener("pointermove",e=>{if(!CH.length||e.pointerType==="touch"&&!e.buttons) return; const r=seek.getBoundingClientRect(), f=clamp((e.clientX-r.left-8)/(r.width-16),0,1), t=f*tEnd; let c=chapter(t); const near=CH.findIndex(k=>Math.abs(k[0]-t)/tEnd*(r.width-16)<5); if(near>=0) c=near; tip.textContent=`${CH[c][1]}, ${hms(near>=0?CH[c][0]:t)}`; tip.hidden=false; const w=tip.offsetWidth/2; tip.style.left=clamp(e.clientX-r.left,w,r.width-w)+"px"}); for(const n of ["pointerleave","pointerup","pointercancel"]) seek.addEventListener(n,()=>tip.hidden=true)}
-addEventListener("keydown",e=>{if(!run||/INPUT|SELECT|BUTTON/.test(e.target.tagName)||e.target===code) return; if(e.key===" "){e.preventDefault(); $("#pp").click()} else if(e.key==="ArrowRight") e.shiftKey?skip(1):jump(T+10); else if(e.key==="ArrowLeft") e.shiftKey?skip(-1):jump(T-10)});
-if(LIVE){$("#bar").prepend(LIVE.controls(st)); const es=new EventSource(LIVE.events); let first=true; es.onmessage=m=>{const L=JSON.parse(m.data); for(const e of L) live(e); const n=performance.now()/1000-L.at(-1).t; if(first && LIVE.stepped) T=tEnd; base0=first?n:Math.min(base0,n); first=false}}
-let prev=performance.now(), slow=0; function show(t,dt=0){const P=MODEL?hand:all(t), was=JSON.stringify(P);
+addEventListener("keydown",e=>{if(LIVE||!run||/INPUT|SELECT|BUTTON/.test(e.target.tagName)||e.target===code) return; if(e.key===" "){e.preventDefault(); $("#pp").click()} else if(e.key==="ArrowRight") e.shiftKey?skip(1):jump(T+10); else if(e.key==="ArrowLeft") e.shiftKey?skip(-1):jump(T-10)});
+function scene(){
+  return {tr,ev,sigs,put1,all,apply,dial,screens,mm,attach,sound,
+    beads,beadAt,place,pA,pC,M1,
+    clock(t,say,first){
+      if(LIVE.latest){tEnd=t; if(say) sayN=-1; return}
+      tEnd=Math.max(tEnd,t); const n=performance.now()/1000-t;
+      if(first&&LIVE.stepped) T=tEnd; base0=first?n:Math.min(base0,n)
+    }}
+}
+if(LIVE){
+  $("#bar").prepend(LIVE.controls(st));
+  (await import("./live/events.mjs")).connect(LIVE,scene())
+} else if(available){
+  const entry=el(`<section id="firmware"><p>Simulate a Play with a Rev F Play 1.0 HEX file built from <a href="https://github.com/Printrbot/printrboardmodernmarlin" target="_blank" rel="noopener">Printrbot’s repository</a> (Play/source). Your files stay in this browser.</p><button class="btn">Run the real firmware</button></section>`);
+  document.body.classList.add("capable");
+  $("#say").before(entry);
+  $("#right").ariaLabel=manual?"Firmware":"G-code and firmware";
+  $("#fR").after(firmware);
+  // Phone folds share the desktop tab contents. Switching folds keeps the printer in place.
+  for(const [button,n] of [[$("#fR"),1],[firmware,2]]) button.onclick=()=>{
+    const expand=button.getAttribute("aria-expanded")!=="true";
+    tab(n); open("R",expand,true)
+  };
+  $("#foot").insertAdjacentHTML("beforeend",'<br>AVR simulator and viewer · <a href="../LICENSE">MIT</a> · <a href="lib/LICENSE-three">Three.js (MIT)</a>');
+  if(MODEL){$("#tR").title=$("#tR").ariaLabel="Firmware"; $("#t1").hidden=true; tab(2)}
+  entry.lastChild.onclick=async function(){
+    this.disabled=true;
+    try {
+      const {start}=await import("./live/viewer.mjs");
+      tab(2); open("R",true);
+      start(entry,meta.model,()=>({T,tEnd,play,rest,ev,sigs,beads,fan:st.fan}),state=>{
+        ({T,tEnd,play,rest,ev,sigs,beads,LIVE=null,MODEL=manual}=state);
+        st.fan={}; reset(); Object.assign(st.fan,state.fan);
+        now1.count=0; window.sim.beads=beads;
+        dirty=true; sayN=-1; sound?.stop(); return scene()
+      })
+    } catch {this.textContent="Could not load the simulator. Try again."}
+    finally {this.disabled=false}
+  }
+}
+let prev=performance.now(), slow=0; function show(t,dt=0){const P=MODEL?hand:all(t);
   let spin=false; for(const k in F){const f=F[k], d=st.fan[k]||0, e=(d-f.v)*Math.min(1,dt*4); f.v+=e; if(Math.abs(d-f.v)>.002) spin=true; else f.v=d; for(const g of f.glow) g(f.v); if(spinning&&f.v>.004){spin=true; f.a=(f.a+f.v*1300*dt)%360; fanAngle[f.by]=-f.a; f.r.setAttribute("transform",`rotate(${f.a.toFixed(1)} 20 20)`)}}      // a running fan glows; turning is a choice, and slower than a real one
   dial?.show(t);
   for(const lcd of screens.values()) lcd.show(t);
   sound?.show(t,!!LIVE || play && !window.hold,LIVE?1:rate);
-  if(lampAll.length) shine(t); const j=pose(P); if(run){beads.count=count(beadT,t); grow(beads.count,t,P)} if(mm.nozzle) tip(P,tipV); if(chase&&!fly){cam.position.add(tipV).sub(tip0); ctl.target.add(tipV).sub(tip0)} if(fly&&chase){fly.p.add(tipV).sub(tip0); fly.t.add(tipV).sub(tip0)} tip0.copy(tipV);
+  if(lampAll.length) shine(t); const j=pose(P); if(run&&!LIVE){beads.count=count(beadT,t); grow(beads.count,t,P)} if(mm.nozzle) tip(P,tipV); if(chase&&!fly){cam.position.add(tipV).sub(tip0); ctl.target.add(tipV).sub(tip0)} if(fly&&chase){fly.p.add(tipV).sub(tip0); fly.t.add(tipV).sub(tip0)} tip0.copy(tipV);
   if(fly){fly.k=Math.min(1,fly.k+dt*1.8); const s=fly.k*fly.k*(3-2*fly.k); cam.position.lerpVectors(fly.p0,fly.p,s); ctl.target.lerpVectors(fly.t0,fly.t,s); if(fly.k===1) fly=null}
-  slow+=dt; if(dirty||slow>.06||!dt){slow=0; panel(t,P,j); list(t); if(run){seek.value=t; seek.setAttribute("aria-valuetext",hms(t)); $("#clock").innerHTML=`<b>${play?hms(t):hms(Math.floor(t+1e-6))+"."+Math.floor((t+1e-6)%1*10)}</b> <span class="dim">of ${hms(tEnd)}</span>`; const n=count(lay,t); const c=chapter(t); document.querySelectorAll("#ticks i").forEach((o,i)=>o.classList.toggle("past",i<c)); put($("#marks"),t>=doneT-.05||!n?phase(t)[1]:n===1?`First layer of ${lay.length}`:`${CH.length?CH[c][1]+", layer":"Layer"} ${n} of ${lay.length}`)}}
+  slow+=dt; if(dirty||slow>.06||!dt){slow=0; panel(t,P,j); list(t); if(run&&!LIVE){seek.value=t; seek.setAttribute("aria-valuetext",hms(t)); $("#clock").innerHTML=`<b>${play?hms(t):hms(Math.floor(t+1e-6))+"."+Math.floor((t+1e-6)%1*10)}</b> <span class="dim">of ${hms(tEnd)}</span>`; const n=count(lay,t); const c=chapter(t); document.querySelectorAll("#ticks i").forEach((o,i)=>o.classList.toggle("past",i<c)); put($("#marks"),t>=doneT-.05||!n?phase(t)[1]:n===1?`First layer of ${lay.length}`:`${CH.length?CH[c][1]+", layer":"Layer"} ${n} of ${lay.length}`)}}
   dirty=false; const m=ctl.update(); return spin||m||fly}
 let still=0; ctl.addEventListener("change",()=>{still=0});      // a drag turns the camera between two frames: without this a paused print is not drawn again
-function frame(now){const dt=clamp((now-prev)/1000,0,.1); prev=now; if(LIVE){if(base0!=null) T=LIVE.stepped?Math.min(tEnd,T+dt):now/1000-base0-.35} else if(run&&play){T+=dt*rate; if(T>=tEnd){T=tEnd; play=false; ppShow(); dirty=true}} if(run&&!LIVE&&!play&&T>=tEnd&&(cooling||!rest)&&Object.keys(cool).length) rest+=dt*Math.max(rate,REST); const d=dirty, busy=show(Math.max(0,T),dt); if(busy||d||play&&!MODEL||LIVE) still=0; else still++; if(still<3) R.render(S,cam); if(!window.hold) requestAnimationFrame(frame)}
-fit(); $("#load").hidden=true; window.simStart?.(); window.sim={chapters:CH,skip,rest:s=>{rest=s; panel(T,all(T),pose(all(T)))},show:t=>{window.hold=1; if(run) jump(t); for(let i=0;i<8;i++) show(t,.1); R.render(S,cam)},showing,setPlay:v=>{play=v; ppShow(); dirty=true},cam,ctl,moving,all,goto,VIEWS,mid,now:()=>T,moves,beads,now1,lamps:lampAll,screens,end:()=>tEnd,run,THREE,R}; requestAnimationFrame(frame);
+function frame(now){const dt=clamp((now-prev)/1000,0,.1); prev=now; if(LIVE){if(LIVE.latest) T=LIVE.latest.draw(); else if(base0!=null) T=LIVE.stepped?Math.min(tEnd,T+dt):now/1000-base0-.35} else if(run&&play){T+=dt*rate; if(T>=tEnd){T=tEnd; play=false; ppShow(); dirty=true}} if(run&&!LIVE&&!play&&T>=tEnd&&(cooling||!rest)&&Object.keys(cool).length) rest+=dt*Math.max(rate,REST); const d=dirty, busy=show(Math.max(0,T),dt); if(busy||d||play&&!MODEL||LIVE) still=0; else still++; if(still<3) R.render(S,cam); if(!window.hold) requestAnimationFrame(frame)}
+fit(); $("#load").hidden=true; window.simStart?.(); window.sim={chapters:CH,skip,rest:s=>{rest=s; panel(T,all(T),pose(all(T)))},show:t=>{window.hold=1; if(run) jump(t); for(let i=0;i<8;i++) show(t,.1); R.render(S,cam)},showing,setPlay:v=>{play=v; ppShow(); dirty=true},cam,ctl,moving,cables,all,goto,VIEWS,mid,now:()=>T,moves,beads,now1,lamps:lampAll,screens,end:()=>tEnd,run,THREE,R}; requestAnimationFrame(frame);

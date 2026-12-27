@@ -61,7 +61,7 @@ export function display(spec, part, parent, track) {
     }
     map.needsUpdate = true;
   }
-  return {show, mesh, append(e) { times.push(e.t); frames.push([e.t,e.frame]); }};
+  return {show, mesh, append(e) { if(times.length>=128) { times.splice(0,64); frames.splice(0,64); last=undefined; } times.push(e.t); frames.push([e.t,e.frame]); }};
 }
 
 // A click can be shorter than one animation frame. Play every crossed pulse,
@@ -103,7 +103,7 @@ export function buzzer(button, events, activeHz=2000) {
       else voice=osc;
     }
   }
-  return {show,stop,append(e) { times.push(e.t); events.push([e.t,"beep",e.on,e.hz]); }};
+  return {show,stop,append(e) { if(times.length>=128) { times.splice(0,64); events.splice(0,64); } times.push(e.t); events.push([e.t,"beep",e.on,e.hz]); }};
 }
 
 // A turn lasts 0.2 seconds per detent, a press lasts 0.15 seconds (avrsim).
@@ -128,5 +128,5 @@ export function knob(spec, group, steps) {
     group.matrix.setPosition(offset);
     group.matrixWorldNeedsUpdate=true;
   }
-  return {show, append(t,n) { steps.push([t,n]); append(t,n); }};
+  return {show, append(t,n) { if(times.length>=128) for(const a of [times,angles,steps]) a.splice(0,64); steps.push([t,n]); append(t,n); }};
 }

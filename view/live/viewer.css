@@ -1,0 +1,31 @@
+#board,#board .serial-print{display:flex;flex-direction:column;gap:6px;min-width:0}
+#board{padding:8px 12px;flex:none;font-size:13px}
+#board :is(.actions,.pace,.jobs,label,form){display:flex;gap:6px;align-items:center;white-space:nowrap}
+#board .seg{margin:0;flex:1;flex-wrap:nowrap}
+#board .seg button{min-height:36px}
+#board .seg [aria-pressed=true]{background:var(--acc);color:var(--card);font-weight:600}
+#board :is(.actions,.jobs) button{flex:1}
+#board output{overflow-wrap:anywhere}
+#board output:empty{display:none}
+#board input{min-width:0;flex:1;color:var(--ink);background:var(--card);font-size:13px}
+#board #live input{font-size:16px;border:1px solid var(--line);border-radius:6px;padding:6px}
+#board .btn{padding:0 7px;justify-content:center;min-height:36px}
+#board :disabled{opacity:.55;cursor:default}
+body.live #say{overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+body.live #say p{flex:none}
+body.live #axes h2,body.live #fans h2,body.live #full{display:none}
+#board input::file-selector-button{font:inherit;border:1px solid var(--line);border-radius:6px;background:var(--soft);color:var(--ink);padding:6px;cursor:pointer}
+#board [inert]{opacity:.6}
+#board [role=alert]{color:var(--bad)}
+@media(max-width:599px) and (orientation:portrait){
+  body.live #app #right{height:auto}
+  body.live #app #say{height:96px}
+  body.live #bar{display:none}
+}
+@media(max-height:600px){
+  #board{padding:4px 6px;gap:3px}
+  #board .btn,#board .seg button{min-height:30px;padding:0 4px}
+  body.live .tabs{display:none}
+  body.live #say{height:42px}
+}
+body.capable.live #right{overflow-y:auto}

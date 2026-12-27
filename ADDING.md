@@ -64,6 +64,24 @@ Then open `http://localhost:8000/view/?sim=NAME`.
 
 Each simulation and model has its own page, `sims/NAME/` or `models/NAME/`, so that a link to it shows its own picture. After adding yours to `simulations.json`, with the server still running: `node tools/cards.mjs http://localhost:8000 NAME`, then `python3 tools/pages.py`.
 
+## 4. Run the Play with your own firmware
+
+Open the [Printrbot Play](models/printrbot-play/) or either Play recording.
+On a phone, scroll below the printer and unfold **Firmware**. On a larger
+screen, choose **Firmware** in the right panel. Press **Run the real firmware**
+and choose a Rev F Play 1.0 Intel HEX file built from `Play/source` in
+[Printrbot’s repository](https://github.com/Printrbot/printrboardmodernmarlin).
+Your files stay in the browser. You don’t need a printer.
+
+Press **Print example** to watch four layers print, or choose your own
+G-code and press **Print file**. **Fast** runs as fast as your device can
+manage. **Restart** clears the bed. **Back** returns to the model or recording.
+
+When updating `view/live/`, run `python3 tools/pages.py` and then
+`python3 tools/pages.py --check` to refresh and check the file addresses.
+Serve `.mjs` as JavaScript and keep firmware and saved board settings out of
+the site. The worker compiles instructions into JavaScript functions.
+
 ## Before you send it
 
 - You may publish the CAD files, and `credit` says whose they are and under which licence.

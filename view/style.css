@@ -45,7 +45,7 @@ input[type=range]{accent-color:var(--acc)}#line{flex:1;min-width:0;position:rela
 #badge{position:absolute;left:12px;top:12px;display:none;max-width:calc(100% - 24px)}#app:not(.L) #badge{display:block}#app.F #badge{display:none!important}#badge small{display:block;color:var(--dim)}
 a{color:var(--acc)}.foot{font-size:12px;color:var(--dim);line-height:1.45}.foot a{white-space:nowrap}.top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}.back{text-decoration:none}
 #live{display:flex;flex-wrap:wrap;gap:6px;grid-column:1/-2}
-body.model .steps,body.model #clock,body.model #line,body.model #marks,body.model #speed,body.model #right,body.model #tR,body.live .steps,body.live #clock,body.live #line,body.live #marks,body.live #speed{display:none}
+body.model .steps,body.model #clock,body.model #line,body.model #marks,body.model #speed,body.model:not(.capable) #right,body.model:not(.capable) #tR,body.live .steps,body.live #clock,body.live #line,body.live #marks,body.live #speed{display:none}
 /* tight: only one panel fits beside the printer */
 @media(max-width:1150px){#left{width:284px}#left .in{padding-inline:12px}#right{width:320px}}
 @media(max-width:900px){#left{width:284px}#left .in{padding:12px}#bar{padding:5px 10px;gap:10px}#marks,#clock .dim{display:none}#speed span{width:104px}}
@@ -81,4 +81,16 @@ body.embed .back{display:none}
   #bar:has(#sound) .st{width:34px}
   #bar:has(#sound) #clock{font-size:11px}
   #bar:has(#sound) #speed b{width:34px!important;font-size:12px!important}
+}
+
+#firmware{padding:8px 12px;flex:none}
+#firmware p{margin:4px 0}
+#right:has(#say[hidden]) #firmware{display:none}
+@media(max-width:599px) and (orientation:portrait){
+  body.capable #right .tabs,body.capable.live #fR{display:none}
+  #fFirmware{order:6}
+  #fR[aria-expanded=true]~#fFirmware{order:7}
+  body.capable #right:has(#codebox[hidden]){height:auto}
+  body.capable #say{flex:none;height:150px}
+  body.capable.model:not(.live) #say{display:none}
 }

@@ -5,6 +5,7 @@ the site's card. Written from simulations.json and view/index.html: run it after
 The pictures, card.jpg, come from tools/cards.mjs."""
 import hashlib,html,json,re,sys
 from pathlib import Path
+from functools import lru_cache
 R=Path(__file__).resolve().parent.parent; SITE="https://raykholo.github.io/printer-simulations/"; J=json.loads((R/"simulations.json").read_text()); view=(R/"view/index.html").read_text(); stale=[]; A,Z="<!--card-->","<!--/card-->"
 def card(title,about,url,pic):
     f=R/pic; v=hashlib.sha1(f.read_bytes()).hexdigest()[:8] if f.exists() else sys.exit(f"{pic} is missing: run tools/cards.mjs"); e=lambda s:html.escape(s,quote=True); p=f"{SITE}{pic}?v={v}"      # a new picture gets a new address, else the old one stays cached
@@ -18,9 +19,22 @@ def put(path,text):
 def withcard(s,c): return re.sub(re.escape(A)+".*?"+re.escape(Z),lambda _:c,s,flags=re.S) if A in s else s.replace("</title>","</title>"+c,1)
 HOME=("Printer simulations","3D printers in their own CAD, moved by their real firmware. Watch a print, turn the printer around and take its covers off, in your browser.","","card.jpg")
 def paired(s):      # the viewer's files get an address with their own fingerprint, so a browser never mixes an old one with a new one
-    V=R/"view"; h=lambda n:hashlib.sha1((V/n).read_bytes()).hexdigest()[:8]
+    # Module workers have no page import map. Stamp relative imports and
+    # new URL() assets from the leaves up, including the worker URL itself.
+    # Hash the proposed contents also in --check mode (no writes).
+    @lru_cache(None)
+    def h(name):
+        path=R/"view"/name
+        data=path.read_bytes()
+        if name.startswith("live/") and name.endswith(".mjs"):
+            def stamp(m):
+                return m[1]+m[2]+"?v="+h("live/"+m[2])
+            source=re.sub(r"""(["']\./)([\w.-]+\.(?:mjs|css|gco))(?:\?v=\w+)?(?=["'])""",stamp,data.decode())
+            put("view/"+name,source)
+            data=source.encode()
+        return hashlib.sha1(data).hexdigest()[:8]
     s=re.sub(r'(src|href)="(start\.js|theme\.js|viewer\.js|style\.css)(\?v=\w+)?"',lambda m:f'{m[1]}="{m[2]}?v={h(m[2])}"',s)
-    m=re.search(r'(<script type="importmap">)(.*?)(</script>)',s); j=json.loads(m[2]); j["imports"].update({f"./{n}":f"./{n}?v={h(n)}" for n in ("screens.js","board.js","attributes.js")})
+    m=re.search(r'(<script type="importmap">)(.*?)(</script>)',s); j=json.loads(m[2]); j["imports"].update({f"./{n}":f"./{n}?v={h(n)}" for n in ("screens.js","board.js","attributes.js","live/viewer.mjs","live/events.mjs")})
     return s[:m.start(2)]+json.dumps(j,separators=(",",":"))+s[m.end(2):]
 view=paired(view)
 put("index.html",withcard((R/"index.html").read_text(),card(*HOME))); view=withcard(view,card(*HOME)); put("view/index.html",view)
