@@ -9,6 +9,10 @@ import json,struct,sys,collections,gzip,re
 from pathlib import Path
 import numpy as np
 D,MF,OUT=Path(sys.argv[1]),sys.argv[2],Path(sys.argv[3]); P=json.loads((D/"poses.json").read_text()); M=json.load(open(MF))
+# no defaults: a guessed direction or ratio would look right and move wrong
+_bad=[f'axes.{k}: "{f}" is missing ({w})' for k,x in (M.get("axes") or {}).items() if k!="e" for f,w in (("dir","the direction the part slides, such as [1, 0, 0]"),("deg_per_mm","degrees the motor's pulley or screw turns per mm")) if not x.get(f)]
+if not M.get("axes"): _bad=['"axes" is missing (x, y and z, each with dir and deg_per_mm)']
+if _bad: sys.exit(f"{MF} isn't complete, see machine.axes in ADDING.md:\n  "+"\n  ".join(_bad))
 b=(D/"model.glb").read_bytes(); n=struct.unpack("<I",b[12:16])[0]; G=json.loads(b[20:20+n]); BIN=b[28+n:]; N=G["nodes"]
 def mat(x):
     if "matrix" in x: return np.array(x["matrix"],float).reshape(4,4).T
