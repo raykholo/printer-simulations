@@ -47,16 +47,16 @@ a{color:var(--acc)}.foot{font-size:12px;color:var(--dim);line-height:1.45}.foot 
 #live{display:flex;flex-wrap:wrap;gap:6px;grid-column:1/-2}
 body.model .steps,body.model #clock,body.model #line,body.model #marks,body.model #speed,body.model #right,body.model #tR,body.live .steps,body.live #clock,body.live #line,body.live #marks,body.live #speed{display:none}
 /* tight: only one panel fits beside the printer */
-@media(max-width:1150px){#left{width:264px}#right{width:320px}}
-@media(max-width:900px){#bar{padding:5px 10px;gap:10px}#marks,#clock .dim{display:none}#speed span{width:104px}}
+@media(max-width:1150px){#left{width:284px}#left .in{padding-inline:12px}#right{width:320px}}
+@media(max-width:900px){#left{width:284px}#left .in{padding:12px}#bar{padding:5px 10px;gap:10px}#marks,#clock .dim{display:none}#speed span{width:104px}}
 /* phone, upright: a sheet under the printer, which shrinks instead of being covered */
-@media(max-width:700px) and (orientation:portrait){#app{grid-template:"stage" minmax(0,1fr) "left" auto "right" auto "bar" auto/minmax(0,1fr)}#left,#right{width:auto;border:0;border-top:1px solid var(--line);height:44dvh}#app.F #left,#app.F #right{height:calc(100dvh - 210px)}.panel{position:relative}}
+@media(max-width:599px) and (orientation:portrait){#app{grid-template:"stage" minmax(0,1fr) "left" auto "right" auto "bar" auto/minmax(0,1fr)}#left,#right{width:auto;border:0;border-top:1px solid var(--line);height:44dvh}#app.F #left,#app.F #right{height:calc(100dvh - 210px)}.panel{position:relative}}
 @media(max-width:480px){#bar{position:relative;gap:5px;padding:8px 8px 5px}#line{position:absolute;left:8px;right:8px;top:-15px}.steps{gap:0}.st{width:23px}.tog{gap:4px}#speed{gap:4px}#speed span{width:58px}#speed b{width:30px;font-size:12px}#clock{font-size:12px}}
 /* a low window on a computer: closer together, so that it still fits without scrolling */
-@media(max-height:720px) and (min-width:701px){#left .in{gap:7px;padding:8px 16px}.top{margin-bottom:2px}.axis,.axis input{min-height:22px;height:22px}.axis>b{height:20px}.sw{min-height:20px}.fan svg{width:30px;height:30px}.fan b{font-size:13px;line-height:1.1}.fan span{line-height:1.15}#look{padding-top:6px}.seg{margin-top:4px}}
+@media(max-height:720px) and (min-width:600px){#left .in{gap:7px;padding:8px 16px}.top{margin-bottom:2px}.axis,.axis input{min-height:22px;height:22px}.axis>b{height:20px}.sw{min-height:20px}.fan svg{width:30px;height:30px}.fan b{font-size:13px;line-height:1.1}.fan span{line-height:1.15}#look{padding-top:6px}.seg{margin-top:4px}}
 /* phone on its side: little height, so narrow panels and a one-line bar */
 @media(max-height:480px){#left{width:240px}#right{width:300px}#left .in{gap:12px;padding:10px 12px}#bar{padding:3px 10px;gap:10px}#marks{display:none}#pp{width:34px;height:34px}}
-#full{display:none}@media(max-width:700px) and (orientation:portrait){#full{display:inline-flex}}
+#full{display:none}@media(max-width:599px) and (orientation:portrait){#full{display:inline-flex}}
 body.embed .back{display:none}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 #sound[aria-pressed=false] .waves,#sound[aria-pressed=true] .mute{display:none}
