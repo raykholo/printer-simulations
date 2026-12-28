@@ -20,6 +20,13 @@ const meta=LIVE||(simName?await fetch(`../sims/${simName}/sim.json`,{cache:"no-c
 const base=`../models/${meta.model}/`, motion=await fetch(base+"motion.json",{cache:"no-cache"}).then(r=>r.ok?r.json():fail("There is no model with this name.")), mm=motion.machine, AX=mm.axes, manual=!simName&&!LIVE, available=!embed&&!LIVE&&meta.model==="printrbot-play", XYZ=["x","y","z"].filter(a=>AX[a]), HEAD=mm.head||["x","z"], BED=XYZ.filter(a=>!HEAD.includes(a));      // the axes that move the nozzle; the others move the bed
 const delta=mm.delta&&(await import("./delta.js")).delta(THREE,mm.delta);      // three towers and tilting rods
 const [glb,run,gtext]=await Promise.all([packed(base+"model.glb.gz","arrayBuffer").then(b=>new Uint8Array(b)),simName?packed(`../sims/${simName}/run.json.gz`,"json"):null,simName?packed(`../sims/${simName}/print.gcode.gz`,"text"):null]);
+// Tool offsets are in G-code coordinates, relative to the reference tip.
+const multi=!!run?.tools && mm.tools?.length>1, changes=multi?run.tools.map(q=>q[0]):[];
+const activeAt=t=>multi?run.tools[Math.max(0,count(changes,t)-1)][1]:0;
+const feeds=multi?mm.tools.map(({nozzle},i)=>({
+  nozzle, axis:"e"+(i||""), heat:"extruder"+(i||""),
+  colour:new THREE.Color(meta.colours?.[i]||meta.colour||"#e8792b")
+})):[];
 let MODEL=manual; document.body.classList.toggle("model",MODEL); document.body.classList.toggle("live",!!LIVE);
 const origin=LIVE?null:await fetch(base+"origin.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch(()=>null);      // recreation of the maker's machine, or somebody's mod of it
 const title=meta.title||mm.title; document.title=title; $("#title").textContent=$("#badge h1").textContent=title;
@@ -64,7 +71,7 @@ for(const c of motion.cables||[]) {const p=new THREE.Vector3(), d=new THREE.Vect
 const routed=(mm.routedBelts||[]).map(b=>{
   const belt=routedBelt(b,THREE);
   S.add(belt.mesh);
-  everything.push({o:belt.mesh,vis:[],names:[b.name]});
+  everything.push({o:belt.mesh,vis:sets.filter(([,r])=>r?.test(b.name)).map(([k])=>k),names:[b.name]});
   return belt;
 });
 const belts=(mm.belts||[]).map(b=>{const g=everything.find(e=>e.names[0]===b.name); if(!g) return null; const u={shift:{value:0}}, L=[]; for(const m of g.o.children){const P=m.geometry.attributes.position, I=[]; for(let i=0;i<P.count;i++){const v=P.array[i*3+b.along]; if(b.ends.some(([lo,hi])=>v>=lo&&v<=hi)) I.push([i*3+b.along,v])} m.frustumCulled=false; L.push({P,I});
@@ -108,15 +115,18 @@ function bend(j){for(const L of cables){const {c,o,g,n,K}=L; off.set(0,0,0); for
   for(let k=0,m=0;k<n;k++){t.subVectors(P[Math.min(n-1,k+1)],P[Math.max(0,k-1)]).normalize(); u.addScaledVector(t,-u.dot(t)).normalize(); w.crossVectors(t,u); for(let q=0;q<K;q++,m+=3){const a=q/K*2*Math.PI, x=Math.cos(a), y=Math.sin(a); for(const [d,e] of [[0,"x"],[1,"y"],[2,"z"]]){N[m+d]=u[e]*x+w[e]*y; X[m+d]=P[k][e]+c.radius*N[m+d]}}}
   g.attributes.position.needsUpdate=g.attributes.normal.needsUpdate=true}}
 function pose(P){const j={}; for(const a of XYZ) j[a]=joint(a,P[a]); SW.forEach((w,i)=>{const a=swv["lever"+i]=clamp(w.per_mm*j[w.axis]+w.offset,0,w.max); swv["b"+i]=clamp(w.press.per_deg*a+w.press.offset,0,w.press.max)});
-  const turn={e:AX.e?P.e*AX.e.deg_per_mm:0,...swv,...fanAngle}; for(const a of XYZ) turn[a]=j[a]*(AX[a].deg_per_mm||0); const arms=delta?.solve(j,turn);
+  const turn={e:AX.e?P.e*AX.e.deg_per_mm:0,...swv,...fanAngle}; for(const a of XYZ) turn[a]=j[a]*(AX[a].deg_per_mm||0); for(const {axis} of feeds) turn[axis]=P[axis]*(AX[axis]||AX.e).deg_per_mm;
+  const arms=delta?.solve(j,turn);
   for(const p of moving){off.set(0,0,0); for(const a of p.slide) off.addScaledVector(dir[a],j[a]); if(p.button!==undefined) off.addScaledVector(new THREE.Vector3(...SW[p.button].press.dir),swv["b"+p.button]); const m=p.o.matrix;
     if(p.arm!=null) m.copy(arms[p.arm]); else if(p.u){let w=(turn[p.by]||0)*p.rate; for(const [a,k] of p.also) w+=turn[a]*k; m.makeRotationAxis(p.u,w*Math.PI/180); const c=p.c.clone().applyMatrix4(m); m.setPosition(off.x+p.c.x-c.x,off.y+p.c.y-c.y,off.z+p.c.z-c.z)} else m.makeTranslation(off.x,off.y,off.z); p.o.matrixWorldNeedsUpdate=true}
   if(cables.length) bend(j); if(belts.length) run2(j); for(const belt of routed) belt.update(j);
   off.set(0,0,0); for(const a of BED) off.addScaledVector(dir[a],j[a]); bed.matrix.makeTranslation(off.x,off.y,off.z); bed.matrixWorldNeedsUpdate=true; return j}
 // ---------- the plastic: every printed line of the file, on the CAD's bed, shown once the extruder motor has pushed it
-const bed=new THREE.Group(); bed.matrixAutoUpdate=false; S.add(bed); const place=(x,y,z,o)=>{const q={x,y,z}; o.fromArray(mm.nozzle||[0,0,0]); for(const a of XYZ) o.addScaledVector(dir[a],HEAD.includes(a)?joint(a,q[a]):-joint(a,q[a])); return o}, tip=(P,o)=>{o.fromArray(mm.nozzle); for(const a of HEAD) o.addScaledVector(dir[a],joint(a,P[a])); return o};
+const bed=new THREE.Group(); bed.matrixAutoUpdate=false; S.add(bed); const place=(x,y,z,o)=>{const q={x,y,z}; o.fromArray(mm.nozzle||[0,0,0]); for(const a of XYZ) o.addScaledVector(dir[a],HEAD.includes(a)?joint(a,q[a]):-joint(a,q[a])); return o}, tip=(P,o,t)=>{o.fromArray(mm.nozzle);
+  if(multi) feeds[activeAt(t)].nozzle.forEach((d,i)=>{const a="xyz"[i]; if(d) o.addScaledVector(dir[a],d*AX[a].sign*(HEAD.includes(a)?1:-1))});
+  for(const a of HEAD) o.addScaledVector(dir[a],joint(a,P[a])); return o};
 const bar=()=>{const c=[[-.34,0],[-.5,.5],[-.34,1],[.34,1],[.5,.5],[.34,0]], P=[],N=[],I=[]; for(let k=0;k<5;k++){const [y0,z0]=c[k],[y1,z1]=c[k+1], l=Math.hypot(y1-y0,z1-z0), ny=-(z1-z0)/l*-1, nz=(y1-y0)/l, s=P.length/3; for(const x of [-.5,.5]) for(const [y,z] of [[y0,z0],[y1,z1]]){P.push(x,y,z-1); N.push(0,k<2?-Math.abs(ny):k>2?Math.abs(ny):0,k===2?1:nz)} I.push(s,s+2,s+1,s+1,s+2,s+3)} const g=new THREE.BufferGeometry(); g.setAttribute("position",new THREE.Float32BufferAttribute(P,3)); g.setAttribute("normal",new THREE.Float32BufferAttribute(N,3)); g.setIndex(I); return g};
-const plastic=new THREE.MeshStandardMaterial({color:meta.colour||"#e8792b",roughness:.42,side:THREE.DoubleSide}), pix={value:.001}, topZ={value:0};
+const plastic=new THREE.MeshStandardMaterial({color:multi?0xffffff:meta.colour||"#e8792b",roughness:.42,side:THREE.DoubleSide}), pix={value:.001}, topZ={value:0};
 // seen from far off a pixel covers several layers, and their edges make ripples and speckles. There each line is shaded like the whole surface: walls by the side that faces us, the rest upward.
 // infill and the solid layers under it lie inside the part: the deeper below the layer being printed, the less light reaches them (wall<0). Without it they look like one flat face from far off
 plastic.onBeforeCompile=s=>{s.uniforms.pix=pix; s.uniforms.topZ=topZ; s.fragmentShader="varying float vDeep;\n"+s.fragmentShader.replace("#include <color_fragment>","#include <color_fragment>\n  diffuseColor.rgb*=vDeep;"); s.vertexShader="attribute float wall; uniform float pix, topZ; varying float vDeep;\n"+s.vertexShader.replace("#include <project_vertex>",`#include <project_vertex>
@@ -124,19 +134,28 @@ plastic.onBeforeCompile=s=>{s.uniforms.pix=pix; s.uniforms.topZ=topZ; s.fragment
   vDeep=wall<-.5?mix(.42,1.,exp(-max(0.,topZ-(instanceMatrix[3].z+(position.z+.5)*instanceMatrix[2].z))/.9)):1.;`)}; let beads=null, beadT=new Float32Array(0), lines=[], wallOf=[], moves=[], lineT=new Float64Array(0), layers=[];
 const beadAt=(A,C,w,h,M)=>{const dx=C.x-A.x, dy=C.y-A.y, l=Math.hypot(dx,dy), c=dx/l, s=dy/l, L=l+w*.55; M.set(c*L,-s*w,0,(A.x+C.x)/2, s*L,c*w,0,(A.y+C.y)/2, 0,0,h,(A.z+C.z)/2, 0,0,0,1)};
 if(run){lines=gtext.split("\n"); lineT=new Float64Array(run.lines.length); let c=0; run.lines.forEach((d,i)=>lineT[i]=(c+=d)/1000);
-  const mv=[]; let x=null,y=null,z=0,e=0,w=.45,h=.2,rel=false,relE=false,wall=true; const n=lines.length;
+  const mv=[]; let tool=0,x=null,y=null,z=0,e=0,w=.45,h=.2,rel=false,relE=false,wall=true; const n=lines.length;
   for(let i=0;i<n;i++){const l=lines[i]; if(l[0]===";"){if(l.startsWith(";WIDTH:")) w=+l.slice(7); else if(l.startsWith(";HEIGHT:")) h=+l.slice(8); else if(l.startsWith(";TYPE:")) wall=/perimeter|wall/i.test(l)?1:/:(internal infill|sparse infill|solid infill|internal solid infill|bottom surface)/i.test(l)?-1:0; else if(l.startsWith(";LAYER_CHANGE")) layers.push([lineT[i],z]); else if(l.startsWith(";Z:")&&layers.length) layers.at(-1)[1]=+l.slice(3); continue}
+    if(multi && /^T\d+\b/.test(l)) tool=parseInt(l.slice(1),10);
     const g=/^([GM]\d+)/.exec(l)?.[1]; if(!g) continue; if(g==="G90") rel=false; else if(g==="G91") rel=true; else if(g==="M82") relE=false; else if(g==="M83") relE=true; else if(g==="G92"){const m=/E(-?[\d.]+)/.exec(l); if(m) e=+m[1]} else if(g==="G0"||g==="G1"){let X=x,Y=y,Z=z,E=e; for(const m of l.split(";")[0].matchAll(/([XYZE])(-?[\d.]+)/g)){const v=+m[2]; if(m[1]==="X") X=rel?(x||0)+v:v; else if(m[1]==="Y") Y=rel?(y||0)+v:v; else if(m[1]==="Z") Z=rel?z+v:v; else E=rel||relE?e+v:v}
-      if(E>e+1e-6&&x!=null&&Math.hypot(X-x,Y-y)>.01) mv.push([lineT[i],x,y,X,Y,Z,w,h,+wall,i?lineT[i-1]:0]); x=X; y=Y; z=Z; e=E}}
-  beads=new THREE.InstancedMesh(bar(),plastic,mv.length); beadT=new Float32Array(mv.length); const A=new THREE.Vector3(), C=new THREE.Vector3(); mv.forEach((m,i)=>{place(m[1],m[2],m[5],A); place(m[3],m[4],m[5],C); beadAt(A,C,m[6],m[7],M1); beads.setMatrixAt(i,M1); beadT[i]=m[0]}); wallOf=mv.map(m=>m[8]); moves=mv}
+      if(E>e+1e-6&&x!=null&&Math.hypot(X-x,Y-y)>(multi?0:.01)) mv.push([lineT[i],x,y,X,Y,Z,w,h,+wall,i?lineT[i-1]:0,tool]); x=X; y=Y; z=Z; e=E}}
+  beads=new THREE.InstancedMesh(bar(),plastic,mv.length); beadT=new Float32Array(mv.length); const A=new THREE.Vector3(), C=new THREE.Vector3(); mv.forEach((m,i)=>{place(m[1],m[2],m[5],A); place(m[3],m[4],m[5],C); beadAt(A,C,m[6],m[7],M1); beads.setMatrixAt(i,M1); if(multi) beads.setColorAt(i,feeds[m[10]].colour); beadT[i]=m[0]}); wallOf=mv.map(m=>m[8]); moves=mv}
 else beads=new THREE.InstancedMesh(bar(),plastic,LIVE?120000:1);
 {const n=beads.instanceMatrix.count, a=new Float32Array(n).fill(1); if(run) wallOf.forEach((v,i)=>a[i]=v); beads.geometry.setAttribute("wall",new THREE.InstancedBufferAttribute(a,1)); beads.onBeforeRender=()=>{pix.value=2*Math.tan(cam.fov*Math.PI/360)/R.domElement.height; topZ.value=beads.count?beads.instanceMatrix.array[beads.count*16-2]:0}}
 beads.frustumCulled=false; beads.count=0; bed.add(beads);
 // the line under the nozzle now: as long as the nozzle has come along it
 const now1=new THREE.InstancedMesh(beads.geometry.clone(),plastic,1), wall1=new THREE.InstancedBufferAttribute(new Float32Array([1]),1); now1.geometry.setAttribute("wall",wall1); now1.frustumCulled=false; now1.count=0; bed.add(now1); const pA=new THREE.Vector3(), pC=new THREE.Vector3();
-const grow=(k,t,P)=>{const m=moves[k]; now1.count=0; if(!m||t<=m[9]) return; const dx=m[3]-m[1], dy=m[4]-m[2], f=clamp(((P.x-m[1])*dx+(P.y-m[2])*dy)/(dx*dx+dy*dy),0,1); if(f*Math.hypot(dx,dy)<.02) return; place(m[1],m[2],m[5],pA); place(m[1]+dx*f,m[2]+dy*f,m[5],pC); beadAt(pA,pC,m[6],m[7],M1); now1.setMatrixAt(0,M1); now1.instanceMatrix.needsUpdate=true; if(wall1.array[0]!==m[8]){wall1.array[0]=m[8]; wall1.needsUpdate=true} now1.count=1};
+const grow=(k,t,P)=>{const m=moves[k]; now1.count=0; if(!m||t<=m[9]) return;
+  if(multi){
+    if(m[10]!==activeAt(t)) return;
+    const {nozzle:[x,y],colour}=feeds[m[10]];
+    P={x:P.x+x,y:P.y+y};
+    now1.setColorAt(0,colour); now1.instanceColor.needsUpdate=true;
+  }
+  const dx=m[3]-m[1], dy=m[4]-m[2], f=clamp(((P.x-m[1])*dx+(P.y-m[2])*dy)/(dx*dx+dy*dy),0,1); if(f*Math.hypot(dx,dy)<.02) return; place(m[1],m[2],m[5],pA); place(m[1]+dx*f,m[2]+dy*f,m[5],pC); beadAt(pA,pC,m[6],m[7],M1); now1.setMatrixAt(0,M1); now1.instanceMatrix.needsUpdate=true; if(wall1.array[0]!==m[8]){wall1.array[0]=m[8]; wall1.needsUpdate=true} now1.count=1};
 // ---------- what the firmware did
 const tr={}; let ev=[]; let tEnd=0; for(const a in AX) tr[a]={t:[-1],p:[run?run.start[a]:AX[a].start]};
+for(const {axis} of feeds) tr[axis]={t:[-1],p:[run.start[axis]??0]};
 if(run){tEnd=run.end; const un=(L,k)=>{const o=new Float64Array(L.length); let c=0; L.forEach((d,i)=>o[i]=(c+=d)/k); return o}; for(const a in run.axes) tr[a]={t:un(run.axes[a][0],1000),p:un(run.axes[a][1],100)}; for(const e of run.events) if(e[1]!=="beep") ev.push(e)}
 const dialGroup=mm.knob && everything.find(g=>g.names.includes(mm.knob.part));
 const dial=dialGroup && knob(mm.knob,dialGroup.o,run?.knob||[]);
@@ -158,7 +177,7 @@ if(tones.length || LIVE && mm.screens?.length) {
   $(".tog").prepend(button);
   sound=buzzer(button,tones,mm.buzzerHz);
 }
-const at=(a,t)=>{if(LIVE?.latest) return LIVE.latest.position[a]??AX[a].start??0; const k=tr[a], i=count(k.t,t); if(!i) return k.p[0]; if(i>=k.t.length) return k.p[i-1]; const s=k.t[i]-k.t[i-1]; return k.p[i-1]+(k.p[i]-k.p[i-1])*(s>0?(t-k.t[i-1])/s:1)}, all=t=>Object.fromEntries(Object.keys(AX).map(a=>[a,at(a,t)]));
+const at=(a,t)=>{if(LIVE?.latest) return LIVE.latest.position[a]??AX[a].start??0; const k=tr[a], i=count(k.t,t); if(!i) return k.p[0]; if(i>=k.t.length) return k.p[i-1]; const s=k.t[i]-k.t[i-1]; return k.p[i-1]+(k.p[i]-k.p[i-1])*(s>0?(t-k.t[i-1])/s:1)}, all=t=>Object.fromEntries(Object.keys(multi?tr:AX).map(a=>[a,at(a,t)]));
 // ---------- the state at a time, and the panel that shows it
 const st={heater:{},target:{},fan:{},switch:{},motor:{},say:[]}; let ei=0, rest=0; const names={switch:[],motor:[]}; const hist={};
 const reset=()=>{ei=0; for(const k of ["heater","target","fan","switch","motor"]) for(const n in st[k]) delete st[k][n]; for(const k in hist) hist[k]=[]; st.say=[]; if(!LIVE) for(const n of first) apply([-60,"switch",n,1])};
@@ -185,9 +204,19 @@ for(const {l} of lampAll) {
 function shine(t){const w=(play||LIVE)&&!MODEL?.06*(LIVE?1:rate):0; for(const q of lampAll){if(!q.set) continue; const k=sigs[q.l.signal||"switch "+q.l.switch]; let v=w?(area(k,t)-area(k,t-w))/w:k.v[Math.max(0,count(k.t,t)-1)]; v=v<.002?0:Math.min(1,v); if(Math.abs(v-q.v)<.001&&(v>0)===(q.v>0)) continue; q.v=v; q.set.lit.array[q.i]=v; q.set.lit.needsUpdate=true; const on=q.set.lit.array.some(x=>x>0); for(const m of q.set.glow) m.visible=on}}
 function apply(e){const [t,k,n,v,w]=e; if(k==="heater") st.heater[n]=[v,w]; else if(k==="say"){st.say.push([n,v]); if(st.say.length>400) st.say.shift()} else st[k][n]=v; if(k==="switch"){(hist[n]??=[]).push([t,v]); if(hist[n].length>200) hist[n].shift()}}
 const flame='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 2-7 2 1 3 2 3 4 1-2 2-5 1-9z"/></svg>', rotor='<svg viewBox="0 0 40 40"><rect x="1.5" y="1.5" width="37" height="37" rx="6" fill="none" stroke="currentColor" stroke-width="2"/><g class="r" fill="currentColor">'+[...Array(7)].map((_,i)=>`<path transform="rotate(${i*360/7} 20 20)" d="M20 14.5C21 9 24 6 28.5 6.5C27 10.5 25 13 23.5 15.8z"/>`).join("")+'<circle cx="20" cy="20" r="5.2"/></g></svg>';
-const H={},F={},X={},W={}; for(const [k,h] of Object.entries(mm.heaters||{})){const o=el(`<div class="heat">${flame}<div>${esc(h.label)}<div class="dim num"></div></div><b class="num"></b><div class="gauge"><i></i><u></u></div></div>`); $("#heaters div").append(o); H[k]={o,b:o.querySelector("b"),d:o.querySelector(".dim"),i:o.querySelector("i"),u:o.querySelector("u"),max:h.max}}
+const H={},F={},X={},W={};
+for(const [i,f] of feeds.entries()){
+  const row=el(`<div class="feed num"><b>T${i}</b><span title="Nozzle temperature"></span><span title="Heater power"></span><span title="Filament pushed"></span></div>`);
+  row.style.setProperty("--filament",f.colour.getStyle());
+  $("#heaters div").append(row);
+  f.row=row;
+}
+for(const [k,h] of Object.entries(mm.heaters||{})){if(feeds.some(f=>f.heat===k)) continue;const o=el(`<div class="heat">${flame}<div>${esc(h.label)}<div class="dim num"></div></div><b class="num"></b><div class="gauge"><i></i><u></u></div></div>`); $("#heaters div").append(o); H[k]={o,b:o.querySelector("b"),d:o.querySelector(".dim"),i:o.querySelector("i"),u:o.querySelector("u"),max:h.max}}
 for(const [k,f] of Object.entries(mm.fans||{})){const o=el(`<div class="fan">${rotor}<span>${esc(f.label)}<b class="num"></b></span></div>`); $("#fans .fans").append(o); F[k]={o,b:o.querySelector("b"),r:o.querySelector(".r"),by:f.by,a:0,v:0,glow:[]}; if(MODEL){o.style.cursor="pointer"; o.tabIndex=0; o.setAttribute("role","button"); const f=()=>{st.fan[k]=st.fan[k]?0:1; dirty=true}; o.onclick=f; o.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault(); f()}}}}
-let spinning=false;
+// Power rails supply some fans directly. Both the panel and the
+// animated rotor must use the same duty cycle, including after a seek.
+const fanDuty=k=>!MODEL && mm.fans[k].always ? 1 : (st.fan[k]||0);
+let spinning=!!mm.spinFans;
 // a fan that runs: a thin cool rim of light round its opening, and a trace of it on the blade tips. The hub and the blades keep their own colour
 {const c=document.createElement("canvas"); c.width=c.height=256; const x=c.getContext("2d"), g=x.createRadialGradient(128,128,0,128,128,128), E=1/1.24; for(const [r,a] of [[0,0],[E*.8,0],[E*.93,.15],[E*1.01,1],[E*1.06,.35],[1,0]]) g.addColorStop(r,`rgba(140,195,255,${a})`); x.fillStyle=g; x.fillRect(0,0,256,256); const map=new THREE.CanvasTexture(c); map.colorSpace=THREE.SRGBColorSpace;
  for(const f of Object.values(F)) for(const p of moving) if(p.by===f.by){const b=new THREE.Box3(), z=new THREE.Vector3(0,0,1); for(const m of p.o.children) if(m.geometry.attributes.normal){m.geometry.computeBoundingBox(); b.union(m.geometry.boundingBox)}
@@ -197,19 +226,27 @@ let spinning=false;
   for(const k of [-1,1]){const h=new THREE.Mesh(new THREE.PlaneGeometry(d*1.24,d*1.24),new THREE.MeshBasicMaterial({map,transparent:true,depthWrite:false,side:THREE.DoubleSide,toneMapped:false})); h.raycast=()=>{}; h.quaternion.setFromUnitVectors(z,p.u); h.position.copy(mid).addScaledVector(p.u,k*(Math.min(deep,d*.4)/2+.4)); p.o.add(h); f.glow.push(v=>{h.visible=v>.004; h.material.opacity=v*.5})}}}
 const hand=Object.fromEntries(Object.keys(AX).map(a=>[a,AX[a].start||0])), rowsOf=MODEL?[...XYZ,...(AX.e?.limits?["e"]:[])]:XYZ; let dirty=true; const span=a=>AX[a].limits.map(l=>back(a,l)).sort((p,r)=>p-r);
 for(const a of rowsOf){const [lo,hi]=span(a), o=el(`<div class="axis"><b title="${esc(AX[a].label||"")}">${a.toUpperCase()}</b>${MODEL?`<input type="range" min="${lo.toFixed(1)}" max="${hi.toFixed(1)}" step="0.1" value="${hand[a]}" aria-label="${esc(AX[a].label||a.toUpperCase())} position">`:'<div class="rail"><i></i></div>'}<span class="num"></span></div>`); $("#axes div").append(o); X[a]={o,slider:o.querySelector("input"),i:o.querySelector(".rail i"),n:o.querySelector("span"),lo,hi}; if(MODEL) X[a].slider.oninput=e=>{hand[a]=+e.target.value; if(delta){delta.limit(hand,a); for(const k of XYZ) X[k].slider.value=hand[k]} dirty=true}}
-if(!MODEL){const o=el(`<div class="axis"><b>E</b><span class="dim">Filament pushed</span><span class="num"></span></div>`); $("#axes div").append(o); X.e={o,n:o.querySelector(".num")}}
+if(!MODEL&&!multi){const o=el(`<div class="axis"><b>E</b><span class="dim">Filament pushed</span><span class="num"></span></div>`); $("#axes div").append(o); X.e={o,n:o.querySelector(".num")}}
 if(MODEL){for(const h of document.querySelectorAll("#axes h2,#fans h2")) h.className=""; $("#axes h2").textContent="Move it"; $("#switches").hidden=$("#heaters").hidden=true; $("#phase").hidden=true; $("#fans h2").textContent="Fans, press to switch"}
-if(!Object.keys(H).length) $("#heaters").hidden=true; if(!Object.keys(F).length) $("#fans").hidden=true;
+if(!multi&&!Object.keys(H).length) $("#heaters").hidden=true; if(!Object.keys(F).length) $("#fans").hidden=true;
 const T30=30, wave=(L,t)=>{if(!L||!L.length) return "M0 17H100"; const x=s=>clamp((s-(t-T30))/T30*100,0,100), y=v=>v?3:17; let v=0; for(const [s,p] of L) if(s<=t-T30) v=p; let d=`M0 ${y(v)}`; for(const [s,p] of L) if(s>t-T30&&s<=t){d+=`H${x(s).toFixed(1)}V${y(p)}`} return d+"H100"};
 const put=(o,s)=>{if(o.textContent!==s) o.textContent=s}, hms=t=>{t=Math.max(0,Math.round(t)); const h=t/3600|0, m=(t%3600)/60|0, s=String(t%60).padStart(2,"0"); return h?`${h}:${String(m).padStart(2,"0")}:${s}`:`${m}:${s}`};
 const doneT=run?Math.max(...(beadT.length?[beadT[beadT.length-1]]:[run.print[1]])):0;
 function phase(t){if(LIVE) return ["print","Live"]; const L=layers.length; if(t<Math.min(run.print[0],lay[0]??1e9)){const h=st.heater.extruder, g=st.target.extruder; return g&&h&&h[0]<g-2&&h[1]>.3?["heat","Heating the nozzle"]:st.motor.x||st.motor.z?["home","Homing and probing the bed"]:["","Starting"]} if(t>=doneT-.05) return cooling?["heat","Finished, cooling down"]:["","Finished"]; const n=count(lay,t); return ["print",n?`Printing layer ${n} of ${L}`:"Printing"]}
 const lay=layers.map(l=>l[0]); let sayN=-1, cooling=false;
 function panel(t,P,j){while(ei<ev.length&&ev[ei][0]<=t+rest) apply(ev[ei++]); if(rest) cooling=chill(t+rest);
+  for(const [i,{row,axis,heat}] of feeds.entries()){
+    const [temp,power]=st.heater[heat]||[0,0], mm=P[axis];
+    row.classList.toggle("active",activeAt(t)===i);
+    row.setAttribute("aria-current",String(activeAt(t)===i));
+    put(row.children[1],Math.round(temp)+" °C");
+    put(row.children[2],Math.round(power*100)+" %");
+    put(row.children[3],mm>=1000?(mm/1000).toFixed(2)+" m":mm.toFixed(1)+" mm");
+  }
   for(const k in H){const h=st.heater[k]||[22,0], g=st.target[k]||0, o=H[k]; o.o.classList.toggle("on",h[1]>.02); put(o.b,`${Math.round(h[0])} °C`); put(o.d,h[1]>.005?`${g?`of ${Math.round(g)}, `:""}power ${Math.round(h[1]*100)} %`:rest&&cooling?`off, cooling, shown ${Math.max(rate,REST)}× as fast`:"off"); o.i.style.width=clamp(h[0]/o.max*100,0,100)+"%"; o.u.style.left=g/o.max*100+"%"; o.u.hidden=!g||h[1]<=.005}
-  for(const k in F){const d=st.fan[k]||0; F[k].o.classList.toggle("on",d>0); put(F[k].b,d>0?`${Math.round(d*100)} %`:"off")}
+  for(const k in F){const d=fanDuty(k); F[k].o.classList.toggle("on",d>0); put(F[k].b,d>0 || (mm.fans[k].showDuty && run && t>=run.print[0] && t<=run.print[1])?`${Math.round(d*100)} %`:"off")}
   for(const a of rowsOf){const o=X[a]; o.o.classList.toggle("on",MODEL||!!st.motor[a]); put(o.n,P[a].toFixed(a==="z"?2:1).replace(/^-(0\.?0*)$/,"$1")+" mm"); if(o.slider&&LIVE) o.slider.value=P[a]; if(o.i) o.i.style.left=clamp((P[a]-o.lo)/(o.hi-o.lo)*100,0,100)+"%"} if(X.e&&!MODEL){X.e.o.classList.toggle("on",!!st.motor.e); put(X.e.n,P.e>=1000?(P.e/1000).toFixed(2)+" m":P.e.toFixed(1)+" mm")}
-  if(!MODEL) for(const k of XYZ){if(!W[k]){const o=el(`<div class="sw"><i></i><span></span><svg viewBox="0 0 100 20" preserveAspectRatio="none"><path/></svg></div>`); $("#switches div").append(o); W[k]={o,n:o.querySelector("span"),p:o.querySelector("path")}} const on=!!st.switch[k]; W[k].o.classList.toggle("on",on); put(W[k].n,`${k.toUpperCase()} ${on?"on":"off"}`); W[k].p.setAttribute("d",wave(hist[k],t))}
+  if(!MODEL) for(const k of mm.switchAxes||XYZ){if(!W[k]){const o=el(`<div class="sw"><i></i><span></span><svg viewBox="0 0 100 20" preserveAspectRatio="none"><path/></svg></div>`); $("#switches div").append(o); W[k]={o,n:o.querySelector("span"),p:o.querySelector("path")}} const on=!!st.switch[k]; W[k].o.classList.toggle("on",on); put(W[k].n,`${k.toUpperCase()} ${on?"on":"off"}`); W[k].p.setAttribute("d",wave(hist[k],t))}
   const out=XYZ.filter(a=>j[a]<AX[a].limits[0]-.1||j[a]>AX[a].limits[1]+.1).map(a=>`${a.toUpperCase()} is ${Math.max(AX[a].limits[0]-j[a],j[a]-AX[a].limits[1]).toFixed(1)} mm past the end of its travel in the CAD model.`).join(" "); $("#warn").hidden=!out; put($("#warn"),out);
   if(!MODEL){const [c,s]=phase(t); if($("#phase").className!==c) $("#phase").className=c; put($("#phase span"),s); put($("#badge small"),s)}
   if(!$("#say").hidden&&sayN!==ei){sayN=ei; $("#say").innerHTML=st.say.map(([d,s])=>`<p class="${d}">${d==="to"?"&gt; ":""}${esc(s)}</p>`).join("")||'<p class="dim">Nothing said yet.</p>'; $("#say").scrollTop=1e7}}
@@ -255,14 +292,17 @@ const nz=el(`<button class="check" aria-pressed="false" title="The camera travel
 // a view of one part, such as the control board under the base; it can put away what covers the part
 for(const [k,v] of Object.entries(mm.views||{})){const B=boxes[v.part]; if(!B) continue; const b=el(`<button>${esc(k)}</button>`), c=B.getCenter(new THREE.Vector3()), l=B.getSize(new THREE.Vector3()).length()/2; b.onclick=()=>{chase=false; nz.setAttribute("aria-pressed",false); for(const h of v.hide||[]) showing(h,false); goto(new THREE.Vector3(...v.dir),c,l/Math.sin(cam.fov*Math.PI/360)/Math.min(1,cam.aspect)*(v.back||.8))}; $("#views").append(b)}
 const fit=()=>{lay0(); const w=stage.clientWidth,h=stage.clientHeight; if(!w||!h) return; R.setSize(w,h); cam.aspect=w/h; cam.updateProjectionMatrix(); shown=""; dirty=true; if(!touched&&!chase) goto(new THREE.Vector3(...VIEWS["Whole printer"]),mid,dist(),true)}; let touched=false; ctl.addEventListener("start",()=>{touched=true; fly=null}); new ResizeObserver(fit).observe(stage); addEventListener("resize",fit);
-const showing=(k,on)=>{sets.forEach(([n],i)=>{if(n===k) vis[k]=on}); for(const g of everything) g.o.visible=g.vis.every(v=>vis[v]!==false); document.querySelector(`[data-show="${k}"]`)?.setAttribute("aria-pressed",on); dirty=true}, vis={}; for(const k in mm.show||{}){const b=el(`<button class="check" data-show="${k}">${esc(mm.show[k].label||k)}</button>`); b.onclick=()=>{showing(k,!vis[k]); if(vis[k]&&clear?.on&&mm.clear.hide?.includes(k)) clear.set(false)}; $("#show").append(b); showing(k,mm.show[k].on)}
+// Put the printed plastic away with the machine for a board close-up.
+// Leave the user's independent Printed part toggle alone.
+const printed=new THREE.Group(); S.add(printed); printed.add(bed);
+const showing=(k,on)=>{if(k===mm.printGroup) printed.visible=on;sets.forEach(([n],i)=>{if(n===k) vis[k]=on}); for(const g of everything) g.o.visible=g.vis.every(v=>vis[v]!==false); document.querySelector(`[data-show="${k}"]`)?.setAttribute("aria-pressed",on); dirty=true}, vis={}; for(const k in mm.show||{}){const b=el(`<button class="check" data-show="${k}">${esc(mm.show[k].label||k)}</button>`); b.onclick=()=>{showing(k,!vis[k]); if(vis[k]&&clear?.on&&mm.clear.hide?.includes(k)) clear.set(false)}; $("#show").append(b); showing(k,mm.show[k].on)}
 // a clear view of the nozzle: whatever this printer has in front of it goes (machine.clear), and comes back as it was. The camera only moves if the nozzle is out of sight, far away or seen from behind
 let clear=null; if(mm.clear&&mm.nozzle){const b=el(`<button class="check" data-clear aria-pressed="false" title="Puts away whatever is in front of the nozzle">Clear nozzle view</button>`); let had={};
  clear={on:false,set(on){if(on===clear.on) return; clear.on=on; b.setAttribute("aria-pressed",on); if(on){for(const k of mm.clear.hide||[]){had[k]=vis[k]; showing(k,false)} showing("~clear",false);
    show(Math.max(0,T)); const f=new THREE.Vector3(...VIEWS.Front).setZ(0).normalize(), d=cam.position.clone().sub(tipV), n=tipV.clone().project(cam), l=d.length(); d.normalize(); if(chase) return; if(l>300||Math.max(Math.abs(n.x),Math.abs(n.y))>.85||n.z>1||d.dot(f)<.25||d.z>.8||d.z<0) goto(d.dot(f)<.25||d.z>.8||d.z<0?f.clone().applyAxisAngle(cam.up,.35).setZ(.3):d,tipV,170/Math.min(1,cam.aspect))}
   else {showing("~clear",true); for(const k in had) if(had[k]) showing(k,true); had={}}}}; b.onclick=()=>clear.set(!clear.on); clear.b=b; if(q.get("clear")==="1") setTimeout(()=>clear.set(true))}
 {const b=el(`<button class="check" aria-pressed="true">Printed part</button>`); b.onclick=()=>{bed.visible=!bed.visible; b.setAttribute("aria-pressed",bed.visible); dirty=true}; if(!MODEL) $("#show").append(b)}
-if(Object.keys(F).length){const b=el(`<button class="check" data-spin aria-pressed="false">Fans turning</button>`); b.onclick=()=>{spinning=!spinning; b.setAttribute("aria-pressed",spinning); dirty=true}; $("#show").append(b)}
+if(Object.keys(F).length){const b=el(`<button class="check" data-spin aria-pressed="${spinning}">Fans turning</button>`); b.onclick=()=>{spinning=!spinning; b.setAttribute("aria-pressed",spinning); dirty=true}; $("#show").append(b)}
 if(clear) $("#show").append(clear.b); if(mm.nozzle) $("#show").append(nz);
 // ---------- hands: the same gestures as SolidCraft. Two fingers move, Shift + two fingers turn, a pinch or a mouse wheel zooms at the pointer, a twist (Safari) turns; right or left drag turns, middle drag moves
 {const cv=R.domElement, UP=new THREE.Vector3(0,0,1), o=new THREE.Vector3(), a=new THREE.Vector3(), b=new THREE.Vector3(), ray=new THREE.Raycaster(), P=new THREE.Vector2(), flat=new THREE.Plane(); ctl.mouseButtons={LEFT:THREE.MOUSE.ROTATE,MIDDLE:THREE.MOUSE.PAN,RIGHT:THREE.MOUSE.ROTATE};
@@ -335,11 +375,11 @@ if(LIVE){
   }
 }
 let prev=performance.now(), slow=0; function show(t,dt=0){const P=MODEL?hand:all(t);
-  let spin=false; for(const k in F){const f=F[k], d=st.fan[k]||0, e=(d-f.v)*Math.min(1,dt*4); f.v+=e; if(Math.abs(d-f.v)>.002) spin=true; else f.v=d; for(const g of f.glow) g(f.v); if(spinning&&f.v>.004){spin=true; f.a=(f.a+f.v*1300*dt)%360; fanAngle[f.by]=-f.a; f.r.setAttribute("transform",`rotate(${f.a.toFixed(1)} 20 20)`)}}      // a running fan glows; turning is a choice, and slower than a real one
+  let spin=false; for(const k in F){const f=F[k], d=fanDuty(k), e=(d-f.v)*Math.min(1,dt*4); f.v+=e; if(Math.abs(d-f.v)>.002) spin=true; else f.v=d; for(const g of f.glow) g(f.v); if(spinning&&f.v>.004){spin=true; f.a=(f.a+f.v*1300*dt)%360; fanAngle[f.by]=-f.a; f.r.setAttribute("transform",`rotate(${f.a.toFixed(1)} 20 20)`)}}      // a running fan glows; turning is a choice, and slower than a real one
   dial?.show(t);
   for(const lcd of screens.values()) lcd.show(t);
   sound?.show(t,!!LIVE || play && !window.hold,LIVE?1:rate);
-  if(lampAll.length) shine(t); const j=pose(P); if(run&&!LIVE){beads.count=count(beadT,t); grow(beads.count,t,P)} if(mm.nozzle) tip(P,tipV); if(chase&&!fly){cam.position.add(tipV).sub(tip0); ctl.target.add(tipV).sub(tip0)} if(fly&&chase){fly.p.add(tipV).sub(tip0); fly.t.add(tipV).sub(tip0)} tip0.copy(tipV);
+  if(lampAll.length) shine(t); const j=pose(P); if(run&&!LIVE){beads.count=count(beadT,t); grow(beads.count,t,P)} if(mm.nozzle) tip(P,tipV,t); if(chase&&!fly){cam.position.add(tipV).sub(tip0); ctl.target.add(tipV).sub(tip0)} if(fly&&chase){fly.p.add(tipV).sub(tip0); fly.t.add(tipV).sub(tip0)} tip0.copy(tipV);
   if(fly){fly.k=Math.min(1,fly.k+dt*1.8); const s=fly.k*fly.k*(3-2*fly.k); cam.position.lerpVectors(fly.p0,fly.p,s); ctl.target.lerpVectors(fly.t0,fly.t,s); if(fly.k===1) fly=null}
   slow+=dt; if(dirty||slow>.06||!dt){slow=0; panel(t,P,j); list(t); if(run&&!LIVE){seek.value=t; seek.setAttribute("aria-valuetext",hms(t)); $("#clock").innerHTML=`<b>${play?hms(t):hms(Math.floor(t+1e-6))+"."+Math.floor((t+1e-6)%1*10)}</b> <span class="dim">of ${hms(tEnd)}</span>`; const n=count(lay,t); const c=chapter(t); document.querySelectorAll("#ticks i").forEach((o,i)=>o.classList.toggle("past",i<c)); put($("#marks"),t>=doneT-.05||!n?phase(t)[1]:n===1?`First layer of ${lay.length}`:`${CH.length?CH[c][1]+", layer":"Layer"} ${n} of ${lay.length}`)}}
   dirty=false; const m=ctl.update(); return spin||m||fly}
