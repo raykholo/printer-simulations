@@ -8,8 +8,8 @@
   "on": "2026-12-27",
   "model_sha256": "d1663a92de7ea9f942b3207beb61ede78edc78a522475a6b7c4f668ed2a28972",
   "source_sha256": "278892b494f57ff6ef4f4381e3385c450658da2b0361d8842ac5079737580552",
-  "unchanged_parts": 100,
-  "bought_parts_replaced": 174,
+  "unchanged_parts": 107,
+  "bought_parts_replaced": 167,
   "differences": [
    {
     "part": "PB Mini X Cart v4",

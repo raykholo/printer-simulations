@@ -9,7 +9,7 @@
   "model_sha256": "6d089d4f76ff50eb5f6db7ca82e56ea828045c5a8932fc72b78c74a028880efa",
   "source_sha256": "b93c7293e1a4cb6adee428dbdfd198c4b457bcc6bd024a1929d303b4f88e30de",
   "unchanged_parts": 90,
-  "bought_parts_replaced": 151,
+  "bought_parts_replaced": 149,
   "differences": [
    {
     "part": "ELECTRONICS BOARD",
@@ -54,6 +54,16 @@
    {
     "part": "Machined Extruder V3 (2)",
     "what": "drive gear and collar as parts that turn",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Component75",
+    "what": "drawn twice in the maker's file at the same place (Component71); here once",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Component75",
+    "what": "drawn twice in the maker's file at the same place (Component71); here once",
     "evidence": "maker-file"
    }
   ]
