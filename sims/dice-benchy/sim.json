@@ -1,0 +1,26 @@
+{
+  "title": "3DBenchy on DICE",
+  "model": "dice",
+  "about": "René Jurack's own Smoothieware and his settings file on a simulated Cohesion3D Mini drive DICE with a 0.4 mm V6 nozzle. X and Y zero are set by hand before the print starts.",
+  "start": 0,
+  "colour": "#e8792b",
+  "body": "Hull",
+  "chapters": [
+    [
+      "Deck",
+      8.45
+    ],
+    [
+      "Cabin",
+      15.65
+    ],
+    [
+      "Roof",
+      35.05
+    ],
+    [
+      "Chimney",
+      40.45
+    ]
+  ]
+}

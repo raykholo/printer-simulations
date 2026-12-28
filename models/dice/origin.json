@@ -1,0 +1,848 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the DICE by René Jurack",
+ "name": "DICE",
+ "maker": "René Jurack",
+ "source": "",
+ "check": {
+  "on": "2026-12-28",
+  "model_sha256": "32646ba60349c5c0f721be377e8c12e480178ef7a86522bac214ee03cf3fc5dc",
+  "source_sha256": "b0cdb62c250d057293ec4f809d3867b32db55ed0c710a0c709ef86c1e141988d",
+  "design_sha256": "483be84a29434ba24f34c067d8088b76a0df2aeab3a25e88387dd433b351046a",
+  "parts_compared_with_design": 41,
+  "unchanged_parts": 96,
+  "bought_parts_replaced": 124,
+  "differences": [
+   {
+    "part": "MGNR09R_120_H_1",
+    "what": "Y right open Ø6 at 110 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_120_H_1",
+    "what": "Y right open Ø6 at 90 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_120_H_1",
+    "what": "Y right open Ø6 at 70 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_120_H_1",
+    "what": "Y right open Ø6 at 50 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_120_H_1",
+    "what": "Y right open Ø6 at 30 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_120_H_1",
+    "what": "Y right open Ø6 at 10 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_120_H_1",
+    "what": "Y left open Ø6 at 110 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_120_H_1",
+    "what": "Y left open Ø6 at 90 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_120_H_1",
+    "what": "Y left open Ø6 at 70 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_120_H_1",
+    "what": "Y left open Ø6 at 50 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_120_H_1",
+    "what": "Y left open Ø6 at 30 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_120_H_1",
+    "what": "Y left open Ø6 at 10 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_140_H_1",
+    "what": "X open Ø6 at 130 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_140_H_1",
+    "what": "X open Ø6 at 110 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_140_H_1",
+    "what": "X open Ø6 at 90 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_140_H_1",
+    "what": "X open Ø6 at 70 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_140_H_1",
+    "what": "X open Ø6 at 50 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_140_H_1",
+    "what": "X open Ø6 at 30 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_140_H_1",
+    "what": "X open Ø6 at 10 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_140_H_1",
+    "what": "Z open Ø6 at 10 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_140_H_1",
+    "what": "Z open Ø6 at 30 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_140_H_1",
+    "what": "Z open Ø6 at 50 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_140_H_1",
+    "what": "Z open Ø6 at 70 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_140_H_1",
+    "what": "Z open Ø6 at 90 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_140_H_1",
+    "what": "Z open Ø6 at 110 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "MGNR09R_140_H_1",
+    "what": "Z open Ø6 at 130 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Trägerplatte_unten",
+    "what": "taken at [-0.0, 99.75]",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "Frontwand_1",
+    "what": "taken at [60.13, 19.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Frontwand_1",
+    "what": "taken at [47.5, 19.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Frontwand_1",
+    "what": "taken at [83.5, 19.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Frontwand_1",
+    "what": "taken at [107.75, 19.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Frontwand_1",
+    "what": "taken at [142.5, 19.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "taken at [25.0, 70.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "taken at [40.5, 85.5]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "taken at [56.0, 70.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "taken at [25.0, 101.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "taken at [3.17, 176.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "taken at [3.17, 186.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "taken at [56.0, 101.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "taken at [158.5, 32.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "taken at [138.0, 32.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "taken at [142.75, 69.5]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "taken at [179.0, 32.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "taken at [157.25, 69.5]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "taken at [171.8, 69.5]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "taken at [188.82, 176.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "taken at [188.82, 186.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "added at [33.75, 20.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "added at [62.0, 20.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "added at [136.0, 70.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "added at [151.5, 85.5]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "added at [167.13, 70.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "added at [136.0, 101.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Rückwand",
+    "what": "added at [167.0, 101.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Motor_Deckplatte",
+    "what": "taken at [96.0, -18.0]",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "Motor_Deckplatte",
+    "what": "taken at [96.0, 119.25]",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [24.25, 10.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [24.25, 20.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [24.25, 30.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [54.25, 10.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [54.25, 20.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [54.25, 30.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [84.25, 10.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [84.25, 20.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [84.25, 30.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [92.95, 54.06]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [92.95, 64.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [92.95, 73.94]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [92.95, 83.88]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [92.95, 93.82]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [27.0, 182.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [33.0, 182.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [92.95, 103.76]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [92.95, 113.7]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [92.95, 123.64]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [92.95, 133.58]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [92.95, 143.52]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [92.95, 153.46]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [92.95, 163.4]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [114.25, 10.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [114.25, 20.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [114.25, 30.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [110.75, 54.06]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [136.65, 54.06]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [144.25, 10.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [144.25, 20.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [144.25, 30.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [110.75, 64.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [110.75, 73.94]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [136.65, 64.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [136.65, 73.94]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [110.75, 83.88]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [110.75, 93.82]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [136.65, 83.88]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [136.65, 93.82]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [170.6, 54.06]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [174.25, 10.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [174.25, 20.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [174.25, 30.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [170.6, 64.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [170.6, 73.94]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [170.6, 83.88]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [170.6, 93.82]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [110.75, 103.76]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [110.75, 113.7]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [110.75, 123.64]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [136.65, 103.76]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [136.65, 113.7]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [136.65, 123.64]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [110.75, 133.58]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [110.75, 143.52]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [136.65, 133.58]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [136.65, 143.52]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [110.75, 153.46]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [110.75, 163.4]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [136.65, 153.46]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [136.65, 163.4]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [170.6, 103.76]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [170.6, 113.7]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [170.6, 123.64]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [170.6, 133.58]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [170.6, 143.52]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [170.6, 153.46]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [170.6, 163.4]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [159.0, 182.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "taken at [165.0, 182.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [17.75, 10.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [17.75, 20.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [17.75, 30.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [30.0, 15.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [47.75, 10.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [47.75, 20.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [47.75, 30.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [77.75, 10.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [77.75, 20.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [77.75, 30.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [30.0, 177.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [107.75, 10.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [107.75, 20.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [107.75, 30.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [116.0, 51.96]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [137.75, 10.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [137.75, 20.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [137.75, 30.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [116.0, 61.5]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [109.5, 86.44]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [162.0, 15.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [167.75, 10.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [167.75, 20.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [167.75, 30.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [177.0, 51.53]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [158.5, 86.3]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [177.0, 61.25]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [116.0, 149.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [177.0, 149.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bodenplatte",
+    "what": "added at [162.0, 177.0]",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Luefterhalter",
+    "what": "taken at [0.0, 0.0]",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "Luefterhalter",
+    "what": "taken at [41.0, 0.0]",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "Luefterhalter",
+    "what": "taken at [71.0, 0.0]",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "y_Carrier_Grundplatte",
+    "what": "Omit coincident bridge",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "X_Carriage_druckteil",
+    "what": "Remove redundant X layer",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "2euro_Predeterminado",
+    "what": "Omit scale coin",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "2euro_Predeterminado (2)",
+    "what": "Omit scale coin",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "X_Carriage_platte",
+    "what": "Remove redundant X layer",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "X_Carriage_lüfterhalter_V3",
+    "what": "Plain fan shroud",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "X_Carriage_lüfterhalter_V3",
+    "what": "Plain fan shroud",
+    "evidence": "maker-photo"
+   }
+  ]
+ }
+}

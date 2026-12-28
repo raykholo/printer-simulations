@@ -1,0 +1,26 @@
+{
+  "title": "Half-size 3DBenchy on DICE",
+  "model": "dice-airbrush",
+  "about": "René Jurack's own Smoothieware and his settings file on a simulated Cohesion3D Mini drive DICE with a 0.2 mm airbrush nozzle. X and Y zero are set by hand before the print starts. The bed's lowest position is set for this nozzle.",
+  "start": 0,
+  "colour": "#e8792b",
+  "body": "Hull",
+  "chapters": [
+    [
+      "Deck",
+      4.225
+    ],
+    [
+      "Cabin",
+      7.825
+    ],
+    [
+      "Roof",
+      17.525
+    ],
+    [
+      "Chimney",
+      20.225
+    ]
+  ]
+}
