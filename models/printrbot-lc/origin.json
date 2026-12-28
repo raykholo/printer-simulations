@@ -1,0 +1,83 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the Printrbot LC 1308 by Printrbot",
+ "name": "Printrbot LC 1308",
+ "maker": "Printrbot",
+ "source": "",
+ "check": {
+  "on": "2026-12-28",
+  "model_sha256": "aec4d00eae558b143a4df0ca6b86081b17adff9c2aa49ccb835b6dd38e11d83d",
+  "source_sha256": "262821242c40aabd66110ab60713e92683161ac77f8cc1c4974221514e549c78",
+  "design_sha256": "997285fcc0d92e13a7841f87087e4f014fa71be0fac252d7e0cd2224355c603d",
+  "parts_compared_with_design": 170,
+  "unchanged_parts": 155,
+  "bought_parts_replaced": 52,
+  "differences": [
+   {
+    "part": "Panel E10",
+    "what": "Restore omitted spring slot",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Panel E10",
+    "what": "Restore omitted spring slot",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Z way 1",
+    "what": "Use 232 mm ground rod instead of 280 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Z way 2",
+    "what": "Use 232 mm ground rod instead of 280 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Extrusion motor shaft",
+    "what": "Select the 41 mm shaft option",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Shaft coupler",
+    "what": "Replace generic circular coupler",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Z lead screw",
+    "what": "Use 209 mm stock instead of 254 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Shaft coupler",
+    "what": "Replace generic circular coupler",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "W lead screw",
+    "what": "Use 209 mm stock instead of 254 mm",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Hobbed shaft",
+    "what": "Separate rear thread from bearing journal",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Hobbed shaft",
+    "what": "Seat the front bolt head on the web",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bull gear",
+    "what": "Separate the toothed rim from the web",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Gear boss",
+    "what": "Model a raised hexagonal socket",
+    "evidence": "maker-photo"
+   }
+  ]
+ }
+}

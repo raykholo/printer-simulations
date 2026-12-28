@@ -73,8 +73,8 @@
   "z": 0
  },
  "zero_why": "Slider limits and ratios from M8 joints 578, 596, 570 and drives 550, 608, 564. X minimum and Y maximum correspond to full lever travel. The simulator homes Y at 152, so firmware Y zero is 1.5693 mm beyond the opposite stop. Z zero is nozzle contact. Power-on positions come from the simulator.",
- "note": "The exact switch trip points are unknown. Feed rotation assumes no slip at the model\u2019s 5.69 mm knurl radius. Fan speed is illustrative. The power LED colour is assumed.",
- "credit": "Printrbot Simple Metal 1403 and Printrboard Rev F4, adapted from Printrbot\u2019s designs under CC BY-SA 3.0. J1 and J3 use simplified socket shapes.",
+ "note": "The exact switch trip points are unknown. Feed rotation assumes no slip at the model’s 5.69 mm knurl radius. Fan speed is illustrative. The power LED colour is assumed.",
+ "credit": "Printrbot Simple Metal 1403 and Printrboard Rev F4, adapted from Printrbot’s designs under CC BY-SA 3.0. J1 and J3 use simplified socket shapes.",
  "show": {
   "Wires": {
    "names": " wire | lead| trunk| wrap|^Head sleeve|^Y motor sleeve|^Wire | tin$| gland$| contact$| shell$|^Power |^Hotend |^Thermistor |^[XY] (yellow|black)| tie",
@@ -474,6 +474,13 @@
     "offset": 0,
     "max": 0.158702168929642
    }
+  }
+ ],
+ "threads": [
+  {
+   "names": "^Leadscrew$",
+   "d": 6.35,
+   "pitch": 1.5875
   }
  ]
 }

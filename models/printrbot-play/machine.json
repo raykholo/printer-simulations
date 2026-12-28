@@ -572,5 +572,12 @@
    "z"
   ],
   " (in column end|in base neck)$": []
- }
+ },
+ "threads": [
+  {
+   "names": "^Leadscrew$",
+   "d": 6.26,
+   "pitch": 1.5875
+  }
+ ]
 }

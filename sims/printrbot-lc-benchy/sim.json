@@ -1,0 +1,26 @@
+{
+ "title": "3DBenchy on a Printrbot LC (1308)",
+ "model": "printrbot-lc",
+ "about": "Printrbot’s firmware for its Simple Metal with heated bed runs on a simulated Rev B Printrboard, with the LC’s steps per millimetre. The board in the model is a Rev D.",
+ "start": 0,
+ "colour": "#e8792b",
+ "body": "Hull",
+ "chapters": [
+  [
+   "Deck",
+   8.45
+  ],
+  [
+   "Cabin",
+   15.65
+  ],
+  [
+   "Roof",
+   35.05
+  ],
+  [
+   "Chimney",
+   40.45
+  ]
+ ]
+}

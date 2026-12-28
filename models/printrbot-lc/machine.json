@@ -1,0 +1,312 @@
+{
+ "title": "Printrbot LC 1308",
+ "axes": {
+  "x": {
+   "dir": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "limits": [
+    -51.39,
+    51.4
+   ],
+   "sign": 1,
+   "zero": -51.38,
+   "start": 51.38,
+   "home": 0,
+   "deg_per_mm": 9
+  },
+  "y": {
+   "dir": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "limits": [
+    -51.32,
+    93.0
+   ],
+   "sign": 1,
+   "zero": -52,
+   "start": 52,
+   "home": 145,
+   "deg_per_mm": -9
+  },
+  "z": {
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "limits": [
+    -6.405,
+    116.97
+   ],
+   "sign": 1,
+   "zero": -6.405,
+   "start": 6.405,
+   "home": 0,
+   "deg_per_mm": -226.7716535433071
+  },
+  "e": {
+   "start": 0,
+   "zero": 0,
+   "sign": 1,
+   "limits": [
+    0,
+    60
+   ],
+   "label": "Feeder",
+   "deg_per_mm": 50.195024999999994
+  }
+ },
+ "head": [
+  "x",
+  "z"
+ ],
+ "switches": [
+  {
+   "axis": "x",
+   "lever": "X stop Lever",
+   "button": "X stop Button",
+   "rides": [
+    "z"
+   ],
+   "per_mm": -3.963732710371346,
+   "offset": -196.4029557989002,
+   "max": 13.8,
+   "press": {
+    "dir": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "per_deg": 0.07246376811594203,
+    "offset": 0,
+    "max": 1
+   }
+  },
+  {
+   "axis": "y",
+   "lever": "Y stop Lever",
+   "button": "Y stop Button",
+   "rides": [],
+   "per_mm": 3.440707735567912,
+   "offset": -312.6925512207325,
+   "max": 13.8,
+   "press": {
+    "dir": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "per_deg": 0.07246376811594203,
+    "offset": 0,
+    "max": 1
+   }
+  },
+  {
+   "axis": "z",
+   "lever": "Z stop Lever",
+   "button": "Z stop Button",
+   "rides": [],
+   "per_mm": -6.341972336594165,
+   "offset": -33.32706462880234,
+   "max": 13.8,
+   "press": {
+    "dir": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "per_deg": 0.07246376811594203,
+    "offset": 0,
+    "max": 1
+   }
+  }
+ ],
+ "filament": 1.75,
+ "wires": {
+  "are": "^(Head bundle|Bed feed|Gantry bundle)$",
+  "gap": 0.5,
+  "ends": [
+   [
+    "^Head bundle$",
+    "^(E loom 10|Heater lead 17|Thermistor lead 17|Fan lead 17|Heater return wire 17)$",
+    "^Head boot$"
+   ],
+   [
+    "^Gantry bundle$",
+    "^(X loom 4|Head return 4|X stop wire (COM|NC) 8)$",
+    "^Gantry boot$"
+   ],
+   [
+    "^Bed feed$",
+    "^Bed tail 5$",
+    "^Bed boot$"
+   ]
+  ]
+ },
+ "nozzle": [
+  -11,
+  -67.65,
+  112.4
+ ],
+ "bed": {
+  "center": [
+   0,
+   -83,
+   105.79
+  ],
+  "usable": [
+   152,
+   152
+  ]
+ },
+ "wood": {
+  "face": [
+   0.8549926081242338,
+   0.6514056374198242,
+   0.3613067797835095
+  ],
+  "edge": [
+   0.05612849004960009,
+   0.021219010376003555,
+   0.012286488356915872
+  ],
+  "tone": [
+   0.86,
+   0.685,
+   0.413
+  ],
+  "strength": 0.48,
+  "level": true
+ },
+ "fans": {
+  "part": {
+   "rotor": "Fan rotor",
+   "by": "part",
+   "label": "Part cooling"
+  }
+ },
+ "heaters": {
+  "extruder": {
+   "label": "Ubis",
+   "max": 280
+  },
+  "bed": {
+   "label": "Bed",
+   "max": 120
+  }
+ },
+ "show": {
+  "Covers": {
+   "on": true,
+   "names": "^(Panel L[2-6]|Rear legend \\d+)$"
+  },
+  "Cables": {
+   "on": true,
+   "names": "^(Head bundle|Bed feed|Gantry bundle)$"
+  },
+  "Machine": {
+   "on": true,
+   "names": "^(Head bundle|Bed feed|Gantry bundle)$"
+  }
+ },
+ "views": {
+  "Board": {
+   "part": "Rev D board",
+   "dir": [
+    0,
+    -0.3,
+    -1
+   ],
+   "hide": [
+    "Machine",
+    "Covers",
+    "Cables"
+   ],
+   "back": 1.02
+  }
+ },
+ "printGroup": "Machine",
+ "spinFans": true,
+ "belts": [
+  {
+   "name": "X GT2",
+   "axis": "x",
+   "along": 0,
+   "across": 2,
+   "middle": 157,
+   "back": [
+    140,
+    157
+   ],
+   "ends": [
+    [
+     -22.401,
+     -22.399
+    ],
+    [
+     -12.078,
+     -12.076
+    ]
+   ]
+  },
+  {
+   "name": "Y GT2",
+   "axis": "y",
+   "along": 1,
+   "across": 0,
+   "middle": -7,
+   "back": [
+    -60,
+    -20
+   ],
+   "ends": [
+    [
+     126.869,
+     126.871
+    ],
+    [
+     -149.271,
+     -149.269
+    ]
+   ]
+  }
+ ],
+ "credit": "Printrbot LC 1308 by Printrbot and Brook Drumm, 2014. Assembly, hardware, wiring and motion added by the Printer Museum. CC BY-SA 4.0. Printrboard Rev D by Laine Walker-Avina and Printrbot, and linked Printrbot parts, CC BY-SA 3.0.",
+ "note": "Put together from Printrbot's cutting drawings and one photo. In this model the head can travel 102.8 mm from side to side; Printrbot sold it with 152 mm (6 in). How the two stacks behind the carriage and the X motor really sat needs a photo from behind. How the screw reaches the Z switch is open too.",
+ "threads": [
+  {
+   "names": "^[ZW] lead screw$",
+   "d": 6.35,
+   "pitch": 1.5875
+  }
+ ],
+ "lamps": [
+  {
+   "part": "LED2 chip",
+   "at": [
+    47.36,
+    11.4,
+    55.78
+   ],
+   "size": [
+    1.32,
+    1.16,
+    0.62
+   ],
+   "up": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "colour": "#5dff3a",
+   "off": "#cfe6bf",
+   "signal": "power",
+   "rest": 1
+  }
+ ]
+}

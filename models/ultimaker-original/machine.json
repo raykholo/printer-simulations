@@ -1,7 +1,7 @@
 {
  "title": "Ultimaker Original",
  "credit": "CAD by Ultimaker, CC BY-NC 3.0, non-commercial use only. Changed: joints, cables, screws and belts added by the Printer Museum. Arduino Mega by Arduino, CC BY-SA 4.0.",
- "wood":{"face": [0.9301, 0.7305, 0.4851], "edge": [0.0976, 0.0382, 0.0222], "tone": [0.79, 0.62, 0.42], "strength": 0.6},"note": "Home uses the rigid CAD limits. Actual switch trips, fan speeds and knob stroke are unknown. Feeder rotation assumes the X motor microstep count. Lamp functions and colours are inferred from the board layout.",
+ "threads": [{"names": "^1043 Trapezoidal Lead Screw$", "d": 12, "pitch": 3}], "wood":{"face": [0.9301, 0.7305, 0.4851], "edge": [0.0976, 0.0382, 0.0222], "tone": [0.79, 0.62, 0.42], "strength": 0.6},"note": "Home uses the rigid CAD limits. Actual switch trips, fan speeds and knob stroke are unknown. Feeder rotation assumes the X motor microstep count. Lamp functions and colours are inferred from the board layout.",
  "axes": {
   "x": {
    "dir": [

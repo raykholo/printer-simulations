@@ -34,7 +34,7 @@ def paired(s):      # the viewer's files get an address with their own fingerpri
             data=source.encode()
         return hashlib.sha1(data).hexdigest()[:8]
     s=re.sub(r'(src|href)="(start\.js|theme\.js|viewer\.js|style\.css)(\?v=\w+)?"',lambda m:f'{m[1]}="{m[2]}?v={h(m[2])}"',s)
-    m=re.search(r'(<script type="importmap">)(.*?)(</script>)',s); j=json.loads(m[2]); j["imports"].update({f"./{n}":f"./{n}?v={h(n)}" for n in ("screens.js","board.js","attributes.js","routes.js","delta.js","wood.js","live/viewer.mjs","live/events.mjs")})
+    m=re.search(r'(<script type="importmap">)(.*?)(</script>)',s); j=json.loads(m[2]); j["imports"].update({f"./{n}":f"./{n}?v={h(n)}" for n in ("screens.js","board.js","attributes.js","routes.js","delta.js","wood.js","thread.js","live/viewer.mjs","live/events.mjs")})
     return s[:m.start(2)]+json.dumps(j,separators=(",",":"))+s[m.end(2):]
 view=paired(view)
 put("index.html",withcard((R/"index.html").read_text(),card(*HOME))); view=withcard(view,card(*HOME)); put("view/index.html",view)
