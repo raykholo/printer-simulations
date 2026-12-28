@@ -107,11 +107,13 @@ for i,l in enumerate(L):
         acc+=de; d=0 if None in(a["X"],a["Y"]) else float(np.hypot(st["X"]-a["X"],st["Y"]-a["Y"])+abs((st["Z"] or 0)-(a["Z"] or 0))); mv.append((i,de,acc,d,st["X"],st["Y"],st["Z"]))
 A=np.array([m[2] for m in mv])*ESC; T,E=tr["e"]; hw=np.maximum.accumulate(E); off=hw[-1]-A.max()
 # the most filament ever pushed only grows, in the file and at the motor: no retraction can lead the match astray
-W=off+np.maximum.accumulate(A); new=np.concatenate([[W[0]>off+.004],np.diff(W)>1e-6])
+# firmware rounds at every G92 E: over a long print that adds up (0.06 mm on the Ultimaker Original), so the shift grows from the start's to the end's
+M=np.maximum.accumulate(A); off0=float(E[0]); off=off0+(off-off0)*np.clip(M/max(M[-1],1e-9),0,1) if abs(off-off0)<.3 else np.full(len(M),off)
+W=off+M; new=np.concatenate([[W[0]>off[0]+.004],np.diff(W)>1e-6])
 up=np.concatenate([[True],np.diff(hw)>1e-9]); up[1:]|=np.concatenate([up[2:],[True]]); HT,HE=T[up],hw[up]+np.arange(up.sum())*1e-12
 def when(w): return np.interp(w,HE,HT)
 de=(np.array([m[1] for m in mv])*ESC).clip(1e-6); t1,t0=when(W-np.minimum(.001,.2*de)),when(W-np.minimum(.015,.7*de)); t1=np.where(t1-t0>.4,t0+.01,t1)            # its last bit came after a pause only because a report missed the peak
-prev0=float(T[np.flatnonzero(E>off+.02)[0]])-2
+prev0=float(T[np.flatnonzero(E>off[0]+.02)[0]])-2
 tl=[float(t1[k]) if new[k] and mv[k][1]>0 else None for k in range(len(mv))]; now=prev0
 for k in range(len(tl)):
     if tl[k] is not None: now=tl[k]=max(now,tl[k])
