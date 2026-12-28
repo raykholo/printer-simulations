@@ -212,10 +212,10 @@ for(const [i,f] of feeds.entries()){
   f.row=row;
 }
 for(const [k,h] of Object.entries(mm.heaters||{})){if(feeds.some(f=>f.heat===k)) continue;const o=el(`<div class="heat">${flame}<div>${esc(h.label)}<div class="dim num"></div></div><b class="num"></b><div class="gauge"><i></i><u></u></div></div>`); $("#heaters div").append(o); H[k]={o,b:o.querySelector("b"),d:o.querySelector(".dim"),i:o.querySelector("i"),u:o.querySelector("u"),max:h.max}}
-for(const [k,f] of Object.entries(mm.fans||{})){const o=el(`<div class="fan">${rotor}<span>${esc(f.label)}<b class="num"></b></span></div>`); $("#fans .fans").append(o); F[k]={o,b:o.querySelector("b"),r:o.querySelector(".r"),by:f.by,a:0,v:0,glow:[]}; if(MODEL){o.style.cursor="pointer"; o.tabIndex=0; o.setAttribute("role","button"); const f=()=>{st.fan[k]=st.fan[k]?0:1; dirty=true}; o.onclick=f; o.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault(); f()}}}}
+for(const [k,f] of Object.entries(mm.fans||{})){const o=el(`<div class="fan">${rotor}<span>${esc(f.label)}<b class="num"></b></span></div>`); $("#fans .fans").append(o); F[k]={o,b:o.querySelector("b"),r:o.querySelector(".r"),by:f.by,a:0,v:0,glow:[]}; if(MODEL){o.style.cursor="pointer"; o.tabIndex=0; o.setAttribute("role","button"); const q=mm.fans[k].signal||k, f=()=>{st.fan[q]=st.fan[q]?0:1; dirty=true}; o.onclick=f; o.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault(); f()}}}}
 // Power rails supply some fans directly. Both the panel and the
 // animated rotor must use the same duty cycle, including after a seek.
-const fanDuty=k=>!MODEL && mm.fans[k].always ? 1 : (st.fan[k]||0);
+const fanDuty=k=>!MODEL && mm.fans[k].always ? 1 : (st.fan[mm.fans[k].signal||k]||0);
 let spinning=!!mm.spinFans;
 // a fan that runs: a thin cool rim of light round its opening, and a trace of it on the blade tips. The hub and the blades keep their own colour
 {const c=document.createElement("canvas"); c.width=c.height=256; const x=c.getContext("2d"), g=x.createRadialGradient(128,128,0,128,128,128), E=1/1.24; for(const [r,a] of [[0,0],[E*.8,0],[E*.93,.15],[E*1.01,1],[E*1.06,.35],[1,0]]) g.addColorStop(r,`rgba(140,195,255,${a})`); x.fillStyle=g; x.fillRect(0,0,256,256); const map=new THREE.CanvasTexture(c); map.colorSpace=THREE.SRGBColorSpace;
