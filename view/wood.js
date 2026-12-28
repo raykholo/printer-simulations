@@ -1,9 +1,10 @@
 // Birch plywood: grain on the sheets' faces, plies on their cut edges. No picture files, all drawn by the graphics card.
-// machine.json: "wood": {"face": [r,g,b], "edge": [r,g,b], "tone": [r,g,b], "strength": 1, "level": true}, linear colours; face and edge as in model.glb, tone = the face's new colour, strength = how clearly the grain shows. level = on upright sheets the grain runs level, else along the longer side. Take all three from the maker's photo.
+// machine.json: "wood": {"face": [r,g,b], "edge": [r,g,b], "tone": [r,g,b], "strength": 1, "level": true}, linear colours; face and edge as in model.glb (one colour, or a list of them), tone = the face's new colour, strength = how clearly the grain shows. level = on upright sheets the grain runs level, else along the longer side. Take all three from the maker's photo.
 const near=(a,b)=>a&&b&&a.every((v,i)=>Math.abs(v-b[i])<.004);
+const any=(w,c)=>Array.isArray(w?.[0])?w.some(x=>near(x,c)):near(w,c);      // one colour or a list of them
 export function woodMaterials(wood,model){
   const kind=new Map();
-  model.materials.forEach((m,i)=>{const c=m.pbrMetallicRoughness?.baseColorFactor?.slice(0,3); if(near(wood.face,c)) kind.set(i,"face"); else if(near(wood.edge,c)) kind.set(i,"edge")});
+  model.materials.forEach((m,i)=>{const c=m.pbrMetallicRoughness?.baseColorFactor?.slice(0,3); if(any(wood.face,c)) kind.set(i,"face"); else if(any(wood.edge,c)) kind.set(i,"edge")});
   return kind;
 }
 // Which way a sheet lies: its normal is the direction with the most surface, the grain runs along its longer side.

@@ -49,7 +49,7 @@ for(const p of motion.parts){const own=p.name===mm.knob?.part||p.spin||p.button!
   if (art) (g.art ||= []).push(art.group);
   const seen=looked.has(p.name)?(boxes[p.name]??=new THREE.Box3()):null, home=new THREE.Matrix4().fromArray(p.m), nm=new THREE.Matrix3().getNormalMatrix(home), V=new THREE.Vector3();
   const sheet=[];
-  for(const pr of G.meshes[G.nodes[p.n].mesh].primitives){const id=pr.attributes.POSITION; if(!prim.has(id)) prim.set(id,[arr(id),arr(pr.attributes.NORMAL),arr(pr.indices)]); const [P,N,I]=prim.get(id), P2=new Float32Array(P.length), N2=new Float32Array(N.length);
+  for(const pr of G.meshes[G.nodes[p.n].mesh].primitives){const id=pr.attributes.POSITION+"|"+pr.attributes.NORMAL+"|"+pr.indices; if(!prim.has(id)) prim.set(id,[arr(pr.attributes.POSITION),arr(pr.attributes.NORMAL),arr(pr.indices)]); const [P,N,I]=prim.get(id), P2=new Float32Array(P.length), N2=new Float32Array(N.length);
     for(let k=0;k<P.length;k+=3){V.fromArray(P,k).applyMatrix4(home).toArray(P2,k); box.expandByPoint(V); seen?.expandByPoint(V); V.fromArray(N,k).applyMatrix3(nm).normalize().toArray(N2,k)} const m=pr.material??0; if(art?.omit.has(m)) continue; if(!g.by.has(m)) g.by.set(m,[]); const piece=[P2,N2,art ? art.indices(m,P2,I) : I]; g.by.get(m).push(piece); if(wooden.has(m)) sheet.push(piece)}
   if(sheet.length){const f=WOOD.sheetFrame(sheet,p.name,THREE,mm.wood.level); for(const q of sheet) q[3]=WOOD.grainOf(q[0],f)}}
 const moving=[], everything=[];
