@@ -47,7 +47,7 @@ for(const {sim} of index.simulations) {
   const run=JSON.parse(gunzipSync(read(base+"run.json.gz")));
   assert.ok(machine && run.end>0 && gunzipSync(read(base+"print.gcode.gz")).length);
   for(const [axis,[dt,dp]] of Object.entries(run.axes)) {
-    assert.ok(machine.axes[axis] && dt.length && dt.length===dp.length,axis);
+    assert.ok((machine.axes[axis] || (machine.tools && /^e\d+$/.test(axis))) && dt.length && dt.length===dp.length,axis);
   }
   for(const signal of Object.keys(run.leds||{})) assert.ok(machine.lamps.some(l=>l.signal===signal),signal);
   console.log(sim,run.end,"seconds");

@@ -1,0 +1,17 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the Printrbot Go 1408 by Printrbot",
+ "name": "Printrbot Go 1408",
+ "maker": "Printrbot",
+ "source": "",
+ "check": {
+  "on": "2026-12-28",
+  "model_sha256": "d52ba46967c025e0713441c28a0e236ccd9b527c07e588c45f68c9cf8e53e8e2",
+  "source_sha256": "c740cc58963de0bfcdcba46738f76a507084fa90aab65e5f617d5c03546550b6",
+  "design_sha256": "e3df7b57248e70c38b18ac7784c45f3266660c027d7fe06eaa149085b7f580f6",
+  "parts_compared_with_design": 103,
+  "unchanged_parts": 103,
+  "bought_parts_replaced": 84,
+  "differences": []
+ }
+}

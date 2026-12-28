@@ -1,0 +1,30 @@
+{
+ "title": "3DBenchy in three colours on a Printrbot Go Large",
+ "model": "printrbot-go-large",
+ "about": "Three nozzles side by side: orange hull, white cabin, blue deck, with a tower to wipe them. A simulated Printrboard with its Extrudrboard runs Marlin 2.1.3, built for this museum; Printrbot's own firmware for three nozzles hasn't turned up. Multi-part 3DBenchy by Creative Tools / NTI, CC0.",
+ "start": 0,
+ "colours": [
+  "#E8792B",
+  "#F2F2EE",
+  "#1F4E9E"
+ ],
+ "body": "Hull",
+ "chapters": [
+  [
+   "Deck",
+   8.45
+  ],
+  [
+   "Cabin",
+   15.65
+  ],
+  [
+   "Roof",
+   35.05
+  ],
+  [
+   "Chimney",
+   40.45
+  ]
+ ]
+}
