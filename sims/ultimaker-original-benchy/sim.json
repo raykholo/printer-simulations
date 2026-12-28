@@ -1,0 +1,14 @@
+{
+ "title": "3DBenchy on an Ultimaker Original",
+ "model": "ultimaker-original",
+ "about": "Ultimaker’s Marlin 1.0.0 reads the boat from an SD card on a simulated ATmega2560. Two crossed rods carry the nozzle while the acrylic bed drops one layer at a time.",
+ "start": 0,
+ "colour": "#eb6025",
+ "body": "Hull",
+ "chapters": [
+  ["Deck", 8.45],
+  ["Cabin", 15.65],
+  ["Roof", 35.05],
+  ["Chimney", 40.45]
+ ]
+}

@@ -20,18 +20,52 @@ def load(d):
         "the part's triangles in mm, in the machine's own axes, before any axis moves"
         M=np.array(p["m"],float).reshape(4,4).T; return np.concatenate([acc(q["attributes"]["POSITION"]).astype(float)[acc(q["indices"]).ravel()].reshape(-1,3,3) for q in G["meshes"][G["nodes"][p["n"]]["mesh"]]["primitives"]])@M[:3,:3].T+M[:3,3]
     return P,tri
-def ends(t):
-    "a wire is a tube with two flat round ends: [(middle, direction, rim points)], found as the flat discs as wide as the tube"
+def square_cap(t,face,normal,r):
+    """Four equal edges, two equal diagonals and a shaft behind each corner."""
+    q=np.unique(face.reshape(-1,3).round(4),axis=0)
+    # A triangulation fan can also include the centre of the square.
+    if len(q)==5:
+        q=q[np.linalg.norm(q-q.mean(0),axis=1)>1e-3]
+    if len(q)!=4: return None
+    # For a long square prism 2*volume/surface approaches half the side.
+    lengths=np.sort(np.linalg.norm(q[:,None]-q,axis=2)[np.triu_indices(4,1)])
+    side=lengths[:4].mean()
+    if not 1.8*r<side<2.2*r or not np.allclose(lengths,side*np.array([1]*4+[np.sqrt(2)]*2),rtol=.01):
+        return None
+    # Reject square patches along a bend. All four rim vertices must have
+    # incident edges running back along the wire, perpendicular to the cut.
+    for corner in q:
+        delta=t-corner
+        near=np.linalg.norm(delta,axis=2).min(1)<1e-3
+        edges=delta[near].reshape(-1,3)
+        length=np.linalg.norm(edges,axis=1)
+        if not np.any((length>1e-3)&(edges@normal<-.999*length)): return None
+    return q.mean(0),normal,q
+
+def ends(t,faces=None):
+    """Return radius and (centre, normal, rim) for round or square cuts.
+    If requested, also collect the cut triangles for other wires to meet."""
     n=np.cross(t[:,1]-t[:,0],t[:,2]-t[:,0]); a=np.linalg.norm(n,axis=1); ok=a>1e-9; t,n,a=t[ok],n[ok]/a[ok][:,None],a[ok]/2
     r=2*abs(np.einsum("ij,ij->i",t[:,0],np.cross(t[:,1],t[:,2])).sum()/6)/a.sum(); out=[]; left=np.ones(len(t),bool); d=np.einsum("ij,ij->i",n,t[:,0])
     for i in np.argsort(-a):
         if not left[i]: continue
         left[i]=False; g=np.where((n@n[i]>.9995)&(np.abs(d-d[i])<.2*r))[0]
         if a[g].sum()<.72*np.pi*r*r: continue
-        g=g[(np.linalg.norm(t[g]-t[i,0],axis=2).max(1)<2.6*r)&(np.abs(t[g]@n[i]-d[i]).max(1)<.02*r+1e-3)]
+        g=g[np.abs(t[g]@n[i]-d[i]).max(1)<.02*r+1e-3]
+        span=np.linalg.norm(t[g]-t[i,0],axis=2).max(1)
+        # The opposite corner of a square is about 2*sqrt(2)*r away.
+        wide=g[span<3.1*r]
+        if len(wide) in (2,4):
+            cap=square_cap(t,t[wide],n[i],r)
+            if cap is not None:
+                if faces is not None: faces.extend(t[wide])
+                out.append(cap); left[wide]=False; continue
+        g=g[span<2.6*r]
         if a[g].sum()<.72*np.pi*r*r: continue
         q=t[g].reshape(-1,3); m=(q.max(0)+q.min(0))/2; rim=np.unique(q.round(4),axis=0); rr=np.linalg.norm(rim-m,axis=1); left[g]=False
-        if rr.max()<1.25*r and rr.max()>.8*r: out.append((m,n[i],rim[rr>.7*rr.max()]))
+        if rr.max()<1.25*r and rr.max()>.8*r:
+            if faces is not None: faces.extend(t[g])
+            out.append((m,n[i],rim[rr>.7*rr.max()]))
     return r,out
 def distance(P,t):
     "from each point to the nearest of the triangles"
@@ -74,17 +108,30 @@ def check(d,machine,listing=False):
     def tris(p):
         if p["n"] not in T: T[p["n"]]=tri(p); q=T[p["n"]].reshape(-1,3); box[p["n"]]=(q.min(0),q.max(0))
         return T[p["n"]]
+    # At a split, a core can meet the cut face of a jacket. Its side wall
+    # must not count as a connection, even when another wire runs alongside.
+    caps={}
+    cuts={}
+    for w in wires:
+        faces=[]
+        cuts[w["n"]]=ends(tris(w),faces)[1]
+        caps[w["n"]]=np.asarray(faces)
     def reach(w,e,p,at):
         "from this end of the wire to the part, in this place of the machine"
         t=tris(p); s=(shift(w,at)-shift(p,at)).round(6); m,_,rim=e; key=(w["n"],*m,p["n"],*s)
-        if key not in seen: seen[key]=gauge(t,box[p["n"]],s,m,rim)
+        if key not in seen:
+            if p["n"] in caps:
+                seen[key]=float(distance(rim+s,caps[p["n"]]).min())
+            else:
+                seen[key]=gauge(t,box[p["n"]],s,m,rim)
         return seen[key]
     def nearest(w,e,at,pattern):
         # When many strands enter one mouth, only measure meshes whose
         # bounding box could improve the best rim-to-surface distance.
         candidates=[]
-        for p in rest:
-            if not pattern.search(p["name"]): continue
+        for p in P["parts"]:
+            if p["n"]==w["n"] or not pattern.search(p["name"]): continue
+            if p["n"] in caps and not len(caps[p["n"]]): continue
             tris(p)
             lo,hi=box[p["n"]]
             centre,_,rim=e
@@ -135,7 +182,7 @@ def check(d,machine,listing=False):
             for m,(g,n) in zip(now,pick):
                 if g>gap: bad.append(f"{c['name']}: its end at {np.round(m,1).tolist()} is {g:.1f} mm from {n} (place {i+1} of {len(places)})")
     for w in wires:
-        r,E=ends(tris(w))
+        E=cuts[w["n"]]
         if len(E)!=2: bad.append(f"{w['name']}: {len(E)} flat ends found instead of 2"); continue
         if listing:
             for e in E:
@@ -149,7 +196,7 @@ def check(d,machine,listing=False):
         for e,((g,n),i) in zip(E,pick):
             if g>gap: bad.append(f"{w['name']}: its end at {np.round(e[0],1).tolist()} is {g:.1f} mm from {n}"+(f" (place {i+1} of {len(places)})" if i else ""))
     bad+=[f"wires.ends: no wire is called {r[0].pattern}" for i,r in enumerate(rules) if i not in used and not listing]
-    if not listing: print("wire ends: this model has no wires" if not wires and not cables else f"wire ends: {len(wires)} wires and {cables} bending cables, both ends, {len(places)} places: "+(f"{len(bad)} faults" if bad else f"all reach their part, largest gap {worst:.2f} mm")+f" (allowed {gap})")
+    if not listing: print("wire ends: this model has no wires" if not wires and not cables else f"wire ends: {len(wires)} wires and {cables} bending cables, both ends, {len(places)} places: "+(f"{len(bad)} fault"+("s" if len(bad)!=1 else "") if bad else f"all reach their part, largest gap {worst:.2f} mm")+f" (allowed {gap})")
     return bad
 if __name__=="__main__":
     a=[x for x in sys.argv[1:] if x!="--list"]; bad=check(a[0],json.loads(Path(a[1] if len(a)>1 else Path(a[0])/"machine.json").read_text()),"--list" in sys.argv); print("\n".join(bad)); sys.exit(1 if bad else 0)
