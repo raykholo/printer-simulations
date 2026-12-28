@@ -1,6 +1,7 @@
 {
  "simulations": [
   {"sim":"ultimaker-original-benchy","title":"3DBenchy on an Ultimaker Original","printer":"Ultimaker Original","firmware":"Ultimaker's own Marlin","board":"its Arduino Mega","length":"58 min print of 3DBenchy","by":"Creative Tools and NTI Group"},
+  {"sim": "thing-o-matic-benchy", "title": "3DBenchy on a MakerBot Thing-O-Matic", "printer": "MakerBot Thing-O-Matic", "firmware": "MakerBot's own firmware", "board": "its two Gen4 processors", "length": "36 min print, then the belt carries it out", "card_at": 2061, "covers": true, "by": "Creative Tools and NTI Group"},
   {"sim": "simple-metal-benchy", "title": "3DBenchy on a Printrbot Simple Metal", "printer": "Printrbot Simple Metal", "firmware": "Printrbot's own firmware", "board": "its Printrboard", "length": "1 h 05 min print of 3DBenchy", "by": "Creative Tools and NTI Group"},
   {"sim": "printrbot-play-benchy-stock", "title": "3DBenchy on a Printrbot Play", "printer": "Printrbot Play", "firmware": "Printrbot's own firmware", "board": "its Printrboard", "length": "1 h 32 min print", "by": "raykholo"},
   {"sim": "printrbot-play-benchy", "title": "The same boat, faster with Klipper", "card": "3DBenchy on a Printrbot Play, fast with Klipper", "printer": "Printrbot Play", "firmware": "Klipper", "board": "SKR Mini E3 V2", "length": "57 min print", "card_at": 2450, "by": "raykholo"}
@@ -8,6 +9,7 @@
  "models": [
   {"model": "simple-metal", "title": "Printrbot Simple Metal", "about": "Slide the bed and move the arm by hand"},
   {"model": "printrbot-play", "title": "Printrbot Play", "about": "Move X, Y and Z by hand"},
+  {"model": "thing-o-matic", "title": "MakerBot Thing-O-Matic", "about": "Move X, Y, Z and the conveyor by hand", "covers": true},
   {"model": "ultimaker-original", "title": "Ultimaker Original", "about": "Move X, Y, Z and the feeder by hand"},
   {"model": "e3d-toolchanger", "title": "E3D ToolChanger", "about": "CoreXY with four tools, move X, Y and Z by hand"},
   {"model": "reprap-darwin", "title": "RepRap Darwin", "about": "The first RepRap, move X, Y and Z by hand"},

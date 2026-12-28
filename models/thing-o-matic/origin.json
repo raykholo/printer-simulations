@@ -1,0 +1,17 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the MakerBot Thing-O-Matic by MakerBot Industries",
+ "name": "MakerBot Thing-O-Matic",
+ "maker": "MakerBot Industries",
+ "source": "",
+ "check": {
+  "on": "2026-12-28",
+  "model_sha256": "9cdc7238024332cb8f15ee4f5bc005a3f022f57837e494e585f446d882752387",
+  "source_sha256": "5d06bc630eb5bae2d44d5c533969c7090e71e36a22c56bdd04228c267711236e",
+  "design_sha256": "bb90f6ab8fc3b9cf14d03e3a2b3448b4dc833eb97aa471a6add4dc26f6591e7d",
+  "parts_compared_with_design": 70,
+  "unchanged_parts": 70,
+  "bought_parts_replaced": 0,
+  "differences": []
+ }
+}

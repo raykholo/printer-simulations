@@ -1,0 +1,54 @@
+{
+ "title": "3DBenchy on a MakerBot Thing-O-Matic",
+ "model": "thing-o-matic",
+ "firmware": "MakerBot's own Gen4 firmware, 3.0 and 3.1",
+ "firmwarePage": true,
+ "dcExtruder": true,
+ "conveyor": {
+  "start": 2135.641447,
+  "end": 2149.6555647,
+  "ramp": {
+   "axle": [
+    -80.3,
+    200.75
+   ],
+   "lift": [
+    28,
+    46,
+    4.1
+   ],
+   "tip": [
+    60,
+    76
+   ],
+   "angle": 55,
+   "out": 2.4
+  }
+ },
+ "about": "The motherboard runs Gen4 3.0 and the ATmega328P tool board runs 3.1. The MK5 feeds ABS at one speed. After the belt cools, it carries the boat out.",
+ "start": 0,
+ "colour": "#149bcc",
+ "body": "Raft",
+ "chapters": [
+  [
+   "Hull",
+   1.3
+  ],
+  [
+   "Deck",
+   9.3
+  ],
+  [
+   "Cabin",
+   16.5
+  ],
+  [
+   "Roof",
+   36.1
+  ],
+  [
+   "Chimney",
+   41.3
+  ]
+ ]
+}
