@@ -3,13 +3,221 @@
  "title": "Recreation of the Ultimaker Original by Ultimaker",
  "name": "Ultimaker Original",
  "maker": "Ultimaker",
- "source": "Ultimaker, umo-m1-stock-import.sc",
+ "source": "Ultimaker, Total UMOr.STEP (CC BY-NC 3.0)",
  "check": {
   "on": "2026-12-27",
-  "model_sha256": "2d0b14eaa9fc482a4807692dbab9a36d385f5181e65cade911f80cccc3ba224c",
+  "model_sha256": "24341846e4be9b4a44e3ef512e7eebe36dbba1b22f020a101ea1e8b65afeeab1",
   "source_sha256": "91bd2cc1a84d6c421e2a91158948d090761ff41dc88519a962ed125046f7ea8f",
-  "unchanged_parts": 798,
-  "bought_parts_replaced": 0,
-  "differences": []
+  "design_sha256": "a6109838bd985b008aeea3235884ad41c3af98d2a1113c541735903a7c898268",
+  "parts_compared_with_design": 294,
+  "unchanged_parts": 304,
+  "bought_parts_replaced": 455,
+  "differences": [
+   {
+    "part": "Cut-Revolve1",
+    "what": "Show the internal Tr12×3 thread as a cosmetic thread.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Chamfer1 (4)",
+    "what": "Show the external Tr12×3 thread as a cosmetic thread.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Main Board Basis-1-solid1",
+    "what": "Use the maker’s 1.5.7 PCB layout in place of the simplified mechanical board.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Boss-Extrude2 (4)",
+    "what": "Join the heater leads into the paired head harness.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Boss-Extrude3[1]",
+    "what": "Join the heater leads into the paired head harness.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep1 (5)",
+    "what": "Join the heater leads into the paired head harness.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Boss-Extrude3[2]",
+    "what": "Join the heater leads into the paired head harness.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep2 (5)",
+    "what": "Join the heater leads into the paired head harness.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep3",
+    "what": "Join the heater leads into the paired head harness.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep4",
+    "what": "Join the heater leads into the paired head harness.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep5",
+    "what": "Join the heater leads into the paired head harness.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Boss-Extrude4",
+    "what": "Join the heater leads into the paired head harness.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep1 (6)",
+    "what": "Dress the sensor wires together to the 1072 transmitter.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep2 (6)",
+    "what": "Dress the sensor wires together to the 1072 transmitter.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep3 (2)",
+    "what": "Dress the sensor wires together to the 1072 transmitter.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep4 (2)",
+    "what": "Dress the sensor wires together to the 1072 transmitter.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep5 (2)",
+    "what": "Dress the sensor wires together to the 1072 transmitter.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Boss-Extrude4 (2)",
+    "what": "Dress the sensor wires together to the 1072 transmitter.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Red Wire",
+    "what": "Turn the original fan lead toward the head.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Blue Wire",
+    "what": "Turn the original fan lead toward the head.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Flex1",
+    "what": "Replace the fixed bend with a tube that follows the head.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "<1041-A2P-A>-<Boss-Extrude1>",
+    "what": "Keep the standalone gear and remove the copy inside motor 1017.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Imported1 (12)",
+    "what": "Replace the right copy of F with arm E.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Ø3.1 (3.1) Diameter Hole1",
+    "what": "Remove the second left panel from the right wall.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Fillet2",
+    "what": "Remove the second right panel from the left wall.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Boss-Extrude1 (3)",
+    "what": "Use the 6 mm bottom cap in place of the extra 4 mm top cap.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Boss-Extrude1 (3)",
+    "what": "Use the 6 mm bottom cap in place of the extra 4 mm top cap.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Boss-Extrude1 (3)",
+    "what": "Use the 6 mm bottom cap in place of the extra 4 mm top cap.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Boss-Extrude1 (3)",
+    "what": "Use the 6 mm bottom cap in place of the extra 4 mm top cap.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep1",
+    "what": "Replace the straight lead with a soldered end and an insulated run to the plug.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep2",
+    "what": "Replace the straight lead with a soldered end and an insulated run to the plug.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep1 (2)",
+    "what": "Replace the straight lead with a soldered end and an insulated run to the plug.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep2 (2)",
+    "what": "Replace the straight lead with a soldered end and an insulated run to the plug.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep1 (3)",
+    "what": "Replace the straight lead with a soldered end and an insulated run to the plug.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep2 (3)",
+    "what": "Replace the straight lead with a soldered end and an insulated run to the plug.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep1 (4)",
+    "what": "Replace the straight lead with a soldered end and an insulated run to the plug.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep2 (4)",
+    "what": "Replace the straight lead with a soldered end and an insulated run to the plug.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep1 (2)",
+    "what": "Replace the straight lead with a soldered end and an insulated run to the plug.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep2 (2)",
+    "what": "Replace the straight lead with a soldered end and an insulated run to the plug.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep1",
+    "what": "Replace the straight lead with a soldered end and an insulated run to the plug.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Sweep2",
+    "what": "Replace the straight lead with a soldered end and an insulated run to the plug.",
+    "evidence": "maker-file"
+   }
+  ]
  }
 }

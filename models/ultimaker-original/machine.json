@@ -1,6 +1,6 @@
 {
  "title": "Ultimaker Original",
- "credit": "Ultimaker design, CC BY-NC 3.0. Motion by the Printer Museum. Arduino Mega, CC BY-SA 4.0. Shield 1.5.7, GPL-3.0. Non-commercial use only.",
+ "credit": "CAD by Ultimaker, CC BY-NC 3.0, non-commercial use only. Changed: joints, cables, screws and belts added by the Printer Museum. Arduino Mega by Arduino, CC BY-SA 4.0.",
  "note": "Home uses the rigid CAD limits. Actual switch trips, fan speeds and knob stroke are unknown. Feeder rotation assumes the X motor microstep count. Lamp functions and colours are inferred from the board layout.",
  "axes": {
   "x": {
@@ -136,13 +136,13 @@
    "on": true
   },
   "Covers": {
-   "names": "Electronics cover|113[12]-folded|Fold1$|^Cut-Extrude2 \\(13\\)",
+   "names": "Electronics cover|113[12]-folded|Fold1$|^Cut-Extrude2 \\(13\\)|^Cut-Extrude1 \\(8\\)$",
    "label": "Covers",
    "on": true
   },
   "Housing": {
    "names": "^100[2456] .*Panel",
-   "label": "Panels",
+   "label": "Front, sides and top",
    "on": true
   }
  },
