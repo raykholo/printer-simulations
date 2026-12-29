@@ -148,3 +148,7 @@ and a unique signal name stays on in both model and recording views.
 For active-high recorded outputs, `pack_run.py --signals led1,led2,led3,led4,play`
 copies those named signal events to `run.leds`. A lamp with `heater` set to a
 heater name follows its duty when the run has no separate LED track.
+
+## Links
+
+Share `sims/NAME/` or `models/NAME/`, with `?t=SECONDS` for a moment: each of those pages has its own preview picture. `view/?sim=NAME` goes on to that page by itself; only a page inside another page (`&embed=1`) stays there. Every new simulation or model needs its own `card.jpg` from `tools/cards.mjs`; `tools/pages.py` stops without one.

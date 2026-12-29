@@ -37,7 +37,10 @@ def paired(s):      # the viewer's files get an address with their own fingerpri
     m=re.search(r'(<script type="importmap">)(.*?)(</script>)',s); j=json.loads(m[2]); j["imports"].update({f"./{n}":f"./{n}?v={h(n)}" for n in ("screens.js","board.js","attributes.js","routes.js","delta.js","wood.js","finish.js","shade.js","thread.js","live/viewer.mjs","live/events.mjs")})
     return s[:m.start(2)]+json.dumps(j,separators=(",",":"))+s[m.end(2):]
 view=paired(view)
-put("index.html",withcard((R/"index.html").read_text(),card(*HOME))); view=withcard(view,card(*HOME)); put("view/index.html",view)
+put("index.html",withcard((R/"index.html").read_text(),card(*HOME))); view=withcard(view,card(*HOME))
+# view/?sim=NAME can only ever show the site's card, so it goes on to that printer's own page and whatever stands in the address bar shares the right picture.
+GO="<!--own page--><script>(function(){var P="+json.dumps({k:[x[k] for x in J[k+"s" if k=="model" else "simulations"]] for k in ("sim","model")},separators=(",",":"))+",q=new URLSearchParams(location.search),k=q.get('sim')?'sim':'model',n=q.get(k);if(!q.has('embed')&&!q.has('site')&&P[k].indexOf(n)>=0){q.delete(k);var s=q.toString();location.replace('../'+k+'s/'+n+'/'+(s?'?'+s:'')+location.hash)}})()</script><!--/own page-->"
+view=re.sub("<!--own page-->.*?<!--/own page-->","",view,flags=re.S); put("view/index.html",view.replace('<meta charset="utf-8">','<meta charset="utf-8">'+GO,1))
 def page(kind,name,title,about):
     d=f"{kind}s/{name}/"; s=withcard(view,card(title,about,d,d+"card.jpg")); s=re.sub("<title>.*?</title>",lambda _:f"<title>{html.escape(title)}</title>",s,count=1)
     put(d+"index.html",s.replace('<meta charset="utf-8">','<meta charset="utf-8"><base href="../../view/">',1).replace('<link rel="stylesheet"',f"<script>window.SIM_PAGE={json.dumps({kind:name})}</script><link rel=\"stylesheet\"",1))
