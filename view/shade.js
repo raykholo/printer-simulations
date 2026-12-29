@@ -13,7 +13,8 @@ float ring(vec3 P,vec3 N,float R,float turn){float s=0.; vec2 k=R/(-P.z*lens*2.)
 vec3 face(vec2 u,vec3 P){vec3 l=P-at(u-vec2(px.x,0)), r=at(u+vec2(px.x,0))-P, b=P-at(u-vec2(0,px.y)), t=at(u+vec2(0,px.y))-P; return normalize(cross(abs(l.z)<abs(r.z)?l:r,abs(b.z)<abs(t.z)?b:t));}
 float bend(vec2 o,vec3 P){vec3 a=at(vUv-o), b=at(vUv+o); if(max(abs(a.z-P.z),abs(b.z-P.z))>-P.z*.006) return 0.; return dot(face(vUv+o,b)-face(vUv-o,a),vec3(sign(o),0.));}      // how far the surface turns away on both sides
 void main(){float d=texture2D(tDepth,vUv).x; if(d>=1.){gl_FragColor=vec4(1.,0.,0.,1.); return;}
- vec3 P=at(vUv), N=face(vUv,P); float edge=smoothstep(.7,1.4,max(bend(vec2(px.x*1.5,0),P),bend(vec2(0,px.y*1.5),P))); float turn=hash(gl_FragCoord.xy), z=-P.z;
+ vec3 P=at(vUv), N=face(vUv,P); float edge=smoothstep(.7,1.4,max(bend(vec2(px.x*2.,0),P),bend(vec2(0,px.y*2.),P)));   // whole pixels: half a pixel lies between two and drew stripes over flat plates
+ float turn=hash(gl_FragCoord.xy), z=-P.z;
  float small=ring(P,N,clamp(z*.0075,.35,9.),turn), big=ring(P,N,clamp(z*.034,1.5,45.),fract(turn+.5));
  gl_FragColor=vec4(clamp(1.-small*1.55,0.,1.)*clamp(1.-big*1.25,0.,1.),edge,0.,1.);}`;
 const LAY=POS+`uniform sampler2D tShade; uniform float strength;
