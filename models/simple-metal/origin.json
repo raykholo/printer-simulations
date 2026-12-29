@@ -5,65 +5,42 @@
  "maker": "Printrbot",
  "source": "Printrbot, Simple Metal STEP",
  "check": {
-  "on": "2026-12-27",
-  "model_sha256": "6d089d4f76ff50eb5f6db7ca82e56ea828045c5a8932fc72b78c74a028880efa",
+  "on": "2026-12-28",
+  "model_sha256": "81131b68c406284aa48c00e36fed3b2cdbc4b55aac02573388ca742bc4492852",
   "source_sha256": "b93c7293e1a4cb6adee428dbdfd198c4b457bcc6bd024a1929d303b4f88e30de",
-  "unchanged_parts": 90,
-  "bought_parts_replaced": 149,
+  "design_sha256": "17135086c9b78e86471d3e4f73f4cce65906e1895fa58888930d4dc3ce4f94a4",
+  "parts_compared_with_design": 73,
+  "unchanged_parts": 122,
+  "bought_parts_replaced": 121,
   "differences": [
    {
-    "part": "ELECTRONICS BOARD",
-    "what": "plain block; now the real Printrboard F4",
+    "part": "S-M2-1ZI",
+    "what": "One insert remains at this duplicated X switch seat.",
     "evidence": "maker-file"
    },
    {
-    "part": "ENDSTOP (2)",
-    "what": "button is a part of its own that moves, with its seat in the switch",
+    "part": "S-M2-1ZI",
+    "what": "One insert remains at the second duplicated X switch seat.",
     "evidence": "maker-file"
-   },
-   {
-    "part": "Z Rod Coupler",
-    "what": "the shared spiral coupler, 5 x 6.35, 19 x 25",
-    "evidence": "owner-photo"
-   },
-   {
-    "part": "Z Sensor",
-    "what": "probe with thread, cap, label and lead; drawn as a plain rod",
-    "evidence": "maker-photo"
-   },
-   {
-    "part": "UBIS HOT END",
-    "what": "heater drawn as a block; now the composite Ubis with its wrap and leads",
-    "evidence": "maker-photo"
-   },
-   {
-    "part": "UBIS HOT END (3)",
-    "what": "brass tip from the shared composite Ubis: same cone, finer mesh",
-    "evidence": "maker-photo"
-   },
-   {
-    "part": "UBIS HOT END (3)",
-    "what": "brass tip from the shared composite Ubis: same cone, finer mesh",
-    "evidence": "maker-photo"
    },
    {
     "part": "Machined Extruder V3",
-    "what": "drawn filament; the viewer draws its own",
+    "what": "The machine is shown unloaded. The sample filament is omitted.",
     "evidence": "maker-file"
    },
    {
     "part": "Machined Extruder V3 (2)",
-    "what": "drive gear and collar as parts that turn",
+    "what": "A toothed hob and collar replace the smooth feed wheel.",
     "evidence": "maker-file"
    },
    {
     "part": "Component75",
-    "what": "drawn twice in the maker's file at the same place (Component71); here once",
+    "what": "The right bar end occurs twice in the import. One remains.",
     "evidence": "maker-file"
    },
    {
     "part": "Component75",
-    "what": "drawn twice in the maker's file at the same place (Component71); here once",
+    "what": "The left bar end occurs twice in the import. One remains.",
     "evidence": "maker-file"
    }
   ]

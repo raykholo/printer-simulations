@@ -1,53 +1,3529 @@
 {
+ "wires": {
+  "are": "^(?:E\\ motor\\ lead|E\\ motor\\ lead\\ 1|E\\ motor\\ lead\\ 1\\ bend\\ 1|E\\ motor\\ lead\\ 2|E\\ motor\\ lead\\ 2\\ bend\\ 1|E\\ motor\\ lead\\ 3|E\\ motor\\ lead\\ 3\\ bend\\ 1|E\\ motor\\ lead\\ entry|E\\ motor\\ lead\\ turn|E\\-MOT\\ wire\\ 1|E\\-MOT\\ wire\\ 1\\ 1|E\\-MOT\\ wire\\ 1\\ 1\\ bend\\ 1|E\\-MOT\\ wire\\ 1\\ 2|E\\-MOT\\ wire\\ 1\\ 2\\ bend\\ 1|E\\-MOT\\ wire\\ 1\\ 3|E\\-MOT\\ wire\\ 1\\ 3\\ bend\\ 1|E\\-MOT\\ wire\\ 1\\ 4|E\\-MOT\\ wire\\ 1\\ 4\\ bend\\ 1|E\\-MOT\\ wire\\ 1\\ 5|E\\-MOT\\ wire\\ 1\\ 5\\ bend\\ 1|E\\-MOT\\ wire\\ 1\\ 6|E\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 1|E\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 2|E\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 3|E\\-MOT\\ wire\\ 1\\ 7|E\\-MOT\\ wire\\ 1\\ 7\\ bend\\ 1|E\\-MOT\\ wire\\ 2|E\\-MOT\\ wire\\ 2\\ 1|E\\-MOT\\ wire\\ 2\\ 1\\ bend\\ 1|E\\-MOT\\ wire\\ 2\\ 2|E\\-MOT\\ wire\\ 2\\ 2\\ bend\\ 1|E\\-MOT\\ wire\\ 2\\ 3|E\\-MOT\\ wire\\ 2\\ 3\\ bend\\ 1|E\\-MOT\\ wire\\ 2\\ 4|E\\-MOT\\ wire\\ 2\\ 4\\ bend\\ 1|E\\-MOT\\ wire\\ 2\\ 5|E\\-MOT\\ wire\\ 2\\ 5\\ bend\\ 1|E\\-MOT\\ wire\\ 2\\ 6|E\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 1|E\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 2|E\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 3|E\\-MOT\\ wire\\ 2\\ 7|E\\-MOT\\ wire\\ 2\\ 7\\ bend\\ 1|E\\-MOT\\ wire\\ 3|E\\-MOT\\ wire\\ 3\\ 1|E\\-MOT\\ wire\\ 3\\ 1\\ bend\\ 1|E\\-MOT\\ wire\\ 3\\ 2|E\\-MOT\\ wire\\ 3\\ 2\\ bend\\ 1|E\\-MOT\\ wire\\ 3\\ 3|E\\-MOT\\ wire\\ 3\\ 3\\ bend\\ 1|E\\-MOT\\ wire\\ 3\\ 4|E\\-MOT\\ wire\\ 3\\ 4\\ bend\\ 1|E\\-MOT\\ wire\\ 3\\ 5|E\\-MOT\\ wire\\ 3\\ 5\\ bend\\ 1|E\\-MOT\\ wire\\ 3\\ 6|E\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 1|E\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 2|E\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 3|E\\-MOT\\ wire\\ 3\\ 7|E\\-MOT\\ wire\\ 3\\ 7\\ bend\\ 1|E\\-MOT\\ wire\\ 4|E\\-MOT\\ wire\\ 4\\ 1|E\\-MOT\\ wire\\ 4\\ 1\\ bend\\ 1|E\\-MOT\\ wire\\ 4\\ 2|E\\-MOT\\ wire\\ 4\\ 2\\ bend\\ 1|E\\-MOT\\ wire\\ 4\\ 3|E\\-MOT\\ wire\\ 4\\ 3\\ bend\\ 1|E\\-MOT\\ wire\\ 4\\ 4|E\\-MOT\\ wire\\ 4\\ 4\\ bend\\ 1|E\\-MOT\\ wire\\ 4\\ 5|E\\-MOT\\ wire\\ 4\\ 5\\ bend\\ 1|E\\-MOT\\ wire\\ 4\\ 6|E\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 1|E\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 2|E\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 3|E\\-MOT\\ wire\\ 4\\ 7|E\\-MOT\\ wire\\ 4\\ 7\\ bend\\ 1|FAN1\\ wire\\ 1|FAN1\\ wire\\ 1\\ 1|FAN1\\ wire\\ 1\\ 1\\ bend\\ 1|FAN1\\ wire\\ 1\\ 2|FAN1\\ wire\\ 1\\ 2\\ bend\\ 1|FAN1\\ wire\\ 1\\ 3|FAN1\\ wire\\ 1\\ 3\\ bend\\ 1|FAN1\\ wire\\ 1\\ 4|FAN1\\ wire\\ 1\\ 4\\ bend\\ 1|FAN1\\ wire\\ 1\\ 5|FAN1\\ wire\\ 1\\ 5\\ bend\\ 1|FAN1\\ wire\\ 1\\ 6|FAN1\\ wire\\ 1\\ 6\\ bend\\ 1|FAN1\\ wire\\ 1\\ 6\\ bend\\ 2|FAN1\\ wire\\ 1\\ 6\\ bend\\ 3|FAN1\\ wire\\ 1\\ 6\\ bend\\ 4|FAN1\\ wire\\ 1\\ 7|FAN1\\ wire\\ 1\\ 7\\ bend\\ 1|FAN1\\ wire\\ 1\\ 7\\ bend\\ 2|FAN1\\ wire\\ 1\\ 7\\ bend\\ 3|FAN1\\ wire\\ 1\\ 7\\ bend\\ 4|FAN1\\ wire\\ 1\\ 8|FAN1\\ wire\\ 1\\ 8\\ bend\\ 1|FAN1\\ wire\\ 1\\ 8\\ bend\\ 2|FAN1\\ wire\\ 2|FAN1\\ wire\\ 2\\ 1|FAN1\\ wire\\ 2\\ 1\\ bend\\ 1|FAN1\\ wire\\ 2\\ 2|FAN1\\ wire\\ 2\\ 2\\ bend\\ 1|FAN1\\ wire\\ 2\\ 3|FAN1\\ wire\\ 2\\ 3\\ bend\\ 1|FAN1\\ wire\\ 2\\ 4|FAN1\\ wire\\ 2\\ 4\\ bend\\ 1|FAN1\\ wire\\ 2\\ 5|FAN1\\ wire\\ 2\\ 5\\ bend\\ 1|FAN1\\ wire\\ 2\\ 6|FAN1\\ wire\\ 2\\ 6\\ bend\\ 1|FAN1\\ wire\\ 2\\ 6\\ bend\\ 2|FAN1\\ wire\\ 2\\ 6\\ bend\\ 3|FAN1\\ wire\\ 2\\ 6\\ bend\\ 4|FAN1\\ wire\\ 2\\ 7|FAN1\\ wire\\ 2\\ 7\\ bend\\ 1|FAN1\\ wire\\ 2\\ 7\\ bend\\ 2|FAN1\\ wire\\ 2\\ 7\\ bend\\ 3|FAN1\\ wire\\ 2\\ 7\\ bend\\ 4|FAN1\\ wire\\ 2\\ 8|FAN1\\ wire\\ 2\\ 8\\ bend\\ 1|FAN1\\ wire\\ 2\\ 8\\ bend\\ 2|Fan\\ lead|Fan\\ lead\\ 1|Fan\\ lead\\ 1\\ bend\\ 1|Fan\\ lead\\ 2|Fan\\ lead\\ 2\\ bend\\ 1|Fan\\ lead\\ entry|Fan\\ lead\\ turn|HOTEND\\ wire\\ 2|HOTEND\\ wire\\ 2\\ 1|HOTEND\\ wire\\ 2\\ 1\\ bend\\ 1|HOTEND\\ wire\\ 2\\ 2|HOTEND\\ wire\\ 2\\ 2\\ bend\\ 1|HOTEND\\ wire\\ 2\\ 3|HOTEND\\ wire\\ 2\\ 3\\ bend\\ 1|HOTEND\\ wire\\ 2\\ 4|HOTEND\\ wire\\ 2\\ 4\\ bend\\ 1|HOTEND\\ wire\\ 2\\ 5|HOTEND\\ wire\\ 2\\ 5\\ bend\\ 1|HOTEND\\ wire\\ 3|HOTEND\\ wire\\ 3\\ 1|HOTEND\\ wire\\ 3\\ 1\\ bend\\ 1|HOTEND\\ wire\\ 3\\ 2|HOTEND\\ wire\\ 3\\ 2\\ bend\\ 1|HOTEND\\ wire\\ 3\\ 3|HOTEND\\ wire\\ 3\\ 3\\ bend\\ 1|HOTEND\\ wire\\ 3\\ 4|HOTEND\\ wire\\ 3\\ 4\\ bend\\ 1|HOTEND\\ wire\\ 3\\ 5|HOTEND\\ wire\\ 3\\ 5\\ bend\\ 1|Head\\ sleeve|Head\\ trunk|Head\\ trunk\\ 1|Head\\ trunk\\ 1\\ bend\\ 1|Head\\ trunk\\ 1\\ bend\\ 2|Head\\ trunk\\ 1\\ bend\\ 3|Head\\ trunk\\ 2|Head\\ trunk\\ 2\\ bend\\ 1|Head\\ trunk\\ 2\\ bend\\ 2|Head\\ trunk\\ 2\\ bend\\ 3|Head\\ trunk\\ 3|Head\\ trunk\\ 3\\ bend\\ 1|Head\\ trunk\\ 3\\ bend\\ 2|Head\\ trunk\\ 3\\ bend\\ 3|Head\\ trunk\\ 3\\ bend\\ 4|Head\\ trunk\\ 4|Head\\ trunk\\ 4\\ bend\\ 1|Head\\ trunk\\ 5|Head\\ trunk\\ 5\\ bend\\ 1|Hotend\\ live|Hotend\\ live\\ 1|Hotend\\ live\\ 1\\ bend\\ 1|Hotend\\ live\\ 2|Hotend\\ live\\ 2\\ bend\\ 1|Hotend\\ live\\ entry|Hotend\\ live\\ turn|Hotend\\ return|Hotend\\ return\\ 1|Hotend\\ return\\ 1\\ bend\\ 1|Hotend\\ return\\ 2|Hotend\\ return\\ 2\\ bend\\ 1|Hotend\\ return\\ entry|Hotend\\ return\\ turn|Power\\ black|Power\\ black\\ 1|Power\\ black\\ 1\\ bend\\ 1|Power\\ black\\ 2|Power\\ black\\ 2\\ bend\\ 1|Power\\ red|Power\\ red\\ 1|Power\\ red\\ 1\\ bend\\ 1|Power\\ red\\ 2|Power\\ red\\ 2\\ bend\\ 1|Probe\\ lead|Probe\\ lead\\ 1|Probe\\ lead\\ 1\\ bend\\ 1|Probe\\ lead\\ 2|Probe\\ lead\\ 2\\ bend\\ 1|Probe\\ lead\\ 2\\ bend\\ 2|Probe\\ lead\\ 2\\ bend\\ 3|Probe\\ lead\\ 3|Probe\\ lead\\ 3\\ bend\\ 1|Probe\\ lead\\ 3\\ bend\\ 2|Probe\\ lead\\ 4|Probe\\ lead\\ 4\\ bend\\ 1|Probe\\ lead\\ 4\\ bend\\ 2|Probe\\ lead\\ 5|Probe\\ lead\\ 5\\ bend\\ 1|Probe\\ lead\\ 5\\ bend\\ 2|Probe\\ lead\\ 6|Probe\\ lead\\ 6\\ bend\\ 1|Probe\\ lead\\ entry|Probe\\ lead\\ turn|Rear\\ trunk|Rear\\ trunk\\ 1|Rear\\ trunk\\ 1\\ bend\\ 1|Rear\\ trunk\\ 1\\ bend\\ 2|Rear\\ trunk\\ 2|Rear\\ trunk\\ 2\\ bend\\ 1|Rear\\ trunk\\ 2\\ bend\\ 2|Rear\\ trunk\\ 3|Rear\\ trunk\\ 3\\ bend\\ 1|Rear\\ trunk\\ 3\\ bend\\ 2|Rear\\ trunk\\ 4|Rear\\ trunk\\ 4\\ bend\\ 1|Rear\\ trunk\\ 4\\ bend\\ 2|Rear\\ trunk\\ 4\\ bend\\ 3|Rear\\ trunk\\ 4\\ bend\\ 4|Rear\\ trunk\\ 5|Rear\\ trunk\\ 5\\ bend\\ 1|Rear\\ trunk\\ 5\\ bend\\ 2|Rear\\ trunk\\ 6|Rear\\ trunk\\ 6\\ bend\\ 1|Rear\\ trunk\\ 6\\ bend\\ 2|T\\-EXT\\ wire\\ 1|T\\-EXT\\ wire\\ 1\\ 1|T\\-EXT\\ wire\\ 1\\ 1\\ bend\\ 1|T\\-EXT\\ wire\\ 1\\ 2|T\\-EXT\\ wire\\ 1\\ 2\\ bend\\ 1|T\\-EXT\\ wire\\ 1\\ 3|T\\-EXT\\ wire\\ 1\\ 3\\ bend\\ 1|T\\-EXT\\ wire\\ 1\\ 4|T\\-EXT\\ wire\\ 1\\ 4\\ bend\\ 1|T\\-EXT\\ wire\\ 1\\ 5|T\\-EXT\\ wire\\ 1\\ 5\\ bend\\ 1|T\\-EXT\\ wire\\ 1\\ 6|T\\-EXT\\ wire\\ 1\\ 6\\ bend\\ 1|T\\-EXT\\ wire\\ 1\\ 6\\ bend\\ 2|T\\-EXT\\ wire\\ 1\\ 6\\ bend\\ 3|T\\-EXT\\ wire\\ 1\\ 6\\ bend\\ 4|T\\-EXT\\ wire\\ 1\\ 7|T\\-EXT\\ wire\\ 1\\ 7\\ bend\\ 1|T\\-EXT\\ wire\\ 1\\ 7\\ bend\\ 2|T\\-EXT\\ wire\\ 1\\ 7\\ bend\\ 3|T\\-EXT\\ wire\\ 1\\ 7\\ bend\\ 4|T\\-EXT\\ wire\\ 1\\ 8|T\\-EXT\\ wire\\ 1\\ 8\\ bend\\ 1|T\\-EXT\\ wire\\ 1\\ 8\\ bend\\ 2|T\\-EXT\\ wire\\ 2|T\\-EXT\\ wire\\ 2\\ 1|T\\-EXT\\ wire\\ 2\\ 1\\ bend\\ 1|T\\-EXT\\ wire\\ 2\\ 2|T\\-EXT\\ wire\\ 2\\ 2\\ bend\\ 1|T\\-EXT\\ wire\\ 2\\ 3|T\\-EXT\\ wire\\ 2\\ 3\\ bend\\ 1|T\\-EXT\\ wire\\ 2\\ 4|T\\-EXT\\ wire\\ 2\\ 4\\ bend\\ 1|T\\-EXT\\ wire\\ 2\\ 5|T\\-EXT\\ wire\\ 2\\ 5\\ bend\\ 1|T\\-EXT\\ wire\\ 2\\ 6|T\\-EXT\\ wire\\ 2\\ 6\\ bend\\ 1|T\\-EXT\\ wire\\ 2\\ 6\\ bend\\ 2|T\\-EXT\\ wire\\ 2\\ 6\\ bend\\ 3|T\\-EXT\\ wire\\ 2\\ 6\\ bend\\ 4|T\\-EXT\\ wire\\ 2\\ 7|T\\-EXT\\ wire\\ 2\\ 7\\ bend\\ 1|T\\-EXT\\ wire\\ 2\\ 7\\ bend\\ 2|T\\-EXT\\ wire\\ 2\\ 7\\ bend\\ 3|T\\-EXT\\ wire\\ 2\\ 7\\ bend\\ 4|T\\-EXT\\ wire\\ 2\\ 8|T\\-EXT\\ wire\\ 2\\ 8\\ bend\\ 1|T\\-EXT\\ wire\\ 2\\ 8\\ bend\\ 2|Thermistor\\ A|Thermistor\\ A\\ 1|Thermistor\\ A\\ 1\\ bend\\ 1|Thermistor\\ A\\ 2|Thermistor\\ A\\ 2\\ bend\\ 1|Thermistor\\ A\\ entry|Thermistor\\ A\\ turn|Thermistor\\ B|Thermistor\\ B\\ 1|Thermistor\\ B\\ 1\\ bend\\ 1|Thermistor\\ B\\ 2|Thermistor\\ B\\ 2\\ bend\\ 1|Thermistor\\ B\\ entry|Thermistor\\ B\\ turn|X\\ black|X\\ black\\ 1|X\\ black\\ 1\\ bend\\ 1|X\\ black\\ 2|X\\ black\\ 2\\ bend\\ 1|X\\ black\\ 3|X\\ black\\ 3\\ bend\\ 1|X\\ black\\ 4|X\\ black\\ 4\\ bend\\ 1|X\\ black\\ 5|X\\ black\\ 5\\ bend\\ 1|X\\ motor\\ lead|X\\ motor\\ lead\\ 1|X\\ motor\\ lead\\ 1\\ bend\\ 1|X\\ motor\\ lead\\ 2|X\\ motor\\ lead\\ 2\\ bend\\ 1|X\\ motor\\ lead\\ 2\\ bend\\ 2|X\\ motor\\ lead\\ 2\\ bend\\ 3|X\\ motor\\ lead\\ 2\\ bend\\ 4|X\\ motor\\ lead\\ 3|X\\ motor\\ lead\\ 3\\ bend\\ 1|X\\ yellow|X\\ yellow\\ 1|X\\ yellow\\ 1\\ bend\\ 1|X\\ yellow\\ 2|X\\ yellow\\ 2\\ bend\\ 1|X\\ yellow\\ 3|X\\ yellow\\ 3\\ bend\\ 1|X\\ yellow\\ 4|X\\ yellow\\ 4\\ bend\\ 1|X\\ yellow\\ 5|X\\ yellow\\ 5\\ bend\\ 1|X\\-MOT\\ wire\\ 1|X\\-MOT\\ wire\\ 1\\ 1|X\\-MOT\\ wire\\ 1\\ 1\\ bend\\ 1|X\\-MOT\\ wire\\ 1\\ 2|X\\-MOT\\ wire\\ 1\\ 2\\ bend\\ 1|X\\-MOT\\ wire\\ 1\\ 3|X\\-MOT\\ wire\\ 1\\ 3\\ bend\\ 1|X\\-MOT\\ wire\\ 1\\ 4|X\\-MOT\\ wire\\ 1\\ 4\\ bend\\ 1|X\\-MOT\\ wire\\ 1\\ 5|X\\-MOT\\ wire\\ 1\\ 5\\ bend\\ 1|X\\-MOT\\ wire\\ 1\\ 6|X\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 1|X\\-MOT\\ wire\\ 1\\ 7|X\\-MOT\\ wire\\ 1\\ 7\\ bend\\ 1|X\\-MOT\\ wire\\ 2|X\\-MOT\\ wire\\ 2\\ 1|X\\-MOT\\ wire\\ 2\\ 1\\ bend\\ 1|X\\-MOT\\ wire\\ 2\\ 2|X\\-MOT\\ wire\\ 2\\ 2\\ bend\\ 1|X\\-MOT\\ wire\\ 2\\ 3|X\\-MOT\\ wire\\ 2\\ 3\\ bend\\ 1|X\\-MOT\\ wire\\ 2\\ 4|X\\-MOT\\ wire\\ 2\\ 4\\ bend\\ 1|X\\-MOT\\ wire\\ 2\\ 5|X\\-MOT\\ wire\\ 2\\ 5\\ bend\\ 1|X\\-MOT\\ wire\\ 2\\ 6|X\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 1|X\\-MOT\\ wire\\ 2\\ 7|X\\-MOT\\ wire\\ 2\\ 7\\ bend\\ 1|X\\-MOT\\ wire\\ 3|X\\-MOT\\ wire\\ 3\\ 1|X\\-MOT\\ wire\\ 3\\ 1\\ bend\\ 1|X\\-MOT\\ wire\\ 3\\ 2|X\\-MOT\\ wire\\ 3\\ 2\\ bend\\ 1|X\\-MOT\\ wire\\ 3\\ 3|X\\-MOT\\ wire\\ 3\\ 3\\ bend\\ 1|X\\-MOT\\ wire\\ 3\\ 4|X\\-MOT\\ wire\\ 3\\ 4\\ bend\\ 1|X\\-MOT\\ wire\\ 3\\ 5|X\\-MOT\\ wire\\ 3\\ 5\\ bend\\ 1|X\\-MOT\\ wire\\ 3\\ 6|X\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 1|X\\-MOT\\ wire\\ 3\\ 7|X\\-MOT\\ wire\\ 3\\ 7\\ bend\\ 1|X\\-MOT\\ wire\\ 4|X\\-MOT\\ wire\\ 4\\ 1|X\\-MOT\\ wire\\ 4\\ 1\\ bend\\ 1|X\\-MOT\\ wire\\ 4\\ 2|X\\-MOT\\ wire\\ 4\\ 2\\ bend\\ 1|X\\-MOT\\ wire\\ 4\\ 3|X\\-MOT\\ wire\\ 4\\ 3\\ bend\\ 1|X\\-MOT\\ wire\\ 4\\ 4|X\\-MOT\\ wire\\ 4\\ 4\\ bend\\ 1|X\\-MOT\\ wire\\ 4\\ 5|X\\-MOT\\ wire\\ 4\\ 5\\ bend\\ 1|X\\-MOT\\ wire\\ 4\\ 6|X\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 1|X\\-MOT\\ wire\\ 4\\ 7|X\\-MOT\\ wire\\ 4\\ 7\\ bend\\ 1|X\\-STOP\\ wire\\ 1|X\\-STOP\\ wire\\ 1\\ 1|X\\-STOP\\ wire\\ 1\\ 1\\ bend\\ 1|X\\-STOP\\ wire\\ 1\\ 2|X\\-STOP\\ wire\\ 1\\ 2\\ bend\\ 1|X\\-STOP\\ wire\\ 1\\ 3|X\\-STOP\\ wire\\ 1\\ 3\\ bend\\ 1|X\\-STOP\\ wire\\ 1\\ 4|X\\-STOP\\ wire\\ 1\\ 4\\ bend\\ 1|X\\-STOP\\ wire\\ 1\\ 5|X\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 1|X\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 2|X\\-STOP\\ wire\\ 1\\ 6|X\\-STOP\\ wire\\ 1\\ 6\\ bend\\ 1|X\\-STOP\\ wire\\ 1\\ 7|X\\-STOP\\ wire\\ 1\\ 7\\ bend\\ 1|X\\-STOP\\ wire\\ 3|X\\-STOP\\ wire\\ 3\\ 1|X\\-STOP\\ wire\\ 3\\ 1\\ bend\\ 1|X\\-STOP\\ wire\\ 3\\ 2|X\\-STOP\\ wire\\ 3\\ 2\\ bend\\ 1|X\\-STOP\\ wire\\ 3\\ 3|X\\-STOP\\ wire\\ 3\\ 3\\ bend\\ 1|X\\-STOP\\ wire\\ 3\\ 4|X\\-STOP\\ wire\\ 3\\ 4\\ bend\\ 1|X\\-STOP\\ wire\\ 3\\ 5|X\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 1|X\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 2|X\\-STOP\\ wire\\ 3\\ 6|X\\-STOP\\ wire\\ 3\\ 6\\ bend\\ 1|X\\-STOP\\ wire\\ 3\\ 7|X\\-STOP\\ wire\\ 3\\ 7\\ bend\\ 1|Y\\ black|Y\\ black\\ 1|Y\\ black\\ 1\\ bend\\ 1|Y\\ black\\ 2|Y\\ black\\ 2\\ bend\\ 1|Y\\ black\\ 3|Y\\ black\\ 3\\ bend\\ 1|Y\\ black\\ 4|Y\\ black\\ 4\\ bend\\ 1|Y\\ black\\ 5|Y\\ black\\ 5\\ bend\\ 1|Y\\ black\\ 5\\ bend\\ 2|Y\\ black\\ 5\\ bend\\ 3|Y\\ black\\ 6|Y\\ black\\ 6\\ bend\\ 1|Y\\ black\\ 6\\ bend\\ 2|Y\\ black\\ 7|Y\\ black\\ 7\\ bend\\ 1|Y\\ black\\ entry|Y\\ black\\ turn|Y\\ motor\\ sleeve|Y\\ outlet\\ wire\\ 1|Y\\ outlet\\ wire\\ 2|Y\\ outlet\\ wire\\ 3|Y\\ outlet\\ wire\\ 4|Y\\ yellow|Y\\ yellow\\ 1|Y\\ yellow\\ 1\\ bend\\ 1|Y\\ yellow\\ 2|Y\\ yellow\\ 2\\ bend\\ 1|Y\\ yellow\\ 3|Y\\ yellow\\ 3\\ bend\\ 1|Y\\ yellow\\ 3\\ bend\\ 2|Y\\ yellow\\ 4|Y\\ yellow\\ 4\\ bend\\ 1|Y\\ yellow\\ 4\\ bend\\ 2|Y\\ yellow\\ 5|Y\\ yellow\\ 5\\ bend\\ 1|Y\\ yellow\\ 5\\ bend\\ 2|Y\\ yellow\\ 5\\ bend\\ 3|Y\\ yellow\\ 6|Y\\ yellow\\ 6\\ bend\\ 1|Y\\ yellow\\ 6\\ bend\\ 2|Y\\ yellow\\ 6\\ bend\\ 3|Y\\ yellow\\ 7|Y\\ yellow\\ 7\\ bend\\ 1|Y\\ yellow\\ entry|Y\\ yellow\\ turn|Y\\-MOT\\ wire\\ 1|Y\\-MOT\\ wire\\ 1\\ 1|Y\\-MOT\\ wire\\ 1\\ 1\\ bend\\ 1|Y\\-MOT\\ wire\\ 1\\ 2|Y\\-MOT\\ wire\\ 1\\ 2\\ bend\\ 1|Y\\-MOT\\ wire\\ 1\\ 3|Y\\-MOT\\ wire\\ 1\\ 3\\ bend\\ 1|Y\\-MOT\\ wire\\ 1\\ 4|Y\\-MOT\\ wire\\ 1\\ 4\\ bend\\ 1|Y\\-MOT\\ wire\\ 1\\ 5|Y\\-MOT\\ wire\\ 1\\ 5\\ bend\\ 1|Y\\-MOT\\ wire\\ 1\\ 6|Y\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 1|Y\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 2|Y\\-MOT\\ wire\\ 1\\ 7|Y\\-MOT\\ wire\\ 1\\ 7\\ bend\\ 1|Y\\-MOT\\ wire\\ 2|Y\\-MOT\\ wire\\ 2\\ 1|Y\\-MOT\\ wire\\ 2\\ 1\\ bend\\ 1|Y\\-MOT\\ wire\\ 2\\ 2|Y\\-MOT\\ wire\\ 2\\ 2\\ bend\\ 1|Y\\-MOT\\ wire\\ 2\\ 3|Y\\-MOT\\ wire\\ 2\\ 3\\ bend\\ 1|Y\\-MOT\\ wire\\ 2\\ 4|Y\\-MOT\\ wire\\ 2\\ 4\\ bend\\ 1|Y\\-MOT\\ wire\\ 2\\ 5|Y\\-MOT\\ wire\\ 2\\ 5\\ bend\\ 1|Y\\-MOT\\ wire\\ 2\\ 6|Y\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 1|Y\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 2|Y\\-MOT\\ wire\\ 2\\ 7|Y\\-MOT\\ wire\\ 2\\ 7\\ bend\\ 1|Y\\-MOT\\ wire\\ 3|Y\\-MOT\\ wire\\ 3\\ 1|Y\\-MOT\\ wire\\ 3\\ 1\\ bend\\ 1|Y\\-MOT\\ wire\\ 3\\ 2|Y\\-MOT\\ wire\\ 3\\ 2\\ bend\\ 1|Y\\-MOT\\ wire\\ 3\\ 3|Y\\-MOT\\ wire\\ 3\\ 3\\ bend\\ 1|Y\\-MOT\\ wire\\ 3\\ 4|Y\\-MOT\\ wire\\ 3\\ 4\\ bend\\ 1|Y\\-MOT\\ wire\\ 3\\ 5|Y\\-MOT\\ wire\\ 3\\ 5\\ bend\\ 1|Y\\-MOT\\ wire\\ 3\\ 6|Y\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 1|Y\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 2|Y\\-MOT\\ wire\\ 3\\ 7|Y\\-MOT\\ wire\\ 3\\ 7\\ bend\\ 1|Y\\-MOT\\ wire\\ 4|Y\\-MOT\\ wire\\ 4\\ 1|Y\\-MOT\\ wire\\ 4\\ 1\\ bend\\ 1|Y\\-MOT\\ wire\\ 4\\ 2|Y\\-MOT\\ wire\\ 4\\ 2\\ bend\\ 1|Y\\-MOT\\ wire\\ 4\\ 3|Y\\-MOT\\ wire\\ 4\\ 3\\ bend\\ 1|Y\\-MOT\\ wire\\ 4\\ 4|Y\\-MOT\\ wire\\ 4\\ 4\\ bend\\ 1|Y\\-MOT\\ wire\\ 4\\ 5|Y\\-MOT\\ wire\\ 4\\ 5\\ bend\\ 1|Y\\-MOT\\ wire\\ 4\\ 6|Y\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 1|Y\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 2|Y\\-MOT\\ wire\\ 4\\ 7|Y\\-MOT\\ wire\\ 4\\ 7\\ bend\\ 1|Y\\-STOP\\ wire\\ 1|Y\\-STOP\\ wire\\ 1\\ 1|Y\\-STOP\\ wire\\ 1\\ 1\\ bend\\ 1|Y\\-STOP\\ wire\\ 1\\ 2|Y\\-STOP\\ wire\\ 1\\ 2\\ bend\\ 1|Y\\-STOP\\ wire\\ 1\\ 3|Y\\-STOP\\ wire\\ 1\\ 3\\ bend\\ 1|Y\\-STOP\\ wire\\ 1\\ 4|Y\\-STOP\\ wire\\ 1\\ 4\\ bend\\ 1|Y\\-STOP\\ wire\\ 1\\ 5|Y\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 1|Y\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 2|Y\\-STOP\\ wire\\ 1\\ 6|Y\\-STOP\\ wire\\ 1\\ 6\\ bend\\ 1|Y\\-STOP\\ wire\\ 1\\ 7|Y\\-STOP\\ wire\\ 1\\ 7\\ bend\\ 1|Y\\-STOP\\ wire\\ 3|Y\\-STOP\\ wire\\ 3\\ 1|Y\\-STOP\\ wire\\ 3\\ 1\\ bend\\ 1|Y\\-STOP\\ wire\\ 3\\ 2|Y\\-STOP\\ wire\\ 3\\ 2\\ bend\\ 1|Y\\-STOP\\ wire\\ 3\\ 3|Y\\-STOP\\ wire\\ 3\\ 3\\ bend\\ 1|Y\\-STOP\\ wire\\ 3\\ 4|Y\\-STOP\\ wire\\ 3\\ 4\\ bend\\ 1|Y\\-STOP\\ wire\\ 3\\ 5|Y\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 1|Y\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 2|Y\\-STOP\\ wire\\ 3\\ 6|Y\\-STOP\\ wire\\ 3\\ 6\\ bend\\ 1|Y\\-STOP\\ wire\\ 3\\ 7|Y\\-STOP\\ wire\\ 3\\ 7\\ bend\\ 1|Z\\ motor\\ lead|Z\\ motor\\ lead\\ 1|Z\\ motor\\ lead\\ 1\\ bend\\ 1|Z\\ motor\\ lead\\ 2|Z\\ motor\\ lead\\ 2\\ bend\\ 1|Z\\ motor\\ lead\\ 2\\ bend\\ 2|Z\\ motor\\ lead\\ 2\\ bend\\ 3|Z\\ motor\\ lead\\ 2\\ bend\\ 4|Z\\-MOT\\ wire\\ 1|Z\\-MOT\\ wire\\ 1\\ 1|Z\\-MOT\\ wire\\ 1\\ 1\\ bend\\ 1|Z\\-MOT\\ wire\\ 1\\ 2|Z\\-MOT\\ wire\\ 1\\ 2\\ bend\\ 1|Z\\-MOT\\ wire\\ 1\\ 3|Z\\-MOT\\ wire\\ 1\\ 3\\ bend\\ 1|Z\\-MOT\\ wire\\ 1\\ 4|Z\\-MOT\\ wire\\ 1\\ 4\\ bend\\ 1|Z\\-MOT\\ wire\\ 1\\ 5|Z\\-MOT\\ wire\\ 1\\ 5\\ bend\\ 1|Z\\-MOT\\ wire\\ 1\\ 6|Z\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 1|Z\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 2|Z\\-MOT\\ wire\\ 1\\ 7|Z\\-MOT\\ wire\\ 1\\ 7\\ bend\\ 1|Z\\-MOT\\ wire\\ 2|Z\\-MOT\\ wire\\ 2\\ 1|Z\\-MOT\\ wire\\ 2\\ 1\\ bend\\ 1|Z\\-MOT\\ wire\\ 2\\ 2|Z\\-MOT\\ wire\\ 2\\ 2\\ bend\\ 1|Z\\-MOT\\ wire\\ 2\\ 3|Z\\-MOT\\ wire\\ 2\\ 3\\ bend\\ 1|Z\\-MOT\\ wire\\ 2\\ 4|Z\\-MOT\\ wire\\ 2\\ 4\\ bend\\ 1|Z\\-MOT\\ wire\\ 2\\ 5|Z\\-MOT\\ wire\\ 2\\ 5\\ bend\\ 1|Z\\-MOT\\ wire\\ 2\\ 6|Z\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 1|Z\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 2|Z\\-MOT\\ wire\\ 2\\ 7|Z\\-MOT\\ wire\\ 2\\ 7\\ bend\\ 1|Z\\-MOT\\ wire\\ 3|Z\\-MOT\\ wire\\ 3\\ 1|Z\\-MOT\\ wire\\ 3\\ 1\\ bend\\ 1|Z\\-MOT\\ wire\\ 3\\ 2|Z\\-MOT\\ wire\\ 3\\ 2\\ bend\\ 1|Z\\-MOT\\ wire\\ 3\\ 3|Z\\-MOT\\ wire\\ 3\\ 3\\ bend\\ 1|Z\\-MOT\\ wire\\ 3\\ 4|Z\\-MOT\\ wire\\ 3\\ 4\\ bend\\ 1|Z\\-MOT\\ wire\\ 3\\ 5|Z\\-MOT\\ wire\\ 3\\ 5\\ bend\\ 1|Z\\-MOT\\ wire\\ 3\\ 6|Z\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 1|Z\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 2|Z\\-MOT\\ wire\\ 3\\ 7|Z\\-MOT\\ wire\\ 3\\ 7\\ bend\\ 1|Z\\-MOT\\ wire\\ 4|Z\\-MOT\\ wire\\ 4\\ 1|Z\\-MOT\\ wire\\ 4\\ 1\\ bend\\ 1|Z\\-MOT\\ wire\\ 4\\ 2|Z\\-MOT\\ wire\\ 4\\ 2\\ bend\\ 1|Z\\-MOT\\ wire\\ 4\\ 3|Z\\-MOT\\ wire\\ 4\\ 3\\ bend\\ 1|Z\\-MOT\\ wire\\ 4\\ 4|Z\\-MOT\\ wire\\ 4\\ 4\\ bend\\ 1|Z\\-MOT\\ wire\\ 4\\ 5|Z\\-MOT\\ wire\\ 4\\ 5\\ bend\\ 1|Z\\-MOT\\ wire\\ 4\\ 6|Z\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 1|Z\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 2|Z\\-MOT\\ wire\\ 4\\ 7|Z\\-MOT\\ wire\\ 4\\ 7\\ bend\\ 1|Z\\-STOP\\ wire\\ 1|Z\\-STOP\\ wire\\ 1\\ 1|Z\\-STOP\\ wire\\ 1\\ 1\\ bend\\ 1|Z\\-STOP\\ wire\\ 1\\ 2|Z\\-STOP\\ wire\\ 1\\ 2\\ bend\\ 1|Z\\-STOP\\ wire\\ 1\\ 3|Z\\-STOP\\ wire\\ 1\\ 3\\ bend\\ 1|Z\\-STOP\\ wire\\ 1\\ 4|Z\\-STOP\\ wire\\ 1\\ 4\\ bend\\ 1|Z\\-STOP\\ wire\\ 1\\ 5|Z\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 1|Z\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 2|Z\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 3|Z\\-STOP\\ wire\\ 1\\ 6|Z\\-STOP\\ wire\\ 1\\ 6\\ bend\\ 1|Z\\-STOP\\ wire\\ 1\\ 6\\ bend\\ 2|Z\\-STOP\\ wire\\ 1\\ 7|Z\\-STOP\\ wire\\ 1\\ 7\\ bend\\ 1|Z\\-STOP\\ wire\\ 2|Z\\-STOP\\ wire\\ 2\\ 1|Z\\-STOP\\ wire\\ 2\\ 1\\ bend\\ 1|Z\\-STOP\\ wire\\ 2\\ 2|Z\\-STOP\\ wire\\ 2\\ 2\\ bend\\ 1|Z\\-STOP\\ wire\\ 2\\ 3|Z\\-STOP\\ wire\\ 2\\ 3\\ bend\\ 1|Z\\-STOP\\ wire\\ 2\\ 4|Z\\-STOP\\ wire\\ 2\\ 4\\ bend\\ 1|Z\\-STOP\\ wire\\ 2\\ 5|Z\\-STOP\\ wire\\ 2\\ 5\\ bend\\ 1|Z\\-STOP\\ wire\\ 2\\ 5\\ bend\\ 2|Z\\-STOP\\ wire\\ 2\\ 5\\ bend\\ 3|Z\\-STOP\\ wire\\ 2\\ 6|Z\\-STOP\\ wire\\ 2\\ 6\\ bend\\ 1|Z\\-STOP\\ wire\\ 2\\ 6\\ bend\\ 2|Z\\-STOP\\ wire\\ 2\\ 7|Z\\-STOP\\ wire\\ 2\\ 7\\ bend\\ 1|Z\\-STOP\\ wire\\ 3|Z\\-STOP\\ wire\\ 3\\ 1|Z\\-STOP\\ wire\\ 3\\ 1\\ bend\\ 1|Z\\-STOP\\ wire\\ 3\\ 2|Z\\-STOP\\ wire\\ 3\\ 2\\ bend\\ 1|Z\\-STOP\\ wire\\ 3\\ 3|Z\\-STOP\\ wire\\ 3\\ 3\\ bend\\ 1|Z\\-STOP\\ wire\\ 3\\ 4|Z\\-STOP\\ wire\\ 3\\ 4\\ bend\\ 1|Z\\-STOP\\ wire\\ 3\\ 5|Z\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 1|Z\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 2|Z\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 3|Z\\-STOP\\ wire\\ 3\\ 6|Z\\-STOP\\ wire\\ 3\\ 6\\ bend\\ 1|Z\\-STOP\\ wire\\ 3\\ 6\\ bend\\ 2|Z\\-STOP\\ wire\\ 3\\ 7|Z\\-STOP\\ wire\\ 3\\ 7\\ bend\\ 1)$",
+  "gap": 0.5,
+  "ends": [
+   [
+    "^(?:E\\ motor\\ lead)$",
+    "^(?:Head\\ sleeve)$",
+    "^(?:E\\ motor\\ lead\\ turn)$"
+   ],
+   [
+    "^(?:E\\ motor\\ lead\\ 1)$",
+    "^(?:E\\ gland)$",
+    "^(?:E\\ motor\\ lead\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\ motor\\ lead\\ 1\\ bend\\ 1)$",
+    "^(?:E\\ motor\\ lead\\ 1)$",
+    "^(?:E\\ motor\\ lead\\ 2)$"
+   ],
+   [
+    "^(?:E\\ motor\\ lead\\ 2)$",
+    "^(?:E\\ motor\\ lead\\ 1\\ bend\\ 1)$",
+    "^(?:E\\ motor\\ lead\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\ motor\\ lead\\ 2\\ bend\\ 1)$",
+    "^(?:E\\ motor\\ lead\\ 2)$",
+    "^(?:E\\ motor\\ lead\\ 3)$"
+   ],
+   [
+    "^(?:E\\ motor\\ lead\\ 3)$",
+    "^(?:E\\ motor\\ lead\\ 2\\ bend\\ 1)$",
+    "^(?:E\\ motor\\ lead\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\ motor\\ lead\\ 3\\ bend\\ 1)$",
+    "^(?:E\\ motor\\ lead\\ 3)$",
+    "^(?:E\\ motor\\ lead\\ entry)$"
+   ],
+   [
+    "^(?:E\\ motor\\ lead\\ entry)$",
+    "^(?:E\\ motor\\ lead\\ 3\\ bend\\ 1)$",
+    "^(?:E\\ motor\\ lead\\ turn)$"
+   ],
+   [
+    "^(?:E\\ motor\\ lead\\ turn)$",
+    "^(?:E\\ motor\\ lead\\ entry)$",
+    "^(?:E\\ motor\\ lead)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 1)$",
+    "^(?:E\\-MOT\\ 1\\ tin)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 1\\ 1)$",
+    "^(?:Head\\ trunk)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 1\\ 1\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 2)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 1\\ 2)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 1\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 1\\ 2\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 2)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 3)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 1\\ 3)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 2\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 1\\ 3\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 3)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 4)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 1\\ 4)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 3\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 1\\ 4\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 4)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 5)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 1\\ 5)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 4\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 1\\ 5\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 5)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 6)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 1\\ 6)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 5\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 6)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 2)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 3)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 2)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 7)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 1\\ 7)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 3)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 1\\ 7\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 7)$",
+    "^(?:E\\-MOT\\ wire\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 2)$",
+    "^(?:E\\-MOT\\ 2\\ tin)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 2\\ 1)$",
+    "^(?:Head\\ trunk)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 2\\ 1\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 2)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 2\\ 2)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 1\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 2\\ 2\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 2)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 3)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 2\\ 3)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 2\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 2\\ 3\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 3)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 4)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 2\\ 4)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 3\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 2\\ 4\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 4)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 5)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 2\\ 5)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 4\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 2\\ 5\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 5)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 6)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 2\\ 6)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 5\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 6)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 2)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 3)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 2)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 7)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 2\\ 7)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 3)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 2\\ 7\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 2\\ 7)$",
+    "^(?:E\\-MOT\\ wire\\ 2)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 3)$",
+    "^(?:E\\-MOT\\ 3\\ tin)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 3\\ 1)$",
+    "^(?:Head\\ trunk)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 3\\ 1\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 2)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 3\\ 2)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 1\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 3\\ 2\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 2)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 3)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 3\\ 3)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 2\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 3\\ 3\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 3)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 4)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 3\\ 4)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 3\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 3\\ 4\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 4)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 5)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 3\\ 5)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 4\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 3\\ 5\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 5)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 6)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 3\\ 6)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 5\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 6)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 2)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 3)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 2)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 7)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 3\\ 7)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 3)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 3\\ 7\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 3\\ 7)$",
+    "^(?:E\\-MOT\\ wire\\ 3)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 4)$",
+    "^(?:E\\-MOT\\ 4\\ tin)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 4\\ 1)$",
+    "^(?:Head\\ trunk)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 4\\ 1\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 2)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 4\\ 2)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 1\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 4\\ 2\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 2)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 3)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 4\\ 3)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 2\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 4\\ 3\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 3)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 4)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 4\\ 4)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 3\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 4\\ 4\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 4)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 5)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 4\\ 5)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 4\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 4\\ 5\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 5)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 6)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 4\\ 6)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 5\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 6)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 2)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 3)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 2)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 7)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 4\\ 7)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 3)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:E\\-MOT\\ wire\\ 4\\ 7\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 4\\ 7)$",
+    "^(?:E\\-MOT\\ wire\\ 4)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1)$",
+    "^(?:FAN1\\ 1\\ tin)$",
+    "^(?:FAN1\\ wire\\ 1\\ 8\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 1)$",
+    "^(?:Head\\ trunk)$",
+    "^(?:FAN1\\ wire\\ 1\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 1\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 1\\ 1)$",
+    "^(?:FAN1\\ wire\\ 1\\ 2)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 2)$",
+    "^(?:FAN1\\ wire\\ 1\\ 1\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 1\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 2\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 1\\ 2)$",
+    "^(?:FAN1\\ wire\\ 1\\ 3)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 3)$",
+    "^(?:FAN1\\ wire\\ 1\\ 2\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 1\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 3\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 1\\ 3)$",
+    "^(?:FAN1\\ wire\\ 1\\ 4)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 4)$",
+    "^(?:FAN1\\ wire\\ 1\\ 3\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 1\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 4\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 1\\ 4)$",
+    "^(?:FAN1\\ wire\\ 1\\ 5)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 5)$",
+    "^(?:FAN1\\ wire\\ 1\\ 4\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 1\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 5\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 1\\ 5)$",
+    "^(?:FAN1\\ wire\\ 1\\ 6)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 6)$",
+    "^(?:FAN1\\ wire\\ 1\\ 5\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 1\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 6\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 1\\ 6)$",
+    "^(?:FAN1\\ wire\\ 1\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 6\\ bend\\ 2)$",
+    "^(?:FAN1\\ wire\\ 1\\ 6\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 1\\ 6\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 6\\ bend\\ 3)$",
+    "^(?:FAN1\\ wire\\ 1\\ 6\\ bend\\ 2)$",
+    "^(?:FAN1\\ wire\\ 1\\ 6\\ bend\\ 4)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 6\\ bend\\ 4)$",
+    "^(?:FAN1\\ wire\\ 1\\ 6\\ bend\\ 3)$",
+    "^(?:FAN1\\ wire\\ 1\\ 7)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 7)$",
+    "^(?:FAN1\\ wire\\ 1\\ 6\\ bend\\ 4)$",
+    "^(?:FAN1\\ wire\\ 1\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 7\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 1\\ 7)$",
+    "^(?:FAN1\\ wire\\ 1\\ 7\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 7\\ bend\\ 2)$",
+    "^(?:FAN1\\ wire\\ 1\\ 7\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 1\\ 7\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 7\\ bend\\ 3)$",
+    "^(?:FAN1\\ wire\\ 1\\ 7\\ bend\\ 2)$",
+    "^(?:FAN1\\ wire\\ 1\\ 7\\ bend\\ 4)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 7\\ bend\\ 4)$",
+    "^(?:FAN1\\ wire\\ 1\\ 7\\ bend\\ 3)$",
+    "^(?:FAN1\\ wire\\ 1\\ 8)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 8)$",
+    "^(?:FAN1\\ wire\\ 1\\ 7\\ bend\\ 4)$",
+    "^(?:FAN1\\ wire\\ 1\\ 8\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 8\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 1\\ 8)$",
+    "^(?:FAN1\\ wire\\ 1\\ 8\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 1\\ 8\\ bend\\ 2)$",
+    "^(?:FAN1\\ wire\\ 1\\ 8\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 1)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2)$",
+    "^(?:FAN1\\ 2\\ tin)$",
+    "^(?:FAN1\\ wire\\ 2\\ 8\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 1)$",
+    "^(?:Head\\ trunk)$",
+    "^(?:FAN1\\ wire\\ 2\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 1\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 2\\ 1)$",
+    "^(?:FAN1\\ wire\\ 2\\ 2)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 2)$",
+    "^(?:FAN1\\ wire\\ 2\\ 1\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 2\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 2\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 2\\ 2)$",
+    "^(?:FAN1\\ wire\\ 2\\ 3)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 3)$",
+    "^(?:FAN1\\ wire\\ 2\\ 2\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 2\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 3\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 2\\ 3)$",
+    "^(?:FAN1\\ wire\\ 2\\ 4)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 4)$",
+    "^(?:FAN1\\ wire\\ 2\\ 3\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 2\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 4\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 2\\ 4)$",
+    "^(?:FAN1\\ wire\\ 2\\ 5)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 5)$",
+    "^(?:FAN1\\ wire\\ 2\\ 4\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 2\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 5\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 2\\ 5)$",
+    "^(?:FAN1\\ wire\\ 2\\ 6)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 6)$",
+    "^(?:FAN1\\ wire\\ 2\\ 5\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 2\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 6\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 2\\ 6)$",
+    "^(?:FAN1\\ wire\\ 2\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 6\\ bend\\ 2)$",
+    "^(?:FAN1\\ wire\\ 2\\ 6\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 2\\ 6\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 6\\ bend\\ 3)$",
+    "^(?:FAN1\\ wire\\ 2\\ 6\\ bend\\ 2)$",
+    "^(?:FAN1\\ wire\\ 2\\ 6\\ bend\\ 4)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 6\\ bend\\ 4)$",
+    "^(?:FAN1\\ wire\\ 2\\ 6\\ bend\\ 3)$",
+    "^(?:FAN1\\ wire\\ 2\\ 7)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 7)$",
+    "^(?:FAN1\\ wire\\ 2\\ 6\\ bend\\ 4)$",
+    "^(?:FAN1\\ wire\\ 2\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 7\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 2\\ 7)$",
+    "^(?:FAN1\\ wire\\ 2\\ 7\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 7\\ bend\\ 2)$",
+    "^(?:FAN1\\ wire\\ 2\\ 7\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 2\\ 7\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 7\\ bend\\ 3)$",
+    "^(?:FAN1\\ wire\\ 2\\ 7\\ bend\\ 2)$",
+    "^(?:FAN1\\ wire\\ 2\\ 7\\ bend\\ 4)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 7\\ bend\\ 4)$",
+    "^(?:FAN1\\ wire\\ 2\\ 7\\ bend\\ 3)$",
+    "^(?:FAN1\\ wire\\ 2\\ 8)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 8)$",
+    "^(?:FAN1\\ wire\\ 2\\ 7\\ bend\\ 4)$",
+    "^(?:FAN1\\ wire\\ 2\\ 8\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 8\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 2\\ 8)$",
+    "^(?:FAN1\\ wire\\ 2\\ 8\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:FAN1\\ wire\\ 2\\ 8\\ bend\\ 2)$",
+    "^(?:FAN1\\ wire\\ 2\\ 8\\ bend\\ 1)$",
+    "^(?:FAN1\\ wire\\ 2)$"
+   ],
+   [
+    "^(?:Fan\\ lead)$",
+    "^(?:Head\\ sleeve)$",
+    "^(?:Fan\\ lead\\ turn)$"
+   ],
+   [
+    "^(?:Fan\\ lead\\ 1)$",
+    "^(?:117\\ 40mm\\ Fan)$",
+    "^(?:Fan\\ lead\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Fan\\ lead\\ 1\\ bend\\ 1)$",
+    "^(?:Fan\\ lead\\ 1)$",
+    "^(?:Fan\\ lead\\ 2)$"
+   ],
+   [
+    "^(?:Fan\\ lead\\ 2)$",
+    "^(?:Fan\\ lead\\ 1\\ bend\\ 1)$",
+    "^(?:Fan\\ lead\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Fan\\ lead\\ 2\\ bend\\ 1)$",
+    "^(?:Fan\\ lead\\ 2)$",
+    "^(?:Fan\\ lead\\ entry)$"
+   ],
+   [
+    "^(?:Fan\\ lead\\ entry)$",
+    "^(?:Fan\\ lead\\ 2\\ bend\\ 1)$",
+    "^(?:Fan\\ lead\\ turn)$"
+   ],
+   [
+    "^(?:Fan\\ lead\\ turn)$",
+    "^(?:Fan\\ lead\\ entry)$",
+    "^(?:Fan\\ lead)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 2)$",
+    "^(?:HOTEND\\ 2\\ tin)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 2\\ 1)$",
+    "^(?:Head\\ trunk)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 2\\ 1\\ bend\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 2)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 2\\ 2)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 1\\ bend\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 2\\ 2\\ bend\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 2)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 3)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 2\\ 3)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 2\\ bend\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 2\\ 3\\ bend\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 3)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 4)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 2\\ 4)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 3\\ bend\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 2\\ 4\\ bend\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 4)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 5)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 2\\ 5)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 4\\ bend\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 2\\ 5\\ bend\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 2\\ 5)$",
+    "^(?:HOTEND\\ wire\\ 2)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 3)$",
+    "^(?:HOTEND\\ 3\\ tin)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 3\\ 1)$",
+    "^(?:Head\\ trunk)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 3\\ 1\\ bend\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 2)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 3\\ 2)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 1\\ bend\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 3\\ 2\\ bend\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 2)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 3)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 3\\ 3)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 2\\ bend\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 3\\ 3\\ bend\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 3)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 4)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 3\\ 4)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 3\\ bend\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 3\\ 4\\ bend\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 4)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 5)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 3\\ 5)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 4\\ bend\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:HOTEND\\ wire\\ 3\\ 5\\ bend\\ 1)$",
+    "^(?:HOTEND\\ wire\\ 3\\ 5)$",
+    "^(?:HOTEND\\ wire\\ 3)$"
+   ],
+   [
+    "^(?:Head\\ sleeve)$",
+    "^(?:Head\\ trunk\\ 1)$",
+    "^(?:E\\ motor\\ lead|Fan\\ lead|Hotend\\ live|Hotend\\ return|Probe\\ lead|Thermistor\\ A|Thermistor\\ B)$"
+   ],
+   [
+    "^(?:Head\\ trunk)$",
+    "^(?:Head\\ trunk\\ 5\\ bend\\ 1)$",
+    "^(?:E\\-MOT\\ wire\\ 1\\ 1|E\\-MOT\\ wire\\ 2\\ 1|E\\-MOT\\ wire\\ 3\\ 1|E\\-MOT\\ wire\\ 4\\ 1|FAN1\\ wire\\ 1\\ 1|FAN1\\ wire\\ 2\\ 1|HOTEND\\ wire\\ 2\\ 1|HOTEND\\ wire\\ 3\\ 1|T\\-EXT\\ wire\\ 1\\ 1|T\\-EXT\\ wire\\ 2\\ 1|Z\\-STOP\\ wire\\ 1\\ 1|Z\\-STOP\\ wire\\ 2\\ 1|Z\\-STOP\\ wire\\ 3\\ 1)$"
+   ],
+   [
+    "^(?:Head\\ trunk\\ 1)$",
+    "^(?:Head\\ sleeve)$",
+    "^(?:Head\\ trunk\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Head\\ trunk\\ 1\\ bend\\ 1)$",
+    "^(?:Head\\ trunk\\ 1)$",
+    "^(?:Head\\ trunk\\ 1\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Head\\ trunk\\ 1\\ bend\\ 2)$",
+    "^(?:Head\\ trunk\\ 1\\ bend\\ 1)$",
+    "^(?:Head\\ trunk\\ 1\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:Head\\ trunk\\ 1\\ bend\\ 3)$",
+    "^(?:Head\\ trunk\\ 1\\ bend\\ 2)$",
+    "^(?:Head\\ trunk\\ 2)$"
+   ],
+   [
+    "^(?:Head\\ trunk\\ 2)$",
+    "^(?:Head\\ trunk\\ 1\\ bend\\ 3)$",
+    "^(?:Head\\ trunk\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Head\\ trunk\\ 2\\ bend\\ 1)$",
+    "^(?:Head\\ trunk\\ 2)$",
+    "^(?:Head\\ trunk\\ 2\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Head\\ trunk\\ 2\\ bend\\ 2)$",
+    "^(?:Head\\ trunk\\ 2\\ bend\\ 1)$",
+    "^(?:Head\\ trunk\\ 2\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:Head\\ trunk\\ 2\\ bend\\ 3)$",
+    "^(?:Head\\ trunk\\ 2\\ bend\\ 2)$",
+    "^(?:Head\\ trunk\\ 3)$"
+   ],
+   [
+    "^(?:Head\\ trunk\\ 3)$",
+    "^(?:Head\\ trunk\\ 2\\ bend\\ 3)$",
+    "^(?:Head\\ trunk\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Head\\ trunk\\ 3\\ bend\\ 1)$",
+    "^(?:Head\\ trunk\\ 3)$",
+    "^(?:Head\\ trunk\\ 3\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Head\\ trunk\\ 3\\ bend\\ 2)$",
+    "^(?:Head\\ trunk\\ 3\\ bend\\ 1)$",
+    "^(?:Head\\ trunk\\ 3\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:Head\\ trunk\\ 3\\ bend\\ 3)$",
+    "^(?:Head\\ trunk\\ 3\\ bend\\ 2)$",
+    "^(?:Head\\ trunk\\ 3\\ bend\\ 4)$"
+   ],
+   [
+    "^(?:Head\\ trunk\\ 3\\ bend\\ 4)$",
+    "^(?:Head\\ trunk\\ 3\\ bend\\ 3)$",
+    "^(?:Head\\ trunk\\ 4)$"
+   ],
+   [
+    "^(?:Head\\ trunk\\ 4)$",
+    "^(?:Head\\ trunk\\ 3\\ bend\\ 4)$",
+    "^(?:Head\\ trunk\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Head\\ trunk\\ 4\\ bend\\ 1)$",
+    "^(?:Head\\ trunk\\ 4)$",
+    "^(?:Head\\ trunk\\ 5)$"
+   ],
+   [
+    "^(?:Head\\ trunk\\ 5)$",
+    "^(?:Head\\ trunk\\ 4\\ bend\\ 1)$",
+    "^(?:Head\\ trunk\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Head\\ trunk\\ 5\\ bend\\ 1)$",
+    "^(?:Head\\ trunk\\ 5)$",
+    "^(?:Head\\ trunk)$"
+   ],
+   [
+    "^(?:Hotend\\ live)$",
+    "^(?:Head\\ sleeve)$",
+    "^(?:Hotend\\ live\\ turn)$"
+   ],
+   [
+    "^(?:Hotend\\ live\\ 1)$",
+    "^(?:Wire\\ 3)$",
+    "^(?:Hotend\\ live\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Hotend\\ live\\ 1\\ bend\\ 1)$",
+    "^(?:Hotend\\ live\\ 1)$",
+    "^(?:Hotend\\ live\\ 2)$"
+   ],
+   [
+    "^(?:Hotend\\ live\\ 2)$",
+    "^(?:Hotend\\ live\\ 1\\ bend\\ 1)$",
+    "^(?:Hotend\\ live\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Hotend\\ live\\ 2\\ bend\\ 1)$",
+    "^(?:Hotend\\ live\\ 2)$",
+    "^(?:Hotend\\ live\\ entry)$"
+   ],
+   [
+    "^(?:Hotend\\ live\\ entry)$",
+    "^(?:Hotend\\ live\\ 2\\ bend\\ 1)$",
+    "^(?:Hotend\\ live\\ turn)$"
+   ],
+   [
+    "^(?:Hotend\\ live\\ turn)$",
+    "^(?:Hotend\\ live\\ entry)$",
+    "^(?:Hotend\\ live)$"
+   ],
+   [
+    "^(?:Hotend\\ return)$",
+    "^(?:Head\\ sleeve)$",
+    "^(?:Hotend\\ return\\ turn)$"
+   ],
+   [
+    "^(?:Hotend\\ return\\ 1)$",
+    "^(?:Wire\\ 4)$",
+    "^(?:Hotend\\ return\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Hotend\\ return\\ 1\\ bend\\ 1)$",
+    "^(?:Hotend\\ return\\ 1)$",
+    "^(?:Hotend\\ return\\ 2)$"
+   ],
+   [
+    "^(?:Hotend\\ return\\ 2)$",
+    "^(?:Hotend\\ return\\ 1\\ bend\\ 1)$",
+    "^(?:Hotend\\ return\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Hotend\\ return\\ 2\\ bend\\ 1)$",
+    "^(?:Hotend\\ return\\ 2)$",
+    "^(?:Hotend\\ return\\ entry)$"
+   ],
+   [
+    "^(?:Hotend\\ return\\ entry)$",
+    "^(?:Hotend\\ return\\ 2\\ bend\\ 1)$",
+    "^(?:Hotend\\ return\\ turn)$"
+   ],
+   [
+    "^(?:Hotend\\ return\\ turn)$",
+    "^(?:Hotend\\ return\\ entry)$",
+    "^(?:Hotend\\ return)$"
+   ],
+   [
+    "^(?:Power\\ black)$",
+    "^(?:PWR\\ tin\\ 6)$",
+    "^(?:Power\\ black\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Power\\ black\\ 1)$",
+    "^(?:Power\\ black\\ tin)$",
+    "^(?:Power\\ black\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Power\\ black\\ 1\\ bend\\ 1)$",
+    "^(?:Power\\ black\\ 1)$",
+    "^(?:Power\\ black\\ 2)$"
+   ],
+   [
+    "^(?:Power\\ black\\ 2)$",
+    "^(?:Power\\ black\\ 1\\ bend\\ 1)$",
+    "^(?:Power\\ black\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Power\\ black\\ 2\\ bend\\ 1)$",
+    "^(?:Power\\ black\\ 2)$",
+    "^(?:Power\\ black)$"
+   ],
+   [
+    "^(?:Power\\ red)$",
+    "^(?:PWR\\ tin\\ 3)$",
+    "^(?:Power\\ red\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Power\\ red\\ 1)$",
+    "^(?:Power\\ red\\ tin)$",
+    "^(?:Power\\ red\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Power\\ red\\ 1\\ bend\\ 1)$",
+    "^(?:Power\\ red\\ 1)$",
+    "^(?:Power\\ red\\ 2)$"
+   ],
+   [
+    "^(?:Power\\ red\\ 2)$",
+    "^(?:Power\\ red\\ 1\\ bend\\ 1)$",
+    "^(?:Power\\ red\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Power\\ red\\ 2\\ bend\\ 1)$",
+    "^(?:Power\\ red\\ 2)$",
+    "^(?:Power\\ red)$"
+   ],
+   [
+    "^(?:Probe\\ lead)$",
+    "^(?:Head\\ sleeve)$",
+    "^(?:Probe\\ lead\\ turn)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ 1)$",
+    "^(?:Probe\\ cap)$",
+    "^(?:Probe\\ lead\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ 1\\ bend\\ 1)$",
+    "^(?:Probe\\ lead\\ 1)$",
+    "^(?:Probe\\ lead\\ 2)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ 2)$",
+    "^(?:Probe\\ lead\\ 1\\ bend\\ 1)$",
+    "^(?:Probe\\ lead\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ 2\\ bend\\ 1)$",
+    "^(?:Probe\\ lead\\ 2)$",
+    "^(?:Probe\\ lead\\ 2\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ 2\\ bend\\ 2)$",
+    "^(?:Probe\\ lead\\ 2\\ bend\\ 1)$",
+    "^(?:Probe\\ lead\\ 2\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ 2\\ bend\\ 3)$",
+    "^(?:Probe\\ lead\\ 2\\ bend\\ 2)$",
+    "^(?:Probe\\ lead\\ 3)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ 3)$",
+    "^(?:Probe\\ lead\\ 2\\ bend\\ 3)$",
+    "^(?:Probe\\ lead\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ 3\\ bend\\ 1)$",
+    "^(?:Probe\\ lead\\ 3)$",
+    "^(?:Probe\\ lead\\ 3\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ 3\\ bend\\ 2)$",
+    "^(?:Probe\\ lead\\ 3\\ bend\\ 1)$",
+    "^(?:Probe\\ lead\\ 4)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ 4)$",
+    "^(?:Probe\\ lead\\ 3\\ bend\\ 2)$",
+    "^(?:Probe\\ lead\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ 4\\ bend\\ 1)$",
+    "^(?:Probe\\ lead\\ 4)$",
+    "^(?:Probe\\ lead\\ 4\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ 4\\ bend\\ 2)$",
+    "^(?:Probe\\ lead\\ 4\\ bend\\ 1)$",
+    "^(?:Probe\\ lead\\ 5)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ 5)$",
+    "^(?:Probe\\ lead\\ 4\\ bend\\ 2)$",
+    "^(?:Probe\\ lead\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ 5\\ bend\\ 1)$",
+    "^(?:Probe\\ lead\\ 5)$",
+    "^(?:Probe\\ lead\\ 5\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ 5\\ bend\\ 2)$",
+    "^(?:Probe\\ lead\\ 5\\ bend\\ 1)$",
+    "^(?:Probe\\ lead\\ 6)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ 6)$",
+    "^(?:Probe\\ lead\\ 5\\ bend\\ 2)$",
+    "^(?:Probe\\ lead\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ 6\\ bend\\ 1)$",
+    "^(?:Probe\\ lead\\ 6)$",
+    "^(?:Probe\\ lead\\ entry)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ entry)$",
+    "^(?:Probe\\ lead\\ 6\\ bend\\ 1)$",
+    "^(?:Probe\\ lead\\ turn)$"
+   ],
+   [
+    "^(?:Probe\\ lead\\ turn)$",
+    "^(?:Probe\\ lead\\ entry)$",
+    "^(?:Probe\\ lead)$"
+   ],
+   [
+    "^(?:Rear\\ trunk)$",
+    "^(?:Rear\\ trunk\\ 6\\ bend\\ 2)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 1|Y\\-MOT\\ wire\\ 2\\ 1|Y\\-MOT\\ wire\\ 3\\ 1|Y\\-MOT\\ wire\\ 4\\ 1|Y\\-STOP\\ wire\\ 1\\ 1|Y\\-STOP\\ wire\\ 3\\ 1)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 1)$",
+    "^(?:Y\\ motor\\ sleeve)$",
+    "^(?:Rear\\ trunk\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 1\\ bend\\ 1)$",
+    "^(?:Rear\\ trunk\\ 1)$",
+    "^(?:Rear\\ trunk\\ 1\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 1\\ bend\\ 2)$",
+    "^(?:Rear\\ trunk\\ 1\\ bend\\ 1)$",
+    "^(?:Rear\\ trunk\\ 2)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 2)$",
+    "^(?:Rear\\ trunk\\ 1\\ bend\\ 2)$",
+    "^(?:Rear\\ trunk\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 2\\ bend\\ 1)$",
+    "^(?:Rear\\ trunk\\ 2)$",
+    "^(?:Rear\\ trunk\\ 2\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 2\\ bend\\ 2)$",
+    "^(?:Rear\\ trunk\\ 2\\ bend\\ 1)$",
+    "^(?:Rear\\ trunk\\ 3)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 3)$",
+    "^(?:Rear\\ trunk\\ 2\\ bend\\ 2)$",
+    "^(?:Rear\\ trunk\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 3\\ bend\\ 1)$",
+    "^(?:Rear\\ trunk\\ 3)$",
+    "^(?:Rear\\ trunk\\ 3\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 3\\ bend\\ 2)$",
+    "^(?:Rear\\ trunk\\ 3\\ bend\\ 1)$",
+    "^(?:Rear\\ trunk\\ 4)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 4)$",
+    "^(?:Rear\\ trunk\\ 3\\ bend\\ 2)$",
+    "^(?:Rear\\ trunk\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 4\\ bend\\ 1)$",
+    "^(?:Rear\\ trunk\\ 4)$",
+    "^(?:Rear\\ trunk\\ 4\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 4\\ bend\\ 2)$",
+    "^(?:Rear\\ trunk\\ 4\\ bend\\ 1)$",
+    "^(?:Rear\\ trunk\\ 4\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 4\\ bend\\ 3)$",
+    "^(?:Rear\\ trunk\\ 4\\ bend\\ 2)$",
+    "^(?:Rear\\ trunk\\ 4\\ bend\\ 4)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 4\\ bend\\ 4)$",
+    "^(?:Rear\\ trunk\\ 4\\ bend\\ 3)$",
+    "^(?:Rear\\ trunk\\ 5)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 5)$",
+    "^(?:Rear\\ trunk\\ 4\\ bend\\ 4)$",
+    "^(?:Rear\\ trunk\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 5\\ bend\\ 1)$",
+    "^(?:Rear\\ trunk\\ 5)$",
+    "^(?:Rear\\ trunk\\ 5\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 5\\ bend\\ 2)$",
+    "^(?:Rear\\ trunk\\ 5\\ bend\\ 1)$",
+    "^(?:Rear\\ trunk\\ 6)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 6)$",
+    "^(?:Rear\\ trunk\\ 5\\ bend\\ 2)$",
+    "^(?:Rear\\ trunk\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 6\\ bend\\ 1)$",
+    "^(?:Rear\\ trunk\\ 6)$",
+    "^(?:Rear\\ trunk\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Rear\\ trunk\\ 6\\ bend\\ 2)$",
+    "^(?:Rear\\ trunk\\ 6\\ bend\\ 1)$",
+    "^(?:Rear\\ trunk)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1)$",
+    "^(?:T\\-EXT\\ 1\\ tin)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 8\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 1)$",
+    "^(?:Head\\ trunk)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 1\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 2)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 2)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 1\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 2\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 2)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 3)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 3)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 2\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 3\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 3)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 4)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 4)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 3\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 4\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 4)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 5)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 5)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 4\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 5\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 5)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 6)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 6)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 5\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 6\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 6)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 6\\ bend\\ 2)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 6\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 6\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 6\\ bend\\ 3)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 6\\ bend\\ 2)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 6\\ bend\\ 4)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 6\\ bend\\ 4)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 6\\ bend\\ 3)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 7)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 7)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 6\\ bend\\ 4)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 7\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 7)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 7\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 7\\ bend\\ 2)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 7\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 7\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 7\\ bend\\ 3)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 7\\ bend\\ 2)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 7\\ bend\\ 4)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 7\\ bend\\ 4)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 7\\ bend\\ 3)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 8)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 8)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 7\\ bend\\ 4)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 8\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 8\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 8)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 8\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 1\\ 8\\ bend\\ 2)$",
+    "^(?:T\\-EXT\\ wire\\ 1\\ 8\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 1)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2)$",
+    "^(?:T\\-EXT\\ 2\\ tin)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 8\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 1)$",
+    "^(?:Head\\ trunk)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 1\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 2)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 2)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 1\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 2\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 2)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 3)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 3)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 2\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 3\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 3)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 4)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 4)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 3\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 4\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 4)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 5)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 5)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 4\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 5\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 5)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 6)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 6)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 5\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 6\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 6)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 6\\ bend\\ 2)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 6\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 6\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 6\\ bend\\ 3)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 6\\ bend\\ 2)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 6\\ bend\\ 4)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 6\\ bend\\ 4)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 6\\ bend\\ 3)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 7)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 7)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 6\\ bend\\ 4)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 7\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 7)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 7\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 7\\ bend\\ 2)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 7\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 7\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 7\\ bend\\ 3)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 7\\ bend\\ 2)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 7\\ bend\\ 4)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 7\\ bend\\ 4)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 7\\ bend\\ 3)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 8)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 8)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 7\\ bend\\ 4)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 8\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 8\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 8)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 8\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:T\\-EXT\\ wire\\ 2\\ 8\\ bend\\ 2)$",
+    "^(?:T\\-EXT\\ wire\\ 2\\ 8\\ bend\\ 1)$",
+    "^(?:T\\-EXT\\ wire\\ 2)$"
+   ],
+   [
+    "^(?:Thermistor\\ A)$",
+    "^(?:Head\\ sleeve)$",
+    "^(?:Thermistor\\ A\\ turn)$"
+   ],
+   [
+    "^(?:Thermistor\\ A\\ 1)$",
+    "^(?:Wire\\ 1)$",
+    "^(?:Thermistor\\ A\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Thermistor\\ A\\ 1\\ bend\\ 1)$",
+    "^(?:Thermistor\\ A\\ 1)$",
+    "^(?:Thermistor\\ A\\ 2)$"
+   ],
+   [
+    "^(?:Thermistor\\ A\\ 2)$",
+    "^(?:Thermistor\\ A\\ 1\\ bend\\ 1)$",
+    "^(?:Thermistor\\ A\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Thermistor\\ A\\ 2\\ bend\\ 1)$",
+    "^(?:Thermistor\\ A\\ 2)$",
+    "^(?:Thermistor\\ A\\ entry)$"
+   ],
+   [
+    "^(?:Thermistor\\ A\\ entry)$",
+    "^(?:Thermistor\\ A\\ 2\\ bend\\ 1)$",
+    "^(?:Thermistor\\ A\\ turn)$"
+   ],
+   [
+    "^(?:Thermistor\\ A\\ turn)$",
+    "^(?:Thermistor\\ A\\ entry)$",
+    "^(?:Thermistor\\ A)$"
+   ],
+   [
+    "^(?:Thermistor\\ B)$",
+    "^(?:Head\\ sleeve)$",
+    "^(?:Thermistor\\ B\\ turn)$"
+   ],
+   [
+    "^(?:Thermistor\\ B\\ 1)$",
+    "^(?:Wire\\ 2)$",
+    "^(?:Thermistor\\ B\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Thermistor\\ B\\ 1\\ bend\\ 1)$",
+    "^(?:Thermistor\\ B\\ 1)$",
+    "^(?:Thermistor\\ B\\ 2)$"
+   ],
+   [
+    "^(?:Thermistor\\ B\\ 2)$",
+    "^(?:Thermistor\\ B\\ 1\\ bend\\ 1)$",
+    "^(?:Thermistor\\ B\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Thermistor\\ B\\ 2\\ bend\\ 1)$",
+    "^(?:Thermistor\\ B\\ 2)$",
+    "^(?:Thermistor\\ B\\ entry)$"
+   ],
+   [
+    "^(?:Thermistor\\ B\\ entry)$",
+    "^(?:Thermistor\\ B\\ 2\\ bend\\ 1)$",
+    "^(?:Thermistor\\ B\\ turn)$"
+   ],
+   [
+    "^(?:Thermistor\\ B\\ turn)$",
+    "^(?:Thermistor\\ B\\ entry)$",
+    "^(?:Thermistor\\ B)$"
+   ],
+   [
+    "^(?:X\\ black)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 1)$",
+    "^(?:X\\ black\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\ black\\ 1)$",
+    "^(?:X\\ black\\ tin)$",
+    "^(?:X\\ black\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\ black\\ 1\\ bend\\ 1)$",
+    "^(?:X\\ black\\ 1)$",
+    "^(?:X\\ black\\ 2)$"
+   ],
+   [
+    "^(?:X\\ black\\ 2)$",
+    "^(?:X\\ black\\ 1\\ bend\\ 1)$",
+    "^(?:X\\ black\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\ black\\ 2\\ bend\\ 1)$",
+    "^(?:X\\ black\\ 2)$",
+    "^(?:X\\ black\\ 3)$"
+   ],
+   [
+    "^(?:X\\ black\\ 3)$",
+    "^(?:X\\ black\\ 2\\ bend\\ 1)$",
+    "^(?:X\\ black\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\ black\\ 3\\ bend\\ 1)$",
+    "^(?:X\\ black\\ 3)$",
+    "^(?:X\\ black\\ 4)$"
+   ],
+   [
+    "^(?:X\\ black\\ 4)$",
+    "^(?:X\\ black\\ 3\\ bend\\ 1)$",
+    "^(?:X\\ black\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\ black\\ 4\\ bend\\ 1)$",
+    "^(?:X\\ black\\ 4)$",
+    "^(?:X\\ black\\ 5)$"
+   ],
+   [
+    "^(?:X\\ black\\ 5)$",
+    "^(?:X\\ black\\ 4\\ bend\\ 1)$",
+    "^(?:X\\ black\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\ black\\ 5\\ bend\\ 1)$",
+    "^(?:X\\ black\\ 5)$",
+    "^(?:X\\ black)$"
+   ],
+   [
+    "^(?:X\\ motor\\ lead)$",
+    "^(?:X\\ motor\\ lead\\ 3\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 1|X\\-MOT\\ wire\\ 2\\ 1|X\\-MOT\\ wire\\ 3\\ 1|X\\-MOT\\ wire\\ 4\\ 1)$"
+   ],
+   [
+    "^(?:X\\ motor\\ lead\\ 1)$",
+    "^(?:X\\ gland)$",
+    "^(?:X\\ motor\\ lead\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\ motor\\ lead\\ 1\\ bend\\ 1)$",
+    "^(?:X\\ motor\\ lead\\ 1)$",
+    "^(?:X\\ motor\\ lead\\ 2)$"
+   ],
+   [
+    "^(?:X\\ motor\\ lead\\ 2)$",
+    "^(?:X\\ motor\\ lead\\ 1\\ bend\\ 1)$",
+    "^(?:X\\ motor\\ lead\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\ motor\\ lead\\ 2\\ bend\\ 1)$",
+    "^(?:X\\ motor\\ lead\\ 2)$",
+    "^(?:X\\ motor\\ lead\\ 2\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:X\\ motor\\ lead\\ 2\\ bend\\ 2)$",
+    "^(?:X\\ motor\\ lead\\ 2\\ bend\\ 1)$",
+    "^(?:X\\ motor\\ lead\\ 2\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:X\\ motor\\ lead\\ 2\\ bend\\ 3)$",
+    "^(?:X\\ motor\\ lead\\ 2\\ bend\\ 2)$",
+    "^(?:X\\ motor\\ lead\\ 2\\ bend\\ 4)$"
+   ],
+   [
+    "^(?:X\\ motor\\ lead\\ 2\\ bend\\ 4)$",
+    "^(?:X\\ motor\\ lead\\ 2\\ bend\\ 3)$",
+    "^(?:X\\ motor\\ lead\\ 3)$"
+   ],
+   [
+    "^(?:X\\ motor\\ lead\\ 3)$",
+    "^(?:X\\ motor\\ lead\\ 2\\ bend\\ 4)$",
+    "^(?:X\\ motor\\ lead\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\ motor\\ lead\\ 3\\ bend\\ 1)$",
+    "^(?:X\\ motor\\ lead\\ 3)$",
+    "^(?:X\\ motor\\ lead)$"
+   ],
+   [
+    "^(?:X\\ yellow)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 1)$",
+    "^(?:X\\ yellow\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\ yellow\\ 1)$",
+    "^(?:X\\ yellow\\ tin)$",
+    "^(?:X\\ yellow\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\ yellow\\ 1\\ bend\\ 1)$",
+    "^(?:X\\ yellow\\ 1)$",
+    "^(?:X\\ yellow\\ 2)$"
+   ],
+   [
+    "^(?:X\\ yellow\\ 2)$",
+    "^(?:X\\ yellow\\ 1\\ bend\\ 1)$",
+    "^(?:X\\ yellow\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\ yellow\\ 2\\ bend\\ 1)$",
+    "^(?:X\\ yellow\\ 2)$",
+    "^(?:X\\ yellow\\ 3)$"
+   ],
+   [
+    "^(?:X\\ yellow\\ 3)$",
+    "^(?:X\\ yellow\\ 2\\ bend\\ 1)$",
+    "^(?:X\\ yellow\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\ yellow\\ 3\\ bend\\ 1)$",
+    "^(?:X\\ yellow\\ 3)$",
+    "^(?:X\\ yellow\\ 4)$"
+   ],
+   [
+    "^(?:X\\ yellow\\ 4)$",
+    "^(?:X\\ yellow\\ 3\\ bend\\ 1)$",
+    "^(?:X\\ yellow\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\ yellow\\ 4\\ bend\\ 1)$",
+    "^(?:X\\ yellow\\ 4)$",
+    "^(?:X\\ yellow\\ 5)$"
+   ],
+   [
+    "^(?:X\\ yellow\\ 5)$",
+    "^(?:X\\ yellow\\ 4\\ bend\\ 1)$",
+    "^(?:X\\ yellow\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\ yellow\\ 5\\ bend\\ 1)$",
+    "^(?:X\\ yellow\\ 5)$",
+    "^(?:X\\ yellow)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 1)$",
+    "^(?:X\\-MOT\\ 1\\ tin)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 1\\ 1)$",
+    "^(?:X\\ motor\\ lead)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 1\\ 1\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 2)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 1\\ 2)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 1\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 1\\ 2\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 2)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 3)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 1\\ 3)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 2\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 1\\ 3\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 3)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 4)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 1\\ 4)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 3\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 1\\ 4\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 4)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 5)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 1\\ 5)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 4\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 1\\ 5\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 5)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 6)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 1\\ 6)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 5\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 6)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 7)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 1\\ 7)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 1\\ 7\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 1\\ 7)$",
+    "^(?:X\\-MOT\\ wire\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 2)$",
+    "^(?:X\\-MOT\\ 2\\ tin)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 2\\ 1)$",
+    "^(?:X\\ motor\\ lead)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 2\\ 1\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 2)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 2\\ 2)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 1\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 2\\ 2\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 2)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 3)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 2\\ 3)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 2\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 2\\ 3\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 3)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 4)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 2\\ 4)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 3\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 2\\ 4\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 4)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 5)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 2\\ 5)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 4\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 2\\ 5\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 5)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 6)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 2\\ 6)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 5\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 6)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 7)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 2\\ 7)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 2\\ 7\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 2\\ 7)$",
+    "^(?:X\\-MOT\\ wire\\ 2)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 3)$",
+    "^(?:X\\-MOT\\ 3\\ tin)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 3\\ 1)$",
+    "^(?:X\\ motor\\ lead)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 3\\ 1\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 2)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 3\\ 2)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 1\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 3\\ 2\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 2)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 3)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 3\\ 3)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 2\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 3\\ 3\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 3)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 4)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 3\\ 4)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 3\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 3\\ 4\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 4)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 5)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 3\\ 5)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 4\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 3\\ 5\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 5)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 6)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 3\\ 6)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 5\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 6)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 7)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 3\\ 7)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 3\\ 7\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 3\\ 7)$",
+    "^(?:X\\-MOT\\ wire\\ 3)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 4)$",
+    "^(?:X\\-MOT\\ 4\\ tin)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 4\\ 1)$",
+    "^(?:X\\ motor\\ lead)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 4\\ 1\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 2)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 4\\ 2)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 1\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 4\\ 2\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 2)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 3)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 4\\ 3)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 2\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 4\\ 3\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 3)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 4)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 4\\ 4)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 3\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 4\\ 4\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 4)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 5)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 4\\ 5)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 4\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 4\\ 5\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 5)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 6)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 4\\ 6)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 5\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 6)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 7)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 4\\ 7)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-MOT\\ wire\\ 4\\ 7\\ bend\\ 1)$",
+    "^(?:X\\-MOT\\ wire\\ 4\\ 7)$",
+    "^(?:X\\-MOT\\ wire\\ 4)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 1)$",
+    "^(?:X\\-STOP\\ 1\\ tin)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 1\\ 1)$",
+    "^(?:X\\ yellow)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 1\\ 1\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 2)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 1\\ 2)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 1\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 1\\ 2\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 2)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 3)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 1\\ 3)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 2\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 1\\ 3\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 3)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 4)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 1\\ 4)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 3\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 1\\ 4\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 4)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 5)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 1\\ 5)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 4\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 5)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 2)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 6)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 1\\ 6)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 2)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 1\\ 6\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 6)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 7)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 1\\ 7)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 6\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 1\\ 7\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 1\\ 7)$",
+    "^(?:X\\-STOP\\ wire\\ 1)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 3)$",
+    "^(?:X\\-STOP\\ 3\\ tin)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 3\\ 1)$",
+    "^(?:X\\ black)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 3\\ 1\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 2)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 3\\ 2)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 1\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 3\\ 2\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 2)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 3)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 3\\ 3)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 2\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 3\\ 3\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 3)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 4)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 3\\ 4)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 3\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 3\\ 4\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 4)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 5)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 3\\ 5)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 4\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 5)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 2)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 6)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 3\\ 6)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 2)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 3\\ 6\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 6)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 7)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 3\\ 7)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 6\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:X\\-STOP\\ wire\\ 3\\ 7\\ bend\\ 1)$",
+    "^(?:X\\-STOP\\ wire\\ 3\\ 7)$",
+    "^(?:X\\-STOP\\ wire\\ 3)$"
+   ],
+   [
+    "^(?:Y\\ black)$",
+    "^(?:Y\\ motor\\ sleeve)$",
+    "^(?:Y\\ black\\ turn)$"
+   ],
+   [
+    "^(?:Y\\ black\\ 1)$",
+    "^(?:Y\\ black\\ tin)$",
+    "^(?:Y\\ black\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\ black\\ 1\\ bend\\ 1)$",
+    "^(?:Y\\ black\\ 1)$",
+    "^(?:Y\\ black\\ 2)$"
+   ],
+   [
+    "^(?:Y\\ black\\ 2)$",
+    "^(?:Y\\ black\\ 1\\ bend\\ 1)$",
+    "^(?:Y\\ black\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\ black\\ 2\\ bend\\ 1)$",
+    "^(?:Y\\ black\\ 2)$",
+    "^(?:Y\\ black\\ 3)$"
+   ],
+   [
+    "^(?:Y\\ black\\ 3)$",
+    "^(?:Y\\ black\\ 2\\ bend\\ 1)$",
+    "^(?:Y\\ black\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\ black\\ 3\\ bend\\ 1)$",
+    "^(?:Y\\ black\\ 3)$",
+    "^(?:Y\\ black\\ 4)$"
+   ],
+   [
+    "^(?:Y\\ black\\ 4)$",
+    "^(?:Y\\ black\\ 3\\ bend\\ 1)$",
+    "^(?:Y\\ black\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\ black\\ 4\\ bend\\ 1)$",
+    "^(?:Y\\ black\\ 4)$",
+    "^(?:Y\\ black\\ 5)$"
+   ],
+   [
+    "^(?:Y\\ black\\ 5)$",
+    "^(?:Y\\ black\\ 4\\ bend\\ 1)$",
+    "^(?:Y\\ black\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\ black\\ 5\\ bend\\ 1)$",
+    "^(?:Y\\ black\\ 5)$",
+    "^(?:Y\\ black\\ 5\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Y\\ black\\ 5\\ bend\\ 2)$",
+    "^(?:Y\\ black\\ 5\\ bend\\ 1)$",
+    "^(?:Y\\ black\\ 5\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:Y\\ black\\ 5\\ bend\\ 3)$",
+    "^(?:Y\\ black\\ 5\\ bend\\ 2)$",
+    "^(?:Y\\ black\\ 6)$"
+   ],
+   [
+    "^(?:Y\\ black\\ 6)$",
+    "^(?:Y\\ black\\ 5\\ bend\\ 3)$",
+    "^(?:Y\\ black\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\ black\\ 6\\ bend\\ 1)$",
+    "^(?:Y\\ black\\ 6)$",
+    "^(?:Y\\ black\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Y\\ black\\ 6\\ bend\\ 2)$",
+    "^(?:Y\\ black\\ 6\\ bend\\ 1)$",
+    "^(?:Y\\ black\\ 7)$"
+   ],
+   [
+    "^(?:Y\\ black\\ 7)$",
+    "^(?:Y\\ black\\ 6\\ bend\\ 2)$",
+    "^(?:Y\\ black\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\ black\\ 7\\ bend\\ 1)$",
+    "^(?:Y\\ black\\ 7)$",
+    "^(?:Y\\ black\\ entry)$"
+   ],
+   [
+    "^(?:Y\\ black\\ entry)$",
+    "^(?:Y\\ black\\ 7\\ bend\\ 1)$",
+    "^(?:Y\\ black\\ turn)$"
+   ],
+   [
+    "^(?:Y\\ black\\ turn)$",
+    "^(?:Y\\ black\\ entry)$",
+    "^(?:Y\\ black)$"
+   ],
+   [
+    "^(?:Y\\ motor\\ sleeve)$",
+    "^(?:Rear\\ trunk\\ 1)$",
+    "^(?:Y\\ black|Y\\ outlet\\ wire\\ 1|Y\\ outlet\\ wire\\ 2|Y\\ outlet\\ wire\\ 3|Y\\ outlet\\ wire\\ 4|Y\\ yellow)$"
+   ],
+   [
+    "^(?:Y\\ outlet\\ wire\\ 1)$",
+    "^(?:142\\ 1124090)$",
+    "^(?:Y\\ motor\\ sleeve)$"
+   ],
+   [
+    "^(?:Y\\ outlet\\ wire\\ 2)$",
+    "^(?:142\\ 1124090)$",
+    "^(?:Y\\ motor\\ sleeve)$"
+   ],
+   [
+    "^(?:Y\\ outlet\\ wire\\ 3)$",
+    "^(?:142\\ 1124090)$",
+    "^(?:Y\\ motor\\ sleeve)$"
+   ],
+   [
+    "^(?:Y\\ outlet\\ wire\\ 4)$",
+    "^(?:142\\ 1124090)$",
+    "^(?:Y\\ motor\\ sleeve)$"
+   ],
+   [
+    "^(?:Y\\ yellow)$",
+    "^(?:Y\\ motor\\ sleeve)$",
+    "^(?:Y\\ yellow\\ turn)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 1)$",
+    "^(?:Y\\ yellow\\ tin)$",
+    "^(?:Y\\ yellow\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 1\\ bend\\ 1)$",
+    "^(?:Y\\ yellow\\ 1)$",
+    "^(?:Y\\ yellow\\ 2)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 2)$",
+    "^(?:Y\\ yellow\\ 1\\ bend\\ 1)$",
+    "^(?:Y\\ yellow\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 2\\ bend\\ 1)$",
+    "^(?:Y\\ yellow\\ 2)$",
+    "^(?:Y\\ yellow\\ 3)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 3)$",
+    "^(?:Y\\ yellow\\ 2\\ bend\\ 1)$",
+    "^(?:Y\\ yellow\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 3\\ bend\\ 1)$",
+    "^(?:Y\\ yellow\\ 3)$",
+    "^(?:Y\\ yellow\\ 3\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 3\\ bend\\ 2)$",
+    "^(?:Y\\ yellow\\ 3\\ bend\\ 1)$",
+    "^(?:Y\\ yellow\\ 4)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 4)$",
+    "^(?:Y\\ yellow\\ 3\\ bend\\ 2)$",
+    "^(?:Y\\ yellow\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 4\\ bend\\ 1)$",
+    "^(?:Y\\ yellow\\ 4)$",
+    "^(?:Y\\ yellow\\ 4\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 4\\ bend\\ 2)$",
+    "^(?:Y\\ yellow\\ 4\\ bend\\ 1)$",
+    "^(?:Y\\ yellow\\ 5)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 5)$",
+    "^(?:Y\\ yellow\\ 4\\ bend\\ 2)$",
+    "^(?:Y\\ yellow\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 5\\ bend\\ 1)$",
+    "^(?:Y\\ yellow\\ 5)$",
+    "^(?:Y\\ yellow\\ 5\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 5\\ bend\\ 2)$",
+    "^(?:Y\\ yellow\\ 5\\ bend\\ 1)$",
+    "^(?:Y\\ yellow\\ 5\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 5\\ bend\\ 3)$",
+    "^(?:Y\\ yellow\\ 5\\ bend\\ 2)$",
+    "^(?:Y\\ yellow\\ 6)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 6)$",
+    "^(?:Y\\ yellow\\ 5\\ bend\\ 3)$",
+    "^(?:Y\\ yellow\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 6\\ bend\\ 1)$",
+    "^(?:Y\\ yellow\\ 6)$",
+    "^(?:Y\\ yellow\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 6\\ bend\\ 2)$",
+    "^(?:Y\\ yellow\\ 6\\ bend\\ 1)$",
+    "^(?:Y\\ yellow\\ 6\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 6\\ bend\\ 3)$",
+    "^(?:Y\\ yellow\\ 6\\ bend\\ 2)$",
+    "^(?:Y\\ yellow\\ 7)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 7)$",
+    "^(?:Y\\ yellow\\ 6\\ bend\\ 3)$",
+    "^(?:Y\\ yellow\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ 7\\ bend\\ 1)$",
+    "^(?:Y\\ yellow\\ 7)$",
+    "^(?:Y\\ yellow\\ entry)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ entry)$",
+    "^(?:Y\\ yellow\\ 7\\ bend\\ 1)$",
+    "^(?:Y\\ yellow\\ turn)$"
+   ],
+   [
+    "^(?:Y\\ yellow\\ turn)$",
+    "^(?:Y\\ yellow\\ entry)$",
+    "^(?:Y\\ yellow)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 1)$",
+    "^(?:Y\\-MOT\\ 1\\ tin)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 1)$",
+    "^(?:Rear\\ trunk)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 1\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 2)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 2)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 1\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 2\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 2)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 3)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 3)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 2\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 3\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 3)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 4)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 4)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 3\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 4\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 4)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 5)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 5)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 4\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 5\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 5)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 6)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 6)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 5\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 6)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 2)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 7)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 7)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 2)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 7\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 1\\ 7)$",
+    "^(?:Y\\-MOT\\ wire\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 2)$",
+    "^(?:Y\\-MOT\\ 2\\ tin)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 1)$",
+    "^(?:Rear\\ trunk)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 1\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 2)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 2)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 1\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 2\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 2)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 3)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 3)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 2\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 3\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 3)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 4)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 4)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 3\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 4\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 4)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 5)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 5)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 4\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 5\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 5)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 6)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 6)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 5\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 6)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 2)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 7)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 7)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 2)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 7\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 2\\ 7)$",
+    "^(?:Y\\-MOT\\ wire\\ 2)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 3)$",
+    "^(?:Y\\-MOT\\ 3\\ tin)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 1)$",
+    "^(?:Rear\\ trunk)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 1\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 2)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 2)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 1\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 2\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 2)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 3)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 3)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 2\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 3\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 3)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 4)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 4)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 3\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 4\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 4)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 5)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 5)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 4\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 5\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 5)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 6)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 6)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 5\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 6)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 2)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 7)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 7)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 2)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 7\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 3\\ 7)$",
+    "^(?:Y\\-MOT\\ wire\\ 3)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 4)$",
+    "^(?:Y\\-MOT\\ 4\\ tin)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 1)$",
+    "^(?:Rear\\ trunk)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 1\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 2)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 2)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 1\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 2\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 2)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 3)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 3)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 2\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 3\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 3)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 4)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 4)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 3\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 4\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 4)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 5)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 5)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 4\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 5\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 5)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 6)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 6)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 5\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 6)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 2)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 7)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 7)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 2)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 7\\ bend\\ 1)$",
+    "^(?:Y\\-MOT\\ wire\\ 4\\ 7)$",
+    "^(?:Y\\-MOT\\ wire\\ 4)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 1)$",
+    "^(?:Y\\-STOP\\ 1\\ tin)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 1)$",
+    "^(?:Rear\\ trunk)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 1\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 2)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 2)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 1\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 2\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 2)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 3)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 3)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 2\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 3\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 3)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 4)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 4)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 3\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 4\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 4)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 5)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 5)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 4\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 5)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 2)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 6)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 6)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 2)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 6\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 6)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 7)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 7)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 6\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 7\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 1\\ 7)$",
+    "^(?:Y\\-STOP\\ wire\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 3)$",
+    "^(?:Y\\-STOP\\ 3\\ tin)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 1)$",
+    "^(?:Rear\\ trunk)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 1\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 2)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 2)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 1\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 2\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 2)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 3)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 3)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 2\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 3\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 3)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 4)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 4)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 3\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 4\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 4)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 5)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 5)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 4\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 5)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 2)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 6)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 6)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 2)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 6\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 6)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 7)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 7)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 6\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 7\\ bend\\ 1)$",
+    "^(?:Y\\-STOP\\ wire\\ 3\\ 7)$",
+    "^(?:Y\\-STOP\\ wire\\ 3)$"
+   ],
+   [
+    "^(?:Z\\ motor\\ lead)$",
+    "^(?:Z\\ motor\\ lead\\ 2\\ bend\\ 4)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 1|Z\\-MOT\\ wire\\ 2\\ 1|Z\\-MOT\\ wire\\ 3\\ 1|Z\\-MOT\\ wire\\ 4\\ 1)$"
+   ],
+   [
+    "^(?:Z\\ motor\\ lead\\ 1)$",
+    "^(?:Z\\ gland)$",
+    "^(?:Z\\ motor\\ lead\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\ motor\\ lead\\ 1\\ bend\\ 1)$",
+    "^(?:Z\\ motor\\ lead\\ 1)$",
+    "^(?:Z\\ motor\\ lead\\ 2)$"
+   ],
+   [
+    "^(?:Z\\ motor\\ lead\\ 2)$",
+    "^(?:Z\\ motor\\ lead\\ 1\\ bend\\ 1)$",
+    "^(?:Z\\ motor\\ lead\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\ motor\\ lead\\ 2\\ bend\\ 1)$",
+    "^(?:Z\\ motor\\ lead\\ 2)$",
+    "^(?:Z\\ motor\\ lead\\ 2\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Z\\ motor\\ lead\\ 2\\ bend\\ 2)$",
+    "^(?:Z\\ motor\\ lead\\ 2\\ bend\\ 1)$",
+    "^(?:Z\\ motor\\ lead\\ 2\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:Z\\ motor\\ lead\\ 2\\ bend\\ 3)$",
+    "^(?:Z\\ motor\\ lead\\ 2\\ bend\\ 2)$",
+    "^(?:Z\\ motor\\ lead\\ 2\\ bend\\ 4)$"
+   ],
+   [
+    "^(?:Z\\ motor\\ lead\\ 2\\ bend\\ 4)$",
+    "^(?:Z\\ motor\\ lead\\ 2\\ bend\\ 3)$",
+    "^(?:Z\\ motor\\ lead)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 1)$",
+    "^(?:Z\\-MOT\\ 1\\ tin)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 1)$",
+    "^(?:Z\\ motor\\ lead)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 1\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 2)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 1\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 2\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 2)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 3)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 3)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 2\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 3\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 3)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 4)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 4)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 3\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 4\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 4)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 5)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 5)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 4\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 5\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 5)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 6)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 6)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 5\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 6)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 2)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 7)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 7)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 6\\ bend\\ 2)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 7\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 1\\ 7)$",
+    "^(?:Z\\-MOT\\ wire\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 2)$",
+    "^(?:Z\\-MOT\\ 2\\ tin)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 1)$",
+    "^(?:Z\\ motor\\ lead)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 1\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 2)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 1\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 2\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 2)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 3)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 3)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 2\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 3\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 3)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 4)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 4)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 3\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 4\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 4)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 5)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 5)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 4\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 5\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 5)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 6)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 6)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 5\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 6)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 2)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 7)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 7)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 6\\ bend\\ 2)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 7\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 2\\ 7)$",
+    "^(?:Z\\-MOT\\ wire\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 3)$",
+    "^(?:Z\\-MOT\\ 3\\ tin)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 1)$",
+    "^(?:Z\\ motor\\ lead)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 1\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 2)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 1\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 2\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 2)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 3)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 3)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 2\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 3\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 3)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 4)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 4)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 3\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 4\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 4)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 5)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 5)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 4\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 5\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 5)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 6)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 6)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 5\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 6)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 2)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 7)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 7)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 6\\ bend\\ 2)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 7\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 3\\ 7)$",
+    "^(?:Z\\-MOT\\ wire\\ 3)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 4)$",
+    "^(?:Z\\-MOT\\ 4\\ tin)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 1)$",
+    "^(?:Z\\ motor\\ lead)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 1\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 2)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 1\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 2\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 2)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 3)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 3)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 2\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 3\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 3)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 4)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 4)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 3\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 4\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 4)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 5)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 5)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 4\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 5\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 5)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 6)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 6)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 5\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 6)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 2)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 7)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 7)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 6\\ bend\\ 2)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 7\\ bend\\ 1)$",
+    "^(?:Z\\-MOT\\ wire\\ 4\\ 7)$",
+    "^(?:Z\\-MOT\\ wire\\ 4)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 1)$",
+    "^(?:Z\\-STOP\\ 1\\ tin)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 1)$",
+    "^(?:Head\\ trunk)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 1\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 2)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 1\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 2\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 2)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 3)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 3)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 2\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 3\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 3)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 4)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 4)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 3\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 4\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 4)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 5)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 5)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 4\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 5)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 2)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 3)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 2)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 6)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 6)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 5\\ bend\\ 3)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 6\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 6)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 6\\ bend\\ 2)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 6\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 7)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 7)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 6\\ bend\\ 2)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 7\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 1\\ 7)$",
+    "^(?:Z\\-STOP\\ wire\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 2)$",
+    "^(?:Z\\-STOP\\ 2\\ tin)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 1)$",
+    "^(?:Head\\ trunk)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 1\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 2)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 1\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 2\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 2)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 3)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 3)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 2\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 3\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 3)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 4)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 4)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 3\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 4\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 4)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 5)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 5)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 4\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 5\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 5)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 5\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 5\\ bend\\ 2)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 5\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 5\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 5\\ bend\\ 3)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 5\\ bend\\ 2)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 6)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 6)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 5\\ bend\\ 3)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 6\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 6)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 6\\ bend\\ 2)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 6\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 7)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 7)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 6\\ bend\\ 2)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 7\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 2\\ 7)$",
+    "^(?:Z\\-STOP\\ wire\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 3)$",
+    "^(?:Z\\-STOP\\ 3\\ tin)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 1)$",
+    "^(?:Head\\ trunk)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 1\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 1\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 2)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 1\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 2\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 2\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 2)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 3)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 3)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 2\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 3\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 3\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 3)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 4)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 4)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 3\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 4\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 4\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 4)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 5)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 5)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 4\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 5)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 2)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 3)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 3)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 2)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 6)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 6)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 5\\ bend\\ 3)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 6\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 6\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 6)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 6\\ bend\\ 2)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 6\\ bend\\ 2)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 6\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 7)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 7)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 6\\ bend\\ 2)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 7\\ bend\\ 1)$"
+   ],
+   [
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 7\\ bend\\ 1)$",
+    "^(?:Z\\-STOP\\ wire\\ 3\\ 7)$",
+    "^(?:Z\\-STOP\\ wire\\ 3)$"
+   ]
+  ]
+ },
  "title": "Printrbot Simple Metal",
  "axes": {
   "x": {
    "dir": [
-    1,
-    0,
-    0
+    1.0,
+    0.0,
+    0.0
    ],
-   "zero": 150.1838304988513,
-   "sign": -1,
    "limits": [
-    0,
+    0.0,
     150.1838304988513
    ],
    "deg_per_mm": -9,
-   "start": 70
+   "start": 70,
+   "zero": 150.1838304988513,
+   "sign": -1
   },
   "y": {
    "dir": [
-    0,
-    1,
-    0
+    0.0,
+    1.0,
+    0.0
    ],
-   "zero": -78.81917564354245,
-   "sign": 1,
    "limits": [
     -77.24989687403647,
     73.18082435645755
    ],
    "deg_per_mm": 9,
-   "start": 90
+   "start": 90,
+   "zero": -78.81917564354245,
+   "sign": 1
   },
   "z": {
    "dir": [
-    0,
-    0,
-    1
+    0.0,
+    0.0,
+    1.0
    ],
-   "zero": 0,
-   "sign": 1,
    "limits": [
-    0,
-    150
+    0.0,
+    150.0
    ],
-   "deg_per_mm": -226.77165354330708,
-   "start": 8
+   "deg_per_mm": -226.7716535433071,
+   "start": 8,
+   "zero": 0.0,
+   "sign": 1
   },
   "e": {
-   "deg_per_mm": 10.069557032176155,
+   "deg_per_mm": -10.069557032176155,
    "start": 0
   }
  },
@@ -60,21 +3536,148 @@
   -161.2208,
   -11.76574
  ],
- "bed": {
-  "part": "014 Component73",
-  "top": -11.76574,
-  "slides": [
-   "x"
-  ]
+ "threads": [
+  {
+   "names": "^Leadscrew$",
+   "d": 6.35,
+   "axis": "z",
+   "pitch": 1.5875,
+   "starts": 1,
+   "left": false,
+   "from": 12.003020106400982,
+   "to": 202.00302010640098
+  },
+  {
+   "names": "^Level sensor$",
+   "d": 12.0,
+   "axis": "z",
+   "pitch": 1.0,
+   "starts": 1,
+   "left": false,
+   "from": -4.265739999999997,
+   "to": 47.234260000000006
+  }
+ ],
+ "belts": [
+  {
+   "axis": "x",
+   "name": "X GT2 belt",
+   "along": 0,
+   "across": 2,
+   "frame": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "ends": [
+    [
+     -201,
+     -195
+    ],
+    [
+     52,
+     58
+    ]
+   ],
+   "middle": 100,
+   "back": [
+    110,
+    111
+   ]
+  },
+  {
+   "axis": "y",
+   "name": "Y GT2 belt",
+   "along": 1,
+   "across": 2,
+   "frame": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "ends": [
+    [
+     -105,
+     -99
+    ],
+    [
+     139,
+     145
+    ]
+   ],
+   "middle": 100,
+   "back": [
+    110,
+    111
+   ]
+  }
+ ],
+ "switches": [
+  {
+   "axis": "x",
+   "lever": "060 ENDSTOP (6)",
+   "button": "X switch button",
+   "rides": [],
+   "per_mm": 3.367764621941005,
+   "offset": -503.76313236845135,
+   "max": 2.020658773164603,
+   "press": {
+    "dir": [
+     1.0,
+     -0.0,
+     -0.0
+    ],
+    "per_deg": 0.07853981633974481,
+    "offset": 0,
+    "max": 0.158702168929642
+   }
+  },
+  {
+   "axis": "y",
+   "lever": "160 ENDSTOP",
+   "button": "Y switch button",
+   "rides": [
+    "z"
+   ],
+   "per_mm": 3.367764621941005,
+   "offset": -244.4351324989918,
+   "max": 2.020658773164603,
+   "press": {
+    "dir": [
+     -0.0,
+     1.0,
+     -0.0
+    ],
+    "per_deg": 0.07853981633974481,
+    "offset": 0,
+    "max": 0.158702168929642
+   }
+  }
+ ],
+ "fans": {
+  "part": {
+   "label": "Part cooling",
+   "by": "fan"
+  }
  },
- "home": {
-  "x": 0,
-  "y": 152,
-  "z": 0
+ "spinFans": true,
+ "heaters": {
+  "extruder": {
+   "label": "Ceramic Ubis"
+  }
  },
- "zero_why": "Slider limits and ratios from M8 joints 578, 596, 570 and drives 550, 608, 564. X minimum and Y maximum correspond to full lever travel. The simulator homes Y at 152, so firmware Y zero is 1.5693 mm beyond the opposite stop. Z zero is nozzle contact. Power-on positions come from the simulator.",
- "note": "The exact switch trip points are unknown. Feed rotation assumes no slip at the model’s 5.69 mm knurl radius. Fan speed is illustrative. The power LED colour is assumed.",
- "credit": "Printrbot Simple Metal 1403 and Printrboard Rev F4, adapted from Printrbot’s designs under CC BY-SA 3.0. J1 and J3 use simplified socket shapes.",
  "show": {
   "Wires": {
    "names": " wire | lead| trunk| wrap|^Head sleeve|^Y motor sleeve|^Wire | tin$| gland$| contact$| shell$|^Power |^Hotend |^Thermistor |^[XY] (yellow|black)| tie",
@@ -86,82 +3689,47 @@
    "on": true
   }
  },
+ "clear": {
+  "hide": [
+   "Covers"
+  ],
+  "names": "^(117 |118 |243 |Impeller vane)"
+ },
  "views": {
-  "Board": {
+  "Printrboard F4": {
    "part": "PCB",
    "dir": [
     0,
-    -0.05,
+    0,
     -1
    ],
    "hide": [
     "Covers"
    ]
-  }
- },
- "clear": {
-  "hide": [
-   "Covers"
-  ],
-  "names": "^11[78] 40mm Fan|^Impeller|^Fan lead"
- },
- "fans": {
-  "part": {
-   "by": "fan-part",
-   "rotor": "118 40mm Fan (2)",
-   "label": "Part cooling fan"
-  }
- },
- "heaters": {
-  "extruder": {
-   "label": "Nozzle",
-   "max": 210
-  }
- },
- "belts": [
-  {
-   "name": "X GT2 belt",
-   "axis": "x",
-   "along": 0,
-   "across": 2,
-   "ends": [
-    [
-     -201,
-     -195
-    ],
-    [
-     52,
-     58
-    ]
-   ],
-   "middle": -28.89306,
-   "back": [
-    -35.87237,
-    -28.89306
-   ]
   },
-  {
-   "name": "Y GT2 belt",
-   "axis": "y",
-   "along": 1,
-   "across": 2,
-   "ends": [
-    [
-     -105,
-     -99
-    ],
-    [
-     139,
-     145
-    ]
-   ],
-   "middle": 59.189098,
-   "back": [
-    52.2097,
-    59.189098
+  "Z drive": {
+   "part": "Shaft coupler",
+   "dir": [
+    1,
+    -0.5,
+    0.1
    ]
   }
- ],
+ },
+ "credit": "Printrbot Simple Metal 1403 and Printrboard Rev F4, adapted from Printrbot’s designs under CC BY-SA 3.0. J1 and J3 use simplified socket shapes.",
+ "note": "Unheated bed, one ceramic Ubis hot end. The black finish and the Rev. F4 board are documented separately.",
+ "home": {
+  "x": 0,
+  "y": 152,
+  "z": 0
+ },
+ "bed": {
+  "part": "014 Component73",
+  "top": -11.76574,
+  "slides": [
+   "x"
+  ]
+ },
  "lamps": [
   {
    "part": "LED1",
@@ -197,298 +3765,18 @@
    "colour": "#ff2414"
   }
  ],
- "pack_normals": true,
- "wires": {
-  "are": "^(?:Y\\ yellow|Thermistor\\ A|Thermistor\\ B|Hotend\\ live|Hotend\\ return|Probe\\ lead|Fan\\ lead|E\\ motor\\ lead|Z\\ motor\\ lead|X\\-STOP\\ wire\\ 1|X\\-STOP\\ wire\\ 3|Y\\-STOP\\ wire\\ 1|Y\\-STOP\\ wire\\ 3|Z\\-STOP\\ wire\\ 1|Z\\-STOP\\ wire\\ 2|Z\\-STOP\\ wire\\ 3|Power\\ red|Power\\ black|X\\ yellow|X\\ black|Y\\ black|X\\ motor\\ lead|X\\-MOT\\ wire\\ 1|X\\-MOT\\ wire\\ 2|X\\-MOT\\ wire\\ 3|X\\-MOT\\ wire\\ 4|Y\\-MOT\\ wire\\ 1|Y\\-MOT\\ wire\\ 2|Y\\-MOT\\ wire\\ 3|Y\\-MOT\\ wire\\ 4|Z\\-MOT\\ wire\\ 1|Z\\-MOT\\ wire\\ 2|Z\\-MOT\\ wire\\ 3|Z\\-MOT\\ wire\\ 4|E\\-MOT\\ wire\\ 1|E\\-MOT\\ wire\\ 2|E\\-MOT\\ wire\\ 3|E\\-MOT\\ wire\\ 4|HOTEND\\ wire\\ 2|HOTEND\\ wire\\ 3|T\\-EXT\\ wire\\ 1|T\\-EXT\\ wire\\ 2|FAN1\\ wire\\ 1|FAN1\\ wire\\ 2)$",
-  "ends": [
-   [
-    "^Y\\ yellow$",
-    "^Y\\ yellow\\ tin$",
-    "^Rear\\ wrap$"
-   ],
-   [
-    "^Thermistor\\ A$",
-    "^Wire\\ 1$",
-    "^Head\\ wrap$"
-   ],
-   [
-    "^Thermistor\\ B$",
-    "^Wire\\ 2$",
-    "^Head\\ wrap$"
-   ],
-   [
-    "^Hotend\\ live$",
-    "^Wire\\ 3$",
-    "^Head\\ wrap$"
-   ],
-   [
-    "^Hotend\\ return$",
-    "^Wire\\ 4$",
-    "^Head\\ wrap$"
-   ],
-   [
-    "^Probe\\ lead$",
-    "^Probe\\ cap$",
-    "^Head\\ wrap$"
-   ],
-   [
-    "^Fan\\ lead$",
-    "^117\\ 40mm\\ Fan$",
-    "^Head\\ wrap$"
-   ],
-   [
-    "^E\\ motor\\ lead$",
-    "^E\\ gland$",
-    "^Head\\ wrap$"
-   ],
-   [
-    "^Z\\ motor\\ lead$",
-    "^Z\\ gland$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^X\\-STOP\\ wire\\ 1$",
-    "^X\\-STOP\\ 1\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^X\\-STOP\\ wire\\ 3$",
-    "^X\\-STOP\\ 3\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^Y\\-STOP\\ wire\\ 1$",
-    "^Y\\-STOP\\ 1\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^Y\\-STOP\\ wire\\ 3$",
-    "^Y\\-STOP\\ 3\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^Z\\-STOP\\ wire\\ 1$",
-    "^Z\\-STOP\\ 1\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^Z\\-STOP\\ wire\\ 2$",
-    "^Z\\-STOP\\ 2\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^Z\\-STOP\\ wire\\ 3$",
-    "^Z\\-STOP\\ 3\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^Power\\ red$",
-    "^Power\\ red\\ tin$",
-    "^PWR\\ tin\\ 3$"
-   ],
-   [
-    "^Power\\ black$",
-    "^Power\\ black\\ tin$",
-    "^PWR\\ tin\\ 6$"
-   ],
-   [
-    "^X\\ yellow$",
-    "^X\\ yellow\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^X\\ black$",
-    "^X\\ black\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^Y\\ black$",
-    "^Y\\ black\\ tin$",
-    "^Rear\\ wrap$"
-   ],
-   [
-    "^X\\ motor\\ lead$",
-    "^X\\ gland$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^X\\-MOT\\ wire\\ 1$",
-    "^X\\-MOT\\ 1\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^X\\-MOT\\ wire\\ 2$",
-    "^X\\-MOT\\ 2\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^X\\-MOT\\ wire\\ 3$",
-    "^X\\-MOT\\ 3\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^X\\-MOT\\ wire\\ 4$",
-    "^X\\-MOT\\ 4\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^Y\\-MOT\\ wire\\ 1$",
-    "^Y\\-MOT\\ 1\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^Y\\-MOT\\ wire\\ 2$",
-    "^Y\\-MOT\\ 2\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^Y\\-MOT\\ wire\\ 3$",
-    "^Y\\-MOT\\ 3\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^Y\\-MOT\\ wire\\ 4$",
-    "^Y\\-MOT\\ 4\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^Z\\-MOT\\ wire\\ 1$",
-    "^Z\\-MOT\\ 1\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^Z\\-MOT\\ wire\\ 2$",
-    "^Z\\-MOT\\ 2\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^Z\\-MOT\\ wire\\ 3$",
-    "^Z\\-MOT\\ 3\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^Z\\-MOT\\ wire\\ 4$",
-    "^Z\\-MOT\\ 4\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^E\\-MOT\\ wire\\ 1$",
-    "^E\\-MOT\\ 1\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^E\\-MOT\\ wire\\ 2$",
-    "^E\\-MOT\\ 2\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^E\\-MOT\\ wire\\ 3$",
-    "^E\\-MOT\\ 3\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^E\\-MOT\\ wire\\ 4$",
-    "^E\\-MOT\\ 4\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^HOTEND\\ wire\\ 2$",
-    "^HOTEND\\ 2\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^HOTEND\\ wire\\ 3$",
-    "^HOTEND\\ 3\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^T\\-EXT\\ wire\\ 1$",
-    "^T\\-EXT\\ 1\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^T\\-EXT\\ wire\\ 2$",
-    "^T\\-EXT\\ 2\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^FAN1\\ wire\\ 1$",
-    "^FAN1\\ 1\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^FAN1\\ wire\\ 2$",
-    "^FAN1\\ 2\\ tin$",
-    "^Base\\ wrap$"
-   ],
-   [
-    "^Head sleeve$",
-    "^Head wrap$",
-    "^Head trunk$"
-   ],
-   [
-    "^Y motor sleeve$",
-    "^Rear wrap$",
-    "^Rear trunk$"
-   ]
-  ],
-  "gap": 0.5
- },
- "switches": [
-  {
-   "axis": "x",
-   "lever": "060 ENDSTOP (6)",
-   "button": "X switch button",
-   "rides": [],
-   "per_mm": 3.3677646219410056,
-   "offset": -503.76313236845135,
-   "max": 2.020658773164603,
-   "press": {
-    "dir": [
-     1.0,
-     0.0,
-     0.0
-    ],
-    "per_deg": 0.07853981633974483,
-    "offset": 0,
-    "max": 0.158702168929642
-   }
-  },
-  {
-   "axis": "y",
-   "lever": "160 ENDSTOP",
-   "button": "Y switch button",
-   "rides": [
-    "z"
-   ],
-   "per_mm": 3.3677646219410056,
-   "offset": -244.43513249899175,
-   "max": 2.020658773164603,
-   "press": {
-    "dir": [
-     0.0,
-     1.0,
-     0.0
-    ],
-    "per_deg": 0.07853981633974483,
-    "offset": 0,
-    "max": 0.158702168929642
-   }
-  }
- ],
- "threads": [
-  {
-   "names": "^Leadscrew$",
-   "d": 6.35,
-   "pitch": 1.5875
-  },
-  {
-   "names": "^Level sensor$",
-   "d": 12,
-   "pitch": 1
-  }
- ],
+ "zero_why": "Slider limits and ratios from M8 joints 578, 596, 570 and drives 550, 608, 564. X minimum and Y maximum correspond to full lever travel. The simulator homes Y at 152, so firmware Y zero is 1.5693 mm beyond the opposite stop. Z zero is nozzle contact. Power-on positions come from the simulator.",
  "finishes": [
+  {
+   "names": "^(Head|Rear) (sleeve|trunk|wrap|loom)|sleeve",
+   "kind": "plastic",
+   "tone": [
+    0.02,
+    0.02,
+    0.022
+   ],
+   "rough": 0.55
+  },
   {
    "names": "^04[78] Machined Extruder",
    "kind": "aluminium",
@@ -579,12 +3867,34 @@
     ]
    ],
    "kind": "powder",
-   "rough": 0.5
+   "rough": 0.5,
+   "tone": [
+    0.017,
+    0.017,
+    0.0185
+   ]
   },
   {
    "names": "^UBIS HOT END \\(4\\)",
    "kind": "plastic",
    "rough": 0.28
+  },
+  {
+   "names": "LM12UU|LM8UU|624Z|Rod",
+   "colours": [
+    [
+     0.3813,
+     0.4342,
+     0.4793
+    ]
+   ],
+   "kind": "polished",
+   "tone": [
+    0.66,
+    0.67,
+    0.69
+   ],
+   "rough": 0.2
   }
  ]
 }

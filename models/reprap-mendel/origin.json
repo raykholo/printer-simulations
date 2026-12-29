@@ -5,11 +5,13 @@
  "maker": "Ed Sells and the RepRap project",
  "source": "RepRap project, printermuseum/archives mendel-factory.sc",
  "check": {
-  "on": "2026-12-27",
-  "model_sha256": "8a2d1972d183c8ba8065d251e08b97a3db6a6db5e8c576836266cdedbe44aa5b",
+  "on": "2026-12-28",
+  "model_sha256": "253e6f22c776db47918160d31f01348edc75593c461cfba791f9a71ad21674c2",
   "source_sha256": "aa8855350a64caf89e6ffd04bf453ab88920016b56634895f5d126b70e40d3aa",
-  "unchanged_parts": 776,
-  "bought_parts_replaced": 0,
+  "design_sha256": "a7a5bfdd290668dbea858498e900274f34ac18ae3bf0a552555fbaec69fce779",
+  "parts_compared_with_design": 126,
+  "unchanged_parts": 442,
+  "bought_parts_replaced": 334,
   "differences": []
  }
 }

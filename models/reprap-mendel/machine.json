@@ -1,156 +1,457 @@
 {
- "paint": [
-  {
-   "paths": "(?i)/[^/]*(-|^)belt$",
-   "colour": "#1c1e21"
-  },
-  {
-   "paths": "(?i)(copper-jacket)$",
-   "colour": "#b87042",
-   "metal": 0.7,
-   "rough": 0.4
-  },
-  {
-   "paths": "/Nozzle$",
-   "colour": "#c8a24c",
-   "metal": 0.7,
-   "rough": 0.4
-  },
-  {
-   "paths": "(?i)stepper-motor-nema|motor-stepper",
-   "colour": "#2b2d31",
-   "rough": 0.5
-  },
-  {
-   "paths": "(?i)pcb$|board|stepper-motor-driver|extruder-controller",
-   "colour": "#1f6e3f"
-  },
-  {
-   "paths": "(?i)usb-female|xlr-female|optoswitch-rs|/Fan-PC$",
-   "colour": "#26282c"
-  },
-  {
-   "paths": "(?i)/[^/]*bearing$(?<!housing)|/m\\d[^/]*(nut|washer|cap|capx\\d+|boltx\\d+|nylock|grub)$|/stud|studding-(base|side|drive|idler)$|/((x|y|z|xy)-)?(frame-)?bar(-(long|short|slide|drive|idler))?$|circlip|filament-reel-pin",
-   "colour": "#b9bec4",
-   "metal": 0.75,
-   "rough": 0.35
-  },
-  {
-   "paths": "(?i)Bed-MDF$|/bed2?$|/base-sheet|/y-chassis2?$|motherboard-plate$|stepper-plate$|/(purge-plate)$",
-   "colour": "#c39a63",
-   "rough": 0.8
-  },
-  {
-   "paths": "/filament-reel$|umbilical",
-   "colour": "#e9e6de"
-  },
-  {
-   "paths": ".",
-   "colour": "#c9482e",
-   "rough": 0.55
-  }
- ],
  "title": "RepRap Mendel",
- "credit": "CAD: Ed Sells and the RepRap project, GPL 2.0 or later. Joints added by the Printer Museum. Same licence.",
- "note": "The project's file has no X and Z motors. The belts stand still. High up, the frame leaves less room for X than the slider does. The CAD has no colours; these are ours.",
+ "credit": "CAD: Ed Sells and the RepRap project, GPL 2.0 or later. Gen3 boards by the RepRap Research Foundation and MakerBot Industries, GPL 2.0. Screws, bearings, motors, wiring, board detail, joints and colours added by the Printer Museum. Same licence.",
+ "note": "Belts stay still.",
  "axes": {
   "x": {
-   "zero": -91.993,
-   "sign": 1,
    "dir": [
     0,
     -1,
     0
    ],
+   "zero": -90.5,
+   "sign": 1,
    "limits": [
-    -91.993,
-    113.742
+    -90.5,
+    109
    ],
-   "deg_per_mm": 1.0,
-   "start": 91.99
+   "deg_per_mm": 9,
+   "start": 109.4999303952989
   },
   "y": {
-   "zero": -119.988,
-   "sign": 1,
    "dir": [
     -1,
     0,
     0
    ],
+   "zero": -117.5,
+   "sign": 1,
    "limits": [
-    -119.988,
-    98.882
+    -117.5,
+    98
    ],
-   "deg_per_mm": -9.0,
-   "start": 119.99
+   "deg_per_mm": -9,
+   "start": 103.44487626468441
   },
   "z": {
-   "zero": -12.066,
-   "sign": 1,
    "dir": [
     0,
     0,
     1
    ],
+   "zero": -12,
+   "sign": 1,
    "limits": [
-    -12.066,
-    152.839
+    -12,
+    100
    ],
-   "deg_per_mm": -288.0,
-   "start": 12.07
+   "deg_per_mm": -720,
+   "start": 0
   }
  },
  "nozzle": [
-  163.5,
-  -118,
-  57.3
+  163.49998757221158,
+  -118.00006960470112,
+  57.278343065093004
  ],
  "head": [
   "x",
   "z"
  ],
+ "front": -90,
+ "views": {
+  "Board": {
+   "part": "motherboard-plate",
+   "dir": [
+    -0.8660254037844386,
+    -0.0,
+    0.5
+   ],
+   "back": 1.1,
+   "hide": []
+  }
+ },
+ "bed": {
+  "part": "bed",
+  "centre": [
+   149.444863836896,
+   -137.00000000000003,
+   42.19999999999991
+  ],
+  "size": [
+   230,
+   232,
+   6
+  ]
+ },
+ "show": {
+  "Cables": {
+   "label": "Wiring",
+   "on": true,
+   "names": "leads|loom|ribbon|12 V"
+  }
+ },
+ "fans": {},
+ "heaters": {},
+ "lamps": [],
+ "threads": [
+  {
+   "names": "^stud\\-z\\-leadscrew$",
+   "d": 8.0,
+   "pitch": 1.25,
+   "starts": 1,
+   "left": false,
+   "at": [
+    160.0,
+    33.0,
+    -43.3
+   ],
+   "axis": "z",
+   "from": -43.29999999999997,
+   "to": 285.70000000000005
+  },
+  {
+   "names": "^stud\\-z\\-leadscrew\\ \\(2\\)$",
+   "d": 8.0,
+   "pitch": 1.25,
+   "starts": 1,
+   "left": false,
+   "at": [
+    159.99999999999943,
+    -307.0,
+    -43.299999999999926
+   ],
+   "axis": "z",
+   "from": -43.29999999999991,
+   "to": 285.7000000000001
+  },
+  {
+   "names": "^stud\\-frame\\-end$",
+   "d": 8.0,
+   "pitch": 1.25,
+   "starts": 1,
+   "left": false,
+   "at": [
+    -29.444863728671,
+    9.500000000000002,
+    17.0
+   ],
+   "axis": "y",
+   "from": -283.5,
+   "to": 9.499999999999993
+  },
+  {
+   "names": "^stud\\-frame\\-end\\ \\(2\\)$",
+   "d": 8.0,
+   "pitch": 1.25,
+   "starts": 1,
+   "left": false,
+   "at": [
+    -2.656950652390419e-13,
+    9.499999999999998,
+    -34.0
+   ],
+   "axis": "y",
+   "from": -283.5,
+   "to": 9.499999999999996
+  },
+  {
+   "names": "^stud\\-frame\\-end\\ \\(3\\)$",
+   "d": 8.0,
+   "pitch": 1.25,
+   "starts": 1,
+   "left": false,
+   "at": [
+    320.0,
+    9.499999999999998,
+    -34.0
+   ],
+   "axis": "y",
+   "from": -283.4999999999999,
+   "to": 9.500000000000119
+  },
+  {
+   "names": "^stud\\-frame\\-end\\ \\(4\\)$",
+   "d": 8.0,
+   "pitch": 1.25,
+   "starts": 1,
+   "left": false,
+   "at": [
+    349.444863728671,
+    9.500000000000002,
+    17.0
+   ],
+   "axis": "y",
+   "from": -283.49999999999994,
+   "to": 9.500000000000039
+  },
+  {
+   "names": "^stud\\-frame\\-end\\-top$",
+   "d": 8.0,
+   "pitch": 1.25,
+   "starts": 1,
+   "left": false,
+   "at": [
+    189.444863728672,
+    81.50000000000001,
+    294.128129211021
+   ],
+   "axis": "y",
+   "from": -357.4999999999999,
+   "to": 81.50000000000009
+  },
+  {
+   "names": "^stud\\-frame\\-end\\-top\\ \\(2\\)$",
+   "d": 8.0,
+   "pitch": 1.25,
+   "starts": 1,
+   "left": false,
+   "at": [
+    130.55513627133,
+    81.50000000000001,
+    294.128129211021
+   ],
+   "axis": "y",
+   "from": -357.4999999999999,
+   "to": 81.50000000000013
+  },
+  {
+   "names": "^stud\\-frame\\-side$",
+   "d": 8.0,
+   "pitch": 1.25,
+   "starts": 1,
+   "left": false,
+   "at": [
+    -24.5,
+    -10.000000000000002,
+    -22.0
+   ],
+   "axis": "x",
+   "from": -24.500000000000004,
+   "to": 344.5
+  },
+  {
+   "names": "^stud\\-frame\\-side\\ \\(2\\)$",
+   "d": 8.0,
+   "pitch": 1.25,
+   "starts": 1,
+   "left": false,
+   "at": [
+    -31.3025588832577,
+    -10.0000000000003,
+    -10.217622392718681
+   ],
+   "direction": [
+    0.49999999999999944,
+    9.797181235461246e-16,
+    0.866025403784439
+   ],
+   "from": -24.499999999999964,
+   "to": 344.50000000000017
+  },
+  {
+   "names": "^stud\\-frame\\-side\\ \\(3\\)$",
+   "d": 8.0,
+   "pitch": 1.25,
+   "starts": 1,
+   "left": false,
+   "at": [
+    351.302558883258,
+    -10.0,
+    -10.21762239271818
+   ],
+   "direction": [
+    0.4999999999999999,
+    -6.589150209316151e-16,
+    -0.8660254037844388
+   ],
+   "from": -184.5000000000005,
+   "to": 184.49999999999966
+  },
+  {
+   "names": "^stud\\-frame\\-side\\ \\(4\\)$",
+   "d": 8.0,
+   "pitch": 1.25,
+   "starts": 1,
+   "left": false,
+   "at": [
+    344.5,
+    -264.0,
+    -21.999999999999886
+   ],
+   "axis": "x",
+   "from": -24.499999999999886,
+   "to": 344.5000000000001
+  },
+  {
+   "names": "^stud\\-frame\\-side\\ \\(5\\)$",
+   "d": 8.0,
+   "pitch": 1.25,
+   "starts": 1,
+   "left": false,
+   "at": [
+    351.3025588832577,
+    -263.9999999999997,
+    -10.217622392718566
+   ],
+   "direction": [
+    0.4999999999999997,
+    6.284036358652566e-16,
+    -0.8660254037844388
+   ],
+   "from": -184.5000000000004,
+   "to": 184.4999999999996
+  },
+  {
+   "names": "^stud\\-frame\\-side\\ \\(6\\)$",
+   "d": 8.0,
+   "pitch": 1.25,
+   "starts": 1,
+   "left": false,
+   "at": [
+    -31.302558883257973,
+    -263.99999999999994,
+    -10.217622392718198
+   ],
+   "direction": [
+    0.4999999999999996,
+    -5.189432387621961e-16,
+    0.866025403784439
+   ],
+   "from": -24.49999999999954,
+   "to": 344.5000000000007
+  },
+  {
+   "names": "^stud\\-z\\-base\\-beam\\-long$",
+   "d": 8.0,
+   "pitch": 1.25,
+   "starts": 1,
+   "left": false,
+   "at": [
+    181.99999999999977,
+    -346.0,
+    -13.999999999999789
+   ],
+   "axis": "y",
+   "from": -345.4999999999999,
+   "to": 71.50000000000011
+  },
+  {
+   "names": "^stud\\-z\\-base\\-beam\\-long\\ \\(2\\)$",
+   "d": 8.0,
+   "pitch": 1.25,
+   "starts": 1,
+   "left": false,
+   "at": [
+    137.99999999999963,
+    -345.99999999999994,
+    -13.999999999999806
+   ],
+   "axis": "y",
+   "from": -345.49999999999983,
+   "to": 71.50000000000017
+  },
+  {
+   "names": "^stud\\-z\\-base\\-beam\\-short$",
+   "d": 8.0,
+   "pitch": 1.25,
+   "starts": 1,
+   "left": false,
+   "at": [
+    122.00000000000003,
+    49.50000000000007,
+    -14.000000000000004
+   ],
+   "axis": "y",
+   "from": -304.4999999999998,
+   "to": 49.50000000000024
+  },
+  {
+   "names": "^stud\\-z\\-base\\-beam\\-short\\ \\(2\\)$",
+   "d": 8.0,
+   "pitch": 1.25,
+   "starts": 1,
+   "left": false,
+   "at": [
+    78.00000000000003,
+    49.50000000000044,
+    -14.0
+   ],
+   "axis": "y",
+   "from": -304.49999999999943,
+   "to": 49.5000000000006
+  }
+ ],
+ "wood": {
+  "face": [
+   0.71569,
+   0.50888,
+   0.27889
+  ],
+  "strength": 0.12
+ },
  "finishes": [
   {
-   "names": "Thermal|Nozzle|Copper",
-   "kind": "plastic"
-  },
-  {
-   "colours": [
-    [
-     0.5841,
-     0.0648,
-     0.0273
-    ]
+   "names": "^stud-",
+   "kind": "polished",
+   "tone": [
+    0.4,
+    0.41,
+    0.42
    ],
-   "kind": "printed",
-   "layer": 0.3
+   "rough": 0.3
   },
   {
+   "names": "motor shaft|shaft end",
+   "kind": "polished",
+   "tone": [
+    0.6,
+    0.61,
+    0.63
+   ],
+   "rough": 0.2
+  },
+  {
+   "names": "^M[3458x0-9]* ",
    "colours": [
     [
-     0.4851,
-     0.5149,
-     0.552
+     0.3419,
+     0.3712,
+     0.4125
     ]
    ],
    "kind": "polished",
    "tone": [
-    0.6,
-    0.62,
-    0.64
+    0.5,
+    0.52,
+    0.54
    ],
-   "rough": 0.26
+   "rough": 0.28
   },
   {
    "colours": [
     [
-     0.5457,
-     0.3231,
-     0.1248
+     0.9216,
+     0.9047,
+     0.8388
     ]
    ],
-   "kind": "powder",
-   "rough": 0.85
+   "kind": "printed",
+   "tone": [
+    0.8,
+    0.745,
+    0.6
+   ],
+   "layer": 0.35
+  },
+  {
+   "names": "^[XYZ] belt$",
+   "kind": "rubber",
+   "tone": [
+    0.66,
+    0.63,
+    0.53
+   ]
   }
  ]
 }
