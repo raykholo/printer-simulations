@@ -6,11 +6,11 @@
  "source": "",
  "check": {
   "on": "2026-12-28",
-  "model_sha256": "9cdc7238024332cb8f15ee4f5bc005a3f022f57837e494e585f446d882752387",
-  "source_sha256": "5d06bc630eb5bae2d44d5c533969c7090e71e36a22c56bdd04228c267711236e",
-  "design_sha256": "bb90f6ab8fc3b9cf14d03e3a2b3448b4dc833eb97aa471a6add4dc26f6591e7d",
-  "parts_compared_with_design": 70,
-  "unchanged_parts": 70,
+  "model_sha256": "dc1aedf5cc7098b0fd0e3ab75b05eb6fe24f5f7384bdfd14b79e52bbc1ccc056",
+  "source_sha256": "c8a451efb1ad3e86bfd21a2f54d630d72d63a0b9657f62eeb8c7acf4ec8ecbb9",
+  "design_sha256": "e7b410198a5ece1a9ed037e717eb3d9f7f18be82919269e73a7454fbf8ad3873",
+  "parts_compared_with_design": 71,
+  "unchanged_parts": 71,
   "bought_parts_replaced": 0,
   "differences": []
  }
