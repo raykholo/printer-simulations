@@ -1,7 +1,32 @@
 {
  "title": "Ultimaker Original",
  "credit": "CAD by Ultimaker, CC BY-NC 3.0, non-commercial use only. Changed: joints, cables, screws and belts added by the Printer Museum. Arduino Mega by Arduino, CC BY-SA 4.0.",
- "threads": [{"names": "^1043 Trapezoidal Lead Screw$", "d": 12, "pitch": 3}], "wood":{"face": [0.9301, 0.7305, 0.4851], "edge": [0.0976, 0.0382, 0.0222], "tone": [0.79, 0.62, 0.42], "strength": 0.6},"note": "Home uses the rigid CAD limits. Actual switch trips, fan speeds and knob stroke are unknown. Feeder rotation assumes the X motor microstep count. Lamp functions and colours are inferred from the board layout.",
+ "threads": [
+  {
+   "names": "^1043 Trapezoidal Lead Screw$",
+   "d": 12,
+   "pitch": 3
+  }
+ ],
+ "wood": {
+  "face": [
+   0.9301,
+   0.7305,
+   0.4851
+  ],
+  "edge": [
+   0.0976,
+   0.0382,
+   0.0222
+  ],
+  "tone": [
+   0.79,
+   0.62,
+   0.42
+  ],
+  "strength": 0.6
+ },
+ "note": "Home uses the rigid CAD limits. Actual switch trips, fan speeds and knob stroke are unknown. Feeder rotation assumes the X motor microstep count. Lamp functions and colours are inferred from the board layout.",
  "axes": {
   "x": {
    "dir": [
@@ -663,5 +688,55 @@
     "^Z-MAX0 socket contact [12]$"
    ]
   ]
- }
+ },
+ "finishes": [
+  {
+   "colours": [
+    [
+     0.3813,
+     0.4342,
+     0.4793
+    ]
+   ],
+   "kind": "polished",
+   "tone": [
+    0.68,
+    0.69,
+    0.71
+   ],
+   "rough": 0.2
+  },
+  {
+   "names": "ISO|Washer|Nut",
+   "colours": [
+    [
+     0.4969,
+     0.5333,
+     0.552
+    ]
+   ],
+   "kind": "polished",
+   "tone": [
+    0.6,
+    0.62,
+    0.64
+   ],
+   "rough": 0.26
+  },
+  {
+   "colours": [
+    [
+     0.6445,
+     0.6654,
+     0.6795
+    ]
+   ],
+   "kind": "aluminium",
+   "tone": [
+    0.62,
+    0.63,
+    0.65
+   ]
+  }
+ ]
 }

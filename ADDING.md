@@ -51,7 +51,9 @@ A model is one of two things, and its page says which:
 | `sim.json` | `title`, `model`, `about`, `speed` (left out: real time), `colour` of the filament |
 | `picture.jpg` | 960 x 600 |
 
-Only when the machine needs it, in `sim.json`: `"colours":["#…",…]` one per nozzle; `"dcExtruder":true` when M101 and M103 switch the extruder motor; `"conveyor":{"start":s,"end":s,"ramp":{…}}` when a belt carries the part out; `"firmwarePage":true` with a `firmware.html` beside it. In `machine.json`: `"tools":[{"nozzle":[dx,dy,dz]},…]` for several nozzles, `"signal"` on fans that share one output, `"wood"` for plywood, `"threads"` to have screw threads drawn on smooth lead screws (see `view/thread.js`). In `simulations.json`, `"covers":true` keeps the covers on in the card.
+Only when the machine needs it, in `sim.json`: `"colours":["#…",…]` one per nozzle; `"dcExtruder":true` when M101 and M103 switch the extruder motor; `"conveyor":{"start":s,"end":s,"ramp":{…}}` when a belt carries the part out; `"firmwarePage":true` with a `firmware.html` beside it. In `machine.json`: `"tools":[{"nozzle":[dx,dy,dz]},…]` for several nozzles, `"signal"` on fans that share one output, `"wood"` for plywood, `"threads"` to have screw threads drawn on smooth lead screws and bed sensors (see `view/thread.js`), `"finishes"` for real surfaces: brushed or polished metal, powder coat, printed plastic, clear acrylic (see `view/finish.js`).
+
+**Real colours and surfaces, always.** Every part has the colour and surface of the real one, taken from photos of the machine. A frame in the design program's plain grey is not finished. A bed sensor shows the thread on its barrel: `node tools/sensors.mjs models/NAME` finds smooth ones and the site's check refuses them. Never put a picture of something else on a page to fill a gap. In `simulations.json`, `"covers":true` keeps the covers on in the card.
 
 `EVENTS.jsonl` has one JSON object per line, from any simulator, or logged from a real printer:
 

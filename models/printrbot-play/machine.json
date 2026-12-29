@@ -578,6 +578,44 @@
    "names": "^Leadscrew$",
    "d": 6.26,
    "pitch": 1.5875
+  },
+  {
+   "names": "^Z Sensor$",
+   "d": 12,
+   "pitch": 1,
+   "axis": "z",
+   "from": 160.2,
+   "to": 195.2
+  }
+ ],
+ "finishes": [
+  {
+   "colours": [
+    [
+     0.9047,
+     0.8879,
+     0.8148
+    ]
+   ],
+   "kind": "powder"
+  },
+  {
+   "names": "^PB Mini Bed v2",
+   "kind": "aluminium",
+   "tone": [
+    0.78,
+    0.78,
+    0.78
+   ]
+  },
+  {
+   "names": "^PB Mini [XYZ] Rod$",
+   "kind": "polished",
+   "tone": [
+    0.8,
+    0.81,
+    0.83
+   ]
   }
  ]
 }

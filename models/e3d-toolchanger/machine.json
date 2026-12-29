@@ -253,5 +253,66 @@
     ]
    ]
   }
+ ],
+ "finishes": [
+  {
+   "names": "^MS-(SIDE|ELEC|REAR)-PANEL",
+   "kind": "clear"
+  },
+  {
+   "names": "^(Top Plate|Z-Axis Bed Plate|X-Plate)$|^MS-BASE-PLATE|^MS-BED-BRACKET",
+   "kind": "aluminium",
+   "tone": [
+    0.6,
+    0.61,
+    0.62
+   ]
+  },
+  {
+   "names": "^30-3060",
+   "kind": "brushed",
+   "tone": [
+    0.55,
+    0.56,
+    0.58
+   ],
+   "along": "z"
+  },
+  {
+   "names": "Linear Rail|LeadScrew|SHAFT",
+   "kind": "polished",
+   "tone": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "rough": 0.24
+  },
+  {
+   "names": "^300x200 E3D TC Heated Bed",
+   "kind": "plastic",
+   "tone": [
+    0.035,
+    0.035,
+    0.038
+   ],
+   "rough": 0.6
+  },
+  {
+   "colours": [
+    [
+     0.0578,
+     0.305,
+     0.0648
+    ]
+   ],
+   "kind": "printed",
+   "layer": 0.25,
+   "tone": [
+    0.022,
+    0.022,
+    0.024
+   ]
+  }
  ]
 }

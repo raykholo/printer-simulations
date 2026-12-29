@@ -4,6 +4,7 @@ import {readFileSync} from "node:fs";
 import {gunzipSync} from "node:zlib";
 import {createHash} from "node:crypto";
 import {attributeReader} from "../view/attributes.js";
+import {smoothSensors} from "./sensors.mjs";
 
 const read=file=>readFileSync(new URL("../"+file,import.meta.url));
 const json=file=>JSON.parse(read(file));
@@ -32,6 +33,7 @@ for(const {model} of index.models) {
   assert.equal(b.readUInt32LE(8),b.length);
   const end=20+b.readUInt32LE(12);
   const gltf=JSON.parse(b.subarray(20,end));
+  assert.deepEqual(smoothSensors({machine,parts},gltf),[],model+": a sensor without its thread");
   const reader=attributeReader(b,gltf,end+8);
   for(const m of gltf.meshes) for(const p of m.primitives) mesh(reader,p);
   for(const p of parts) {

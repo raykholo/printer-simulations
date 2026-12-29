@@ -2346,6 +2346,57 @@
    "names": "^(Left|Right) Z screw$",
    "d": 10,
    "pitch": 2
+  },
+  {
+   "names": "^Probe body$",
+   "d": 12,
+   "pitch": 1
+  }
+ ],
+ "finishes": [
+  {
+   "names": "Laminations",
+   "kind": "powder",
+   "rough": 0.55
+  },
+  {
+   "names": "(LM12UU|shaft|rod|Rod)",
+   "colours": [
+    [
+     0.4851,
+     0.5089,
+     0.5395
+    ]
+   ],
+   "kind": "polished",
+   "tone": [
+    0.7,
+    0.71,
+    0.73
+   ],
+   "rough": 0.2
+  },
+  {
+   "names": "(nut|screw|Probe body)",
+   "colours": [
+    [
+     0.4851,
+     0.5089,
+     0.5395
+    ],
+    [
+     0.4969,
+     0.5333,
+     0.552
+    ]
+   ],
+   "kind": "polished",
+   "tone": [
+    0.6,
+    0.62,
+    0.64
+   ],
+   "rough": 0.26
   }
  ]
 }

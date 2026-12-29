@@ -2933,5 +2933,61 @@
    "pitch": 2,
    "starts": 2
   }
+ ],
+ "finishes": [
+  {
+   "names": "Vierkantstab|^MGN",
+   "kind": "polished",
+   "tone": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "rough": 0.26
+  },
+  {
+   "colours": [
+    [
+     0.4179,
+     0.4287,
+     0.4342
+    ]
+   ],
+   "kind": "aluminium",
+   "tone": [
+    0.55,
+    0.55,
+    0.54
+   ]
+  },
+  {
+   "names": "^(DDP_100x100|Druckbettträger$)",
+   "kind": "anodised",
+   "tone": [
+    0.5,
+    0.51,
+    0.52
+   ]
+  },
+  {
+   "names": "^nema17_(top|bottom)",
+   "kind": "anodised",
+   "tone": [
+    0.62,
+    0.63,
+    0.65
+   ]
+  },
+  {
+   "colours": [
+    [
+     0.0176,
+     0.4851,
+     0.0529
+    ]
+   ],
+   "kind": "printed",
+   "layer": 0.25
+  }
  ]
 }

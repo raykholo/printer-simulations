@@ -6,7 +6,7 @@
   {"sim": "dice-airbrush-half-benchy", "title": "Half-size 3DBenchy on DICE with an airbrush nozzle", "printer": "DICE by René Jurack", "firmware": "René Jurack's own Smoothieware", "board": "a Cohesion3D Mini", "length": "2 h 5 min print, 0.2 mm airbrush nozzle", "card_at": 6000, "covers": true, "by": "Creative Tools and NTI Group"},
   {"sim": "printrbot-go-large-3-colours", "title": "Three-colour 3DBenchy on a Printrbot Go Large", "printer": "Printrbot Go Large", "firmware": "Marlin 2.1.3, built for this museum,", "board": "its Printrboard and Extrudrboard", "length": "1 h 52 min print with three nozzles", "card_at": 5700, "covers": true, "by": "Creative Tools and NTI Group"},
   {"sim": "printrbot-lc-benchy", "title": "3DBenchy on a Printrbot LC", "printer": "Printrbot LC", "firmware": "Printrbot's own firmware", "board": "its Printrboard", "length": "1 h 09 min print of 3DBenchy", "covers": true, "by": "Creative Tools and NTI Group"},
-  {"sim": "simple-metal-benchy", "title": "3DBenchy on a Printrbot Simple Metal", "printer": "Printrbot Simple Metal", "firmware": "Printrbot's own firmware", "board": "its Printrboard", "length": "1 h 05 min print of 3DBenchy", "by": "Creative Tools and NTI Group"},
+  {"sim": "simple-metal-benchy", "covers": true, "title": "3DBenchy on a Printrbot Simple Metal", "printer": "Printrbot Simple Metal", "firmware": "Printrbot's own firmware", "board": "its Printrboard", "length": "1 h 05 min print of 3DBenchy", "by": "Creative Tools and NTI Group"},
   {"sim": "printrbot-play-benchy-stock", "title": "3DBenchy on a Printrbot Play", "printer": "Printrbot Play", "firmware": "Printrbot's own firmware", "board": "its Printrboard", "length": "1 h 32 min print", "by": "raykholo"},
   {"sim": "printrbot-play-benchy", "title": "The same boat, faster with Klipper", "card": "3DBenchy on a Printrbot Play, fast with Klipper", "printer": "Printrbot Play", "firmware": "Klipper", "board": "SKR Mini E3 V2", "length": "57 min print", "card_at": 2450, "by": "raykholo"}
  ],
@@ -15,7 +15,7 @@
   {"model": "dice-airbrush", "title": "DICE with an airbrush nozzle", "about": "The same printer with René's brass adapter and an airbrush nozzle", "covers": true},
   {"model": "printrbot-go-large", "title": "Printrbot Go Large", "about": "Move the bed, the three heads and the bridge by hand", "covers": true},
   {"model": "printrbot-lc", "title": "Printrbot LC", "about": "Slide the bed and move the head by hand", "covers": true},
-  {"model": "simple-metal", "title": "Printrbot Simple Metal", "about": "Slide the bed and move the arm by hand"},
+  {"model": "simple-metal", "covers": true, "title": "Printrbot Simple Metal", "about": "Slide the bed and move the arm by hand"},
   {"model": "printrbot-play", "title": "Printrbot Play", "about": "Move X, Y and Z by hand"},
   {"model": "thing-o-matic", "title": "MakerBot Thing-O-Matic", "about": "Move X, Y, Z and the conveyor by hand", "covers": true},
   {"model": "ultimaker-original", "title": "Ultimaker Original", "about": "Move X, Y, Z and the feeder by hand"},

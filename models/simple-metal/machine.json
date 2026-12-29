@@ -481,6 +481,110 @@
    "names": "^Leadscrew$",
    "d": 6.35,
    "pitch": 1.5875
+  },
+  {
+   "names": "^Level sensor$",
+   "d": 12,
+   "pitch": 1
+  }
+ ],
+ "finishes": [
+  {
+   "names": "^04[78] Machined Extruder",
+   "kind": "aluminium",
+   "tone": [
+    0.7,
+    0.71,
+    0.72
+   ],
+   "rough": 0.3,
+   "strength": 0.7
+  },
+  {
+   "names": "^(Feed knurl|Hob collar|Feed lock)",
+   "kind": "steel",
+   "tone": [
+    0.17,
+    0.17,
+    0.18
+   ],
+   "rough": 0.34
+  },
+  {
+   "names": "^(038 16mm Bearing|Roller shield)",
+   "kind": "steel",
+   "tone": [
+    0.42,
+    0.43,
+    0.45
+   ],
+   "rough": 0.24
+  },
+  {
+   "names": "^(042 94744A163|Compression spring|Square nut|UNC adjuster|Adjuster head)",
+   "kind": "polished",
+   "tone": [
+    0.5,
+    0.53,
+    0.55
+   ],
+   "rough": 0.26
+  },
+  {
+   "names": "1124090",
+   "colours": [
+    [
+     0.4564,
+     0.4793,
+     0.491
+    ]
+   ],
+   "kind": "anodised",
+   "tone": [
+    0.26,
+    0.26,
+    0.265
+   ],
+   "rough": 0.5
+  },
+  {
+   "names": "Rod|Z Threaded|LeadScrew|^0?\\d+ .*Bearing$",
+   "colours": [
+    [
+     0.3813,
+     0.4342,
+     0.4793
+    ]
+   ],
+   "kind": "polished",
+   "tone": [
+    0.66,
+    0.67,
+    0.69
+   ],
+   "rough": 0.2
+  },
+  {
+   "names": "^(122 PBSM Y Arm|0?01 Bearing Clamp)|PBSM|Billet|SM v2",
+   "colours": [
+    [
+     0.0296,
+     0.0296,
+     0.0356
+    ],
+    [
+     0.03,
+     0.03,
+     0.036
+    ]
+   ],
+   "kind": "powder",
+   "rough": 0.5
+  },
+  {
+   "names": "^UBIS HOT END \\(4\\)",
+   "kind": "plastic",
+   "rough": 0.28
   }
  ]
 }

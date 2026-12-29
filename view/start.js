@@ -30,7 +30,7 @@
   addEventListener("error", function (e) {
     var t = e.target;
     if (t && t.tagName === "SCRIPT") broken("A part of this page could not be loaded.", "An ad blocker or a company network may be blocking " + String(t.src).split("/").pop().split("?")[0] + ". Try another browser or network.");
-    else if (e.message) broken("The 3D view could not start.", e.message);
+    else if (e.message && !/^ResizeObserver/.test(e.message)) broken("The 3D view could not start.", e.message);
   }, true);
   addEventListener("unhandledrejection", function (e) { broken("The 3D view could not start.", String(e.reason && e.reason.message || e.reason)) });
   setTimeout(function () { var t = D.getElementById("what"); if (!done && loading() && t.textContent === "Loading the printer") t.textContent = "Still loading the printer. It is about 5 MB." }, 15000);
