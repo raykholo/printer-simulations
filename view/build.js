@@ -63,8 +63,15 @@ export function layout(w,h,inset,span,boxes,manual=false){
 export function player(timeline) {
   const {frames,parts}=timeline;
   const states=[];
-  for(const f of frames) states.push({...(!f.full && states.at(-1)),...f.delta});
-  const nearby=frames.map((f,i)=>neighbours(parts,states[i],timeline.steps?.[f.page]?.neighbours));
+  // Seek from the nearest full snapshot or the last cached frame.
+  function settled(i){
+    if(i<0||states[i])return states[i];
+    let j=i;
+    while(j>0&&!states[j-1]&&!frames[j].full)j--;
+    for(;j<=i;j++)states[j]??={...(!frames[j].full&&states[j-1]),...frames[j].delta};
+    return states[i];
+  }
+  const nearby=[];
   const amount=(t,start,end)=>end<=start?1:Math.max(0,Math.min(1,(t-start)/(end-start)));
   const mix=(a,b,w)=>a.map((x,i)=>x+(b[i]-x)*w);
   // Interpolate the shortest orbit, including opposite front and back views.
@@ -78,11 +85,12 @@ export function player(timeline) {
   return function at(t,reduced=false){
     let i=frames.findLastIndex(f=>f.start<=t);
     if(i<0)i=0;
-    const f=frames[i],state={...states[i]},c=f.camera;
+    const f=frames[i],state={...settled(i)},c=f.camera;
     const u=reduced?1:amount(t,c.start,c.end), w=u*u*(3-2*u);
     const camera={center:mix(c.from.center,c.to.center,w),span:c.from.span+(c.to.span-c.from.span)*w,
       dir:orbit(c.from.dir,c.to.dir,w)};
-    for(const [n,v] of Object.entries(state)){
+    for(const n in state){
+      const v=state[n];
       if(v.aligned)state[n]={...v,...v.aligned,angle:v.aligned.degrees*Math.PI/180,place:[0,0,0]};
     }
     let detail;
@@ -94,7 +102,7 @@ export function player(timeline) {
           state[n]={...state[n],...spin,place:[0,0,0],
             angle:spin.degrees*Math.PI/180*(f.act==='align'?fraction:1-fraction)};
         }else if(!reduced && t<track.start && state[n].now==='arriving'){
-          state[n]=states[i-1]?.[n]||{there:'not_yet',drawn:'hidden'};
+          state[n]=settled(i-1)?.[n]||{there:'not_yet',drawn:'hidden'};
         }else if(track.spin?.[n]){
           const spin=track.spin[n];
           if(!reduced && t<spin.end){
@@ -144,6 +152,7 @@ export function player(timeline) {
       });
       Object.assign(camera,{center:[0,0,0],span:1.25*spacing*cols,dir:[.65,-1,.4]});
     }
+    nearby[i]??=neighbours(parts,states[i],timeline.steps?.[f.page]?.neighbours);
     return {camera,state,frame:f,detail,near:nearby[i]};
   };
 }
@@ -419,14 +428,12 @@ export async function start(){
       mesh.userData.base=mesh.material;
       mesh.applyMatrix4(home);
       mesh.position.sub(new T.Vector3(...p.center));
-      if(p.kind==='plate'){
-        if(!edges.has(g))edges.set(g,new T.EdgesGeometry(g,30));
-        const lines=new T.LineSegments(edges.get(g),edgeInk);
-        mesh.add(lines);
-      }
+      // The group moves. The primitive stays fixed in its local frame.
+      mesh.updateMatrix();
+      mesh.matrixAutoUpdate=false;
       group.add(mesh);
     }
-    scene.add(group);
+    whole.add(group);
     objects.set(n,group);
     return group;
   }
@@ -566,7 +573,9 @@ export async function start(){
       button.onclick=()=>spotlight(place.show?.includes(label)?undefined:label);
       box.append(button);
       const group=new T.Group();
-      for(const n of members(ns[0]))for(const child of object(String(n)).children){
+      const ids=members(ns[0]);
+      const wire=ids.some(n=>t.parts[n].kind==='wire');
+      for(const n of ids)for(const child of object(String(n)).children){
         if(child.isMesh&&!child.userData.stroke){
           const copy=new T.Mesh(child.geometry,child.userData.base);
           copy.position.copy(child.position).add(new T.Vector3(...t.parts[n].center));copy.quaternion.copy(child.quaternion);copy.scale.copy(child.scale);
@@ -575,20 +584,43 @@ export async function start(){
       }
       const bounds=new T.Box3().setFromObject(group);
       group.position.copy(bounds.getCenter(new T.Vector3())).negate();
-      thumbnails.push({group,canvas,size:bounds.getSize(new T.Vector3()).length()});
+      // Centre inside a separate pivot so exaggeration affects copies only.
+      // Keep the long axis across the picture even while spinning.
+      const extent=bounds.getSize(new T.Vector3());
+      const [long,wide,thin]=['x','y','z'].sort((a,b)=>extent[b]-extent[a]);
+      const slender=extent[long]>8*extent[wide];
+      const pivot=new T.Group();
+      pivot.add(group);
+      if(slender){
+        const scale=Math.min(8,.23*extent[long]/extent[wide]);
+        pivot.scale[wide]=pivot.scale[thin]=scale;
+        extent.multiply(pivot.scale);
+      }
+      thumbnails.push({group:pivot,canvas,wire,size:extent.length(),long:slender&&long,wide,thin});
     }
   }
   function thumbs(time){
-    for(const {group,canvas,size} of thumbnails){
+    for(const {group,canvas,wire,size,long,wide,thin} of thumbnails){
       studio.add(group);
       lens.zoom=1.85/size;
       lens.updateProjectionMatrix();
       const a=reduced.matches ? .6 : time*.00065;
-      lens.position.set(900*Math.sin(a),-900*Math.cos(a),480);
+      lens.up.set(0,0,1);
+      if(long){
+        lens.up.set(0,0,0)[long]=1;
+        lens.position[long]=180;
+        lens.position[wide]=900*Math.sin(a);
+        lens.position[thin]=900*Math.cos(a);
+        lens.up[wide]=.65*Math.cos(a);
+        lens.up[thin]=-.65*Math.sin(a);
+      }else lens.position.set(900*Math.sin(a),-900*Math.cos(a),480);
       lens.lookAt(0,0,0);
       mini.render(studio,lens);
       const ctx=canvas.getContext('2d');
       ctx.clearRect(0,0,96,96);
+      // Curved leads can span all three axes yet be subpixel thin.
+      if(wire)for(const [x,y] of [[-1,0],[1,0],[0,-1],[0,1]])
+        ctx.drawImage(mini.domElement,x,y,96,96);
       ctx.drawImage(mini.domElement,0,0,96,96);
       studio.remove(group);
     }
@@ -599,13 +631,8 @@ export async function start(){
   const overviewCam=lens.clone();
   const whole=new T.Group();
   for(const [id,p] of Object.entries(t.parts)){
-    const part=object(id);
-    part.visible=false;
-    for(const mesh of part.children){
-      const copy=new T.Mesh(mesh.geometry,mesh.userData.base);
-      copy.applyMatrix4(new T.Matrix4().fromArray(p.matrix));
-      whole.add(copy);
-    }
+    // Render the settled groups once before adding animation and strokes.
+    object(id).position.fromArray(p.center);
   }
   const bounds=new T.Box3().setFromObject(whole), center=bounds.getCenter(new T.Vector3());
   const span=bounds.getSize(new T.Vector3()).length()*1.06;
@@ -617,8 +644,12 @@ export async function start(){
   studio.add(whole);
   mini.render(studio,overviewCam);
   $('#overview canvas').getContext('2d').drawImage(mini.domElement,0,0);
-  whole.removeFromParent();
-  whole.clear();
+  for(const part of whole.children)part.visible=false;
+  // The studio and main scene share an identity root. Keep the matrices
+  // from the overview and update moving groups once for all camera passes.
+  scene.updateMatrixWorld();
+  scene.matrixWorldAutoUpdate=false;
+  scene.add(whole);
   mini.setSize(96,96);
   const detail=magnifier(T,stage,renderer.domElement,mini,studio.environment,scene);
   for(const light of scene.children)if(light.isLight)light.layers.enableAll();
@@ -672,7 +703,8 @@ export async function start(){
     const fade=!solid&&!lastPage;
     const layers=new Set();
     const delta=new T.Vector3();
-    for(const [n,s] of Object.entries(state)){
+    for(const n in state){
+      const s=state[n];
       const selected=focus.has(+n);
       if(!selected && s.drawn==='hidden'){
         if(objects.has(n))objects.get(n).visible=false;
@@ -680,15 +712,20 @@ export async function start(){
       }
       const p=t.parts[n],o=object(n);
       o.visible=true;
-      o.position.fromArray(p.center);
-      if(s.place)o.position.add(new T.Vector3(...s.place));
-      o.quaternion.identity();
-      if(s.angle){
-        o.quaternion.setFromAxisAngle(new T.Vector3(...s.axis||p.axis),s.angle);
-        if(s.pivot){
-          const r=new T.Vector3(...p.center).sub(new T.Vector3(...s.pivot));
-          o.position.add(r.clone().applyQuaternion(o.quaternion)).sub(r);
+      const moved=!!(s.place||s.angle);
+      if(moved||o.userData.moved){
+        o.position.fromArray(p.center);
+        if(s.place)o.position.add(new T.Vector3(...s.place));
+        o.quaternion.identity();
+        if(s.angle){
+          o.quaternion.setFromAxisAngle(new T.Vector3(...s.axis||p.axis),s.angle);
+          if(s.pivot){
+            const r=new T.Vector3(...p.center).sub(new T.Vector3(...s.pivot));
+            o.position.add(r.clone().applyQuaternion(o.quaternion)).sub(r);
+          }
         }
+        o.updateMatrixWorld(true);
+        o.userData.moved=moved;
       }
       const strip=s.portion===undefined?null:frame.tracks.find(tr=>tr.parts.includes(+n)).strip;
       const stroke=focus.size?(selected?2:-1):lastPage?-1:s.now?1:old.has(+n)?0:-1;
@@ -736,16 +773,24 @@ export async function start(){
         // A back-face shell gives the silhouette without triangulation.
         // Transparent faces need crease lines instead of a filled shell.
         const clear=mesh.material.transparent;
-        if(clear&&stroke>=0&&!mesh.children.some(x=>x.isLineSegments)){
+        // The overview uses bare geometry. Defer creases until a visible
+        // step uses the full primitive, never the temporary strip.
+        if(!strip&&(p.kind==='plate'||clear&&stroke>=0)&&!mesh.userData.crease){
           if(!edges.has(mesh.geometry))edges.set(mesh.geometry,new T.EdgesGeometry(mesh.geometry,30));
-          mesh.add(new T.LineSegments(edges.get(mesh.geometry),edgeNew));
+          const line=new T.LineSegments(edges.get(mesh.geometry),edgeInk);
+          line.matrixAutoUpdate=false;
+          mesh.userData.crease=line;
+          mesh.add(line);
+          line.updateMatrixWorld(true);
         }
         const pen=stroke>=0?stroke:context?3:-1;
         if(pen>=0&&!clear&&!mesh.userData.outline){
           const line=new T.Mesh(mesh.geometry,strokes[pen]);
+          line.matrixAutoUpdate=false;
           line.userData.stroke=true;
           mesh.userData.outline=line;
           mesh.add(line);
+          line.updateMatrixWorld(true);
         }
         // Layer zero is the complete assembly for the screw close-up.
         mesh.layers.set(0);
@@ -780,11 +825,9 @@ export async function start(){
       if(!renderer.autoClear)renderer.clearDepth();
       renderer.render(scene,cam);
       renderer.autoClear=false;
-      scene.matrixWorldAutoUpdate=false;
     }
     cam.layers.set(0);
     renderer.autoClear=true;
-    scene.matrixWorldAutoUpdate=true;
     // Films show the machine only. The close-up circle belongs to the page.
     detail(film||reduced.matches?undefined:sample.detail,objects,t.parts,frame,cam,w,h);
     scrub.value=time;
