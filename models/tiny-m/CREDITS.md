@@ -2,7 +2,7 @@
 
 Tiny-M by **gsl12**, with Ocho Camino, cookieSN, Kavya Gokul, KlausHans, AgentL3r, danielfmo, jericho-adler and Outrider305. Based on Voron V0. The author list and GPL-3.0 designation come from Tiny-M/README.md, lines 1–5, in the supplied archive. Original gsl12/Tiny-M revision 52a4755, 2 August 2023. Archive printermuseum/Tiny-M revision 81396b1d36792d8a643498fadada24cfcff3e9c6, 26 December 2026.
 
-**Modified 31 December 2026.** M6 reconstruction, estimates and original guide by the printer simulations project. This model is offered under GNU GPL version 3 without warranty. See COPYING and the editable source download. Preserve the notices and offer corresponding source with redistributed copies.
+**Modified 31 December 2026.** M6 reconstruction, estimates and original guide by the printer simulations project. This model is offered under GNU GPL version 3 without warranty. See COPYING and the [editable source](https://github.com/raykholo/printer-simulations/releases/download/tiny-m-source/tiny-m.zip). Preserve the notices and offer corresponding source with redistributed copies.
 
 ## Part index
 
