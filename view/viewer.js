@@ -81,7 +81,7 @@ for(const g of groups.values()){const o=new THREE.Group(); o.matrixAutoUpdate=fa
   for (const layer of g.art || []) o.add(layer);
   if(um)g.clipObject=o; S.add(o); everything.push({o,vis:g.vis.split(",").filter(Boolean),names:g.names}); if(g.carrier||g.arm!=null||g.slide.length||g.spin||g.button!==undefined) moving.push({o,arm:g.arm,name:g.name,names:g.names,slide:g.slide,button:g.button,by:g.spin?.by,rate:g.spin?.rate,also:Object.entries(g.spin?.also||{}),u:g.spin&&new THREE.Vector3(...g.spin.axis),c:g.spin&&new THREE.Vector3(...g.spin.at)})}
 prim.clear();
-const roll=carriers(THREE,mm.chains||[],moving);
+const roll=mm.miniSkin?(await import("./skinned.mjs")).animate(glb,G,B0,arr,mm.miniSkin,moving):carriers(THREE,mm.chains||[],moving);
 // a lead above the machine counts for the camera too, in every place of both its axes
 for(const c of motion.cables||[]) {const p=new THREE.Vector3(), d=new THREE.Vector3(); if(c.offsets) for(const l of c.lines) for(const o of c.offsets.lines) l.forEach((q,k)=>box.expandByPoint(p.fromArray(q).add(d.fromArray(o[k])))); else if(c.guide) for(const l of c.lines) for(const q of l) box.expandByPoint(p.fromArray(q))}
 // belts: the clamped ends go with the carriage or the bed, the rest runs round the pulleys. The teeth are drawn, 2 mm apart

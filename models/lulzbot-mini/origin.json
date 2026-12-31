@@ -1,0 +1,38 @@
+{
+ "title": "Recreation of the LulzBot Mini 1.04 by Aleph Objects",
+ "source": "assembly-fcstd--mini-gladiola_v1.fcstd",
+ "check": {
+  "unchanged_parts": 109,
+  "differences": [
+   {
+    "part": "Mini06_2435",
+    "what": "Mini06_2435 shifted -0.85 mm X and Mini34_2 shifted -0.85 mm Z for belt clearance.",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Mini24_1475",
+    "what": "Mini24_1475 and Mini25_382 hidden in favour of working lead nuts.",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Added",
+    "what": "Added hardware, artwork, electronics, carriers, belts, estimated leads and optional reel.",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Frame",
+    "what": "Frame colour estimated from photographs. Display geometry shares translated instances within 0.00006 mm.",
+    "evidence": "CREDITS.md"
+   }
+  ],
+  "model_sha256": "c5cba04ab2fce19ab275e32b61a6d50a417d5864977a24f355f87868e17ebb34",
+  "on": "2026-12-31"
+ },
+ "sha256": "1cfd9b3dec3fbe66a2dd775828f9b02c3f7aaf9355976c1f9edd2b60aed0a9b0",
+ "licence": "CC BY-SA 4.0",
+ "maker": "Aleph Objects",
+ "release": "https://download.lulzbot.com/Mini/1.04/",
+ "measurement": "Placed topology points to nearest pre-packaging mesh vertex, mm. See measurements.csv.",
+ "kind": "recreation",
+ "name": "LulzBot Mini 1.04"
+}
