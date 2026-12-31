@@ -1,0 +1,82 @@
+{
+ "kind": "recreation",
+ "name": "Printrbot Plus 1306",
+ "maker": "Printrbot",
+ "title": "Recreation of the Printrbot Plus 1306 by Printrbot",
+ "source": "http://www.youmagine.com/designs/printrbot-plus-1306",
+ "files": [
+  "Plus_1306_Creative_Commons.dxf",
+  "Extruder.dxf"
+ ],
+ "licence": "Attribution-ShareAlike 3.0 Unported in LICENSE.html. Cutting sheet keys CC BY-SA 4.0. Adaptation CC BY-SA 4.0.",
+ "check": {
+  "on": "2026-12-31",
+  "model_sha256": "4de9fcf291dece82267190230151930c1ce549138a2e3f028df6b3b6c81c34ec",
+  "source_sha256": "6de803d30c66f609ec595a2e7301d86b34f2e9d185b23881b33ba3a616f183c3",
+  "design_sha256": "21e705d4e38196fcf7e039de257f8aca89c34babe5145293a791b60bcd81af6e",
+  "files_sha256": {
+   "Plus_1306_Creative_Commons.dxf": "6de803d30c66f609ec595a2e7301d86b34f2e9d185b23881b33ba3a616f183c3",
+   "Extruder.dxf": "e77ca60d9068d1579d1e223c606747ecd52b90a780da4ea46e1d14d34684407b"
+  },
+  "parts_compared_with_design": 91,
+  "unchanged_parts": 83,
+  "method": "DXF traces compared with native sketch lines and circles at six decimals and exported local dimensions within 0.04 mm.",
+  "differences": [
+   {
+    "part": "Base",
+    "what": "8 edges absent and 34 additional relative to first trace",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Bridge A",
+    "what": "3 edges absent and 15 additional relative to first trace",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Bridge C",
+    "what": "2 edges absent and 10 additional relative to first trace",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Bridge B",
+    "what": "2 edges absent and 10 additional relative to first trace",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Bridge D",
+    "what": "2 edges absent and 10 additional relative to first trace",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Extruder Layer 1",
+    "what": "2 edges absent and 96 additional relative to first trace",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "End block",
+    "what": "2 edges absent and 6 additional relative to first trace",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Small tab 1",
+    "what": "9 edges absent and 7 additional relative to first trace",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Base and bridge",
+    "what": "Red linework restored after first import. Compare the original cutting sheets.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Y blocks",
+    "what": "July bearing blocks replace the sleeve option.",
+    "evidence": "maker-text"
+   },
+   {
+    "part": "Drive and wiring",
+    "what": "Reconstructed purchased parts and harness paths. Verify dimensions and wiring before use.",
+    "evidence": "maker-photo"
+   }
+  ]
+ }
+}

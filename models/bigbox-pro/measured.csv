@@ -1,0 +1,155 @@
+source,part,source extents mm sorted,R8 extents mm sorted,max span change mm,decision
+STEP 1,Rear conduit 1,10.0000 22.0000 23.1000,10.0000 22.0000 23.1000,0.0,unchanged
+STEP 2,Rear conduit 2,10.0000 22.0000 23.1000,10.0000 22.0000 23.1000,0.0,unchanged
+STEP 3,Rear conduit 3,10.0000 22.0000 23.1000,10.0000 22.0000 23.1000,0.0,unchanged
+STEP 4,Rear bearing retainer 4,3.0000 21.0000 21.0000,3.0000 21.0000 21.0000,0.0,unchanged
+STEP 5,Lower rod socket upper 5,4.7500 26.0000 26.0000,4.7500 26.0000 26.0000,0.0,unchanged
+STEP 6,Lower rod socket lower 6,4.7500 26.0000 26.0000,4.7500 26.0000 26.0000,0.0,unchanged
+STEP 7,Lower rod socket lower 7,4.7500 26.0000 26.0000,4.7500 26.0000 26.0000,0.0,unchanged
+STEP 8,Lower rod socket upper 8,4.7500 26.0000 26.0000,4.7500 26.0000 26.0000,0.0,unchanged
+STEP 9,Lower rod socket lower 9,4.7500 26.0000 26.0000,4.7500 26.0000 26.0000,0.0,unchanged
+STEP 10,Lower rod socket upper 10,4.7500 26.0000 26.0000,4.7500 26.0000 26.0000,0.0,unchanged
+STEP 11,Lower rod socket lower 11,4.7500 26.0000 26.0000,4.7500 26.0000 26.0000,0.0,unchanged
+STEP 12,Lower rod socket upper 12,4.7500 26.0000 26.0000,4.7500 26.0000 26.0000,0.0,unchanged
+STEP 13,Foot 13,8.0000 18.0000 18.0000,8.0000 18.0000 18.0000,0.0,unchanged
+STEP 14,Foot 14,8.0000 18.0000 18.0000,8.0000 18.0000 18.0000,0.0,unchanged
+STEP 15,Foot 15,8.0000 18.0000 18.0000,8.0000 18.0000 18.0000,0.0,unchanged
+STEP 16,Foot 16,8.0000 18.0000 18.0000,8.0000 18.0000 18.0000,0.0,unchanged
+STEP 17,Foot 17,8.0000 18.0000 18.0000,8.0000 18.0000 18.0000,0.0,unchanged
+STEP 18,Foot 18,8.0000 18.0000 18.0000,8.0000 18.0000 18.0000,0.0,unchanged
+STEP 19,Foot 19,8.0000 18.0000 18.0000,8.0000 18.0000 18.0000,0.0,unchanged
+STEP 20,Foot 20,8.0000 18.0000 18.0000,8.0000 18.0000 18.0000,0.0,unchanged
+STEP 21,Rear bearing retainer 21,3.0000 21.0000 21.0000,3.0000 21.0000 21.0000,0.0,unchanged
+STEP 22,Camera arm,8.5000 25.0000 36.1794,,,"absent, optional camera or second reel"
+STEP 23,Cover clip 23,5.0000 24.3665 24.3665,5.0000 24.3665 24.3665,0.0,unchanged
+STEP 24,Cover clip 24,5.0000 24.3665 24.3665,5.0000 24.3665 24.3665,0.0,unchanged
+STEP 25,Cover clip 25,5.0000 24.3665 24.3665,5.0000 24.3665 24.3665,0.0,unchanged
+STEP 26,Cover clip 26,5.0000 24.3665 24.3665,5.0000 24.3665 24.3665,0.0,unchanged
+STEP 27,Spool clamp outer 27,12.5000 14.5000 28.0000,,,"absent, optional camera or second reel"
+STEP 28,Spool clamp inner 28,6.5000 15.0000 31.0000,,,"absent, optional camera or second reel"
+STEP 29,Spool clamp outer 29,12.5000 14.5000 28.0000,12.5000 14.5000 28.0000,0.0,unchanged
+STEP 30,Spool clamp inner 30,6.5000 15.0000 31.0000,6.5000 15.0000 31.0000,0.0,unchanged
+STEP 31,FFC guide 31,4.1000 24.4000 29.9500,,,"absent, optional camera or second reel"
+STEP 32,FFC guide 32,4.1000 24.4000 29.9500,,,"absent, optional camera or second reel"
+STEP 33,Spine small 33,12.0000 33.7342 81.9999,12.0000 33.7342 81.9999,0.0,unchanged
+STEP 34,Spine medium 34,12.0000 33.7342 110.0000,12.0000 33.7342 110.0000,0.0,unchanged
+STEP 35,Spine medium 35,12.0000 33.7342 110.0000,12.0000 33.7342 110.0000,0.0,unchanged
+STEP 36,Spine large,12.0001 57.2340 110.0000,12.0001 57.2340 110.0000,0.0,unchanged
+STEP 37,Spine small 37,12.0000 33.7342 81.9999,12.0000 33.7342 81.9999,0.0,unchanged
+STEP 38,Spine Y 38,11.0000 18.0000 42.0000,11.0000 18.0000 42.0000,0.0,unchanged
+STEP 39,Spine Y 39,11.0000 18.0000 42.0000,11.0000 18.0000 42.0000,0.0,unchanged
+STEP 40,Y motor bracket,44.2500 45.4771 70.2499,44.2500 45.4771 70.2499,0.0,unchanged
+STEP 41,Y tensioner 41,19.9911 20.0000 47.5000,19.9911 20.0000 47.5000,0.0,unchanged
+STEP 42,Y tensioner 42,19.9911 20.0000 47.5000,19.9911 20.0000 47.5000,0.0,unchanged
+STEP 43,Spool outer 43,22.5000 38.5066 40.7319,22.5000 38.5066 40.7319,0.0,unchanged
+STEP 44,Spool outer 44,22.5000 38.5066 40.7319,22.5000 38.5066 40.7319,0.0,unchanged
+STEP 45,Spool outer 45,22.5000 38.5066 40.7319,,,"absent, optional camera or second reel"
+STEP 46,Spool outer 46,22.5000 38.5066 40.7319,,,"absent, optional camera or second reel"
+STEP 47,Extruder body,40.0000 51.0500 88.2388,40.0000 51.0500 88.2388,0.0,unchanged
+STEP 48,Extruder cable bracket,27.6000 74.2500 76.0000,27.6000 74.2500 76.0000,0.0,unchanged
+STEP 49,Idler arm,14.0000 25.0000 46.2500,14.0000 25.0000 46.2500,0.0,unchanged
+STEP 50,X bearing clamp 50,26.1127 26.8449 33.9999,26.1127 26.8449 33.9999,0.0,unchanged
+STEP 51,Drag anchor,14.5000 26.0000 31.5000,14.5000 26.0000 31.5000,0.0,unchanged
+STEP 52,Chain base,16.5000 16.9824 25.0000,16.5000 16.9824 25.0000,0.0,unchanged
+STEP 53,Chain bed,14.0000 23.2500 25.0000,14.0000 23.2500 25.0000,0.0,unchanged
+STEP 54,Spine vertical 54,12.0000 30.1527 58.0377,,,"absent, occupied by horizontal clips"
+STEP 55,Spine vertical 55,12.0000 30.1527 58.0376,,,"absent, occupied by horizontal clips"
+STEP 56,Camera mount,11.0004 33.5000 61.8729,,,"absent, optional camera or second reel"
+STEP 57,Camera bracket 57,8.9512 9.0000 42.5857,,,"absent, optional camera or second reel"
+STEP 58,Camera bracket 58,8.9512 9.0000 42.5857,,,"absent, optional camera or second reel"
+STEP 59,Y endstop,8.2500 25.6910 40.5927,8.2500 25.6910 40.5927,0.0,unchanged
+STEP 60,Ooze wiper,12.0000 39.0000 42.4500,12.0000 39.0000 42.4500,0.0,unchanged
+STEP 61,IR housing,20.5091 32.5900 32.9999,20.5091 32.5900 32.9999,0.0,unchanged
+STEP 62,X tensioner,9.0001 12.0694 12.6049,9.0001 12.0694 12.6049,0.0,unchanged
+STEP 63,Dump bucket,44.0000 50.0000 60.7189,44.0000 50.0000 60.7189,0.0,unchanged
+STEP 64,Dock bracket,14.0000 43.5020 141.2441,14.0000 43.5020 141.2441,0.0,unchanged
+STEP 65,Print fan bracket,23.6000 46.0060 54.2141,23.6000 46.0060 54.2141,0.0,unchanged
+STEP 66,X carriage,60.6495 69.5255 79.2816,60.6495 69.5255 79.2816,0.0,unchanged
+STEP 67,Print duct,23.3211 46.0060 54.2142,23.3211 46.0060 54.2142,0.0,unchanged
+STEP 68,X motor carriage,49.1407 69.7286 72.2500,49.1407 69.7286 72.2500,0.0,unchanged individual carriage replaces open assembly shell
+STEP 69,Y rear 69,28.7500 31.0157 53.0001,28.7500 31.0157 53.0001,0.0,unchanged
+STEP 70,Y rear 70,28.7500 31.0157 53.0001,28.7500 31.0157 53.0001,0.0,unchanged
+STEP 71,Y front 71,24.0000 29.5157 49.0000,24.0000 29.5157 49.0000,0.0,unchanged
+STEP 72,Y front 72,24.0000 29.5157 49.0000,24.0000 29.5157 49.0000,0.0,unchanged
+STEP 73,X idler carriage,49.2250 50.8897 72.2500,49.2250 50.8897 72.2500,0.0,unchanged individual carriage replaces open assembly shell
+STEP 74,Spool inner 74,18.0000 30.7870 39.6320,18.0000 30.7870 39.6320,0.0,unchanged
+STEP 75,Spool support 75,10.0000 13.5001 30.7870,10.0000 13.5001 30.7870,0.0,unchanged
+STEP 76,Spool inner 76,18.0000 30.7870 39.6320,18.0000 30.7870 39.6320,0.0,unchanged
+STEP 77,Spool inner 77,18.0000 30.7871 39.6320,,,"absent, optional camera or second reel"
+STEP 78,Spool inner 78,18.0000 30.7871 39.6320,,,"absent, optional camera or second reel"
+STEP 79,Spool support 79,10.0000 13.5001 30.7870,10.0000 13.5001 30.7870,0.0,unchanged
+STEP 80,Spool support 80,10.0000 13.5001 30.7871,,,"absent, optional camera or second reel"
+STEP 81,Spool support 81,10.0000 13.5001 30.7871,,,"absent, optional camera or second reel"
+STEP 82,X bearing clamp 82,26.1127 26.8449 33.9998,26.1127 26.8449 33.9998,0.0,unchanged
+STEP 83,Bed corner 83,23.0000 32.7869 32.7869,23.0000 32.7869 32.7869,0.0,unchanged
+STEP 84,Bed corner 84,23.0000 32.7869 32.7869,23.0000 32.7869 32.7869,0.0,unchanged
+STEP 85,Bed corner 85,23.0000 32.7869 32.7869,23.0000 32.7869 32.7869,0.0,unchanged
+STEP 86,Bed corner 86,23.0000 32.7869 32.7869,23.0000 32.7869 32.7869,0.0,unchanged
+STEP 87,Drive support 87,23.2500 35.0000 50.5000,23.2500 35.0000 50.5000,0.0,unchanged
+STEP 88,Drive support 88,23.2500 35.0000 50.5000,23.2500 35.0000 50.5000,0.0,unchanged
+STEP 89,Top rod plate 89,4.5000 27.0000 28.0000,4.5000 27.0000 28.0000,0.0,unchanged
+STEP 90,Top rod cap 90,7.5000 12.5894 13.0000,7.5000 12.5894 13.0000,0.0,unchanged
+STEP 91,Bottom rod plate 91,4.5000 27.0000 28.0000,4.5000 27.0000 28.0000,0.0,unchanged
+STEP 92,Top rod cap 92,7.5000 12.5894 13.0000,7.5000 12.5894 13.0000,0.0,unchanged
+STEP 93,Top rod plate 93,4.5000 27.0000 28.0000,4.5000 27.0000 28.0000,0.0,unchanged
+STEP 94,Bottom rod plate 94,4.5000 27.0000 28.0000,4.5000 27.0000 28.0000,0.0,unchanged
+STEP 95,Screw lower plate 95,4.5000 30.0000 34.0000,4.5000 30.0000 34.0000,0.0,unchanged
+STEP 96,Screw upper plate 96,5.4999 30.0000 34.0000,5.4999 30.0000 34.0000,0.0,unchanged
+STEP 97,Screw lower plate 97,4.5000 30.0000 34.0000,4.5000 30.0000 34.0000,0.0,unchanged
+STEP 98,Top rod cap 98,7.5000 12.5894 13.0000,7.5000 12.5894 13.0000,0.0,unchanged
+STEP 99,Top rod cap 99,7.5000 12.5894 13.0000,7.5000 12.5894 13.0000,0.0,unchanged
+STEP 100,Top rod plate 100,4.5000 27.0000 28.0000,4.5000 27.0000 28.0000,0.0,unchanged
+STEP 101,Top rod plate 101,4.5000 27.0000 28.0000,4.5000 27.0000 28.0000,0.0,unchanged
+STEP 102,Bottom rod plate 102,4.5000 27.0000 28.0000,4.5000 27.0000 28.0000,0.0,unchanged
+STEP 103,Bottom rod plate 103,4.5000 27.0000 28.0000,4.5000 27.0000 28.0000,0.0,unchanged
+STEP 104,Screw upper plate 104,5.4999 30.0000 34.0000,5.4999 30.0000 34.0000,0.0,unchanged
+back.dxf,Rear,5.0000 546.0000 574.0000,5.0000 546.0000 574.0000,0.0,"adapted, reconstructed contours and finish layers"
+base.dxf,Base,5.0000 423.0004 546.0002,5.0000 423.0004 546.0002,0.0,"adapted, reconstructed contours and finish layers"
+cork.dxf,Cork 53-1,2.0000 27.7515 52.9833,1.7540 27.7515 52.9833,0.246,adapted to installed gap
+cork.dxf,Cork 53-2,2.0000 27.7515 52.9833,1.7540 27.7515 52.9833,0.246,adapted to installed gap
+cork.dxf,Cork 24-1,2.0000 24.0000 33.0000,1.1990 24.0000 33.0000,0.801,adapted to installed gap
+cork.dxf,Cork 42-1,2.0000 42.0000 42.0000,2.0000 42.0000 42.0000,0.0,adapted to installed gap
+cork.dxf,Cork 42-2,2.0000 42.0000 42.0000,2.0000 42.0000 42.0000,0.0,adapted to installed gap
+cork.dxf,Cork 70-1,2.0000 44.2500 70.2500,2.0000 44.2500 70.2501,0.0,adapted to installed gap
+cork.dxf,Cork 33-1,2.0000 24.0000 33.0000,1.1990 24.0000 33.0000,0.801,adapted to installed gap
+front.dxf,Front right,5.0000 273.0001 574.0002,5.0460 273.0001 574.0002,0.046,"adapted, reconstructed contours and finish layers"
+front.dxf,Front left,5.0000 273.0001 574.0003,5.0460 273.0001 574.0003,0.046,"adapted, reconstructed contours and finish layers"
+left.dxf,Left,5.0000 423.0000 574.0008,5.0000 423.0000 574.0008,0.0,"adapted, reconstructed contours and finish layers"
+lower_support.dxf,Lower support,5.0000 423.0001 546.0000,5.0000 423.0001 546.0000,0.0,"adapted, reconstructed contours and finish layers"
+other.dxf,LCD vent,5.0000 58.0559 103.0034,5.0000 58.0559 103.0034,0.0,"adapted, reconstructed contours and finish layers"
+other.dxf,LCD face,5.0000 106.0001 113.0005,5.0000 106.0001 113.0005,0.0,"adapted, reconstructed contours and finish layers"
+other.dxf,LCD right,5.0000 58.4610 105.9513,5.0000 58.4610 105.9513,0.0,"adapted, reconstructed contours and finish layers"
+other.dxf,LCD left,5.0000 58.4610 105.9513,5.0000 58.4610 105.9513,0.0,"adapted, reconstructed contours and finish layers"
+other.dxf,LCD lid,5.0000 63.6258 113.0003,5.0000 63.6258 113.0003,0.0,"adapted, reconstructed contours and finish layers"
+other.dxf,Spool bridge 1,5.0000 23.0968 67.0000,5.0000 23.0968 67.0000,0.0,"adapted, reconstructed contours and finish layers"
+other.dxf,Dock plate 1,5.0000 52.0243 66.0003,5.0000 52.0242 66.0003,0.0,"adapted, reconstructed contours and finish layers"
+other.dxf,Dock plate 2,5.0000 52.0243 66.0003,5.0000 52.0242 66.0003,0.0,"adapted, reconstructed contours and finish layers"
+other.dxf,Spool bridge 2,5.0000 23.0968 67.0000,,,"absent, second reel"
+other.dxf,Base strut 1,5.0000 52.0000 78.6275,5.0000 52.0000 78.6275,0.0,"adapted, reconstructed contours and finish layers"
+other.dxf,Base strut 2,5.0000 52.0000 78.6275,5.0000 52.0000 78.6275,0.0,"adapted, reconstructed contours and finish layers"
+other.dxf,Base strut 3,5.0000 52.0000 78.6275,5.0000 52.0000 78.6275,0.0,"adapted, reconstructed contours and finish layers"
+other.dxf,Base strut 4,5.0000 52.0000 78.6275,5.0000 52.0000 78.6275,0.0,"adapted, reconstructed contours and finish layers"
+other.dxf,Base strut 5,5.0000 52.0000 78.6275,5.0000 52.0000 78.6275,0.0,"adapted, reconstructed contours and finish layers"
+right.dxf,Right,5.0000 423.0000 574.0010,5.0000 423.0000 574.0010,0.0,"adapted, reconstructed contours and finish layers"
+top.dxf,Right roof,5.0000 310.5713 423.0519,5.0000 310.5713 423.0519,0.0,"adapted, reconstructed contours and finish layers"
+top.dxf,Left roof,5.0000 236.8401 422.8362,5.0000 236.8401 422.8362,0.0,"adapted, reconstructed contours and finish layers"
+upper_supports.dxf,Left upper support,5.0000 136.0111 423.0000,5.0000 136.0111 423.0000,0.0,"adapted, reconstructed contours and finish layers"
+upper_supports.dxf,Right upper support,5.0000 159.0152 423.0000,5.0000 159.0152 423.0000,0.0,"adapted, reconstructed contours and finish layers"
+z_axis_bed.dxf,Bed rib 118-1,5.0000 33.0002 117.5824,5.0000 33.0002 117.5824,0.0,"adapted, reconstructed contours and finish layers"
+z_axis_bed.dxf,Bed rib 118-2,5.0000 33.0002 117.5824,5.0000 33.0002 117.5824,0.0,"adapted, reconstructed contours and finish layers"
+z_axis_bed.dxf,Bed rib 118-3,5.0000 33.0002 117.5824,5.0000 33.0002 117.5824,0.0,"adapted, reconstructed contours and finish layers"
+z_axis_bed.dxf,Bed bottom,5.0000 250.0000 400.0000,5.0000 250.0000 400.0000,0.0,"adapted, reconstructed contours and finish layers"
+z_axis_bed.dxf,Bed rib 118-4,5.0000 33.0002 117.5824,5.0000 33.0002 117.5824,0.0,"adapted, reconstructed contours and finish layers"
+z_axis_bed.dxf,Bed rib 90-1,5.0000 33.0001 89.5072,5.0000 33.0001 89.5072,0.0,"adapted, reconstructed contours and finish layers"
+z_axis_bed.dxf,Bed rib 90-2,5.0000 33.0001 89.5072,5.0000 33.0001 89.5073,0.0,"adapted, reconstructed contours and finish layers"
+z_axis_bed.dxf,Bed rib 77-1,5.0000 33.0001 76.8692,5.0000 33.0001 76.8692,0.0,"adapted, reconstructed contours and finish layers"
+z_axis_bed.dxf,Bed rib 77-2,5.0000 33.0001 76.8692,5.0000 33.0001 76.8692,0.0,"adapted, reconstructed contours and finish layers"
+z_axis_bed.dxf,Corner trap 1,5.0000 31.0000 31.0000,5.0000 31.0000 31.0000,0.0,"adapted, reconstructed contours and finish layers"
+z_axis_bed.dxf,Bed top,5.0000 250.0000 400.0000,5.0000 250.0000 400.0000,0.0,"adapted, reconstructed contours and finish layers"
+z_axis_bed.dxf,Corner cap 1,5.0000 25.0000 25.0000,5.0000 25.0000 25.0000,0.0,"adapted, reconstructed contours and finish layers"
+z_axis_bed.dxf,Corner trap 2,5.0000 31.0000 31.0000,5.0000 31.0000 31.0000,0.0,"adapted, reconstructed contours and finish layers"
+z_axis_bed.dxf,Corner cap 2,5.0000 25.0000 25.0000,5.0000 25.0000 25.0000,0.0,"adapted, reconstructed contours and finish layers"
+z_axis_bed.dxf,Corner trap 3,5.0000 31.0000 31.0000,5.0000 31.0000 31.0000,0.0,"adapted, reconstructed contours and finish layers"
+z_axis_bed.dxf,Corner cap 3,5.0000 25.0000 25.0000,5.0000 25.0000 25.0000,0.0,"adapted, reconstructed contours and finish layers"
+z_axis_bed.dxf,Corner trap 4,5.0000 31.0000 31.0000,5.0000 31.0000 31.0000,0.0,"adapted, reconstructed contours and finish layers"
+z_axis_bed.dxf,Corner cap 4,5.0000 25.0000 25.0000,5.0000 25.0000 25.0000,0.0,"adapted, reconstructed contours and finish layers"

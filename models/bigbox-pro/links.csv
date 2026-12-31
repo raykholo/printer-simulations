@@ -1,0 +1,46 @@
+seed,file,author and licence key,source sha256,native comparison
+bigbox_v1.1.0,inputs/bigbox/design/files/STEP/STEP/bigbox_v1.1.0.stp,A,85cd62691da36fae063976ffc7d4fdb814f26a12d3a59a4eb2187581c535eec5,unchanged STEP DATA
+Link X motor,kit/parts/own/NEMA 17 stepper - D shaft.sc,F,abf11f3a734a845c12bf0a0a1293b9d0b1ab357d653637f9b8f9b0aece7c05e5,configured for installation
+Link X pulley,"inputs/library/Printrbot parts/Motion/Pulley GT2, 20 teeth.sc",C,d464451b854eab5d259955300a06f72632c0fa434aaacf81a492361d08f20e46,configured for installation
+Link Feed motor,kit/parts/own/NEMA 17 stepper - D shaft.sc,F,abf11f3a734a845c12bf0a0a1293b9d0b1ab357d653637f9b8f9b0aece7c05e5,configured for installation
+Link Y motor,kit/parts/own/NEMA 17 stepper - D shaft.sc,F,abf11f3a734a845c12bf0a0a1293b9d0b1ab357d653637f9b8f9b0aece7c05e5,configured for installation
+Link Carrier rod 345,kit/parts/own/Ground rod 8 mm.sc,F,69856b00b98a9dbc5b29a930bb8d89c434e52c4c98586c5f71c628aebb644e11,configured for installation
+Link Carrier rod 445,kit/parts/own/Ground rod 8 mm.sc,F,69856b00b98a9dbc5b29a930bb8d89c434e52c4c98586c5f71c628aebb644e11,configured for installation
+Link Electronics fan,inputs/library/Printer parts/Motion/Axial fan.sc,D,a92789f1cbaff94282c850d4558145cdf1556c4d67119f2508dd763ee37b04f8,configured for installation
+Link Exhaust fan,inputs/library/Printer parts/Motion/Axial fan.sc,D,a92789f1cbaff94282c850d4558145cdf1556c4d67119f2508dd763ee37b04f8,configured for installation
+Link Print blower,inputs/library/Printer parts/Motion/Radial blower.sc,D,a3d26bdc87d46d95ed42d13d560aa5e56cfe2f84da5d20bab389fb46ed3d6d92,configured for installation
+Link Heat sink fan,inputs/library/Printer parts/Motion/Axial fan.sc,D,a92789f1cbaff94282c850d4558145cdf1556c4d67119f2508dd763ee37b04f8,configured for installation
+Frame lug Rear 1,inputs/bigbox/design/files/STEP/STEP/BB_FRAME_M3_NUT_TRAP.stp,A,9455379219503323ffa617d02f9b87dcf5f611e69792084aeedaaedfa0b956e5,unchanged STEP DATA
+X motor carriage,inputs/bigbox/manual/downloads/printed-parts/parts/X-AXIS-MOTOR-CARRIAGE.step,B,9238f0dbd23b7051c276d07f09e38bbd7a9b8898281d6eb11c041653d6c92752,unchanged STEP DATA
+ATmega2560,inputs/bought/board-parts/LQFP-100_14x14mm_P0.5mm.step,E,51720097260ffba41c3062f85f67623721102fa535901c47cb555a1f444feeb3,unchanged STEP DATA
+Reset,inputs/bought/board-parts/SW_SPST_PTS645Sx43SMTR92.step,E,0f96aaea939669055fe08e06f6275530a17dbb16efbe00cbda2c29b71fc81d5e,unchanged STEP DATA
+Clock crystal 0,inputs/bought/board-parts/Crystal_SMD_5032-2Pin_5.0x3.2mm.step,E,8db55547119e47f2a8f852b629b1df468b0a50286dbb4b62a50e10c6115975cc,unchanged STEP DATA
+Xmin,inputs/bought/board-parts/PinHeader_1x03_P2.54mm_Vertical.step,E,b91b4ac5acf1a0d28a676703db972d17b8f11ef26a85b58d60786a69246b921b,unchanged STEP DATA
+EXP2 column 1,inputs/bought/board-parts/PinHeader_1x02_P2.54mm_Vertical.step,E,ea4d0799007ebdd3945072bf255d673d2fe87eb05fda85fd8d7993ad9397da41,unchanged STEP DATA
+X motor pins,inputs/bought/board-parts/PinHeader_1x04_P2.54mm_Vertical.step,E,a74079b8d06bda78847623b39ee1855ffd1d9a8c1e896b349e4f1dc2056d44d9,unchanged STEP DATA
+X idler carriage,inputs/bigbox/manual/downloads/printed-parts/parts/X-AXIS-IDLER-CARRIAGE.step,B,5b978d1659aa402e33525720f62876d59652f5de33daea2a8ede80bc63e3a622,unchanged STEP DATA
+24 V distribution,"inputs/bought/board-parts/TerminalBlock_Phoenix_MKDS-1,5-6-5.08_1x06_P5.08mm_Horizontal.step",E,2a64e57d8d5ac26a2fb50625a23f6a327e34e400e8cdf366c700ac6c2fdd6d31,unchanged STEP DATA
+HE0 MOSFET,inputs/bought/board-parts/TO-252-2.step,E,3eb4c99603a4fe837c2fe9308bc174769ded87a785a0df48d2dc441432ee8b4c,unchanged STEP DATA
+HE0 ballast 0,inputs/bought/board-parts/R_0603_1608Metric.step,E,1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861,unchanged STEP DATA
+HE0 bypass 0,inputs/bought/board-parts/C_0603_1608Metric.step,E,4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1,unchanged STEP DATA
+Electrolytic 0,inputs/bought/board-parts/CP_Elec_6.3x7.7.step,E,c2a2efc3a0562b25c21f2b732dd2d6f0c3ff67148e12d40edff0e8fbdf71989b,unchanged STEP DATA
+Buffer 0,inputs/bought/board-parts/SOIC-8_3.9x4.9mm_P1.27mm.step,E,07f46cff378d30e6c27dfd5a03092c795323f86d91c71fc7e743f4f418dc553a,unchanged STEP DATA
+Carrier socket X -1,inputs/bought/board-parts/PinSocket_1x08_P2.54mm_Vertical.step,E,ea08834e672b1f96115f4d51e8db44b9d653dd2798afb956a0277425663d5832,unchanged STEP DATA
+Link Supply fan,inputs/library/Printer parts/Motion/Axial fan.sc,D,a92789f1cbaff94282c850d4558145cdf1556c4d67119f2508dd763ee37b04f8,configured for installation
+Link Z guide left front,kit/parts/own/Ground rod 8 mm.sc,F,69856b00b98a9dbc5b29a930bb8d89c434e52c4c98586c5f71c628aebb644e11,configured for installation
+Link Z guide left back,kit/parts/own/Ground rod 8 mm.sc,F,69856b00b98a9dbc5b29a930bb8d89c434e52c4c98586c5f71c628aebb644e11,configured for installation
+Link Z guide right front,kit/parts/own/Ground rod 8 mm.sc,F,69856b00b98a9dbc5b29a930bb8d89c434e52c4c98586c5f71c628aebb644e11,configured for installation
+Link Z guide right back,kit/parts/own/Ground rod 8 mm.sc,F,69856b00b98a9dbc5b29a930bb8d89c434e52c4c98586c5f71c628aebb644e11,configured for installation
+Link Y guide left,kit/parts/own/Ground rod 8 mm.sc,F,69856b00b98a9dbc5b29a930bb8d89c434e52c4c98586c5f71c628aebb644e11,configured for installation
+Link Y guide right,kit/parts/own/Ground rod 8 mm.sc,F,69856b00b98a9dbc5b29a930bb8d89c434e52c4c98586c5f71c628aebb644e11,configured for installation
+Link X guide front,kit/parts/own/Ground rod 8 mm.sc,F,69856b00b98a9dbc5b29a930bb8d89c434e52c4c98586c5f71c628aebb644e11,configured for installation
+Link X guide back,kit/parts/own/Ground rod 8 mm.sc,F,69856b00b98a9dbc5b29a930bb8d89c434e52c4c98586c5f71c628aebb644e11,configured for installation
+Link Y cross shaft,kit/parts/own/Ground rod 8 mm.sc,F,69856b00b98a9dbc5b29a930bb8d89c434e52c4c98586c5f71c628aebb644e11,configured for installation
+Link Coupling left,inputs/library/Printer parts/Motion/Shaft coupler.sc,D,9e8f5ba382981a5b6c6e937b7a5582063ccfd92625da8aed9ffec52d39e2716b,configured for installation
+Link Z screw left,inputs/library/Printer parts/Motion/Leadscrew.sc,D,244efcbfcbad6e90f2abe5af06232cb145e09d0e7d7ecb6f38cca948daac7fb6,configured for installation
+Link Coupling right,inputs/library/Printer parts/Motion/Shaft coupler.sc,D,9e8f5ba382981a5b6c6e937b7a5582063ccfd92625da8aed9ffec52d39e2716b,configured for installation
+Link Z screw right,inputs/library/Printer parts/Motion/Leadscrew.sc,D,244efcbfcbad6e90f2abe5af06232cb145e09d0e7d7ecb6f38cca948daac7fb6,configured for installation
+Link Lead nut left,"inputs/library/Printer parts/Motion/Lead nut, flanged.sc",D,1d0a049f4702af0d3744115bd8d7f9ae74e74801fa6a9d42c2d98071bcaf155f,configured for installation
+Link Lead nut right,"inputs/library/Printer parts/Motion/Lead nut, flanged.sc",D,1d0a049f4702af0d3744115bd8d7f9ae74e74801fa6a9d42c2d98071bcaf155f,configured for installation
+Link Z motor left,kit/parts/own/NEMA 17 stepper - D shaft.sc,F,abf11f3a734a845c12bf0a0a1293b9d0b1ab357d653637f9b8f9b0aece7c05e5,configured for installation
+Link Z motor right,kit/parts/own/NEMA 17 stepper - D shaft.sc,F,abf11f3a734a845c12bf0a0a1293b9d0b1ab357d653637f9b8f9b0aece7c05e5,configured for installation

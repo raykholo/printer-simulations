@@ -6,7 +6,7 @@
  "source": "Ultimaker, Total UMOr.STEP (CC BY-NC 3.0)",
  "check": {
   "on": "2026-12-27",
-  "model_sha256": "24341846e4be9b4a44e3ef512e7eebe36dbba1b22f020a101ea1e8b65afeeab1",
+  "model_sha256": "1ac0bd3d1ca8b4a925a8a41dfd7dc8782866e9bb34de8de1ffcfe4971f561bca",
   "source_sha256": "91bd2cc1a84d6c421e2a91158948d090761ff41dc88519a962ed125046f7ea8f",
   "design_sha256": "a6109838bd985b008aeea3235884ad41c3af98d2a1113c541735903a7c898268",
   "parts_compared_with_design": 294,
@@ -219,5 +219,9 @@
     "evidence": "maker-file"
    }
   ]
+ },
+ "export": {
+  "model_sha256": "1ac0bd3d1ca8b4a925a8a41dfd7dc8782866e9bb34de8de1ffcfe4971f561bca",
+  "change": "Split face normals and preserve the measured triangle positions and node numbering."
  }
 }

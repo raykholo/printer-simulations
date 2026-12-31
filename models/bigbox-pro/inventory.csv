@@ -1,0 +1,2421 @@
+ordinal,occurrence,body,credit key,public,installed extents mm sorted
+1,Base,Base,A,include,4.8000 423.0004 546.0002
+2,Base,Base back face,A,include,0.1000 423.0004 546.0002
+3,Base,Base front face,A,include,0.1000 423.0004 546.0002
+4,Right,Right,A,include,4.8000 423.0000 574.0010
+5,Right,Right back face,A,include,0.1000 423.0000 574.0010
+6,Right,Right front face,A,include,0.1000 423.0000 574.0010
+7,Rear conduit 1,Rear conduit 1,A,include,10.0000 22.0000 23.1000
+8,Rear conduit 2,Rear conduit 2,A,include,10.0000 22.0000 23.1000
+9,Rear conduit 3,Rear conduit 3,A,include,10.0000 22.0000 23.1000
+10,Rear,Rear,A,include,4.8000 546.0000 574.0000
+11,Rear,Rear back face,A,include,0.1000 546.0000 574.0000
+12,Rear,Rear front face,A,include,0.1000 546.0000 574.0000
+13,Rear bearing retainer 4,Rear bearing retainer 4,A,include,3.0000 21.0000 21.0000
+14,Lower support,Lower support,A,include,4.8000 423.0001 546.0000
+15,Lower support,Lower support back face,A,include,0.1000 423.0001 546.0000
+16,Lower support,Lower support front face,A,include,0.1000 423.0001 546.0000
+17,Lower rod socket upper 5,Lower rod socket upper 5,A,include,4.7500 26.0000 26.0000
+18,Lower rod socket lower 6,Lower rod socket lower 6,A,include,4.7500 26.0000 26.0000
+19,Lower rod socket lower 7,Lower rod socket lower 7,A,include,4.7500 26.0000 26.0000
+20,Lower rod socket upper 8,Lower rod socket upper 8,A,include,4.7500 26.0000 26.0000
+21,Lower rod socket lower 9,Lower rod socket lower 9,A,include,4.7500 26.0000 26.0000
+22,Lower rod socket upper 10,Lower rod socket upper 10,A,include,4.7500 26.0000 26.0000
+23,Lower rod socket lower 11,Lower rod socket lower 11,A,include,4.7500 26.0000 26.0000
+24,Lower rod socket upper 12,Lower rod socket upper 12,A,include,4.7500 26.0000 26.0000
+25,Foot 13,Foot 13,A,include,8.0000 18.0000 18.0000
+26,Foot 14,Foot 14,A,include,8.0000 18.0000 18.0000
+27,Foot 15,Foot 15,A,include,8.0000 18.0000 18.0000
+28,Foot 16,Foot 16,A,include,8.0000 18.0000 18.0000
+29,Foot 17,Foot 17,A,include,8.0000 18.0000 18.0000
+30,Foot 18,Foot 18,A,include,8.0000 18.0000 18.0000
+31,Foot 19,Foot 19,A,include,8.0000 18.0000 18.0000
+32,Foot 20,Foot 20,A,include,8.0000 18.0000 18.0000
+33,Rear bearing retainer 21,Rear bearing retainer 21,A,include,3.0000 21.0000 21.0000
+34,Cover clip 23,Cover clip 23,A,include,5.0000 24.3665 24.3665
+35,Cover clip 24,Cover clip 24,A,include,5.0000 24.3665 24.3665
+36,Cover clip 25,Cover clip 25,A,include,5.0000 24.3665 24.3665
+37,Cover clip 26,Cover clip 26,A,include,5.0000 24.3665 24.3665
+38,Spool clamp outer 29,Spool clamp outer 29,A,include,12.5000 14.5000 28.0000
+39,Spool clamp inner 30,Spool clamp inner 30,A,include,6.5000 15.0000 31.0000
+40,Spine small 33,Spine small 33,A,include,12.0000 33.7342 81.9999
+41,Spine medium 34,Spine medium 34,A,include,12.0000 33.7342 110.0000
+42,Spine medium 35,Spine medium 35,A,include,12.0000 33.7342 110.0000
+43,Spine large,Spine large,A,include,12.0001 57.2340 110.0000
+44,Spine small 37,Spine small 37,A,include,12.0000 33.7342 81.9999
+45,Spine Y 38,Spine Y 38,A,include,11.0000 18.0000 42.0000
+46,Spine Y 39,Spine Y 39,A,include,11.0000 18.0000 42.0000
+47,Y motor bracket,Y motor bracket,A,include,44.2500 45.4771 70.2499
+48,Front right,Front right,A,include,4.8000 273.0001 574.0002
+49,Front right,Front right back face,A,include,0.1000 273.0001 574.0002
+50,Front right,Front right front face,A,include,0.1000 273.0001 574.0002
+51,Front right,Front right engraving 0,A,include,0.0460 25.3626 25.6923
+52,Front right,Front right engraving 1,A,include,0.0460 1.4736 10.7786
+53,Front right,Front right engraving 2,A,include,0.0460 3.5417 14.4077
+54,Front right,Front right engraving 3,A,include,0.0460 3.4429 8.4029
+55,Front right,Front right engraving 4,A,include,0.0460 2.2438 19.7311
+56,Front right,Front right engraving 5,A,include,0.0460 1.4300 1.9579
+57,Front right,Front right engraving 6,A,include,0.0460 6.8847 13.4843
+58,Front right,Front right engraving 7,A,include,0.0460 3.1899 3.2332
+59,Front right,Front right engraving 8,A,include,0.0460 1.4736 11.0640
+60,Front right,Front right engraving 9,A,include,0.0460 1.4297 1.9579
+61,Front right,Front right engraving 10,A,include,0.0460 29.6515 29.7405
+62,Front right,Front right engraving 11,A,include,0.0460 5.7705 9.3269
+63,Front right,Front right engraving 12,A,include,0.0460 30.0000 31.6674
+64,Front right,Front right engraving 13,A,include,0.0460 1.6257 3.0205
+65,Front right,Front right engraving 14,A,include,0.0460 2.2261 3.2142
+66,Front right,Front right engraving 15,A,include,0.0460 2.4480 3.2702
+67,Front right,Front right engraving 16,A,include,0.0460 3.0930 3.1710
+68,Front right,Front right engraving 17,A,include,0.0460 2.9775 3.0448
+69,Front right,Front right engraving 18,A,include,0.0460 2.6589 3.3160
+70,Front right,Front right engraving 19,A,include,0.0460 2.4648 2.9962
+71,Front right,Front right engraving 20,A,include,0.0460 2.5917 2.9761
+72,Front right,Front right engraving 21,A,include,0.0460 2.2285 2.6022
+73,Front right,Front right engraving 22,A,include,0.0460 3.1113 3.5908
+74,Front right,Front right engraving 23,A,include,0.0460 2.9899 3.1824
+75,Front right,Front right engraving 24,A,include,0.0460 2.5066 3.2908
+76,Front right,Front right engraving 25,A,include,0.0460 2.6691 3.1542
+77,Front right,Front right apron 0,A,include,0.0460 30.0000 199.7397
+78,Y tensioner 41,Y tensioner 41,A,include,19.9911 20.0000 47.5000
+79,Front left,Front left,A,include,4.8000 273.0001 574.0003
+80,Front left,Front left back face,A,include,0.1000 273.0001 574.0003
+81,Front left,Front left front face,A,include,0.1000 273.0001 574.0003
+82,Front left,Front left engraving 0,A,include,0.0460 1.6253 3.0205
+83,Front left,Front left engraving 1,A,include,0.0460 2.2261 3.2136
+84,Front left,Front left engraving 2,A,include,0.0460 2.4482 3.2700
+85,Front left,Front left engraving 3,A,include,0.0460 3.0931 3.1709
+86,Front left,Front left engraving 4,A,include,0.0460 2.9773 3.0444
+87,Front left,Front left engraving 5,A,include,0.0460 2.6587 3.3164
+88,Front left,Front left engraving 6,A,include,0.0460 27.8511 27.8511
+89,Front left,Front left engraving 7,A,include,0.0460 9.8688 9.8688
+90,Front left,Front left engraving 8,A,include,0.0460 3.9303 4.4241
+91,Front left,Front left engraving 9,A,include,0.0460 4.4241 4.9446
+92,Front left,Front left engraving 10,A,include,0.0460 2.4652 2.9962
+93,Front left,Front left engraving 11,A,include,0.0460 2.5914 2.9767
+94,Front left,Front left engraving 12,A,include,0.0460 2.2281 2.6018
+95,Front left,Front left engraving 13,A,include,0.0460 4.1105 4.4241
+96,Front left,Front left engraving 14,A,include,0.0460 3.1121 3.5912
+97,Front left,Front left engraving 15,A,include,0.0460 4.4241 4.7377
+98,Front left,Front left engraving 16,A,include,0.0460 2.9899 3.1823
+99,Front left,Front left engraving 17,A,include,0.0460 2.5063 3.2906
+100,Front left,Front left engraving 18,A,include,0.0460 2.6691 3.1542
+101,Front left,Front left engraving 19,A,include,0.0460 9.8688 9.8707
+102,Front left,Front left engraving 20,A,include,0.0460 1.1877 4.4241
+103,Front left,Front left engraving 21,A,include,0.0460 4.2571 4.4241
+104,Front left,Front left engraving 22,A,include,0.0460 4.1505 4.4241
+105,Front left,Front left engraving 23,A,include,0.0460 3.4966 4.4241
+106,Front left,Front left engraving 24,A,include,0.0460 4.4241 4.7377
+107,Front left,Front left engraving 25,A,include,0.0460 1.1877 4.4241
+108,Front left,Front left engraving 26,A,include,0.0460 1.1877 4.4241
+109,Front left,Front left engraving 27,A,include,0.0460 4.1905 4.4241
+110,Front left,Front left engraving 28,A,include,0.0460 4.1905 4.4241
+111,Front left,Front left engraving 29,A,include,0.0460 13.3566 22.0790
+112,Front left,Front left engraving 30,A,include,0.0460 5.7413 22.0790
+113,Front left,Front left engraving 31,A,include,0.0460 13.3374 22.9743
+114,Front left,Front left engraving 32,A,include,0.0460 13.3566 22.0790
+115,Front left,Front left engraving 33,A,include,0.0460 13.2803 22.9700
+116,Front left,Front left engraving 34,A,include,0.0460 13.8010 22.0790
+117,Front left,Front left engraving 35,A,include,0.0460 17.1429 22.0790
+118,Front left,Front left engraving 36,A,include,0.0460 1.0000 10.0000
+119,Front left,Front left engraving 37,A,include,0.0460 3.0000 3.7074
+120,Front left,Front left apron 0,A,include,0.0460 30.0000 273.0001
+121,Front left,Front left apron 1,A,include,0.0460 1.8819 6.1777
+122,Front left,Front left apron 2,A,include,0.0460 1.8674 4.9095
+123,Front left,Front left apron 3,A,include,0.0460 1.8820 6.1777
+124,Front left,Front left apron 4,A,include,0.0460 1.8675 4.9095
+125,Front left,Front left apron 5,A,include,0.0460 1.7761 15.5330
+126,Front left,Front left apron 6,A,include,0.0460 13.0000 18.0000
+127,Y tensioner 42,Y tensioner 42,A,include,19.9911 20.0000 47.5000
+128,Spool outer 43,Spool outer 43,A,include,22.5000 38.5066 40.7319
+129,Spool outer 44,Spool outer 44,A,include,22.5000 38.5066 40.7319
+130,Right upper support,Right upper support,A,include,4.8000 159.0152 423.0000
+131,Right upper support,Right upper support back face,A,include,0.1000 159.0152 423.0000
+132,Right upper support,Right upper support front face,A,include,0.1000 159.0152 423.0000
+133,X motor carriage,X motor carriage,B,include,49.1407 69.7286 72.2500
+134,X carriage,X carriage,A,include,60.6495 69.5255 79.2816
+135,Extruder body,Extruder body,A,include,40.0000 51.0500 88.2388
+136,Extruder cable bracket,Extruder cable bracket,A,include,27.6000 74.2500 76.0000
+137,Extruder cable bracket,Head tie 1,F,include,2.5000 6.5000 14.6800
+138,Extruder cable bracket,Head tie 2,F,include,2.5000 6.5000 16.1400
+139,Idler arm,Idler arm,A,include,14.0000 25.0000 46.2500
+140,X bearing clamp 50,X bearing clamp 50,A,include,26.1127 26.8449 33.9999
+141,Drag anchor,Drag anchor,A,include,14.5000 26.0000 31.5000
+142,Chain base,Chain base,A,include,16.5000 16.9824 25.0000
+143,Bed bottom,Bed bottom,A,include,4.8000 250.0000 400.0000
+144,Bed bottom,Bed bottom back face,A,include,0.1000 250.0000 400.0000
+145,Bed bottom,Bed bottom front face,A,include,0.1000 250.0000 400.0000
+146,Chain bed,Chain bed,A,include,14.0000 23.2500 25.0000
+147,Y endstop,Y endstop,A,include,8.2500 25.6910 40.5927
+148,Left,Left,A,include,4.8000 423.0000 574.0008
+149,Left,Left back face,A,include,0.1000 423.0000 574.0008
+150,Left,Left front face,A,include,0.1000 423.0000 574.0008
+151,Left roof,Left roof,A,include,4.8000 236.8401 422.8362
+152,Left roof,Left roof back face,A,include,0.1000 236.8401 422.8362
+153,Left roof,Left roof front face,A,include,0.1000 236.8401 422.8362
+154,Dock bracket,Dock bracket,A,include,14.0000 43.5020 141.2441
+155,Dump bucket,Dump bucket,A,include,44.0000 50.0000 60.7189
+156,Ooze wiper,Ooze wiper,A,include,12.0000 39.0000 42.4500
+157,IR housing,IR housing,A,include,20.5091 32.5900 32.9999
+158,X tensioner,X tensioner,A,include,9.0001 12.0694 12.6049
+159,Print fan bracket,Print fan bracket,A,include,23.6000 46.0060 54.2141
+160,Print duct,Print duct,A,include,23.3211 46.0060 54.2142
+161,Y rear 69,Y rear 69,A,include,28.7500 31.0157 53.0001
+162,Y rear 70,Y rear 70,A,include,28.7500 31.0157 53.0001
+163,Y front 71,Y front 71,A,include,24.0000 29.5157 49.0000
+164,Y front 72,Y front 72,A,include,24.0000 29.5157 49.0000
+165,X idler carriage,X idler carriage,B,include,49.2250 50.8897 72.2500
+166,Spool inner 74,Spool inner 74,A,include,18.0000 30.7870 39.6320
+167,Spool support 75,Spool support 75,A,include,10.0000 13.5001 30.7870
+168,Spool inner 76,Spool inner 76,A,include,18.0000 30.7870 39.6320
+169,Spool support 79,Spool support 79,A,include,10.0000 13.5001 30.7870
+170,X bearing clamp 82,X bearing clamp 82,A,include,26.1127 26.8449 33.9998
+171,Bed corner 83,Bed corner 83,A,include,23.0000 32.7869 32.7869
+172,Bed corner 84,Bed corner 84,A,include,23.0000 32.7869 32.7869
+173,Bed corner 85,Bed corner 85,A,include,23.0000 32.7869 32.7869
+174,Bed corner 86,Bed corner 86,A,include,23.0000 32.7869 32.7869
+175,Drive support 87,Drive support 87,A,include,23.2500 35.0000 50.5000
+176,Drive support 88,Drive support 88,A,include,23.2500 35.0000 50.5000
+177,Top rod plate 89,Top rod plate 89,A,include,4.5000 27.0000 28.0000
+178,Top rod cap 90,Top rod cap 90,A,include,7.5000 12.5894 13.0000
+179,Bottom rod plate 91,Bottom rod plate 91,A,include,4.5000 27.0000 28.0000
+180,Top rod cap 92,Top rod cap 92,A,include,7.5000 12.5894 13.0000
+181,Top rod plate 93,Top rod plate 93,A,include,4.5000 27.0000 28.0000
+182,Bottom rod plate 94,Bottom rod plate 94,A,include,4.5000 27.0000 28.0000
+183,Screw lower plate 95,Screw lower plate 95,A,include,4.5000 30.0000 34.0000
+184,Screw upper plate 96,Screw upper plate 96,A,include,5.4999 30.0000 34.0000
+185,Left upper support,Left upper support,A,include,4.8000 136.0111 423.0000
+186,Left upper support,Left upper support back face,A,include,0.1000 136.0111 423.0000
+187,Left upper support,Left upper support front face,A,include,0.1000 136.0111 423.0000
+188,Screw lower plate 97,Screw lower plate 97,A,include,4.5000 30.0000 34.0000
+189,Top rod cap 98,Top rod cap 98,A,include,7.5000 12.5894 13.0000
+190,Top rod cap 99,Top rod cap 99,A,include,7.5000 12.5894 13.0000
+191,Top rod plate 100,Top rod plate 100,A,include,4.5000 27.0000 28.0000
+192,Top rod plate 101,Top rod plate 101,A,include,4.5000 27.0000 28.0000
+193,Bottom rod plate 102,Bottom rod plate 102,A,include,4.5000 27.0000 28.0000
+194,Bottom rod plate 103,Bottom rod plate 103,A,include,4.5000 27.0000 28.0000
+195,Screw upper plate 104,Screw upper plate 104,A,include,5.4999 30.0000 34.0000
+196,Cork 53-1,Cork 53-1,A,include,1.7540 27.7515 52.9833
+197,Cork 53-2,Cork 53-2,A,include,1.7540 27.7515 52.9833
+198,Cork 24-1,Cork 24-1,A,include,1.1990 24.0000 33.0000
+199,Cork 42-1,Cork 42-1,A,include,2.0000 42.0000 42.0000
+200,Cork 42-2,Cork 42-2,A,include,2.0000 42.0000 42.0000
+201,Cork 70-1,Cork 70-1,A,include,2.0000 44.2500 70.2501
+202,Cork 33-1,Cork 33-1,A,include,1.1990 24.0000 33.0000
+203,LCD vent,LCD vent,A,include,33.1849 52.6779 103.0034
+204,LCD vent,LCD vent back face,A,include,29.1146 50.3279 103.0034
+205,LCD vent,LCD vent front face,A,include,29.1146 50.3279 103.0034
+206,LCD face,LCD face,A,include,57.1570 94.1988 113.0005
+207,LCD face,LCD face back face,A,include,53.0867 91.8488 113.0005
+208,LCD face,LCD face front face,A,include,53.0867 91.8488 113.0005
+209,LCD right,LCD right,A,include,4.8000 96.2494 114.6903
+210,LCD right,LCD right back face,A,include,0.1000 96.2494 114.6903
+211,LCD right,LCD right front face,A,include,0.1000 96.2494 114.6903
+212,LCD left,LCD left,A,include,4.8000 96.2494 114.6903
+213,LCD left,LCD left back face,A,include,0.1000 96.2494 114.6903
+214,LCD left,LCD left front face,A,include,0.1000 96.2494 114.6903
+215,LCD lid,LCD lid,A,include,35.9698 57.5016 113.0003
+216,LCD lid,LCD lid back face,A,include,31.8995 55.1516 113.0003
+217,LCD lid,LCD lid front face,A,include,31.8995 55.1516 113.0003
+218,Spool bridge 1,Spool bridge 1,A,include,4.8000 23.0968 67.0000
+219,Spool bridge 1,Spool bridge 1 back face,A,include,0.1000 23.0968 67.0000
+220,Spool bridge 1,Spool bridge 1 front face,A,include,0.1000 23.0968 67.0000
+221,Dock plate 1,Dock plate 1,A,include,4.8000 52.0242 66.0003
+222,Dock plate 1,Dock plate 1 back face,A,include,0.1000 52.0242 66.0003
+223,Dock plate 1,Dock plate 1 front face,A,include,0.1000 52.0242 66.0003
+224,Dock plate 2,Dock plate 2,A,include,4.8000 52.0242 66.0003
+225,Dock plate 2,Dock plate 2 back face,A,include,0.1000 52.0242 66.0003
+226,Dock plate 2,Dock plate 2 front face,A,include,0.1000 52.0242 66.0003
+227,Base strut 1,Base strut 1,A,include,4.8000 52.0000 78.6275
+228,Base strut 1,Base strut 1 back face,A,include,0.1000 52.0000 78.6275
+229,Base strut 1,Base strut 1 front face,A,include,0.1000 52.0000 78.6275
+230,Base strut 2,Base strut 2,A,include,4.8000 52.0000 78.6275
+231,Base strut 2,Base strut 2 back face,A,include,0.1000 52.0000 78.6275
+232,Base strut 2,Base strut 2 front face,A,include,0.1000 52.0000 78.6275
+233,Base strut 3,Base strut 3,A,include,4.8000 52.0000 78.6275
+234,Base strut 3,Base strut 3 back face,A,include,0.1000 52.0000 78.6275
+235,Base strut 3,Base strut 3 front face,A,include,0.1000 52.0000 78.6275
+236,Base strut 4,Base strut 4,A,include,4.8000 52.0000 78.6275
+237,Base strut 4,Base strut 4 back face,A,include,0.1000 52.0000 78.6275
+238,Base strut 4,Base strut 4 front face,A,include,0.1000 52.0000 78.6275
+239,Base strut 5,Base strut 5,A,include,4.8000 52.0000 78.6275
+240,Base strut 5,Base strut 5 back face,A,include,0.1000 52.0000 78.6275
+241,Base strut 5,Base strut 5 front face,A,include,0.1000 52.0000 78.6275
+242,Right roof,Right roof,A,include,4.8000 310.5713 423.0519
+243,Right roof,Right roof back face,A,include,0.1000 310.5713 423.0519
+244,Right roof,Right roof front face,A,include,0.1000 310.5713 423.0519
+245,Bed rib 118-1,Bed rib 118-1,A,include,33.0002 86.5374 86.5374
+246,Bed rib 118-1,Bed rib 118-1 back face,A,include,33.0002 83.2140 83.2140
+247,Bed rib 118-1,Bed rib 118-1 front face,A,include,33.0002 83.2140 83.2140
+248,Bed rib 118-2,Bed rib 118-2,A,include,33.0002 86.5374 86.5374
+249,Bed rib 118-2,Bed rib 118-2 back face,A,include,33.0002 83.2140 83.2141
+250,Bed rib 118-2,Bed rib 118-2 front face,A,include,33.0002 83.2140 83.2141
+251,Bed rib 118-3,Bed rib 118-3,A,include,33.0002 86.5374 86.5374
+252,Bed rib 118-3,Bed rib 118-3 back face,A,include,33.0002 83.2140 83.2141
+253,Bed rib 118-3,Bed rib 118-3 front face,A,include,33.0002 83.2140 83.2140
+254,Bed rib 118-4,Bed rib 118-4,A,include,33.0002 86.5374 86.5374
+255,Bed rib 118-4,Bed rib 118-4 back face,A,include,33.0002 83.2140 83.2141
+256,Bed rib 118-4,Bed rib 118-4 front face,A,include,33.0002 83.2141 83.2141
+257,Bed rib 90-1,Bed rib 90-1,A,include,4.8000 33.0001 89.5072
+258,Bed rib 90-1,Bed rib 90-1 back face,A,include,0.1000 33.0001 89.5072
+259,Bed rib 90-1,Bed rib 90-1 front face,A,include,0.1000 33.0001 89.5072
+260,Bed rib 90-2,Bed rib 90-2,A,include,4.8000 33.0001 89.5073
+261,Bed rib 90-2,Bed rib 90-2 back face,A,include,0.1000 33.0001 89.5073
+262,Bed rib 90-2,Bed rib 90-2 front face,A,include,0.1000 33.0001 89.5073
+263,Bed rib 77-1,Bed rib 77-1,A,include,4.8000 33.0001 76.8692
+264,Bed rib 77-1,Bed rib 77-1 back face,A,include,0.1000 33.0001 76.8692
+265,Bed rib 77-1,Bed rib 77-1 front face,A,include,0.1000 33.0001 76.8692
+266,Bed rib 77-2,Bed rib 77-2,A,include,4.8000 33.0001 76.8692
+267,Bed rib 77-2,Bed rib 77-2 back face,A,include,0.1000 33.0001 76.8692
+268,Bed rib 77-2,Bed rib 77-2 front face,A,include,0.1000 33.0001 76.8692
+269,Bed top,Bed top,A,include,4.8000 250.0000 400.0000
+270,Bed top,Bed top back face,A,include,0.1000 250.0000 400.0000
+271,Bed top,Bed top front face,A,include,0.1000 250.0000 400.0000
+272,Corner trap 1,Corner trap 1,A,include,4.8000 31.0000 31.0000
+273,Corner trap 1,Corner trap 1 back face,A,include,0.1000 31.0000 31.0000
+274,Corner trap 1,Corner trap 1 front face,A,include,0.1000 31.0000 31.0000
+275,Corner cap 1,Corner cap 1,A,include,4.8000 25.0000 25.0000
+276,Corner cap 1,Corner cap 1 back face,A,include,0.1000 25.0000 25.0000
+277,Corner cap 1,Corner cap 1 front face,A,include,0.1000 25.0000 25.0000
+278,Corner trap 2,Corner trap 2,A,include,4.8000 31.0000 31.0000
+279,Corner trap 2,Corner trap 2 back face,A,include,0.1000 31.0000 31.0000
+280,Corner trap 2,Corner trap 2 front face,A,include,0.1000 31.0000 31.0000
+281,Corner cap 2,Corner cap 2,A,include,4.8000 25.0000 25.0000
+282,Corner cap 2,Corner cap 2 back face,A,include,0.1000 25.0000 25.0000
+283,Corner cap 2,Corner cap 2 front face,A,include,0.1000 25.0000 25.0000
+284,Corner trap 3,Corner trap 3,A,include,4.8000 31.0000 31.0000
+285,Corner trap 3,Corner trap 3 back face,A,include,0.1000 31.0000 31.0000
+286,Corner trap 3,Corner trap 3 front face,A,include,0.1000 31.0000 31.0000
+287,Corner cap 3,Corner cap 3,A,include,4.8000 25.0000 25.0000
+288,Corner cap 3,Corner cap 3 back face,A,include,0.1000 25.0000 25.0000
+289,Corner cap 3,Corner cap 3 front face,A,include,0.1000 25.0000 25.0000
+290,Corner trap 4,Corner trap 4,A,include,4.8000 31.0000 31.0000
+291,Corner trap 4,Corner trap 4 back face,A,include,0.1000 31.0000 31.0000
+292,Corner trap 4,Corner trap 4 front face,A,include,0.1000 31.0000 31.0000
+293,Corner cap 4,Corner cap 4,A,include,4.8000 25.0000 25.0000
+294,Corner cap 4,Corner cap 4 back face,A,include,0.1000 25.0000 25.0000
+295,Corner cap 4,Corner cap 4 front face,A,include,0.1000 25.0000 25.0000
+296,Z guide left front,Z guide left front,F,include,7.9954 7.9954 364.0000
+297,Z guide left back,Z guide left back,F,include,7.9954 7.9954 364.0000
+298,Z guide right front,Z guide right front,F,include,7.9954 7.9954 364.0000
+299,Z guide right back,Z guide right back,F,include,7.9954 7.9954 364.0000
+300,Y guide left,Y guide left,F,include,7.9954 7.9954 384.0000
+301,Y guide right,Y guide right,F,include,7.9954 7.9954 384.0000
+302,X guide front,X guide front,F,include,7.9954 7.9954 484.0000
+303,X guide back,X guide back,F,include,7.9954 7.9954 484.0000
+304,Y cross shaft,Y cross shaft,F,include,7.9954 7.9954 532.0000
+305,Coupling left,Coupling left,D,include,19.0000 19.0000 25.0000
+306,Coupling left,Coupling left Body1,D,include,4.0000 4.0000 5.0000
+307,Coupling left,Coupling left Body1 (2),D,include,4.0000 4.0000 5.0000
+308,Coupling left,Coupling left Body4,D,include,4.0000 4.0000 5.0000
+309,Coupling left,Coupling left Body4 (2),D,include,4.0000 4.0000 5.0000
+310,Z screw left,Z screw left,D,include,7.9954 7.9954 347.0000
+311,Coupling right,Coupling right,D,include,19.0000 19.0000 25.0000
+312,Coupling right,Coupling right Body1,D,include,4.0000 4.0000 5.0000
+313,Coupling right,Coupling right Body1 (2),D,include,4.0000 4.0000 5.0000
+314,Coupling right,Coupling right Body4,D,include,4.0000 4.0000 5.0000
+315,Coupling right,Coupling right Body4 (2),D,include,4.0000 4.0000 5.0000
+316,Z screw right,Z screw right,D,include,7.9954 7.9954 347.0000
+317,Lead nut left,Lead nut left,D,include,15.0000 21.9872 21.9872
+318,Z bearing left front,Z bearing left front,F,include,15.0000 15.0000 45.0000
+319,Z bearing left front,Z bearing left front seal 1,F,include,0.7000 13.4000 13.4000
+320,Z bearing left front,Z bearing left front seal 2,F,include,0.7000 13.4000 13.4000
+321,Z bearing left rear,Z bearing left rear,F,include,15.0000 15.0000 45.0000
+322,Z bearing left rear,Z bearing left rear seal 1,F,include,0.7000 13.4000 13.4000
+323,Z bearing left rear,Z bearing left rear seal 2,F,include,0.7000 13.4000 13.4000
+324,Lead nut right,Lead nut right,D,include,15.0000 21.9872 21.9872
+325,Z bearing right front,Z bearing right front,F,include,15.0000 15.0000 45.0000
+326,Z bearing right front,Z bearing right front seal 1,F,include,0.7000 13.4000 13.4000
+327,Z bearing right front,Z bearing right front seal 2,F,include,0.7000 13.4000 13.4000
+328,Z bearing right rear,Z bearing right rear,F,include,15.0000 15.0000 45.0000
+329,Z bearing right rear,Z bearing right rear seal 1,F,include,0.7000 13.4000 13.4000
+330,Z bearing right rear,Z bearing right rear seal 2,F,include,0.7000 13.4000 13.4000
+331,Heater PCB,Heater PCB,F,include,1.6000 214.0000 320.0000
+332,Glass,Glass,F,include,4.0000 203.3000 307.2000
+333,Glass clip -1 -1 -1,Glass clip -1 -1 -1,F,include,6.3000 7.0000 11.5000
+334,Glass clip -1 -1 1,Glass clip -1 -1 1,F,include,6.3000 7.0000 11.5000
+335,Glass clip -1 1 -1,Glass clip -1 1 -1,F,include,6.3000 7.0000 11.5000
+336,Glass clip -1 1 1,Glass clip -1 1 1,F,include,6.3000 7.0000 11.5000
+337,Glass clip 1 -1 -1,Glass clip 1 -1 -1,F,include,6.3000 7.0000 11.5000
+338,Glass clip 1 -1 1,Glass clip 1 -1 1,F,include,6.3000 7.0000 11.5000
+339,Glass clip 1 1 -1,Glass clip 1 1 -1,F,include,6.3000 7.0000 11.5000
+340,Glass clip 1 1 1,Glass clip 1 1 1,F,include,6.3000 7.0000 11.5000
+341,Levelling post -1 -1,Levelling post -1 -1,F,include,5.0000 5.7735 15.0000
+342,socket head cap screw M3x20 1,socket head cap screw M3x20 1,F,include,5.5000 5.5000 23.0000
+343,socket head cap screw M3x6 1,socket head cap screw M3x6 1,F,include,5.5000 5.5000 9.0000
+344,washer M3 1,washer M3 1,F,include,0.5000 7.0000 7.0000
+345,washer M3 2,washer M3 1,F,include,0.5000 7.0000 7.0000
+346,socket head cap screw M3x18 1,socket head cap screw M3x18 1,F,include,5.5000 5.5000 21.0000
+347,socket head cap screw M3x18 2,socket head cap screw M3x18 1,F,include,5.5000 5.5000 21.0000
+348,socket head cap screw M3x18 3,socket head cap screw M3x18 1,F,include,5.5000 5.5000 21.0000
+349,socket head cap screw M3x35 1,socket head cap screw M3x35 1,F,include,5.5000 5.5000 38.0000
+350,socket head cap screw M3x35 2,socket head cap screw M3x35 1,F,include,5.5000 5.5000 38.0000
+351,socket head cap screw M3x35 3,socket head cap screw M3x35 1,F,include,5.5000 5.5000 38.0000
+352,Levelling post -1 1,Levelling post -1 1,F,include,5.0000 5.7735 15.0000
+353,socket head cap screw M3x20 2,socket head cap screw M3x20 1,F,include,5.5000 5.5000 23.0000
+354,socket head cap screw M3x6 2,socket head cap screw M3x6 1,F,include,5.5000 5.5000 9.0000
+355,washer M3 3,washer M3 1,F,include,0.5000 7.0000 7.0000
+356,washer M3 4,washer M3 1,F,include,0.5000 7.0000 7.0000
+357,socket head cap screw M3x18 4,socket head cap screw M3x18 1,F,include,5.5000 5.5000 21.0000
+358,socket head cap screw M3x18 5,socket head cap screw M3x18 1,F,include,5.5000 5.5000 21.0000
+359,socket head cap screw M3x18 6,socket head cap screw M3x18 1,F,include,5.5000 5.5000 21.0000
+360,socket head cap screw M3x35 4,socket head cap screw M3x35 1,F,include,5.5000 5.5000 38.0000
+361,socket head cap screw M3x35 5,socket head cap screw M3x35 1,F,include,5.5000 5.5000 38.0000
+362,socket head cap screw M3x35 6,socket head cap screw M3x35 1,F,include,5.5000 5.5000 38.0000
+363,socket head cap screw M3x35 7,socket head cap screw M3x35 1,F,include,5.5000 5.5000 38.0000
+364,Levelling post 1 -1,Levelling post 1 -1,F,include,5.0000 5.7735 15.0000
+365,socket head cap screw M3x20 3,socket head cap screw M3x20 1,F,include,5.5000 5.5000 23.0000
+366,socket head cap screw M3x6 3,socket head cap screw M3x6 1,F,include,5.5000 5.5000 9.0000
+367,washer M3 5,washer M3 1,F,include,0.5000 7.0000 7.0000
+368,washer M3 6,washer M3 1,F,include,0.5000 7.0000 7.0000
+369,socket head cap screw M3x18 7,socket head cap screw M3x18 1,F,include,5.5000 5.5000 21.0000
+370,socket head cap screw M3x18 8,socket head cap screw M3x18 1,F,include,5.5000 5.5000 21.0000
+371,socket head cap screw M3x18 9,socket head cap screw M3x18 1,F,include,5.5000 5.5000 21.0000
+372,socket head cap screw M3x35 8,socket head cap screw M3x35 1,F,include,5.5000 5.5000 38.0000
+373,socket head cap screw M3x35 9,socket head cap screw M3x35 1,F,include,5.5000 5.5000 38.0000
+374,socket head cap screw M3x35 10,socket head cap screw M3x35 1,F,include,5.5000 5.5000 38.0000
+375,Levelling post 1 1,Levelling post 1 1,F,include,5.0000 5.7735 15.0000
+376,socket head cap screw M3x20 4,socket head cap screw M3x20 1,F,include,5.5000 5.5000 23.0000
+377,socket head cap screw M3x6 4,socket head cap screw M3x6 1,F,include,5.5000 5.5000 9.0000
+378,washer M3 7,washer M3 1,F,include,0.5000 7.0000 7.0000
+379,washer M3 8,washer M3 1,F,include,0.5000 7.0000 7.0000
+380,socket head cap screw M3x18 10,socket head cap screw M3x18 1,F,include,5.5000 5.5000 21.0000
+381,socket head cap screw M3x18 11,socket head cap screw M3x18 1,F,include,5.5000 5.5000 21.0000
+382,socket head cap screw M3x18 12,socket head cap screw M3x18 1,F,include,5.5000 5.5000 21.0000
+383,socket head cap screw M3x35 11,socket head cap screw M3x35 1,F,include,5.5000 5.5000 38.0000
+384,socket head cap screw M3x35 12,socket head cap screw M3x35 1,F,include,5.5000 5.5000 38.0000
+385,socket head cap screw M3x35 13,socket head cap screw M3x35 1,F,include,5.5000 5.5000 38.0000
+386,socket head cap screw M3x35 14,socket head cap screw M3x35 1,F,include,5.5000 5.5000 38.0000
+387,Z motor left,Z motor left,F,include,24.0000 42.0000 42.0000
+388,Z motor left,Z motor left flange,F,include,8.0000 42.0000 42.0000
+389,Z motor left,Z motor left rear,F,include,8.0000 42.0000 42.0000
+390,Z motor left,Z motor left pilot,F,include,2.0000 21.9000 21.9000
+391,Z motor left,Z motor left header,F,include,2.0000 5.0000 14.0000
+392,Z motor left,Z motor left label,F,include,0.0800 14.0000 23.0000
+393,Z motor left,Z motor left bearing 0,F,include,5.0000 16.0000 16.0000
+394,Z motor left,Z motor left bearing 1,F,include,5.0000 16.0000 16.0000
+395,Z motor left,Z motor left pin 0,F,include,0.6108 0.6108 1.6000
+396,Z motor left,Z motor left pin 2,F,include,0.6108 0.6108 1.6000
+397,Z motor left,Z motor left pin 3,F,include,0.6108 0.6108 1.6000
+398,Z motor left,Z motor left pin 5,F,include,0.6108 0.6108 1.6000
+399,Z motor left shaft,Z motor left shaft,F,include,4.5000 4.9930 19.0000
+400,Z motor left shaft,Z motor left rotor spindle,F,include,5.0000 5.0000 24.0000
+401,Z motor left shaft,Z motor left rotor,F,include,24.0000 25.0000 25.0000
+402,Z motor left shaft,Z motor left journal 0,F,include,5.0000 5.0000 6.0000
+403,Z motor left shaft,Z motor left journal 1,F,include,5.0000 5.0000 8.0000
+404,Z motor right,Z motor right,F,include,24.0000 42.0000 42.0000
+405,Z motor right,Z motor right flange,F,include,8.0000 42.0000 42.0000
+406,Z motor right,Z motor right rear,F,include,8.0000 42.0000 42.0000
+407,Z motor right,Z motor right pilot,F,include,2.0000 21.9000 21.9000
+408,Z motor right,Z motor right header,F,include,2.0000 5.0000 14.0000
+409,Z motor right,Z motor right label,F,include,0.0800 14.0000 23.0000
+410,Z motor right,Z motor right bearing 0,F,include,5.0000 16.0000 16.0000
+411,Z motor right,Z motor right bearing 1,F,include,5.0000 16.0000 16.0000
+412,Z motor right,Z motor right pin 0,F,include,0.6108 0.6108 1.6000
+413,Z motor right,Z motor right pin 2,F,include,0.6108 0.6108 1.6000
+414,Z motor right,Z motor right pin 3,F,include,0.6108 0.6108 1.6000
+415,Z motor right,Z motor right pin 5,F,include,0.6108 0.6108 1.6000
+416,Z motor right shaft,Z motor right shaft,F,include,4.5000 4.9930 19.0000
+417,Z motor right shaft,Z motor right rotor spindle,F,include,5.0000 5.0000 24.0000
+418,Z motor right shaft,Z motor right rotor,F,include,24.0000 25.0000 25.0000
+419,Z motor right shaft,Z motor right journal 0,F,include,5.0000 5.0000 6.0000
+420,Z motor right shaft,Z motor right journal 1,F,include,5.0000 5.0000 8.0000
+421,X motor,X motor,F,include,24.0000 42.0000 42.0000
+422,X motor,X motor flange,F,include,8.0000 42.0000 42.0000
+423,X motor,X motor rear,F,include,8.0000 42.0000 42.0000
+424,X motor,X motor pilot,F,include,2.0000 21.9000 21.9000
+425,X motor,X motor header,F,include,2.0000 5.0000 14.0000
+426,X motor,X motor label,F,include,0.0800 14.0000 23.0000
+427,X motor,X motor bearing 0,F,include,5.0000 16.0000 16.0000
+428,X motor,X motor bearing 1,F,include,5.0000 16.0000 16.0000
+429,X motor,X motor pin 0,F,include,0.6108 0.6108 1.6000
+430,X motor,X motor pin 2,F,include,0.6108 0.6108 1.6000
+431,X motor,X motor pin 3,F,include,0.6108 0.6108 1.6000
+432,X motor,X motor pin 5,F,include,0.6108 0.6108 1.6000
+433,X motor shaft,X motor shaft,F,include,4.5000 4.9930 19.0000
+434,X motor shaft,X motor rotor spindle,F,include,5.0000 5.0000 24.0000
+435,X motor shaft,X motor rotor,F,include,24.0000 25.0000 25.0000
+436,X motor shaft,X motor journal 0,F,include,5.0000 5.0000 6.0000
+437,X motor shaft,X motor journal 1,F,include,5.0000 5.0000 8.0000
+438,X pulley,X pulley,C,include,17.7500 17.7800 17.7800
+439,X pulley,X pulley Body1,C,include,3.0000 3.0000 3.0000
+440,X pulley,X pulley Body1 (Set Screw M3x3:2),C,include,3.0000 3.0000 3.0000
+441,Feed motor,Feed motor,F,include,24.0000 42.0000 42.0000
+442,Feed motor,Feed motor flange,F,include,8.0000 42.0000 42.0000
+443,Feed motor,Feed motor rear,F,include,8.0000 42.0000 42.0000
+444,Feed motor,Feed motor pilot,F,include,2.0000 21.9000 21.9000
+445,Feed motor,Feed motor header,F,include,2.0000 5.0000 14.0000
+446,Feed motor,Feed motor label,F,include,0.0800 14.0000 23.0000
+447,Feed motor,Feed motor shaft,F,include,4.5000 4.9930 19.0000
+448,Feed motor,Feed motor bearing 0,F,include,5.0000 16.0000 16.0000
+449,Feed motor,Feed motor bearing 1,F,include,5.0000 16.0000 16.0000
+450,Feed motor,Feed motor pin 0,F,include,0.6108 0.6108 1.6000
+451,Feed motor,Feed motor pin 2,F,include,0.6108 0.6108 1.6000
+452,Feed motor,Feed motor pin 3,F,include,0.6108 0.6108 1.6000
+453,Feed motor,Feed motor pin 5,F,include,0.6108 0.6108 1.6000
+454,Feed motor,Feed motor rotor spindle,F,include,5.0000 5.0000 24.0000
+455,Feed motor,Feed motor rotor,F,include,24.0000 25.0000 25.0000
+456,Feed motor,Feed motor journal 0,F,include,5.0000 5.0000 6.0000
+457,Feed motor,Feed motor journal 1,F,include,5.0000 5.0000 8.0000
+458,Y motor,Y motor,F,include,24.0000 42.0000 42.0000
+459,Y motor,Y motor flange,F,include,8.0000 42.0000 42.0000
+460,Y motor,Y motor rear,F,include,8.0000 42.0000 42.0000
+461,Y motor,Y motor pilot,F,include,2.0000 21.9000 21.9000
+462,Y motor,Y motor header,F,include,2.0000 5.0000 14.0000
+463,Y motor,Y motor label,F,include,0.0800 14.0000 23.0000
+464,Y motor,Y motor bearing 0,F,include,5.0000 16.0000 16.0000
+465,Y motor,Y motor bearing 1,F,include,5.0000 16.0000 16.0000
+466,Y motor,Y motor pin 0,F,include,0.6108 0.6108 1.6000
+467,Y motor,Y motor pin 2,F,include,0.6108 0.6108 1.6000
+468,Y motor,Y motor pin 3,F,include,0.6108 0.6108 1.6000
+469,Y motor,Y motor pin 5,F,include,0.6108 0.6108 1.6000
+470,Y motor shaft,Y motor shaft,F,include,4.5000 4.9930 19.0000
+471,Y motor shaft,Y motor rotor spindle,F,include,5.0000 5.0000 24.0000
+472,Y motor shaft,Y motor rotor,F,include,24.0000 25.0000 25.0000
+473,Y motor shaft,Y motor journal 0,F,include,5.0000 5.0000 6.0000
+474,Y motor shaft,Y motor journal 1,F,include,5.0000 5.0000 8.0000
+475,Y motor pulley,Y motor pulley,F,include,7.0000 9.6859 9.6859
+476,Y motor pulley,Y motor pulley flange 1,F,include,0.8000 14.1859 14.1859
+477,Y motor pulley,Y motor pulley flange 2,F,include,0.8000 14.1859 14.1859
+478,Y motor pulley,Y motor pulley hub,F,include,6.0000 12.0000 12.0000
+479,Reduction pulley,Reduction pulley,F,include,7.0000 22.4183 22.4183
+480,Reduction pulley,Reduction pulley flange 1,F,include,0.8000 26.9183 26.9183
+481,Reduction pulley,Reduction pulley flange 2,F,include,0.8000 26.9183 26.9183
+482,Reduction pulley,Reduction pulley hub,F,include,6.0000 22.9183 22.9183
+483,X bearing front,X bearing front,F,include,15.0000 15.0000 45.0000
+484,X bearing front,X bearing front seal 1,F,include,0.7000 13.4000 13.4000
+485,X bearing front,X bearing front seal 2,F,include,0.7000 13.4000 13.4000
+486,X bearing rear,X bearing rear,F,include,15.0000 15.0000 45.0000
+487,X bearing rear,X bearing rear seal 1,F,include,0.7000 13.4000 13.4000
+488,X bearing rear,X bearing rear seal 2,F,include,0.7000 13.4000 13.4000
+489,Y bearing right,Y bearing right,F,include,15.0000 15.0000 45.0000
+490,Y bearing right,Y bearing right seal 1,F,include,0.7000 13.4000 13.4000
+491,Y bearing right,Y bearing right seal 2,F,include,0.7000 13.4000 13.4000
+492,Y pulley right,Y pulley right,F,include,7.0000 12.2264 12.2264
+493,Y pulley right,Y pulley right flange 1,F,include,0.8000 16.7324 16.7324
+494,Y pulley right,Y pulley right flange 2,F,include,0.8000 16.7324 16.7324
+495,Y pulley right,Y pulley right hub,F,include,6.0000 12.7324 12.7324
+496,Y idler right,Y idler right 1,F,include,4.0000 13.5000 13.5000
+497,Y idler right,Y idler right 1 shield,F,include,0.1500 10.6000 10.6000
+498,Y idler right,Y idler right 2,F,include,4.0000 13.5000 13.5000
+499,Y idler right,Y idler right 2 shield,F,include,0.1500 10.6000 10.6000
+500,Y belt right,Y belt right,F,include,6.0000 15.7198 361.4155
+501,Y bearing left,Y bearing left,F,include,15.0000 15.0000 45.0000
+502,Y bearing left,Y bearing left seal 1,F,include,0.7000 13.4000 13.4000
+503,Y bearing left,Y bearing left seal 2,F,include,0.7000 13.4000 13.4000
+504,Y pulley left,Y pulley left,F,include,7.0000 12.2264 12.2264
+505,Y pulley left,Y pulley left flange 1,F,include,0.8000 16.7324 16.7324
+506,Y pulley left,Y pulley left flange 2,F,include,0.8000 16.7324 16.7324
+507,Y pulley left,Y pulley left hub,F,include,6.0000 12.7324 12.7324
+508,Y idler left,Y idler left 1,F,include,4.0000 13.5000 13.5000
+509,Y idler left,Y idler left 1 shield,F,include,0.1500 10.6000 10.6000
+510,Y idler left,Y idler left 2,F,include,4.0000 13.5000 13.5000
+511,Y idler left,Y idler left 2 shield,F,include,0.1500 10.6000 10.6000
+512,Y belt left,Y belt left,F,include,6.0000 15.7198 361.4155
+513,X idler,X idler 1,F,include,4.0000 13.5000 13.5000
+514,X idler,X idler 1 shield,F,include,0.1500 10.6000 10.6000
+515,X idler,X idler 2,F,include,4.0000 13.5000 13.5000
+516,X idler,X idler 2 shield,F,include,0.1500 10.6000 10.6000
+517,X belt,X belt,F,include,6.0000 14.8698 466.7455
+524,Y reduction belt,Y reduction belt,F,include,6.0000 24.0168 56.6496
+525,Carrier rod 345,Carrier rod 345,F,include,7.9954 7.9954 325.0000
+526,Carrier rod 445,Carrier rod 445,F,include,7.9954 7.9954 325.0000
+527,Electronics fan,Electronics fan,D,include,10.0000 50.0000 50.0000
+528,Electronics fan,Electronics fan Fan rotor,D,include,7.4000 45.7388 45.7537
+529,Exhaust fan,Exhaust fan,D,include,10.0000 60.0000 60.0000
+530,Exhaust fan,Exhaust fan Fan rotor,D,include,7.4000 54.9425 54.9638
+531,Print blower,Print blower,D,include,19.5000 42.5895 43.8000
+532,Print blower,Print blower Rotor,D,include,16.1000 26.9843 26.9843
+533,Heat sink fan,Heat sink fan,D,include,10.0000 30.0000 30.0000
+534,Heat sink fan,Heat sink fan Fan rotor,D,include,7.4000 27.3314 27.3333
+535,Frame lug Rear 1,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+536,Square nut Rear 1,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+537,Frame screw Rear 1,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+538,Frame lug Rear 2,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+539,Square nut Rear 2,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+540,Frame screw Rear 2,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+541,Frame lug Rear 3,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+542,Square nut Rear 3,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+543,Frame screw Rear 3,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+544,Frame lug Rear 4,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+545,Square nut Rear 4,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+546,Frame screw Rear 4,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+547,Frame lug Rear 5,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+548,Square nut Rear 5,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+549,Frame screw Rear 5,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+550,Frame lug Rear 6,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+551,Square nut Rear 6,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+552,Frame screw Rear 6,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+553,Frame lug Rear 7,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+554,Square nut Rear 7,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+555,Frame screw Rear 7,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+556,Frame lug Rear 8,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+557,Square nut Rear 8,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+558,Frame screw Rear 8,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+559,Frame lug Rear 9,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+560,Square nut Rear 9,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+561,Frame screw Rear 9,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+562,Frame lug Rear 10,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+563,Square nut Rear 10,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+564,Frame screw Rear 10,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+565,Frame lug Rear 11,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+566,Square nut Rear 11,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+567,Frame screw Rear 11,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+568,Frame lug Rear 12,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+569,Square nut Rear 12,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+570,Frame screw Rear 12,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+571,Frame lug Rear 13,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+572,Square nut Rear 13,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+573,Frame screw Rear 13,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+574,Frame lug Rear 14,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+575,Square nut Rear 14,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+576,Frame screw Rear 14,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+577,Frame lug Base 15,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+578,Square nut Base 15,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+579,Frame screw Base 15,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+580,Frame lug Base 16,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+581,Square nut Base 16,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+582,Frame screw Base 16,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+583,Frame lug Base 17,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+584,Square nut Base 17,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+585,Frame screw Base 17,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+586,Frame lug Base 18,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+587,Square nut Base 18,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+588,Frame screw Base 18,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+589,Frame lug Base 19,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+590,Square nut Base 19,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+591,Frame screw Base 19,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+592,Frame lug Base 20,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+593,Square nut Base 20,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+594,Frame screw Base 20,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+595,Frame lug Base 21,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+596,Square nut Base 21,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+597,Frame screw Base 21,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+598,Frame lug Base 22,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+599,Square nut Base 22,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+600,Frame screw Base 22,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+601,Frame lug Base 23,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+602,Square nut Base 23,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+603,Frame screw Base 23,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+604,Frame lug Base 24,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+605,Square nut Base 24,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+606,Frame screw Base 24,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+607,Frame lug Base 25,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+608,Square nut Base 25,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+609,Frame screw Base 25,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+610,Frame lug Base 26,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+611,Square nut Base 26,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+612,Frame screw Base 26,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+613,Frame lug Base 27,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+614,Square nut Base 27,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+615,Frame screw Base 27,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+616,Frame lug Front right 28,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+617,Square nut Front right 28,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+618,Frame screw Front right 28,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+619,Frame lug Front right 29,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+620,Square nut Front right 29,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+621,Frame screw Front right 29,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+622,Frame lug Front right 30,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+623,Square nut Front right 30,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+624,Frame screw Front right 30,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+625,Frame lug Front right 31,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+626,Square nut Front right 31,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+627,Frame screw Front right 31,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+628,Frame lug Front right 32,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+629,Square nut Front right 32,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+630,Frame screw Front right 32,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+631,Frame lug Front right 33,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+632,Square nut Front right 33,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+633,Frame screw Front right 33,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+634,Frame lug Front right 34,Frame lug Rear 1,A,include,7.5099 8.0893 11.0022
+635,Square nut Front right 34,Square nut Rear 1,F,include,1.8121 5.5000 5.5040
+636,Frame screw Front right 34,Frame screw Rear 1,F,include,5.5000 5.5059 21.0080
+637,Frame lug Front right 35,Frame lug Rear 1,A,include,7.5099 8.0893 11.0022
+638,Square nut Front right 35,Square nut Rear 1,F,include,1.8121 5.5000 5.5040
+639,Frame screw Front right 35,Frame screw Rear 1,F,include,5.5000 5.5059 21.0080
+640,Frame lug Front left 36,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+641,Square nut Front left 36,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+642,Frame screw Front left 36,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+643,Frame lug Front left 37,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+644,Square nut Front left 37,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+645,Frame screw Front left 37,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+646,Frame lug Front left 38,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+647,Square nut Front left 38,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+648,Frame screw Front left 38,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+649,Frame lug Front left 39,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+650,Square nut Front left 39,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+651,Frame screw Front left 39,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+652,Frame lug Front left 40,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+653,Square nut Front left 40,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+654,Frame screw Front left 40,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+655,Frame lug Front left 41,Frame lug Rear 1,A,include,7.5099 8.0893 11.0022
+656,Square nut Front left 41,Square nut Rear 1,F,include,1.8121 5.5000 5.5040
+657,Frame screw Front left 41,Frame screw Rear 1,F,include,5.5000 5.5059 21.0080
+658,Frame lug Front left 42,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+659,Square nut Front left 42,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+660,Frame screw Front left 42,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+661,Frame lug Front left 43,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+662,Square nut Front left 43,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+663,Frame screw Front left 43,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+664,Frame lug Left 44,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+665,Square nut Left 44,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+666,Frame screw Left 44,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+667,Frame lug Left 45,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+668,Square nut Left 45,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+669,Frame screw Left 45,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+670,Frame lug Left 46,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+671,Square nut Left 46,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+672,Frame screw Left 46,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+673,Frame lug Left 47,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+674,Square nut Left 47,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+675,Frame screw Left 47,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+676,Frame lug Left 48,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+677,Square nut Left 48,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+678,Frame screw Left 48,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+679,Frame lug Left 49,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+680,Square nut Left 49,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+681,Frame screw Left 49,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+682,Frame lug Left 50,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+683,Square nut Left 50,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+684,Frame screw Left 50,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+685,Frame lug Left 51,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+686,Square nut Left 51,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+687,Frame screw Left 51,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+688,Frame lug Left 52,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+689,Square nut Left 52,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+690,Frame screw Left 52,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+691,Frame lug Left 53,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+692,Square nut Left 53,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+693,Frame screw Left 53,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+694,Frame lug Left 54,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+695,Square nut Left 54,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+696,Frame screw Left 54,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+697,Frame lug Left 55,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+698,Square nut Left 55,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+699,Frame screw Left 55,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+700,Frame lug Left 56,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+701,Square nut Left 56,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+702,Frame screw Left 56,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+703,Frame lug Left 57,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+704,Square nut Left 57,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+705,Frame screw Left 57,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+706,Frame lug Lower support 58,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+707,Square nut Lower support 58,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+708,Frame screw Lower support 58,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+709,Frame lug Lower support 59,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+710,Square nut Lower support 59,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+711,Frame screw Lower support 59,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+712,Frame lug Lower support 60,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+713,Square nut Lower support 60,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+714,Frame screw Lower support 60,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+715,Frame lug Lower support 61,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+716,Square nut Lower support 61,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+717,Frame screw Lower support 61,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+718,Frame lug Lower support 62,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+719,Square nut Lower support 62,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+720,Frame screw Lower support 62,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+721,Frame lug Lower support 63,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+722,Square nut Lower support 63,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+723,Frame screw Lower support 63,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+724,Frame lug Lower support 64,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+725,Square nut Lower support 64,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+726,Frame screw Lower support 64,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+727,Frame lug Lower support 65,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+728,Square nut Lower support 65,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+729,Frame screw Lower support 65,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+730,Frame lug Lower support 66,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+731,Square nut Lower support 66,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+732,Frame screw Lower support 66,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+733,Frame lug Lower support 67,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+734,Square nut Lower support 67,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+735,Frame screw Lower support 67,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+736,Frame lug Lower support 68,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+737,Square nut Lower support 68,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+738,Frame screw Lower support 68,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+739,Frame lug Lower support 69,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+740,Square nut Lower support 69,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+741,Frame screw Lower support 69,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+742,Frame lug Lower support 70,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+743,Square nut Lower support 70,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+744,Frame screw Lower support 70,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+745,Frame lug Lower support 71,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+746,Square nut Lower support 71,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+747,Frame screw Lower support 71,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+748,Frame lug Lower support 72,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+749,Square nut Lower support 72,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+750,Frame screw Lower support 72,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+751,Frame lug Lower support 73,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+752,Square nut Lower support 73,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+753,Frame screw Lower support 73,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+754,Frame lug Lower support 74,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+755,Square nut Lower support 74,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+756,Frame screw Lower support 74,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+757,Frame lug Lower support 75,Frame lug Rear 1,A,include,7.5099 8.0893 11.0022
+758,Square nut Lower support 75,Square nut Rear 1,F,include,1.8121 5.5000 5.5040
+759,Frame screw Lower support 75,Frame screw Rear 1,F,include,5.5000 5.5059 21.0080
+760,Frame lug LCD vent 76,Frame lug Rear 1,A,include,7.5000 12.2444 13.3187
+761,Square nut LCD vent 76,Square nut Rear 1,F,include,1.8000 7.5131 7.5131
+762,Frame screw LCD vent 76,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+763,Frame lug LCD vent 77,Frame lug Rear 1,A,include,7.5000 12.2444 13.3187
+764,Square nut LCD vent 77,Square nut Rear 1,F,include,1.8000 7.5131 7.5131
+765,Frame screw LCD vent 77,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+766,Frame lug LCD vent 78,Frame lug Rear 1,A,include,10.2378 10.4098 11.0000
+767,Square nut LCD vent 78,Square nut Rear 1,F,include,4.3088 5.5000 5.6631
+768,Frame screw LCD vent 78,Frame screw Rear 1,F,include,5.5000 13.9056 20.0365
+769,Frame lug LCD vent 79,Frame lug Rear 1,A,include,10.2378 10.4098 11.0000
+770,Square nut LCD vent 79,Square nut Rear 1,F,include,4.3088 5.5000 5.6631
+771,Frame screw LCD vent 79,Frame screw Rear 1,F,include,5.5000 13.9056 20.0365
+772,Frame lug LCD right 80,Frame lug Rear 1,A,include,8.0893 9.6076 10.8890
+773,Square nut LCD right 80,Square nut Rear 1,F,include,4.3088 5.5000 5.6631
+774,Frame screw LCD right 80,Frame screw Rear 1,F,include,5.5000 13.9056 20.0365
+775,Frame lug LCD right 81,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+776,Square nut LCD right 81,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+777,Frame screw LCD right 81,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+778,Frame lug LCD right 82,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+779,Square nut LCD right 82,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+780,Frame screw LCD right 82,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+781,Frame lug LCD right 83,Frame lug Rear 1,A,include,8.0893 9.6006 10.8926
+782,Square nut LCD right 83,Square nut Rear 1,F,include,4.3003 5.5000 5.6658
+783,Frame screw LCD right 83,Frame screw Rear 1,F,include,5.5000 13.8707 20.0522
+784,Frame lug LCD left 84,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+785,Square nut LCD left 84,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+786,Frame screw LCD left 84,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+787,Frame lug LCD left 85,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+788,Square nut LCD left 85,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+789,Frame screw LCD left 85,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+790,Frame lug LCD left 86,Frame lug Rear 1,A,include,8.0893 9.6078 10.8892
+791,Square nut LCD left 86,Square nut Rear 1,F,include,4.3088 5.5000 5.6631
+792,Frame screw LCD left 86,Frame screw Rear 1,F,include,5.5000 13.9056 20.0365
+793,Frame lug LCD left 87,Frame lug Rear 1,A,include,8.0893 9.6078 10.8892
+794,Square nut LCD left 87,Square nut Rear 1,F,include,4.3088 5.5000 5.6631
+795,Frame screw LCD left 87,Frame screw Rear 1,F,include,5.5000 13.9056 20.0365
+796,Frame lug LCD lid 88,Frame lug Rear 1,A,include,7.5000 12.2444 13.3187
+797,Square nut LCD lid 88,Square nut Rear 1,F,include,1.8000 7.5131 7.5131
+798,Frame screw LCD lid 88,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+799,Frame lug LCD lid 89,Frame lug Rear 1,A,include,10.2378 10.4098 11.0000
+800,Square nut LCD lid 89,Square nut Rear 1,F,include,4.3088 5.5000 5.6631
+801,Frame screw LCD lid 89,Frame screw Rear 1,F,include,5.5000 13.9056 20.0365
+802,Frame lug LCD lid 90,Frame lug Rear 1,A,include,10.2378 10.4098 11.0000
+803,Square nut LCD lid 90,Square nut Rear 1,F,include,4.3088 5.5000 5.6631
+804,Frame screw LCD lid 90,Frame screw Rear 1,F,include,5.5000 13.9056 20.0365
+805,Frame lug LCD lid 91,Frame lug Rear 1,A,include,7.5000 12.2444 13.3187
+806,Square nut LCD lid 91,Square nut Rear 1,F,include,1.8000 7.5131 7.5131
+807,Frame screw LCD lid 91,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+808,Frame lug Dock plate 1 92,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+809,Square nut Dock plate 1 92,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+810,Frame screw Dock plate 1 92,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+811,Frame lug Dock plate 2 93,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+812,Square nut Dock plate 2 93,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+813,Frame screw Dock plate 2 93,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+814,Frame lug Base strut 1 94,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+815,Square nut Base strut 1 94,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+816,Frame screw Base strut 1 94,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+817,Frame lug Base strut 1 95,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+818,Square nut Base strut 1 95,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+819,Frame screw Base strut 1 95,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+820,Frame lug Base strut 2 96,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+821,Square nut Base strut 2 96,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+822,Frame screw Base strut 2 96,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+823,Frame lug Base strut 2 97,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+824,Square nut Base strut 2 97,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+825,Frame screw Base strut 2 97,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+826,Frame lug Base strut 3 98,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+827,Square nut Base strut 3 98,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+828,Frame screw Base strut 3 98,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+829,Frame lug Base strut 3 99,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+830,Square nut Base strut 3 99,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+831,Frame screw Base strut 3 99,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+832,Frame lug Base strut 4 100,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+833,Square nut Base strut 4 100,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+834,Frame screw Base strut 4 100,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+835,Frame lug Base strut 4 101,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+836,Square nut Base strut 4 101,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+837,Frame screw Base strut 4 101,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+838,Frame lug Base strut 5 102,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+839,Square nut Base strut 5 102,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+840,Frame screw Base strut 5 102,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+841,Frame lug Base strut 5 103,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+842,Square nut Base strut 5 103,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+843,Frame screw Base strut 5 103,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+844,Frame lug Right 104,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+845,Square nut Right 104,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+846,Frame screw Right 104,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+847,Frame lug Right 105,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+848,Square nut Right 105,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+849,Frame screw Right 105,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+850,Frame lug Right 106,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+851,Square nut Right 106,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+852,Frame screw Right 106,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+853,Frame lug Right 107,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+854,Square nut Right 107,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+855,Frame screw Right 107,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+856,Frame lug Right 108,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+857,Square nut Right 108,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+858,Frame screw Right 108,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+859,Frame lug Right 109,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+860,Square nut Right 109,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+861,Frame screw Right 109,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+862,Frame lug Right 110,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+863,Square nut Right 110,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+864,Frame screw Right 110,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+865,Frame lug Right 111,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+866,Square nut Right 111,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+867,Frame screw Right 111,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+868,Frame lug Right 112,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+869,Square nut Right 112,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+870,Frame screw Right 112,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+871,Frame lug Right 113,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+872,Square nut Right 113,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+873,Frame screw Right 113,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+874,Frame lug Right 114,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+875,Square nut Right 114,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+876,Frame screw Right 114,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+877,Frame lug Right 115,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+878,Square nut Right 115,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+879,Frame screw Right 115,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+880,Frame lug Right 116,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+881,Square nut Right 116,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+882,Frame screw Right 116,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+883,Frame lug Right 117,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+884,Square nut Right 117,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+885,Frame screw Right 117,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+886,Frame lug Right roof 118,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+887,Square nut Right roof 118,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+888,Frame screw Right roof 118,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+889,Frame lug Right roof 119,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+890,Square nut Right roof 119,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+891,Frame screw Right roof 119,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+892,Frame lug Right roof 120,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+893,Square nut Right roof 120,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+894,Frame screw Right roof 120,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+895,Frame lug Right roof 121,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+896,Square nut Right roof 121,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+897,Frame screw Right roof 121,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+898,Frame lug Right roof 122,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+899,Square nut Right roof 122,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+900,Frame screw Right roof 122,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+901,Frame lug Right roof 123,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+902,Square nut Right roof 123,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+903,Frame screw Right roof 123,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+904,Frame lug Left roof 124,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+905,Square nut Left roof 124,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+906,Frame screw Left roof 124,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+907,Frame lug Left roof 125,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+908,Square nut Left roof 125,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+909,Frame screw Left roof 125,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+910,Frame lug Left roof 126,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+911,Square nut Left roof 126,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+912,Frame screw Left roof 126,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+913,Frame lug Left roof 127,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+914,Square nut Left roof 127,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+915,Frame screw Left roof 127,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+916,Frame lug Left roof 128,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+917,Square nut Left roof 128,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+918,Frame screw Left roof 128,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+919,Frame lug Left upper support 129,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+920,Square nut Left upper support 129,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+921,Frame screw Left upper support 129,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+922,Frame lug Left upper support 130,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+923,Square nut Left upper support 130,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+924,Frame screw Left upper support 130,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+925,Frame lug Left upper support 131,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+926,Square nut Left upper support 131,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+927,Frame screw Left upper support 131,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+928,Frame lug Left upper support 132,Frame lug Rear 1,A,include,7.5099 8.0893 11.0022
+929,Square nut Left upper support 132,Square nut Rear 1,F,include,1.8121 5.5000 5.5040
+930,Frame screw Left upper support 132,Frame screw Rear 1,F,include,5.5000 5.5059 21.0080
+931,Frame lug Left upper support 133,Frame lug Rear 1,A,include,7.5099 8.0893 11.0022
+932,Square nut Left upper support 133,Square nut Rear 1,F,include,1.8121 5.5000 5.5040
+933,Frame screw Left upper support 133,Frame screw Rear 1,F,include,5.5000 5.5059 21.0080
+934,Frame lug Left upper support 134,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+935,Square nut Left upper support 134,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+936,Frame screw Left upper support 134,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+937,Frame lug Left upper support 135,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+938,Square nut Left upper support 135,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+939,Frame screw Left upper support 135,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+940,Frame lug Left upper support 136,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+941,Square nut Left upper support 136,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+942,Frame screw Left upper support 136,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+943,Frame lug Right upper support 137,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+944,Square nut Right upper support 137,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+945,Frame screw Right upper support 137,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+946,Frame lug Right upper support 138,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+947,Square nut Right upper support 138,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+948,Frame screw Right upper support 138,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+949,Frame lug Right upper support 139,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+950,Square nut Right upper support 139,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+951,Frame screw Right upper support 139,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+952,Frame lug Right upper support 140,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+953,Square nut Right upper support 140,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+954,Frame screw Right upper support 140,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+955,Frame lug Right upper support 141,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+956,Square nut Right upper support 141,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+957,Frame screw Right upper support 141,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+958,Frame lug Right upper support 142,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+959,Square nut Right upper support 142,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+960,Frame screw Right upper support 142,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+961,Frame lug Right upper support 143,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+962,Square nut Right upper support 143,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+963,Frame screw Right upper support 143,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+964,Frame lug Right upper support 144,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+965,Square nut Right upper support 144,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+966,Frame screw Right upper support 144,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+967,Frame lug Right upper support 145,Frame lug Rear 1,A,include,7.5000 8.0893 11.0000
+968,Square nut Right upper support 145,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+969,Frame screw Right upper support 145,Frame screw Rear 1,F,include,5.5000 5.5000 21.0000
+970,RUMBA,Polyfuse 0,F,include,1.4000 14.0000 17.0000
+971,RUMBA,Fuse pin 0 -1,F,include,0.7882 0.7882 2.0000
+972,RUMBA,Fuse pin 0 1,F,include,0.7882 0.7882 2.0000
+973,RUMBA,Polyfuse 1,F,include,1.4000 14.0000 17.0000
+974,RUMBA,Fuse pin 1 -1,F,include,0.7882 0.7882 2.0000
+975,RUMBA,Fuse pin 1 1,F,include,0.7882 0.7882 2.0000
+976,RUMBA,USB interface IC,F,include,1.0000 6.0000 6.0000
+977,RUMBA,RUMBA,F,include,1.6000 75.0000 135.0000
+1315,RUMBA,RUMBA IC pin -1 0,F,include,0.3000 0.6000 1.0000
+1316,RUMBA,RUMBA IC pin -1 1,F,include,0.3000 0.6000 1.0000
+1317,RUMBA,RUMBA IC pin -1 2,F,include,0.3000 0.6000 1.0000
+1318,RUMBA,RUMBA IC pin -1 3,F,include,0.3000 0.6000 1.0000
+1319,RUMBA,RUMBA IC pin 1 0,F,include,0.3000 0.6000 1.0000
+1320,RUMBA,RUMBA IC pin 1 1,F,include,0.3000 0.6000 1.0000
+1321,RUMBA,RUMBA IC pin 1 2,F,include,0.3000 0.6000 1.0000
+1322,RUMBA,RUMBA IC pin 1 3,F,include,0.3000 0.6000 1.0000
+1323,Controller post 1,Controller post 1,F,include,5.0000 5.7735 20.0000
+1324,Controller screw 1,Controller screw 1,F,include,5.5000 5.5000 9.0000
+1325,Controller post 2,Controller post 2,F,include,5.0000 5.7735 20.0000
+1326,Controller screw 2,Controller screw 1,F,include,5.5000 5.5000 9.0000
+1327,Controller post 3,Controller post 3,F,include,5.0000 5.7735 20.0000
+1328,Controller screw 3,Controller screw 1,F,include,5.5000 5.5000 9.0000
+1329,Controller post 4,Controller post 4,F,include,5.0000 5.7735 20.0000
+1330,Controller screw 4,Controller screw 1,F,include,5.5000 5.5000 9.0000
+1331,ATmega2560,ATmega2560,E,include,1.5000 16.0000 16.0000
+1332,Reset,Reset,E,include,4.3000 6.0000 9.0000
+1333,Clock crystal 0,Clock crystal 0,E,include,1.1300 3.2000 5.0000
+1334,Clock crystal 1,Clock crystal 0,E,include,1.1300 3.2000 5.0000
+1335,Xmin,Xmin,E,include,2.5400 7.6200 11.5400
+1336,Xmax,Xmin,E,include,2.5400 7.6200 11.5400
+1337,Ymin,Xmin,E,include,2.5400 7.6200 11.5400
+1338,Ymax,Xmin,E,include,2.5400 7.6200 11.5400
+1339,Zmin,Xmin,E,include,2.5400 7.6200 11.5400
+1340,Zmax,Xmin,E,include,2.5400 7.6200 11.5400
+1341,EXP2 column 1,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1342,EXP2 column 2,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1343,EXP2 column 3,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1344,EXP2 column 4,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1345,EXP2 column 5,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1346,EXP1 column 1,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1347,EXP1 column 2,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1348,EXP1 column 3,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1349,EXP1 column 4,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1350,EXP1 column 5,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1351,EXP3 column 1,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1352,EXP3 column 2,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1353,EXP3 column 3,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1354,EXP3 column 4,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1355,EXP3 column 5,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1356,EXP3 column 6,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1357,EXP3 column 7,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1358,JTAG column 1,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1359,JTAG column 2,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1360,JTAG column 3,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1361,JTAG column 4,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1362,JTAG column 5,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1363,ISP column 1,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1364,ISP column 2,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1365,ISP column 3,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1366,T0 column 1,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1367,T1 column 1,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1368,T2 column 1,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1369,T3 column 1,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1370,THB column 1,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1371,12V column 1,EXP2 column 1,E,include,2.5400 5.0800 11.5400
+1372,X motor pins,X motor pins,E,include,2.5400 10.1600 11.5400
+1373,X winding terminals,X winding terminals,F,include,7.0000 8.0000 14.0000
+1374,X winding terminals,Clamp 0,F,include,2.5812 2.6169 3.0000
+1375,X winding terminals,Cage 0,F,include,2.6600 2.6600 4.5000
+1376,X winding terminals,Clamp 1,F,include,2.5812 2.6169 3.0000
+1377,X winding terminals,Cage 1,F,include,2.6600 2.6600 4.5000
+1378,X winding terminals,Clamp 2,F,include,2.5812 2.6169 3.0000
+1379,X winding terminals,Cage 2,F,include,2.6600 2.6600 4.5000
+1380,X winding terminals,Clamp 3,F,include,2.5812 2.6169 3.0000
+1381,X winding terminals,Cage 3,F,include,2.6600 2.6600 4.5000
+1382,Y motor pins,X motor pins,E,include,2.5400 10.1600 11.5400
+1383,Y winding terminals,X winding terminals,F,include,7.0000 8.0000 14.0000
+1384,Y winding terminals,Clamp 0,F,include,2.5812 2.6169 3.0000
+1385,Y winding terminals,Cage 0,F,include,2.6600 2.6600 4.5000
+1386,Y winding terminals,Clamp 1,F,include,2.5812 2.6169 3.0000
+1387,Y winding terminals,Cage 1,F,include,2.6600 2.6600 4.5000
+1388,Y winding terminals,Clamp 2,F,include,2.5812 2.6169 3.0000
+1389,Y winding terminals,Cage 2,F,include,2.6600 2.6600 4.5000
+1390,Y winding terminals,Clamp 3,F,include,2.5812 2.6169 3.0000
+1391,Y winding terminals,Cage 3,F,include,2.6600 2.6600 4.5000
+1392,Z motor pins,X motor pins,E,include,2.5400 10.1600 11.5400
+1393,Z winding terminals,X winding terminals,F,include,7.0000 8.0000 14.0000
+1394,Z winding terminals,Clamp 0,F,include,2.5812 2.6169 3.0000
+1395,Z winding terminals,Cage 0,F,include,2.6600 2.6600 4.5000
+1396,Z winding terminals,Clamp 1,F,include,2.5812 2.6169 3.0000
+1397,Z winding terminals,Cage 1,F,include,2.6600 2.6600 4.5000
+1398,Z winding terminals,Clamp 2,F,include,2.5812 2.6169 3.0000
+1399,Z winding terminals,Cage 2,F,include,2.6600 2.6600 4.5000
+1400,Z winding terminals,Clamp 3,F,include,2.5812 2.6169 3.0000
+1401,Z winding terminals,Cage 3,F,include,2.6600 2.6600 4.5000
+1402,E0 motor pins,X motor pins,E,include,2.5400 10.1600 11.5400
+1403,E0 winding terminals,X winding terminals,F,include,7.0000 8.0000 14.0000
+1404,E0 winding terminals,Clamp 0,F,include,2.5812 2.6169 3.0000
+1405,E0 winding terminals,Cage 0,F,include,2.6600 2.6600 4.5000
+1406,E0 winding terminals,Clamp 1,F,include,2.5812 2.6169 3.0000
+1407,E0 winding terminals,Cage 1,F,include,2.6600 2.6600 4.5000
+1408,E0 winding terminals,Clamp 2,F,include,2.5812 2.6169 3.0000
+1409,E0 winding terminals,Cage 2,F,include,2.6600 2.6600 4.5000
+1410,E0 winding terminals,Clamp 3,F,include,2.5812 2.6169 3.0000
+1411,E0 winding terminals,Cage 3,F,include,2.6600 2.6600 4.5000
+1412,E1 motor pins,X motor pins,E,include,2.5400 10.1600 11.5400
+1413,E1 winding terminals,X winding terminals,F,include,7.0000 8.0000 14.0000
+1414,E1 winding terminals,Clamp 0,F,include,2.5812 2.6169 3.0000
+1415,E1 winding terminals,Cage 0,F,include,2.6600 2.6600 4.5000
+1416,E1 winding terminals,Clamp 1,F,include,2.5812 2.6169 3.0000
+1417,E1 winding terminals,Cage 1,F,include,2.6600 2.6600 4.5000
+1418,E1 winding terminals,Clamp 2,F,include,2.5812 2.6169 3.0000
+1419,E1 winding terminals,Cage 2,F,include,2.6600 2.6600 4.5000
+1420,E1 winding terminals,Clamp 3,F,include,2.5812 2.6169 3.0000
+1421,E1 winding terminals,Cage 3,F,include,2.6600 2.6600 4.5000
+1422,E2 motor pins,X motor pins,E,include,2.5400 10.1600 11.5400
+1423,E2 winding terminals,X winding terminals,F,include,7.0000 8.0000 14.0000
+1424,E2 winding terminals,Clamp 0,F,include,2.5812 2.6169 3.0000
+1425,E2 winding terminals,Cage 0,F,include,2.6600 2.6600 4.5000
+1426,E2 winding terminals,Clamp 1,F,include,2.5812 2.6169 3.0000
+1427,E2 winding terminals,Cage 1,F,include,2.6600 2.6600 4.5000
+1428,E2 winding terminals,Clamp 2,F,include,2.5812 2.6169 3.0000
+1429,E2 winding terminals,Cage 2,F,include,2.6600 2.6600 4.5000
+1430,E2 winding terminals,Clamp 3,F,include,2.5812 2.6169 3.0000
+1431,E2 winding terminals,Cage 3,F,include,2.6600 2.6600 4.5000
+1432,24 V distribution,24 V distribution,E,include,9.8000 17.3000 31.2200
+1433,HE0,HE0,F,include,7.0000 7.5000 8.0000
+1434,HE0,Load clamp 0,F,include,2.6622 2.6970 3.0000
+1435,HE0,Load pin 0,F,include,1.1000 1.1000 4.0000
+1436,HE0,Load clamp 1,F,include,2.6622 2.6970 3.0000
+1437,HE0,Load pin 1,F,include,1.1000 1.1000 4.0000
+1438,HE0 MOSFET,HE0 MOSFET,E,include,2.3000 6.2200 6.5000
+1439,HE0 MOSFET,HE0 MOSFET pin 1,E,include,0.5000 5.2400 5.4000
+1440,HE0 MOSFET,HE0 MOSFET pin 2,E,include,0.9900 1.4399 3.5523
+1441,HE0 MOSFET,HE0 MOSFET pin 3,E,include,0.5000 0.9900 1.6723
+1442,HE0 MOSFET,HE0 MOSFET pin 4,E,include,0.9900 1.4399 3.5523
+1443,HE0 ballast 0,HE0 ballast 0,E,include,0.4500 0.8000 1.6000
+1444,HE0 bypass 0,HE0 bypass 0,E,include,0.8000 0.8000 1.6000
+1445,HE0 ballast 1,HE0 ballast 0,E,include,0.4500 0.8000 1.6000
+1446,HE0 bypass 1,HE0 bypass 0,E,include,0.8000 0.8000 1.6000
+1447,HE0 ballast 2,HE0 ballast 0,E,include,0.4500 0.8000 1.6000
+1448,HE0 bypass 2,HE0 bypass 0,E,include,0.8000 0.8000 1.6000
+1449,HE1,HE0,F,include,7.0000 7.5000 8.0000
+1450,HE1,Load clamp 0,F,include,2.6622 2.6970 3.0000
+1451,HE1,Load pin 0,F,include,1.1000 1.1000 4.0000
+1452,HE1,Load clamp 1,F,include,2.6622 2.6970 3.0000
+1453,HE1,Load pin 1,F,include,1.1000 1.1000 4.0000
+1454,HE1 MOSFET,HE0 MOSFET,E,include,2.3000 6.2200 6.5000
+1455,HE1 MOSFET,HE0 MOSFET pin 1,E,include,0.5000 5.2400 5.4000
+1456,HE1 MOSFET,HE0 MOSFET pin 2,E,include,0.9900 1.4399 3.5523
+1457,HE1 MOSFET,HE0 MOSFET pin 3,E,include,0.5000 0.9900 1.6723
+1458,HE1 MOSFET,HE0 MOSFET pin 4,E,include,0.9900 1.4399 3.5523
+1459,HE1 ballast 0,HE0 ballast 0,E,include,0.4500 0.8000 1.6000
+1460,HE1 bypass 0,HE0 bypass 0,E,include,0.8000 0.8000 1.6000
+1461,HE1 ballast 1,HE0 ballast 0,E,include,0.4500 0.8000 1.6000
+1462,HE1 bypass 1,HE0 bypass 0,E,include,0.8000 0.8000 1.6000
+1463,HE1 ballast 2,HE0 ballast 0,E,include,0.4500 0.8000 1.6000
+1464,HE1 bypass 2,HE0 bypass 0,E,include,0.8000 0.8000 1.6000
+1465,HE2,HE0,F,include,7.0000 7.5000 8.0000
+1466,HE2,Load clamp 0,F,include,2.6622 2.6970 3.0000
+1467,HE2,Load pin 0,F,include,1.1000 1.1000 4.0000
+1468,HE2,Load clamp 1,F,include,2.6622 2.6970 3.0000
+1469,HE2,Load pin 1,F,include,1.1000 1.1000 4.0000
+1470,HE2 MOSFET,HE0 MOSFET,E,include,2.3000 6.2200 6.5000
+1471,HE2 MOSFET,HE0 MOSFET pin 1,E,include,0.5000 5.2400 5.4000
+1472,HE2 MOSFET,HE0 MOSFET pin 2,E,include,0.9900 1.4399 3.5523
+1473,HE2 MOSFET,HE0 MOSFET pin 3,E,include,0.5000 0.9900 1.6723
+1474,HE2 MOSFET,HE0 MOSFET pin 4,E,include,0.9900 1.4399 3.5523
+1475,HE2 ballast 0,HE0 ballast 0,E,include,0.4500 0.8000 1.6000
+1476,HE2 bypass 0,HE0 bypass 0,E,include,0.8000 0.8000 1.6000
+1477,HE2 ballast 1,HE0 ballast 0,E,include,0.4500 0.8000 1.6000
+1478,HE2 bypass 1,HE0 bypass 0,E,include,0.8000 0.8000 1.6000
+1479,HE2 ballast 2,HE0 ballast 0,E,include,0.4500 0.8000 1.6000
+1480,HE2 bypass 2,HE0 bypass 0,E,include,0.8000 0.8000 1.6000
+1481,FAN0,HE0,F,include,7.0000 7.5000 8.0000
+1482,FAN0,Load clamp 0,F,include,2.6622 2.6970 3.0000
+1483,FAN0,Load pin 0,F,include,1.1000 1.1000 4.0000
+1484,FAN0,Load clamp 1,F,include,2.6622 2.6970 3.0000
+1485,FAN0,Load pin 1,F,include,1.1000 1.1000 4.0000
+1486,FAN0 MOSFET,HE0 MOSFET,E,include,2.3000 6.2200 6.5000
+1487,FAN0 MOSFET,HE0 MOSFET pin 1,E,include,0.5000 5.2400 5.4000
+1488,FAN0 MOSFET,HE0 MOSFET pin 2,E,include,0.9900 1.4399 3.5523
+1489,FAN0 MOSFET,HE0 MOSFET pin 3,E,include,0.5000 0.9900 1.6723
+1490,FAN0 MOSFET,HE0 MOSFET pin 4,E,include,0.9900 1.4399 3.5523
+1491,FAN0 ballast 0,HE0 ballast 0,E,include,0.4500 0.8000 1.6000
+1492,FAN0 bypass 0,HE0 bypass 0,E,include,0.8000 0.8000 1.6000
+1493,FAN0 ballast 1,HE0 ballast 0,E,include,0.4500 0.8000 1.6000
+1494,FAN0 bypass 1,HE0 bypass 0,E,include,0.8000 0.8000 1.6000
+1495,FAN0 ballast 2,HE0 ballast 0,E,include,0.4500 0.8000 1.6000
+1496,FAN0 bypass 2,HE0 bypass 0,E,include,0.8000 0.8000 1.6000
+1497,FAN1,HE0,F,include,7.0000 7.5000 8.0000
+1498,FAN1,Load clamp 0,F,include,2.6622 2.6970 3.0000
+1499,FAN1,Load pin 0,F,include,1.1000 1.1000 4.0000
+1500,FAN1,Load clamp 1,F,include,2.6622 2.6970 3.0000
+1501,FAN1,Load pin 1,F,include,1.1000 1.1000 4.0000
+1502,FAN1 MOSFET,HE0 MOSFET,E,include,2.3000 6.2200 6.5000
+1503,FAN1 MOSFET,HE0 MOSFET pin 1,E,include,0.5000 5.2400 5.4000
+1504,FAN1 MOSFET,HE0 MOSFET pin 2,E,include,0.9900 1.4399 3.5523
+1505,FAN1 MOSFET,HE0 MOSFET pin 3,E,include,0.5000 0.9900 1.6723
+1506,FAN1 MOSFET,HE0 MOSFET pin 4,E,include,0.9900 1.4399 3.5523
+1507,FAN1 ballast 0,HE0 ballast 0,E,include,0.4500 0.8000 1.6000
+1508,FAN1 bypass 0,HE0 bypass 0,E,include,0.8000 0.8000 1.6000
+1509,FAN1 ballast 1,HE0 ballast 0,E,include,0.4500 0.8000 1.6000
+1510,FAN1 bypass 1,HE0 bypass 0,E,include,0.8000 0.8000 1.6000
+1511,FAN1 ballast 2,HE0 ballast 0,E,include,0.4500 0.8000 1.6000
+1512,FAN1 bypass 2,HE0 bypass 0,E,include,0.8000 0.8000 1.6000
+1513,Electrolytic 0,Electrolytic 0,E,include,6.6000 7.7000 7.8000
+1514,Electrolytic 1,Electrolytic 0,E,include,6.6000 7.7000 7.8000
+1515,Electrolytic 2,Electrolytic 0,E,include,6.6000 7.7000 7.8000
+1516,Electrolytic 3,Electrolytic 0,E,include,6.6000 7.7000 7.8000
+1517,Electrolytic 4,Electrolytic 0,E,include,6.6000 7.7000 7.8000
+1518,Electrolytic 5,Electrolytic 0,E,include,6.6000 7.7000 7.8000
+1519,Electrolytic 6,Electrolytic 0,E,include,6.6000 7.7000 7.8000
+1520,Electrolytic 7,Electrolytic 0,E,include,6.6000 7.7000 7.8000
+1521,Electrolytic 8,Electrolytic 0,E,include,6.6000 7.7000 7.8000
+1522,Electrolytic 9,Electrolytic 0,E,include,6.6000 7.7000 7.8000
+1523,Buffer 0,Buffer 0,E,include,1.7500 4.9000 6.0000
+1524,Buffer 1,Buffer 0,E,include,1.7500 4.9000 6.0000
+1525,Buffer 2,Buffer 0,E,include,1.7500 4.9000 6.0000
+1526,Buffer 3,Buffer 0,E,include,1.7500 4.9000 6.0000
+1527,Buffer 4,Buffer 0,E,include,1.7500 4.9000 6.0000
+1528,Buffer 5,Buffer 0,E,include,1.7500 4.9000 6.0000
+1529,Mini USB,Mini USB shell,F,include,4.0000 8.0000 9.0000
+1530,Mini USB,Mini USB tongue,F,include,1.0000 5.0000 5.0000
+1531,Mini USB,USB pin 0,F,include,0.1600 0.3600 4.6000
+1532,Mini USB,USB pin 1,F,include,0.1600 0.3600 4.6000
+1533,Mini USB,USB pin 2,F,include,0.1600 0.3600 4.6000
+1534,Mini USB,USB pin 3,F,include,0.1600 0.3600 4.6000
+1535,Mini USB,USB pin 4,F,include,0.1600 0.3600 4.6000
+1536,Carrier socket X -1,Carrier socket X -1,E,include,2.5400 11.6000 20.3200
+1537,Carrier socket X 1,Carrier socket X -1,E,include,2.5400 11.6000 20.3200
+1538,Driver X,Driver X,F,include,1.6000 14.9000 20.3200
+1539,Driver X,Driver X pin 0,F,include,0.6300 0.6300 8.0000
+1540,Driver X,Driver X pin 1,F,include,0.6300 0.6300 8.0000
+1541,Driver X,Driver X pin 2,F,include,0.6300 0.6300 8.0000
+1542,Driver X,Driver X pin 3,F,include,0.6300 0.6300 8.0000
+1543,Driver X,Driver X pin 4,F,include,0.6300 0.6300 8.0000
+1544,Driver X,Driver X pin 5,F,include,0.6300 0.6300 8.0000
+1545,Driver X,Driver X pin 6,F,include,0.6300 0.6300 8.0000
+1546,Driver X,Driver X pin 7,F,include,0.6300 0.6300 8.0000
+1547,Driver X,Driver X pin 8,F,include,0.6300 0.6300 8.0000
+1548,Driver X,Driver X pin 9,F,include,0.6300 0.6300 8.0000
+1549,Driver X,Driver X pin 10,F,include,0.6300 0.6300 8.0000
+1550,Driver X,Driver X pin 11,F,include,0.6300 0.6300 8.0000
+1551,Driver X,Driver X pin 12,F,include,0.6300 0.6300 8.0000
+1552,Driver X,Driver X pin 13,F,include,0.6300 0.6300 8.0000
+1553,Driver X,Driver X pin 14,F,include,0.6300 0.6300 8.0000
+1554,Driver X,Driver X pin 15,F,include,0.6300 0.6300 8.0000
+1555,Driver X,Driver X A4988,F,include,1.0000 5.0000 5.0000
+1556,Driver X,Driver X trimmer,F,include,1.8000 3.4000 3.4000
+1557,Driver X,Chip ID X 4 0 0,F,include,0.0250 0.6552 1.0752
+1558,Driver X,Chip ID X 9 1 0,F,include,0.0250 0.6552 1.0752
+1559,Driver X,Chip ID X 8 2 0,F,include,0.0250 0.6552 1.0752
+1560,Driver X,Chip ID X 8 3 0,F,include,0.0250 0.6552 1.0752
+1561,Driver X,Decoupling X 0,F,include,0.9000 1.2000 1.6000
+1562,Driver X,Decoupling X 1,F,include,0.9000 1.2000 1.6000
+1563,Driver X,Decoupling X 2,F,include,0.9000 1.2000 1.6000
+1564,Driver X,Decoupling X 3,F,include,0.9000 1.2000 1.6000
+1565,Carrier socket Y -1,Carrier socket X -1,E,include,2.5400 11.6000 20.3200
+1566,Carrier socket Y 1,Carrier socket X -1,E,include,2.5400 11.6000 20.3200
+1567,Driver Y,Driver Y,F,include,1.6000 14.9000 20.3200
+1568,Driver Y,Driver Y pin 0,F,include,0.6300 0.6300 8.0000
+1569,Driver Y,Driver Y pin 1,F,include,0.6300 0.6300 8.0000
+1570,Driver Y,Driver Y pin 2,F,include,0.6300 0.6300 8.0000
+1571,Driver Y,Driver Y pin 3,F,include,0.6300 0.6300 8.0000
+1572,Driver Y,Driver Y pin 4,F,include,0.6300 0.6300 8.0000
+1573,Driver Y,Driver Y pin 5,F,include,0.6300 0.6300 8.0000
+1574,Driver Y,Driver Y pin 6,F,include,0.6300 0.6300 8.0000
+1575,Driver Y,Driver Y pin 7,F,include,0.6300 0.6300 8.0000
+1576,Driver Y,Driver Y pin 8,F,include,0.6300 0.6300 8.0000
+1577,Driver Y,Driver Y pin 9,F,include,0.6300 0.6300 8.0000
+1578,Driver Y,Driver Y pin 10,F,include,0.6300 0.6300 8.0000
+1579,Driver Y,Driver Y pin 11,F,include,0.6300 0.6300 8.0000
+1580,Driver Y,Driver Y pin 12,F,include,0.6300 0.6300 8.0000
+1581,Driver Y,Driver Y pin 13,F,include,0.6300 0.6300 8.0000
+1582,Driver Y,Driver Y pin 14,F,include,0.6300 0.6300 8.0000
+1583,Driver Y,Driver Y pin 15,F,include,0.6300 0.6300 8.0000
+1584,Driver Y,Driver Y A4988,F,include,1.0000 5.0000 5.0000
+1585,Driver Y,Driver Y trimmer,F,include,1.8000 3.4000 3.4000
+1586,Driver Y,Chip ID Y 4 0 0,F,include,0.0250 0.6552 1.0752
+1587,Driver Y,Chip ID Y 9 1 0,F,include,0.0250 0.6552 1.0752
+1588,Driver Y,Chip ID Y 8 2 0,F,include,0.0250 0.6552 1.0752
+1589,Driver Y,Chip ID Y 8 3 0,F,include,0.0250 0.6552 1.0752
+1590,Driver Y,Decoupling Y 0,F,include,0.9000 1.2000 1.6000
+1591,Driver Y,Decoupling Y 1,F,include,0.9000 1.2000 1.6000
+1592,Driver Y,Decoupling Y 2,F,include,0.9000 1.2000 1.6000
+1593,Driver Y,Decoupling Y 3,F,include,0.9000 1.2000 1.6000
+1594,Carrier socket Z -1,Carrier socket X -1,E,include,2.5400 11.6000 20.3200
+1595,Carrier socket Z 1,Carrier socket X -1,E,include,2.5400 11.6000 20.3200
+1596,Driver Z,Driver Z,F,include,1.6000 14.9000 20.3200
+1597,Driver Z,Driver Z pin 0,F,include,0.6300 0.6300 8.0000
+1598,Driver Z,Driver Z pin 1,F,include,0.6300 0.6300 8.0000
+1599,Driver Z,Driver Z pin 2,F,include,0.6300 0.6300 8.0000
+1600,Driver Z,Driver Z pin 3,F,include,0.6300 0.6300 8.0000
+1601,Driver Z,Driver Z pin 4,F,include,0.6300 0.6300 8.0000
+1602,Driver Z,Driver Z pin 5,F,include,0.6300 0.6300 8.0000
+1603,Driver Z,Driver Z pin 6,F,include,0.6300 0.6300 8.0000
+1604,Driver Z,Driver Z pin 7,F,include,0.6300 0.6300 8.0000
+1605,Driver Z,Driver Z pin 8,F,include,0.6300 0.6300 8.0000
+1606,Driver Z,Driver Z pin 9,F,include,0.6300 0.6300 8.0000
+1607,Driver Z,Driver Z pin 10,F,include,0.6300 0.6300 8.0000
+1608,Driver Z,Driver Z pin 11,F,include,0.6300 0.6300 8.0000
+1609,Driver Z,Driver Z pin 12,F,include,0.6300 0.6300 8.0000
+1610,Driver Z,Driver Z pin 13,F,include,0.6300 0.6300 8.0000
+1611,Driver Z,Driver Z pin 14,F,include,0.6300 0.6300 8.0000
+1612,Driver Z,Driver Z pin 15,F,include,0.6300 0.6300 8.0000
+1613,Driver Z,Driver Z A4988,F,include,1.0000 5.0000 5.0000
+1614,Driver Z,Driver Z trimmer,F,include,1.8000 3.4000 3.4000
+1615,Driver Z,Chip ID Z 4 0 0,F,include,0.0250 0.6552 1.0752
+1616,Driver Z,Chip ID Z 9 1 0,F,include,0.0250 0.6552 1.0752
+1617,Driver Z,Chip ID Z 8 2 0,F,include,0.0250 0.6552 1.0752
+1618,Driver Z,Chip ID Z 8 3 0,F,include,0.0250 0.6552 1.0752
+1619,Driver Z,Decoupling Z 0,F,include,0.9000 1.2000 1.6000
+1620,Driver Z,Decoupling Z 1,F,include,0.9000 1.2000 1.6000
+1621,Driver Z,Decoupling Z 2,F,include,0.9000 1.2000 1.6000
+1622,Driver Z,Decoupling Z 3,F,include,0.9000 1.2000 1.6000
+1623,Carrier socket E -1,Carrier socket X -1,E,include,2.5400 11.6000 20.3200
+1624,Carrier socket E 1,Carrier socket X -1,E,include,2.5400 11.6000 20.3200
+1625,Driver E,Driver E,F,include,1.6000 14.9000 20.3200
+1626,Driver E,Driver E pin 0,F,include,0.6300 0.6300 8.0000
+1627,Driver E,Driver E pin 1,F,include,0.6300 0.6300 8.0000
+1628,Driver E,Driver E pin 2,F,include,0.6300 0.6300 8.0000
+1629,Driver E,Driver E pin 3,F,include,0.6300 0.6300 8.0000
+1630,Driver E,Driver E pin 4,F,include,0.6300 0.6300 8.0000
+1631,Driver E,Driver E pin 5,F,include,0.6300 0.6300 8.0000
+1632,Driver E,Driver E pin 6,F,include,0.6300 0.6300 8.0000
+1633,Driver E,Driver E pin 7,F,include,0.6300 0.6300 8.0000
+1634,Driver E,Driver E pin 8,F,include,0.6300 0.6300 8.0000
+1635,Driver E,Driver E pin 9,F,include,0.6300 0.6300 8.0000
+1636,Driver E,Driver E pin 10,F,include,0.6300 0.6300 8.0000
+1637,Driver E,Driver E pin 11,F,include,0.6300 0.6300 8.0000
+1638,Driver E,Driver E pin 12,F,include,0.6300 0.6300 8.0000
+1639,Driver E,Driver E pin 13,F,include,0.6300 0.6300 8.0000
+1640,Driver E,Driver E pin 14,F,include,0.6300 0.6300 8.0000
+1641,Driver E,Driver E pin 15,F,include,0.6300 0.6300 8.0000
+1642,Driver E,Driver E A4988,F,include,1.0000 5.0000 5.0000
+1643,Driver E,Driver E trimmer,F,include,1.8000 3.4000 3.4000
+1644,Driver E,Chip ID E 4 0 0,F,include,0.0250 0.6552 1.0752
+1645,Driver E,Chip ID E 9 1 0,F,include,0.0250 0.6552 1.0752
+1646,Driver E,Chip ID E 8 2 0,F,include,0.0250 0.6552 1.0752
+1647,Driver E,Chip ID E 8 3 0,F,include,0.0250 0.6552 1.0752
+1648,Driver E,Decoupling E 0,F,include,0.9000 1.2000 1.6000
+1649,Driver E,Decoupling E 1,F,include,0.9000 1.2000 1.6000
+1650,Driver E,Decoupling E 2,F,include,0.9000 1.2000 1.6000
+1651,Driver E,Decoupling E 3,F,include,0.9000 1.2000 1.6000
+1652,Carrier socket E1 -1,Carrier socket X -1,E,include,2.5400 11.6000 20.3200
+1653,Carrier socket E1 1,Carrier socket X -1,E,include,2.5400 11.6000 20.3200
+1654,Carrier socket E2 -1,Carrier socket X -1,E,include,2.5400 11.6000 20.3200
+1655,Carrier socket E2 1,Carrier socket X -1,E,include,2.5400 11.6000 20.3200
+1656,X mounting screw -1 -1,X mounting screw -1 -1,F,include,5.5000 5.5000 13.0000
+1657,X mounting screw -1 1,X mounting screw -1 -1,F,include,5.5000 5.5000 13.0000
+1658,X mounting screw 1 -1,X mounting screw -1 -1,F,include,5.5000 5.5000 13.0000
+1659,X mounting screw 1 1,X mounting screw -1 -1,F,include,5.5000 5.5000 13.0000
+1660,Display screw 0,Display screw 0,F,include,5.5000 17.4056 26.0987
+1661,Display spacer 0,Display spacer 0,F,include,6.0000 9.1962 9.9282
+1662,Display screw 1,Display screw 0,F,include,5.5000 17.4056 26.0987
+1663,Display spacer 1,Display spacer 1,F,include,6.0000 9.1962 9.9282
+1664,Display screw 2,Display screw 0,F,include,5.5000 17.4056 26.0987
+1665,Display spacer 2,Display spacer 2,F,include,6.0000 9.1962 9.9282
+1666,Display screw 3,Display screw 0,F,include,5.5000 17.4056 26.0987
+1667,Display spacer 3,Display spacer 3,F,include,6.0000 9.1962 9.9282
+1668,Graphics module,Graphics module,F,include,36.3856 61.4218 93.0000
+1669,Graphics module,Bezel,F,include,32.7550 48.9333 80.0000
+1670,Graphics module,Polarizer,F,include,22.3553 36.5204 72.9000
+1671,Smart controller,Smart controller,F,include,46.3856 78.7423 97.0000
+1672,Smart controller,Display silk L 0 0,F,include,0.7897 0.9360 1.3427
+1673,Smart controller,Display silk C 1 0,F,include,0.7897 0.9360 1.3427
+1674,Smart controller,Display silk D 2 0,F,include,0.7897 0.9360 1.3427
+1675,Encoder,Encoder,F,include,11.1962 12.0000 13.3923
+1676,Encoder,Encoder ferrule,F,include,7.0000 9.5622 9.5622
+1677,Encoder,Encoder shaft,F,include,5.9965 16.1931 22.0508
+1678,Selector knob,Selector knob,F,include,16.0000 18.5083 19.2404
+1679,Selector knob,Index mark,F,include,0.6777 1.0738 1.1822
+1680,400 W supply,400 W supply,F,include,2.0000 115.0000 215.0000
+1681,400 W supply,Side folds,F,include,47.0000 115.0000 195.5000
+1682,400 W supply,Supply grille,F,include,1.0000 115.0000 195.5000
+1683,400 W supply,Power stage,F,include,1.6000 105.0000 200.0000
+1684,400 W supply,Barrier strip,F,include,5.0000 17.0000 101.0000
+1685,400 W supply,Baffle 0,F,include,1.0000 13.0000 17.0000
+1686,400 W supply,Baffle 1,F,include,1.0000 13.0000 17.0000
+1687,400 W supply,Baffle 2,F,include,1.0000 13.0000 17.0000
+1688,400 W supply,Baffle 3,F,include,1.0000 13.0000 17.0000
+1689,400 W supply,Baffle 4,F,include,1.0000 13.0000 17.0000
+1690,400 W supply,Baffle 5,F,include,1.0000 13.0000 17.0000
+1691,400 W supply,Baffle 6,F,include,1.0000 13.0000 17.0000
+1692,400 W supply,Baffle 7,F,include,1.0000 13.0000 17.0000
+1693,400 W supply,Baffle 8,F,include,1.0000 13.0000 17.0000
+1694,400 W supply,Baffle 9,F,include,1.0000 13.0000 17.0000
+1695,400 W supply,Saddle 0,F,include,1.2000 8.0000 8.0000
+1696,400 W supply,Saddle 1,F,include,1.2000 8.0000 8.0000
+1697,400 W supply,Saddle 2,F,include,1.2000 8.0000 8.0000
+1698,400 W supply,Saddle 3,F,include,1.2000 8.0000 8.0000
+1699,400 W supply,Saddle 4,F,include,1.2000 8.0000 8.0000
+1700,400 W supply,Saddle 5,F,include,1.2000 8.0000 8.0000
+1701,400 W supply,Saddle 6,F,include,1.2000 8.0000 8.0000
+1702,400 W supply,Saddle 7,F,include,1.2000 8.0000 8.0000
+1703,400 W supply,Saddle 8,F,include,1.2000 8.0000 8.0000
+1704,400 W supply,Supply nameplate,F,include,0.1200 19.0000 97.0000
+1705,400 W supply,Legend S-400-24,F,include,0.0400 1.2690 1.2690
+1706,400 W supply,Legend S-400-24 dot 1,F,include,0.0400 1.2690 1.2690
+1707,400 W supply,Legend S-400-24 dot 2,F,include,0.0400 1.2690 1.2690
+1708,400 W supply,Legend S-400-24 dot 3,F,include,0.0400 1.2690 1.2690
+1709,400 W supply,Legend S-400-24 dot 4,F,include,0.0400 1.2690 1.2690
+1710,400 W supply,Legend S-400-24 dot 5,F,include,0.0400 1.2690 1.2690
+1711,400 W supply,Legend S-400-24 dot 6,F,include,0.0400 1.2690 1.2690
+1712,400 W supply,Legend S-400-24 dot 7,F,include,0.0400 1.2690 1.2690
+1713,400 W supply,Legend S-400-24 dot 8,F,include,0.0400 1.2690 1.2690
+1714,400 W supply,Legend S-400-24 dot 9,F,include,0.0400 1.2690 1.2690
+1715,400 W supply,Legend S-400-24 dot 10,F,include,0.0400 1.2690 1.2690
+1716,400 W supply,Legend S-400-24 dot 11,F,include,0.0400 1.2690 1.2690
+1717,400 W supply,Legend S-400-24 dot 12,F,include,0.0400 1.2690 1.2690
+1718,400 W supply,Legend S-400-24 dot 13,F,include,0.0400 1.2690 1.2690
+1719,400 W supply,Legend S-400-24 dot 14,F,include,0.0400 1.2690 1.2690
+1720,400 W supply,Legend S-400-24 dot 15,F,include,0.0400 1.2690 1.2690
+1721,400 W supply,Legend S-400-24 dot 16,F,include,0.0400 1.2690 1.2690
+1722,400 W supply,Legend S-400-24 dot 17,F,include,0.0400 1.2690 1.2690
+1723,400 W supply,Legend S-400-24 dot 18,F,include,0.0400 1.2690 1.2690
+1724,400 W supply,Legend S-400-24 dot 19,F,include,0.0400 1.2690 1.2690
+1725,400 W supply,Legend S-400-24 dot 20,F,include,0.0400 1.2690 1.2690
+1726,400 W supply,Legend S-400-24 dot 21,F,include,0.0400 1.2690 1.2690
+1727,400 W supply,Legend S-400-24 dot 22,F,include,0.0400 1.2690 1.2690
+1728,400 W supply,Legend S-400-24 dot 23,F,include,0.0400 1.2690 1.2690
+1729,400 W supply,Legend S-400-24 dot 24,F,include,0.0400 1.2690 1.2690
+1730,400 W supply,Legend S-400-24 dot 25,F,include,0.0400 1.2690 1.2690
+1731,400 W supply,Legend S-400-24 dot 26,F,include,0.0400 1.2690 1.2690
+1732,400 W supply,Legend S-400-24 dot 27,F,include,0.0400 1.2690 1.2690
+1733,400 W supply,Legend S-400-24 dot 28,F,include,0.0400 1.2690 1.2690
+1734,400 W supply,Legend S-400-24 dot 29,F,include,0.0400 1.2690 1.2690
+1735,400 W supply,Legend S-400-24 dot 30,F,include,0.0400 1.2690 1.2690
+1736,400 W supply,Legend S-400-24 dot 31,F,include,0.0400 1.2690 1.2690
+1737,400 W supply,Legend S-400-24 dot 32,F,include,0.0400 1.2690 1.2690
+1738,400 W supply,Legend S-400-24 dot 33,F,include,0.0400 1.2690 1.2690
+1739,400 W supply,Legend S-400-24 dot 34,F,include,0.0400 1.2690 1.2690
+1740,400 W supply,Legend S-400-24 dot 35,F,include,0.0400 1.2690 1.2690
+1741,400 W supply,Legend S-400-24 dot 36,F,include,0.0400 1.2690 1.2690
+1742,400 W supply,Legend S-400-24 dot 37,F,include,0.0400 1.2690 1.2690
+1743,400 W supply,Legend S-400-24 dot 38,F,include,0.0400 1.2690 1.2690
+1744,400 W supply,Legend S-400-24 dot 39,F,include,0.0400 1.2690 1.2690
+1745,400 W supply,Legend S-400-24 dot 40,F,include,0.0400 1.2690 1.2690
+1746,400 W supply,Legend S-400-24 dot 41,F,include,0.0400 1.2690 1.2690
+1747,400 W supply,Legend S-400-24 dot 42,F,include,0.0400 1.2690 1.2690
+1748,400 W supply,Legend S-400-24 dot 43,F,include,0.0400 1.2690 1.2690
+1749,400 W supply,Legend S-400-24 dot 44,F,include,0.0400 1.2690 1.2690
+1750,400 W supply,Legend S-400-24 dot 45,F,include,0.0400 1.2690 1.2690
+1751,400 W supply,Legend S-400-24 dot 46,F,include,0.0400 1.2690 1.2690
+1752,400 W supply,Legend S-400-24 dot 47,F,include,0.0400 1.2690 1.2690
+1753,400 W supply,Legend S-400-24 dot 48,F,include,0.0400 1.2690 1.2690
+1754,400 W supply,Legend S-400-24 dot 49,F,include,0.0400 1.2690 1.2690
+1755,400 W supply,Legend S-400-24 dot 50,F,include,0.0400 1.2690 1.2690
+1756,400 W supply,Legend S-400-24 dot 51,F,include,0.0400 1.2690 1.2690
+1757,400 W supply,Legend S-400-24 dot 52,F,include,0.0400 1.2690 1.2690
+1758,400 W supply,Legend S-400-24 dot 53,F,include,0.0400 1.2690 1.2690
+1759,400 W supply,Legend S-400-24 dot 54,F,include,0.0400 1.2690 1.2690
+1760,400 W supply,Legend S-400-24 dot 55,F,include,0.0400 1.2690 1.2690
+1761,400 W supply,Legend S-400-24 dot 56,F,include,0.0400 1.2690 1.2690
+1762,400 W supply,Legend S-400-24 dot 57,F,include,0.0400 1.2690 1.2690
+1763,400 W supply,Legend S-400-24 dot 58,F,include,0.0400 1.2690 1.2690
+1764,400 W supply,Legend S-400-24 dot 59,F,include,0.0400 1.2690 1.2690
+1765,400 W supply,Legend S-400-24 dot 60,F,include,0.0400 1.2690 1.2690
+1766,400 W supply,Legend S-400-24 dot 61,F,include,0.0400 1.2690 1.2690
+1767,400 W supply,Legend S-400-24 dot 62,F,include,0.0400 1.2690 1.2690
+1768,400 W supply,Legend S-400-24 dot 63,F,include,0.0400 1.2690 1.2690
+1769,400 W supply,Legend S-400-24 dot 64,F,include,0.0400 1.2690 1.2690
+1770,400 W supply,Legend S-400-24 dot 65,F,include,0.0400 1.2690 1.2690
+1771,400 W supply,Legend S-400-24 dot 66,F,include,0.0400 1.2690 1.2690
+1772,400 W supply,Legend S-400-24 dot 67,F,include,0.0400 1.2690 1.2690
+1773,400 W supply,Legend S-400-24 dot 68,F,include,0.0400 1.2690 1.2690
+1774,400 W supply,Legend S-400-24 dot 69,F,include,0.0400 1.2690 1.2690
+1775,400 W supply,Legend +V,F,include,0.0400 0.7990 0.7990
+1776,400 W supply,Legend +V dot 1,F,include,0.0400 0.7990 0.7990
+1777,400 W supply,Legend +V dot 2,F,include,0.0400 0.7990 0.7990
+1778,400 W supply,Legend +V dot 3,F,include,0.0400 0.7990 0.7990
+1779,400 W supply,Legend +V dot 4,F,include,0.0400 0.7990 0.7990
+1780,400 W supply,Legend +V dot 5,F,include,0.0400 0.7990 0.7990
+1781,400 W supply,Legend +V dot 6,F,include,0.0400 0.7990 0.7990
+1782,400 W supply,Legend +V dot 7,F,include,0.0400 0.7990 0.7990
+1783,400 W supply,Legend +V dot 8,F,include,0.0400 0.7990 0.7990
+1784,400 W supply,Legend +V dot 9,F,include,0.0400 0.7990 0.7990
+1785,400 W supply,Legend +V dot 10,F,include,0.0400 0.7990 0.7990
+1786,400 W supply,Legend +V dot 11,F,include,0.0400 0.7990 0.7990
+1787,400 W supply,Legend +V dot 12,F,include,0.0400 0.7990 0.7990
+1788,400 W supply,Legend +V dot 13,F,include,0.0400 0.7990 0.7990
+1789,400 W supply,Legend -V,F,include,0.0400 0.7990 0.7990
+1790,400 W supply,Legend -V dot 1,F,include,0.0400 0.7990 0.7990
+1791,400 W supply,Legend -V dot 2,F,include,0.0400 0.7990 0.7990
+1792,400 W supply,Legend -V dot 3,F,include,0.0400 0.7990 0.7990
+1793,400 W supply,Legend -V dot 4,F,include,0.0400 0.7990 0.7990
+1794,400 W supply,Legend -V dot 5,F,include,0.0400 0.7990 0.7990
+1795,400 W supply,Legend -V dot 6,F,include,0.0400 0.7990 0.7990
+1796,400 W supply,Legend -V dot 7,F,include,0.0400 0.7990 0.7990
+1797,400 W supply,Legend -V dot 8,F,include,0.0400 0.7990 0.7990
+1798,400 W supply,Legend -V dot 9,F,include,0.0400 0.7990 0.7990
+1799,400 W supply,Legend -V dot 10,F,include,0.0400 0.7990 0.7990
+1800,400 W supply,Legend -V dot 11,F,include,0.0400 0.7990 0.7990
+1801,400 W supply,Legend E,F,include,0.0400 0.7990 0.7990
+1802,400 W supply,Legend E dot 1,F,include,0.0400 0.7990 0.7990
+1803,400 W supply,Legend E dot 2,F,include,0.0400 0.7990 0.7990
+1804,400 W supply,Legend E dot 3,F,include,0.0400 0.7990 0.7990
+1805,400 W supply,Legend E dot 4,F,include,0.0400 0.7990 0.7990
+1806,400 W supply,Legend E dot 5,F,include,0.0400 0.7990 0.7990
+1807,400 W supply,Legend E dot 6,F,include,0.0400 0.7990 0.7990
+1808,400 W supply,Legend E dot 7,F,include,0.0400 0.7990 0.7990
+1809,400 W supply,Legend E dot 8,F,include,0.0400 0.7990 0.7990
+1810,400 W supply,Legend E dot 9,F,include,0.0400 0.7990 0.7990
+1811,400 W supply,Legend N,F,include,0.0400 0.7990 0.7990
+1812,400 W supply,Legend N dot 1,F,include,0.0400 0.7990 0.7990
+1813,400 W supply,Legend N dot 2,F,include,0.0400 0.7990 0.7990
+1814,400 W supply,Legend N dot 3,F,include,0.0400 0.7990 0.7990
+1815,400 W supply,Legend N dot 4,F,include,0.0400 0.7990 0.7990
+1816,400 W supply,Legend N dot 5,F,include,0.0400 0.7990 0.7990
+1817,400 W supply,Legend N dot 6,F,include,0.0400 0.7990 0.7990
+1818,400 W supply,Legend N dot 7,F,include,0.0400 0.7990 0.7990
+1819,400 W supply,Legend N dot 8,F,include,0.0400 0.7990 0.7990
+1820,400 W supply,Legend L,F,include,0.0400 0.7990 0.7990
+1821,400 W supply,Legend L dot 1,F,include,0.0400 0.7990 0.7990
+1822,400 W supply,Legend L dot 2,F,include,0.0400 0.7990 0.7990
+1823,400 W supply,Legend L dot 3,F,include,0.0400 0.7990 0.7990
+1824,400 W supply,Legend L dot 4,F,include,0.0400 0.7990 0.7990
+1825,400 W supply,Legend L dot 5,F,include,0.0400 0.7990 0.7990
+1826,400 W supply,Legend L dot 6,F,include,0.0400 0.7990 0.7990
+1827,400 W supply,Terminal plate 0,F,include,0.3000 9.0000 13.0000
+1828,400 W supply,Terminal plate 1,F,include,0.3000 9.0000 13.0000
+1829,400 W supply,Terminal plate 2,F,include,0.3000 9.0000 13.0000
+1830,400 W supply,Terminal plate 3,F,include,0.3000 9.0000 13.0000
+1831,400 W supply,Terminal plate 4,F,include,0.3000 9.0000 13.0000
+1832,400 W supply,Terminal plate 5,F,include,0.3000 9.0000 13.0000
+1833,400 W supply,Terminal plate 6,F,include,0.3000 9.0000 13.0000
+1834,400 W supply,Terminal plate 7,F,include,0.3000 9.0000 13.0000
+1835,400 W supply,Terminal plate 8,F,include,0.3000 9.0000 13.0000
+1836,Supply screw 0,Supply screw 0,F,include,5.5000 5.5000 15.0000
+1837,Supply spacer 0,Supply spacer 0,F,include,5.0000 6.0000 6.0000
+1838,Supply screw 1,Supply screw 0,F,include,5.5000 5.5000 15.0000
+1839,Supply spacer 1,Supply spacer 1,F,include,5.0000 6.0000 6.0000
+1840,Supply screw 2,Supply screw 0,F,include,5.5000 5.5000 15.0000
+1841,Supply spacer 2,Supply spacer 2,F,include,5.0000 6.0000 6.0000
+1842,Supply screw 3,Supply screw 0,F,include,5.5000 5.5000 15.0000
+1843,Supply spacer 3,Supply spacer 3,F,include,5.0000 6.0000 6.0000
+1844,Supply fan,Supply fan,D,include,10.0000 60.0000 60.0000
+1845,Supply fan,Supply fan Fan rotor,D,include,7.4000 54.9425 54.9638
+1846,Binding screw 0,Controller screw 1,F,include,5.5000 5.5000 9.0000
+1847,Binding screw 1,Controller screw 1,F,include,5.5000 5.5000 9.0000
+1848,Binding screw 2,Controller screw 1,F,include,5.5000 5.5000 9.0000
+1849,Binding screw 3,Controller screw 1,F,include,5.5000 5.5000 9.0000
+1850,Binding screw 4,Controller screw 1,F,include,5.5000 5.5000 9.0000
+1851,Binding screw 5,Controller screw 1,F,include,5.5000 5.5000 9.0000
+1852,Binding screw 6,Controller screw 1,F,include,5.5000 5.5000 9.0000
+1853,Binding screw 7,Controller screw 1,F,include,5.5000 5.5000 9.0000
+1854,Binding screw 8,Controller screw 1,F,include,5.5000 5.5000 9.0000
+1855,Feed hob,Feed hob,F,include,9.0000 9.0000 12.0000
+1856,X end switch,X end switch,F,include,5.0000 6.8000 12.8000
+1857,X end switch,X end switch plunger,F,include,0.9000 2.0000 2.8000
+1858,X end switch,X end switch lever,F,include,2.7258 3.0000 11.9494
+1859,X end switch,X end switch lug -4,F,include,0.3000 1.8000 3.5000
+1860,X end switch,X end switch lug 0,F,include,0.3000 1.8000 3.5000
+1861,X end switch,X end switch lug 4,F,include,0.3000 1.8000 3.5000
+1862,X end switch screw -1,X end switch screw -1,F,include,3.8000 3.8000 14.0000
+1863,X end switch screw 1,X end switch screw -1,F,include,3.8000 3.8000 14.0000
+1864,Y end switch,X end switch,F,include,5.0000 6.8000 12.8000
+1865,Y end switch,X end switch plunger,F,include,0.9000 2.0000 2.8000
+1866,Y end switch,X end switch lever,F,include,2.7258 3.0000 11.9494
+1867,Y end switch,X end switch lug -4,F,include,0.3000 1.8000 3.5000
+1868,Y end switch,X end switch lug 0,F,include,0.3000 1.8000 3.5000
+1869,Y end switch,X end switch lug 4,F,include,0.3000 1.8000 3.5000
+1870,Y end switch screw -1,X end switch screw -1,F,include,3.8000 3.8000 14.0000
+1871,Y end switch screw 1,X end switch screw -1,F,include,3.8000 3.8000 14.0000
+1872,IEC module,IEC flange,F,include,2.0000 32.0000 59.0000
+1873,IEC module,IEC body,F,include,23.0000 27.0000 47.0000
+1874,IEC module,IEC blade 0,F,include,2.0000 4.0000 14.0000
+1875,IEC module,Spade 0,F,include,0.8000 6.0000 7.0000
+1876,IEC module,IEC blade 1,F,include,2.0000 4.0000 14.0000
+1877,IEC module,Spade 1,F,include,0.8000 6.0000 7.0000
+1878,IEC module,IEC blade 2,F,include,2.0000 4.0000 14.0000
+1879,IEC module,Spade 2,F,include,0.8000 6.0000 7.0000
+1880,IEC module,Mains rocker,F,include,6.0000 12.0000 18.0000
+1881,IEC module,Fuse drawer,F,include,1.6000 7.0000 20.0000
+1882,IEC module,Fuse glass,F,include,5.0000 5.0000 16.0000
+1883,IEC module,Ferrule -1,F,include,2.0000 4.9971 4.9971
+1884,IEC module,Ferrule 1,F,include,2.0000 4.9971 4.9971
+1885,Chain strain relief,Chain strain relief,F,include,3.0000 14.0000 14.0000
+1886,X chain link 1,Cheek -1,F,include,1.8000 9.9500 10.0000
+1887,X chain link 1,Pivot -1,F,include,2.0000 2.9600 2.9600
+1888,X chain link 1,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1889,X chain link 1,Cheek 1,F,include,1.8000 9.9500 10.0000
+1890,X chain link 1,Pivot 1,F,include,2.0000 2.9600 2.9600
+1891,X chain link 1,Crossbar 1,F,include,1.0000 6.0000 16.0000
+1892,X chain link 2,Cheek -1,F,include,1.8000 9.9500 10.0000
+1893,X chain link 2,Pivot -1,F,include,2.0000 2.9600 2.9600
+1894,X chain link 2,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1895,X chain link 2,Cheek 1,F,include,1.8000 9.9500 10.0000
+1896,X chain link 2,Pivot 1,F,include,2.0000 2.9600 2.9600
+1897,X chain link 2,Crossbar 1,F,include,1.0000 6.0000 16.0000
+1898,X chain link 3,Cheek -1,F,include,1.8000 9.9500 10.0000
+1899,X chain link 3,Pivot -1,F,include,2.0000 2.9600 2.9600
+1900,X chain link 3,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1901,X chain link 3,Cheek 1,F,include,1.8000 9.9500 10.0000
+1902,X chain link 3,Pivot 1,F,include,2.0000 2.9600 2.9600
+1903,X chain link 3,Crossbar 1,F,include,1.0000 6.0000 16.0000
+1904,X chain link 4,Cheek -1,F,include,1.8000 9.9500 10.0000
+1905,X chain link 4,Pivot -1,F,include,2.0000 2.9600 2.9600
+1906,X chain link 4,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1907,X chain link 4,Cheek 1,F,include,1.8000 9.9500 10.0000
+1908,X chain link 4,Pivot 1,F,include,2.0000 2.9600 2.9600
+1909,X chain link 4,Crossbar 1,F,include,1.0000 6.0000 16.0000
+1910,X chain link 5,Cheek -1,F,include,1.8000 9.9500 10.0000
+1911,X chain link 5,Pivot -1,F,include,2.0000 2.9600 2.9600
+1912,X chain link 5,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1913,X chain link 5,Cheek 1,F,include,1.8000 9.9500 10.0000
+1914,X chain link 5,Pivot 1,F,include,2.0000 2.9600 2.9600
+1915,X chain link 5,Crossbar 1,F,include,1.0000 6.0000 16.0000
+1916,X chain link 6,Cheek -1,F,include,1.8000 9.9500 10.0000
+1917,X chain link 6,Pivot -1,F,include,2.0000 2.9600 2.9600
+1918,X chain link 6,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1919,X chain link 6,Cheek 1,F,include,1.8000 9.9500 10.0000
+1920,X chain link 6,Pivot 1,F,include,2.0000 2.9600 2.9600
+1921,X chain link 6,Crossbar 1,F,include,1.0000 6.0000 16.0000
+1922,X chain link 7,Cheek -1,F,include,1.8000 9.9500 10.0000
+1923,X chain link 7,Pivot -1,F,include,2.0000 2.9600 2.9600
+1924,X chain link 7,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1925,X chain link 7,Cheek 1,F,include,1.8000 9.9500 10.0000
+1926,X chain link 7,Pivot 1,F,include,2.0000 2.9600 2.9600
+1927,X chain link 7,Crossbar 1,F,include,1.0000 6.0000 16.0000
+1928,X chain link 8,Cheek -1,F,include,1.8000 9.9500 10.0000
+1929,X chain link 8,Pivot -1,F,include,2.0000 2.9600 2.9600
+1930,X chain link 8,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1931,X chain link 8,Cheek 1,F,include,1.8000 9.9500 10.0000
+1932,X chain link 8,Pivot 1,F,include,2.0000 2.9600 2.9600
+1933,X chain link 8,Crossbar 1,F,include,1.0000 6.0000 16.0000
+1934,X chain link 9,Cheek -1,F,include,1.8000 9.9500 10.0000
+1935,X chain link 9,Pivot -1,F,include,2.0000 2.9600 2.9600
+1936,X chain link 9,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1937,X chain link 9,Cheek 1,F,include,1.8000 9.9500 10.0000
+1938,X chain link 9,Pivot 1,F,include,2.0000 2.9600 2.9600
+1939,X chain link 9,Crossbar 1,F,include,1.0000 6.0000 16.0000
+1940,X chain link 10,Cheek -1,F,include,1.8000 9.9500 10.0000
+1941,X chain link 10,Pivot -1,F,include,2.0000 2.9600 2.9600
+1942,X chain link 10,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1943,X chain link 10,Cheek 1,F,include,1.8000 9.9500 10.0000
+1944,X chain link 10,Pivot 1,F,include,2.0000 2.9600 2.9600
+1945,X chain link 10,Crossbar 1,F,include,1.0000 6.0000 16.0000
+1946,X chain link 11,Cheek -1,F,include,1.8000 9.9500 10.0000
+1947,X chain link 11,Pivot -1,F,include,2.0000 2.9600 2.9600
+1948,X chain link 11,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1949,X chain link 11,Cheek 1,F,include,1.8000 9.9500 10.0000
+1950,X chain link 11,Pivot 1,F,include,2.0000 2.9600 2.9600
+1951,X chain link 11,Crossbar 1,F,include,1.0000 6.0000 16.0000
+1952,X chain link 12,Cheek -1,F,include,1.8000 9.9500 10.0000
+1953,X chain link 12,Pivot -1,F,include,2.0000 2.9600 2.9600
+1954,X chain link 12,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1955,X chain link 12,Cheek 1,F,include,1.8000 9.9500 10.0000
+1956,X chain link 12,Pivot 1,F,include,2.0000 2.9600 2.9600
+1957,X chain link 12,Crossbar 1,F,include,1.0000 6.0000 16.0000
+1958,X chain link 13,Cheek -1,F,include,1.8000 9.9500 10.0000
+1959,X chain link 13,Pivot -1,F,include,2.0000 2.9600 2.9600
+1960,X chain link 13,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1961,X chain link 13,Cheek 1,F,include,1.8000 9.9500 10.0000
+1962,X chain link 13,Pivot 1,F,include,2.0000 2.9600 2.9600
+1963,X chain link 13,Crossbar 1,F,include,1.0000 6.0000 16.0000
+1964,X chain link 14,Cheek -1,F,include,1.8000 9.9500 10.0000
+1965,X chain link 14,Pivot -1,F,include,2.0000 2.9600 2.9600
+1966,X chain link 14,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1967,X chain link 14,Cheek 1,F,include,1.8000 9.9500 10.0000
+1968,X chain link 14,Pivot 1,F,include,2.0000 2.9600 2.9600
+1969,X chain link 14,Crossbar 1,F,include,1.0000 6.0000 16.0000
+1970,X chain link 15,Cheek -1,F,include,1.8000 9.9500 10.0000
+1971,X chain link 15,Pivot -1,F,include,2.0000 2.9600 2.9600
+1972,X chain link 15,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1973,X chain link 15,Cheek 1,F,include,1.8000 9.9500 10.0000
+1974,X chain link 15,Pivot 1,F,include,2.0000 2.9600 2.9600
+1975,X chain link 15,Crossbar 1,F,include,1.0000 6.0000 16.0000
+1976,X chain link 16,Cheek -1,F,include,1.8000 9.9500 10.0000
+1977,X chain link 16,Pivot -1,F,include,2.0000 2.9600 2.9600
+1978,X chain link 16,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1979,X chain link 16,Cheek 1,F,include,1.8000 9.9500 10.0000
+1980,X chain link 16,Pivot 1,F,include,2.0000 2.9600 2.9600
+1981,X chain link 16,Crossbar 1,F,include,1.0000 6.0000 16.0000
+1982,X chain link 17,Cheek -1,F,include,1.8000 9.9500 10.0000
+1983,X chain link 17,Pivot -1,F,include,2.0000 2.9600 2.9600
+1984,X chain link 17,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1985,X chain link 17,Cheek 1,F,include,1.8000 9.9500 10.0000
+1986,X chain link 17,Pivot 1,F,include,2.0000 2.9600 2.9600
+1987,X chain link 17,Crossbar 1,F,include,1.0000 6.0000 16.0000
+1988,X chain link 18,Cheek -1,F,include,1.8000 9.9500 10.0000
+1989,X chain link 18,Pivot -1,F,include,2.0000 2.9600 2.9600
+1990,X chain link 18,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1991,X chain link 18,Cheek 1,F,include,1.8000 9.9500 10.0000
+1992,X chain link 18,Pivot 1,F,include,2.0000 2.9600 2.9600
+1993,X chain link 18,Crossbar 1,F,include,1.0000 6.0000 16.0000
+1994,X chain link 19,Cheek -1,F,include,1.8000 9.9500 10.0000
+1995,X chain link 19,Pivot -1,F,include,2.0000 2.9600 2.9600
+1996,X chain link 19,Crossbar -1,F,include,1.0000 6.0000 16.0000
+1997,X chain link 19,Cheek 1,F,include,1.8000 9.9500 10.0000
+1998,X chain link 19,Pivot 1,F,include,2.0000 2.9600 2.9600
+1999,X chain link 19,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2000,X chain link 20,Cheek -1,F,include,1.8000 9.9500 10.0000
+2001,X chain link 20,Pivot -1,F,include,2.0000 2.9600 2.9600
+2002,X chain link 20,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2003,X chain link 20,Cheek 1,F,include,1.8000 9.9500 10.0000
+2004,X chain link 20,Pivot 1,F,include,2.0000 2.9600 2.9600
+2005,X chain link 20,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2006,X chain link 21,Cheek -1,F,include,1.8000 9.9500 10.0000
+2007,X chain link 21,Pivot -1,F,include,2.0000 2.9600 2.9600
+2008,X chain link 21,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2009,X chain link 21,Cheek 1,F,include,1.8000 9.9500 10.0000
+2010,X chain link 21,Pivot 1,F,include,2.0000 2.9600 2.9600
+2011,X chain link 21,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2012,X chain link 22,Cheek -1,F,include,1.8000 9.9500 10.0000
+2013,X chain link 22,Pivot -1,F,include,2.0000 2.9600 2.9600
+2014,X chain link 22,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2015,X chain link 22,Cheek 1,F,include,1.8000 9.9500 10.0000
+2016,X chain link 22,Pivot 1,F,include,2.0000 2.9600 2.9600
+2017,X chain link 22,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2018,X chain link 23,Cheek -1,F,include,1.8000 9.9500 10.0000
+2019,X chain link 23,Pivot -1,F,include,2.0000 2.9600 2.9600
+2020,X chain link 23,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2021,X chain link 23,Cheek 1,F,include,1.8000 9.9500 10.0000
+2022,X chain link 23,Pivot 1,F,include,2.0000 2.9600 2.9600
+2023,X chain link 23,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2024,X chain link 24,Cheek -1,F,include,1.8000 9.9500 10.0000
+2025,X chain link 24,Pivot -1,F,include,2.0000 2.9600 2.9600
+2026,X chain link 24,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2027,X chain link 24,Cheek 1,F,include,1.8000 9.9500 10.0000
+2028,X chain link 24,Pivot 1,F,include,2.0000 2.9600 2.9600
+2029,X chain link 24,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2030,X chain link 25,Cheek -1,F,include,1.8000 9.9500 10.0000
+2031,X chain link 25,Pivot -1,F,include,2.0000 2.9600 2.9600
+2032,X chain link 25,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2033,X chain link 25,Cheek 1,F,include,1.8000 9.9500 10.0000
+2034,X chain link 25,Pivot 1,F,include,2.0000 2.9600 2.9600
+2035,X chain link 25,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2036,X chain link 26,Cheek -1,F,include,1.8000 12.0766 12.0942
+2037,X chain link 26,Pivot -1,F,include,2.0000 2.9570 2.9570
+2038,X chain link 26,Crossbar -1,F,include,3.9140 5.6740 16.0000
+2039,X chain link 26,Cheek 1,F,include,1.8000 12.0766 12.0942
+2040,X chain link 26,Pivot 1,F,include,2.0000 2.9570 2.9570
+2041,X chain link 26,Crossbar 1,F,include,3.9140 5.6740 16.0000
+2042,X chain link 27,Cheek -1,F,include,1.8000 11.8515 11.8781
+2043,X chain link 27,Pivot -1,F,include,2.0000 2.9592 2.9592
+2044,X chain link 27,Crossbar -1,F,include,3.2576 5.9158 16.0000
+2045,X chain link 27,Cheek 1,F,include,1.8000 11.8515 11.8781
+2046,X chain link 27,Pivot 1,F,include,2.0000 2.9592 2.9592
+2047,X chain link 27,Crossbar 1,F,include,3.2576 5.9158 16.0000
+2048,X chain link 28,Cheek -1,F,include,1.8000 11.2916 11.3285
+2049,X chain link 28,Pivot -1,F,include,2.0000 2.9310 2.9310
+2050,X chain link 28,Crossbar -1,F,include,2.3805 6.0671 16.0000
+2051,X chain link 28,Cheek 1,F,include,1.8000 11.2916 11.3285
+2052,X chain link 28,Pivot 1,F,include,2.0000 2.9310 2.9310
+2053,X chain link 28,Crossbar 1,F,include,2.3805 6.0671 16.0000
+2054,X chain link 29,Cheek -1,F,include,1.8000 12.0587 12.0650
+2055,X chain link 29,Pivot -1,F,include,2.0000 2.9484 2.9484
+2056,X chain link 29,Crossbar -1,F,include,4.6179 5.2428 16.0000
+2057,X chain link 29,Cheek 1,F,include,1.8000 12.0587 12.0650
+2058,X chain link 29,Pivot 1,F,include,2.0000 2.9484 2.9484
+2059,X chain link 29,Crossbar 1,F,include,4.6179 5.2428 16.0000
+2060,X chain link 30,Cheek -1,F,include,1.8000 10.3456 10.3926
+2061,X chain link 30,Pivot -1,F,include,2.0000 2.9547 2.9547
+2062,X chain link 30,Crossbar -1,F,include,1.3578 6.0491 16.0000
+2063,X chain link 30,Cheek 1,F,include,1.8000 10.3456 10.3926
+2064,X chain link 30,Pivot 1,F,include,2.0000 2.9547 2.9547
+2065,X chain link 30,Crossbar 1,F,include,1.3578 6.0491 16.0000
+2066,X chain link 31,Cheek -1,F,include,1.8000 9.9500 10.0000
+2067,X chain link 31,Pivot -1,F,include,2.0000 2.9600 2.9600
+2068,X chain link 31,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2069,X chain link 31,Cheek 1,F,include,1.8000 9.9500 10.0000
+2070,X chain link 31,Pivot 1,F,include,2.0000 2.9600 2.9600
+2071,X chain link 31,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2072,X chain link 32,Cheek -1,F,include,1.8000 9.9500 10.0000
+2073,X chain link 32,Pivot -1,F,include,2.0000 2.9600 2.9600
+2074,X chain link 32,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2075,X chain link 32,Cheek 1,F,include,1.8000 9.9500 10.0000
+2076,X chain link 32,Pivot 1,F,include,2.0000 2.9600 2.9600
+2077,X chain link 32,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2078,X chain link 33,Cheek -1,F,include,1.8000 9.9500 10.0000
+2079,X chain link 33,Pivot -1,F,include,2.0000 2.9600 2.9600
+2080,X chain link 33,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2081,X chain link 33,Cheek 1,F,include,1.8000 9.9500 10.0000
+2082,X chain link 33,Pivot 1,F,include,2.0000 2.9600 2.9600
+2083,X chain link 33,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2084,X chain link 34,Cheek -1,F,include,1.8000 9.9500 10.0000
+2085,X chain link 34,Pivot -1,F,include,2.0000 2.9600 2.9600
+2086,X chain link 34,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2087,X chain link 34,Cheek 1,F,include,1.8000 9.9500 10.0000
+2088,X chain link 34,Pivot 1,F,include,2.0000 2.9600 2.9600
+2089,X chain link 34,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2090,X chain link 35,Cheek -1,F,include,1.8000 9.9500 10.0000
+2091,X chain link 35,Pivot -1,F,include,2.0000 2.9600 2.9600
+2092,X chain link 35,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2093,X chain link 35,Cheek 1,F,include,1.8000 9.9500 10.0000
+2094,X chain link 35,Pivot 1,F,include,2.0000 2.9600 2.9600
+2095,X chain link 35,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2096,X chain link 36,Cheek -1,F,include,1.8000 9.9500 10.0000
+2097,X chain link 36,Pivot -1,F,include,2.0000 2.9600 2.9600
+2098,X chain link 36,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2099,X chain link 36,Cheek 1,F,include,1.8000 9.9500 10.0000
+2100,X chain link 36,Pivot 1,F,include,2.0000 2.9600 2.9600
+2101,X chain link 36,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2102,X chain link 37,Cheek -1,F,include,1.8000 9.9500 10.0000
+2103,X chain link 37,Pivot -1,F,include,2.0000 2.9600 2.9600
+2104,X chain link 37,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2105,X chain link 37,Cheek 1,F,include,1.8000 9.9500 10.0000
+2106,X chain link 37,Pivot 1,F,include,2.0000 2.9600 2.9600
+2107,X chain link 37,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2108,X chain link 38,Cheek -1,F,include,1.8000 9.9500 10.0000
+2109,X chain link 38,Pivot -1,F,include,2.0000 2.9600 2.9600
+2110,X chain link 38,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2111,X chain link 38,Cheek 1,F,include,1.8000 9.9500 10.0000
+2112,X chain link 38,Pivot 1,F,include,2.0000 2.9600 2.9600
+2113,X chain link 38,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2114,X chain link 39,Cheek -1,F,include,1.8000 9.9500 10.0000
+2115,X chain link 39,Pivot -1,F,include,2.0000 2.9600 2.9600
+2116,X chain link 39,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2117,X chain link 39,Cheek 1,F,include,1.8000 9.9500 10.0000
+2118,X chain link 39,Pivot 1,F,include,2.0000 2.9600 2.9600
+2119,X chain link 39,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2120,X chain link 40,Cheek -1,F,include,1.8000 9.9500 10.0000
+2121,X chain link 40,Pivot -1,F,include,2.0000 2.9600 2.9600
+2122,X chain link 40,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2123,X chain link 40,Cheek 1,F,include,1.8000 9.9500 10.0000
+2124,X chain link 40,Pivot 1,F,include,2.0000 2.9600 2.9600
+2125,X chain link 40,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2126,Bed chain link 1,Cheek -1,F,include,1.8000 9.9500 10.0000
+2127,Bed chain link 1,Pivot -1,F,include,2.0000 2.9600 2.9600
+2128,Bed chain link 1,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2129,Bed chain link 1,Cheek 1,F,include,1.8000 9.9500 10.0000
+2130,Bed chain link 1,Pivot 1,F,include,2.0000 2.9600 2.9600
+2131,Bed chain link 1,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2132,Bed chain link 2,Cheek -1,F,include,1.8000 9.9500 10.0000
+2133,Bed chain link 2,Pivot -1,F,include,2.0000 2.9600 2.9600
+2134,Bed chain link 2,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2135,Bed chain link 2,Cheek 1,F,include,1.8000 9.9500 10.0000
+2136,Bed chain link 2,Pivot 1,F,include,2.0000 2.9600 2.9600
+2137,Bed chain link 2,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2138,Bed chain link 3,Cheek -1,F,include,1.8000 9.9500 10.0000
+2139,Bed chain link 3,Pivot -1,F,include,2.0000 2.9600 2.9600
+2140,Bed chain link 3,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2141,Bed chain link 3,Cheek 1,F,include,1.8000 9.9500 10.0000
+2142,Bed chain link 3,Pivot 1,F,include,2.0000 2.9600 2.9600
+2143,Bed chain link 3,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2144,Bed chain link 4,Cheek -1,F,include,1.8000 9.9500 10.0000
+2145,Bed chain link 4,Pivot -1,F,include,2.0000 2.9600 2.9600
+2146,Bed chain link 4,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2147,Bed chain link 4,Cheek 1,F,include,1.8000 9.9500 10.0000
+2148,Bed chain link 4,Pivot 1,F,include,2.0000 2.9600 2.9600
+2149,Bed chain link 4,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2150,Bed chain link 5,Cheek -1,F,include,1.8000 9.9500 10.0000
+2151,Bed chain link 5,Pivot -1,F,include,2.0000 2.9600 2.9600
+2152,Bed chain link 5,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2153,Bed chain link 5,Cheek 1,F,include,1.8000 9.9500 10.0000
+2154,Bed chain link 5,Pivot 1,F,include,2.0000 2.9600 2.9600
+2155,Bed chain link 5,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2156,Bed chain link 6,Cheek -1,F,include,1.8000 9.9500 10.0000
+2157,Bed chain link 6,Pivot -1,F,include,2.0000 2.9600 2.9600
+2158,Bed chain link 6,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2159,Bed chain link 6,Cheek 1,F,include,1.8000 9.9500 10.0000
+2160,Bed chain link 6,Pivot 1,F,include,2.0000 2.9600 2.9600
+2161,Bed chain link 6,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2162,Bed chain link 7,Cheek -1,F,include,1.8000 9.9500 10.0000
+2163,Bed chain link 7,Pivot -1,F,include,2.0000 2.9600 2.9600
+2164,Bed chain link 7,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2165,Bed chain link 7,Cheek 1,F,include,1.8000 9.9500 10.0000
+2166,Bed chain link 7,Pivot 1,F,include,2.0000 2.9600 2.9600
+2167,Bed chain link 7,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2168,Bed chain link 8,Cheek -1,F,include,1.8000 9.9500 10.0000
+2169,Bed chain link 8,Pivot -1,F,include,2.0000 2.9600 2.9600
+2170,Bed chain link 8,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2171,Bed chain link 8,Cheek 1,F,include,1.8000 9.9500 10.0000
+2172,Bed chain link 8,Pivot 1,F,include,2.0000 2.9600 2.9600
+2173,Bed chain link 8,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2174,Bed chain link 9,Cheek -1,F,include,1.8000 9.9500 10.0000
+2175,Bed chain link 9,Pivot -1,F,include,2.0000 2.9600 2.9600
+2176,Bed chain link 9,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2177,Bed chain link 9,Cheek 1,F,include,1.8000 9.9500 10.0000
+2178,Bed chain link 9,Pivot 1,F,include,2.0000 2.9600 2.9600
+2179,Bed chain link 9,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2180,Bed chain link 10,Cheek -1,F,include,1.8000 9.9500 10.0000
+2181,Bed chain link 10,Pivot -1,F,include,2.0000 2.9600 2.9600
+2182,Bed chain link 10,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2183,Bed chain link 10,Cheek 1,F,include,1.8000 9.9500 10.0000
+2184,Bed chain link 10,Pivot 1,F,include,2.0000 2.9600 2.9600
+2185,Bed chain link 10,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2186,Bed chain link 11,Cheek -1,F,include,1.8000 9.9500 10.0000
+2187,Bed chain link 11,Pivot -1,F,include,2.0000 2.9600 2.9600
+2188,Bed chain link 11,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2189,Bed chain link 11,Cheek 1,F,include,1.8000 9.9500 10.0000
+2190,Bed chain link 11,Pivot 1,F,include,2.0000 2.9600 2.9600
+2191,Bed chain link 11,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2192,Bed chain link 12,Cheek -1,F,include,1.8000 9.9500 10.0000
+2193,Bed chain link 12,Pivot -1,F,include,2.0000 2.9600 2.9600
+2194,Bed chain link 12,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2195,Bed chain link 12,Cheek 1,F,include,1.8000 9.9500 10.0000
+2196,Bed chain link 12,Pivot 1,F,include,2.0000 2.9600 2.9600
+2197,Bed chain link 12,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2198,Bed chain link 13,Cheek -1,F,include,1.8000 9.9500 10.0000
+2199,Bed chain link 13,Pivot -1,F,include,2.0000 2.9600 2.9600
+2200,Bed chain link 13,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2201,Bed chain link 13,Cheek 1,F,include,1.8000 9.9500 10.0000
+2202,Bed chain link 13,Pivot 1,F,include,2.0000 2.9600 2.9600
+2203,Bed chain link 13,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2204,Bed chain link 14,Cheek -1,F,include,1.8000 9.9500 10.0000
+2205,Bed chain link 14,Pivot -1,F,include,2.0000 2.9600 2.9600
+2206,Bed chain link 14,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2207,Bed chain link 14,Cheek 1,F,include,1.8000 9.9500 10.0000
+2208,Bed chain link 14,Pivot 1,F,include,2.0000 2.9600 2.9600
+2209,Bed chain link 14,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2210,Bed chain link 15,Cheek -1,F,include,1.8000 9.9500 10.0000
+2211,Bed chain link 15,Pivot -1,F,include,2.0000 2.9600 2.9600
+2212,Bed chain link 15,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2213,Bed chain link 15,Cheek 1,F,include,1.8000 9.9500 10.0000
+2214,Bed chain link 15,Pivot 1,F,include,2.0000 2.9600 2.9600
+2215,Bed chain link 15,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2216,Bed chain link 16,Cheek -1,F,include,1.8000 9.9500 10.0000
+2217,Bed chain link 16,Pivot -1,F,include,2.0000 2.9600 2.9600
+2218,Bed chain link 16,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2219,Bed chain link 16,Cheek 1,F,include,1.8000 9.9500 10.0000
+2220,Bed chain link 16,Pivot 1,F,include,2.0000 2.9600 2.9600
+2221,Bed chain link 16,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2222,Bed chain link 17,Cheek -1,F,include,1.8000 9.9500 10.0000
+2223,Bed chain link 17,Pivot -1,F,include,2.0000 2.9600 2.9600
+2224,Bed chain link 17,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2225,Bed chain link 17,Cheek 1,F,include,1.8000 9.9500 10.0000
+2226,Bed chain link 17,Pivot 1,F,include,2.0000 2.9600 2.9600
+2227,Bed chain link 17,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2228,Bed chain link 18,Cheek -1,F,include,1.8000 9.9500 10.0000
+2229,Bed chain link 18,Pivot -1,F,include,2.0000 2.9600 2.9600
+2230,Bed chain link 18,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2231,Bed chain link 18,Cheek 1,F,include,1.8000 9.9500 10.0000
+2232,Bed chain link 18,Pivot 1,F,include,2.0000 2.9600 2.9600
+2233,Bed chain link 18,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2234,Bed chain link 19,Cheek -1,F,include,1.8000 9.9500 10.0000
+2235,Bed chain link 19,Pivot -1,F,include,2.0000 2.9600 2.9600
+2236,Bed chain link 19,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2237,Bed chain link 19,Cheek 1,F,include,1.8000 9.9500 10.0000
+2238,Bed chain link 19,Pivot 1,F,include,2.0000 2.9600 2.9600
+2239,Bed chain link 19,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2240,Bed chain link 20,Cheek -1,F,include,1.8000 9.9500 10.0000
+2241,Bed chain link 20,Pivot -1,F,include,2.0000 2.9600 2.9600
+2242,Bed chain link 20,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2243,Bed chain link 20,Cheek 1,F,include,1.8000 9.9500 10.0000
+2244,Bed chain link 20,Pivot 1,F,include,2.0000 2.9600 2.9600
+2245,Bed chain link 20,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2246,Bed chain link 21,Cheek -1,F,include,1.8000 9.9500 10.0000
+2247,Bed chain link 21,Pivot -1,F,include,2.0000 2.9600 2.9600
+2248,Bed chain link 21,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2249,Bed chain link 21,Cheek 1,F,include,1.8000 9.9500 10.0000
+2250,Bed chain link 21,Pivot 1,F,include,2.0000 2.9600 2.9600
+2251,Bed chain link 21,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2252,Bed chain link 22,Cheek -1,F,include,1.8000 9.9500 10.0000
+2253,Bed chain link 22,Pivot -1,F,include,2.0000 2.9600 2.9600
+2254,Bed chain link 22,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2255,Bed chain link 22,Cheek 1,F,include,1.8000 9.9500 10.0000
+2256,Bed chain link 22,Pivot 1,F,include,2.0000 2.9600 2.9600
+2257,Bed chain link 22,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2258,Bed chain link 23,Cheek -1,F,include,1.8000 9.9500 10.0000
+2259,Bed chain link 23,Pivot -1,F,include,2.0000 2.9600 2.9600
+2260,Bed chain link 23,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2261,Bed chain link 23,Cheek 1,F,include,1.8000 9.9500 10.0000
+2262,Bed chain link 23,Pivot 1,F,include,2.0000 2.9600 2.9600
+2263,Bed chain link 23,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2264,Bed chain link 24,Cheek -1,F,include,1.8000 9.9500 10.0000
+2265,Bed chain link 24,Pivot -1,F,include,2.0000 2.9600 2.9600
+2266,Bed chain link 24,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2267,Bed chain link 24,Cheek 1,F,include,1.8000 9.9500 10.0000
+2268,Bed chain link 24,Pivot 1,F,include,2.0000 2.9600 2.9600
+2269,Bed chain link 24,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2270,Bed chain link 25,Cheek -1,F,include,1.8000 9.9500 10.0000
+2271,Bed chain link 25,Pivot -1,F,include,2.0000 2.9600 2.9600
+2272,Bed chain link 25,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2273,Bed chain link 25,Cheek 1,F,include,1.8000 9.9500 10.0000
+2274,Bed chain link 25,Pivot 1,F,include,2.0000 2.9600 2.9600
+2275,Bed chain link 25,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2276,Bed chain link 26,Cheek -1,F,include,1.8000 11.6866 11.7170
+2277,Bed chain link 26,Pivot -1,F,include,2.0000 2.9582 2.9582
+2278,Bed chain link 26,Crossbar -1,F,include,2.9523 5.9883 16.0000
+2279,Bed chain link 26,Cheek 1,F,include,1.8000 11.6866 11.7170
+2280,Bed chain link 26,Pivot 1,F,include,2.0000 2.9582 2.9582
+2281,Bed chain link 26,Crossbar 1,F,include,2.9523 5.9883 16.0000
+2282,Bed chain link 27,Cheek -1,F,include,1.8000 11.9688 11.9707
+2283,Bed chain link 27,Pivot -1,F,include,2.0000 2.9589 2.9589
+2284,Bed chain link 27,Crossbar -1,F,include,4.8521 5.0437 16.0000
+2285,Bed chain link 27,Cheek 1,F,include,1.8000 11.9688 11.9707
+2286,Bed chain link 27,Pivot 1,F,include,2.0000 2.9589 2.9589
+2287,Bed chain link 27,Crossbar 1,F,include,4.8521 5.0437 16.0000
+2288,Bed chain link 28,Cheek -1,F,include,1.8000 11.8411 11.8680
+2289,Bed chain link 28,Pivot -1,F,include,2.0000 2.9595 2.9595
+2290,Bed chain link 28,Crossbar -1,F,include,3.2361 5.9216 16.0000
+2291,Bed chain link 28,Cheek 1,F,include,1.8000 11.8411 11.8680
+2292,Bed chain link 28,Pivot 1,F,include,2.0000 2.9595 2.9595
+2293,Bed chain link 28,Crossbar 1,F,include,3.2361 5.9216 16.0000
+2294,Bed chain link 29,Cheek -1,F,include,1.8000 10.0916 10.1405
+2295,Bed chain link 29,Pivot -1,F,include,2.0000 2.9594 2.9594
+2296,Bed chain link 29,Crossbar -1,F,include,1.1248 6.0195 16.0000
+2297,Bed chain link 29,Cheek 1,F,include,1.8000 10.0916 10.1405
+2298,Bed chain link 29,Pivot 1,F,include,2.0000 2.9594 2.9594
+2299,Bed chain link 29,Crossbar 1,F,include,1.1248 6.0195 16.0000
+2300,Bed chain link 30,Cheek -1,F,include,1.8000 11.9362 11.9603
+2301,Bed chain link 30,Pivot -1,F,include,2.0000 2.9546 2.9546
+2302,Bed chain link 30,Crossbar -1,F,include,3.4479 5.8586 16.0000
+2303,Bed chain link 30,Cheek 1,F,include,1.8000 11.9362 11.9603
+2304,Bed chain link 30,Pivot 1,F,include,2.0000 2.9546 2.9546
+2305,Bed chain link 30,Crossbar 1,F,include,3.4479 5.8586 16.0000
+2306,Bed chain link 31,Cheek -1,F,include,1.8000 12.0348 12.0396
+2307,Bed chain link 31,Pivot -1,F,include,2.0000 2.9530 2.9530
+2308,Bed chain link 31,Crossbar -1,F,include,4.6951 5.1810 16.0000
+2309,Bed chain link 31,Cheek 1,F,include,1.8000 12.0348 12.0396
+2310,Bed chain link 31,Pivot 1,F,include,2.0000 2.9530 2.9530
+2311,Bed chain link 31,Crossbar 1,F,include,4.6951 5.1810 16.0000
+2312,Bed chain link 32,Cheek -1,F,include,1.8000 11.5446 11.5775
+2313,Bed chain link 32,Pivot -1,F,include,2.0000 2.9512 2.9512
+2314,Bed chain link 32,Crossbar -1,F,include,2.7283 6.0276 16.0000
+2315,Bed chain link 32,Cheek 1,F,include,1.8000 11.5446 11.5775
+2316,Bed chain link 32,Pivot 1,F,include,2.0000 2.9512 2.9512
+2317,Bed chain link 32,Crossbar 1,F,include,2.7283 6.0276 16.0000
+2318,Bed chain link 33,Cheek -1,F,include,1.8000 9.9500 10.0000
+2319,Bed chain link 33,Pivot -1,F,include,2.0000 2.9600 2.9600
+2320,Bed chain link 33,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2321,Bed chain link 33,Cheek 1,F,include,1.8000 9.9500 10.0000
+2322,Bed chain link 33,Pivot 1,F,include,2.0000 2.9600 2.9600
+2323,Bed chain link 33,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2324,Bed chain link 34,Cheek -1,F,include,1.8000 9.9500 10.0000
+2325,Bed chain link 34,Pivot -1,F,include,2.0000 2.9600 2.9600
+2326,Bed chain link 34,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2327,Bed chain link 34,Cheek 1,F,include,1.8000 9.9500 10.0000
+2328,Bed chain link 34,Pivot 1,F,include,2.0000 2.9600 2.9600
+2329,Bed chain link 34,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2330,Bed chain link 35,Cheek -1,F,include,1.8000 9.9500 10.0000
+2331,Bed chain link 35,Pivot -1,F,include,2.0000 2.9600 2.9600
+2332,Bed chain link 35,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2333,Bed chain link 35,Cheek 1,F,include,1.8000 9.9500 10.0000
+2334,Bed chain link 35,Pivot 1,F,include,2.0000 2.9600 2.9600
+2335,Bed chain link 35,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2336,Bed chain link 36,Cheek -1,F,include,1.8000 9.9500 10.0000
+2337,Bed chain link 36,Pivot -1,F,include,2.0000 2.9600 2.9600
+2338,Bed chain link 36,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2339,Bed chain link 36,Cheek 1,F,include,1.8000 9.9500 10.0000
+2340,Bed chain link 36,Pivot 1,F,include,2.0000 2.9600 2.9600
+2341,Bed chain link 36,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2342,Bed chain link 37,Cheek -1,F,include,1.8000 9.9500 10.0000
+2343,Bed chain link 37,Pivot -1,F,include,2.0000 2.9600 2.9600
+2344,Bed chain link 37,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2345,Bed chain link 37,Cheek 1,F,include,1.8000 9.9500 10.0000
+2346,Bed chain link 37,Pivot 1,F,include,2.0000 2.9600 2.9600
+2347,Bed chain link 37,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2348,Bed chain link 38,Cheek -1,F,include,1.8000 9.9500 10.0000
+2349,Bed chain link 38,Pivot -1,F,include,2.0000 2.9600 2.9600
+2350,Bed chain link 38,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2351,Bed chain link 38,Cheek 1,F,include,1.8000 9.9500 10.0000
+2352,Bed chain link 38,Pivot 1,F,include,2.0000 2.9600 2.9600
+2353,Bed chain link 38,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2354,Bed chain link 39,Cheek -1,F,include,1.8000 9.9500 10.0000
+2355,Bed chain link 39,Pivot -1,F,include,2.0000 2.9600 2.9600
+2356,Bed chain link 39,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2357,Bed chain link 39,Cheek 1,F,include,1.8000 9.9500 10.0000
+2358,Bed chain link 39,Pivot 1,F,include,2.0000 2.9600 2.9600
+2359,Bed chain link 39,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2360,Bed chain link 40,Cheek -1,F,include,1.8000 9.9500 10.0000
+2361,Bed chain link 40,Pivot -1,F,include,2.0000 2.9600 2.9600
+2362,Bed chain link 40,Crossbar -1,F,include,1.0000 6.0000 16.0000
+2363,Bed chain link 40,Cheek 1,F,include,1.8000 9.9500 10.0000
+2364,Bed chain link 40,Pivot 1,F,include,2.0000 2.9600 2.9600
+2365,Bed chain link 40,Crossbar 1,F,include,1.0000 6.0000 16.0000
+2366,Crimp A MAIN-PWR 1,Crimp A MAIN-PWR 1,F,include,1.7000 2.5760 2.5760
+2367,Crimp B MAIN-PWR 1,Crimp B MAIN-PWR 1,F,include,1.7000 2.5760 2.5760
+2368,Crimp A MAIN-PWR 2,Crimp A MAIN-PWR 2,F,include,1.7000 2.5760 2.5760
+2369,Crimp B MAIN-PWR 2,Crimp B MAIN-PWR 2,F,include,1.7000 2.5760 2.5760
+2370,Crimp A HB-PWR 1,Crimp A HB-PWR 1,F,include,1.7000 2.5760 2.5760
+2371,Crimp B HB-PWR 1,Crimp B HB-PWR 1,F,include,1.7000 2.5760 2.5760
+2372,Crimp A HB-PWR 2,Crimp A HB-PWR 2,F,include,1.7000 2.5760 2.5760
+2373,Crimp B HB-PWR 2,Crimp B HB-PWR 2,F,include,1.7000 2.5760 2.5760
+2374,Crimp A Mains 1,Crimp A Mains 1,F,include,1.7000 2.2400 2.2400
+2375,Crimp B Mains 1,Crimp B Mains 1,F,include,1.7000 2.2400 2.2400
+2376,Crimp A Mains 2,Crimp A Mains 2,F,include,1.7000 2.2400 2.2400
+2377,Crimp B Mains 2,Crimp B Mains 2,F,include,1.7000 2.2400 2.2400
+2378,Crimp A Mains 3,Crimp A Mains 3,F,include,1.7000 2.2400 2.2400
+2379,Crimp B Mains 3,Crimp B Mains 3,F,include,1.7000 2.2400 2.2400
+2380,Crimp A Exhaust 1,Crimp A Exhaust 1,F,include,1.4560 1.4560 1.7000
+2381,Crimp B Exhaust 1,Crimp B Exhaust 1,F,include,1.4560 1.4560 1.7000
+2382,Crimp A Exhaust 2,Crimp A Exhaust 2,F,include,1.4560 1.4560 1.7000
+2383,Crimp B Exhaust 2,Crimp B Exhaust 2,F,include,1.4560 1.4560 1.7000
+2384,Crimp A 12V 1,Crimp A 12V 1,F,include,1.4560 1.4560 1.7000
+2385,Crimp B 12V 1,Crimp B 12V 1,F,include,1.4560 1.4560 1.7000
+2386,Crimp A 12V 2,Crimp A 12V 2,F,include,1.4560 1.4560 1.7000
+2387,Crimp B 12V 2,Crimp B 12V 2,F,include,1.4560 1.4560 1.7000
+2388,Crimp A Z left 1,Crimp A Z left 1,F,include,1.4560 1.4560 1.7000
+2389,Crimp B Z left 1,Crimp B Z left 1,F,include,1.4560 1.4560 1.7000
+2390,Crimp A Z left 2,Crimp A Z left 2,F,include,1.4560 1.4560 1.7000
+2391,Crimp B Z left 2,Crimp B Z left 2,F,include,1.4560 1.4560 1.7000
+2392,Crimp A Z left 3,Crimp A Z left 3,F,include,1.4560 1.4560 1.7000
+2393,Crimp B Z left 3,Crimp B Z left 3,F,include,1.4560 1.4560 1.7000
+2394,Crimp A Z left 4,Crimp A Z left 4,F,include,1.4560 1.4560 1.7000
+2395,Crimp B Z left 4,Crimp B Z left 4,F,include,1.4560 1.4560 1.7000
+2396,Crimp A Z right 1,Crimp A Z right 1,F,include,1.4560 1.4560 1.7000
+2397,Crimp B Z right 1,Crimp B Z right 1,F,include,1.4560 1.4560 1.7000
+2398,Crimp A Z right 2,Crimp A Z right 2,F,include,1.4560 1.4560 1.7000
+2399,Crimp B Z right 2,Crimp B Z right 2,F,include,1.4560 1.4560 1.7000
+2400,Crimp A Z right 3,Crimp A Z right 3,F,include,1.4560 1.4560 1.7000
+2401,Crimp B Z right 3,Crimp B Z right 3,F,include,1.4560 1.4560 1.7000
+2402,Crimp A Z right 4,Crimp A Z right 4,F,include,1.4560 1.4560 1.7000
+2403,Crimp B Z right 4,Crimp B Z right 4,F,include,1.4560 1.4560 1.7000
+2404,Crimp A EXP2 1,Crimp A EXP2 1,F,include,1.1760 1.1760 1.7000
+2405,Crimp B EXP2 1,Crimp B EXP2 1,F,include,1.1760 1.8684 2.0602
+2406,Crimp A EXP2 2,Crimp A EXP2 2,F,include,1.1760 1.1760 1.7000
+2407,Crimp B EXP2 2,Crimp B EXP2 2,F,include,1.1760 1.8684 2.0602
+2408,Crimp A EXP2 3,Crimp A EXP2 3,F,include,1.1760 1.1760 1.7000
+2409,Crimp B EXP2 3,Crimp B EXP2 3,F,include,1.1760 1.8684 2.0602
+2410,Crimp A EXP2 4,Crimp A EXP2 4,F,include,1.1760 1.1760 1.7000
+2411,Crimp B EXP2 4,Crimp B EXP2 4,F,include,1.1760 1.8684 2.0602
+2412,Crimp A EXP2 5,Crimp A EXP2 5,F,include,1.1760 1.1760 1.7000
+2413,Crimp B EXP2 5,Crimp B EXP2 5,F,include,1.1760 1.8684 2.0602
+2414,Crimp A EXP2 6,Crimp A EXP2 6,F,include,1.1760 1.1760 1.7000
+2415,Crimp B EXP2 6,Crimp B EXP2 6,F,include,1.1760 1.8684 2.0602
+2416,Crimp A EXP2 7,Crimp A EXP2 7,F,include,1.1760 1.1760 1.7000
+2417,Crimp B EXP2 7,Crimp B EXP2 7,F,include,1.1760 1.8684 2.0602
+2418,Crimp A EXP2 8,Crimp A EXP2 8,F,include,1.1760 1.1760 1.7000
+2419,Crimp B EXP2 8,Crimp B EXP2 8,F,include,1.1760 1.8684 2.0602
+2420,Crimp A EXP2 9,Crimp A EXP2 9,F,include,1.1760 1.1760 1.7000
+2421,Crimp B EXP2 9,Crimp B EXP2 9,F,include,1.1760 1.8684 2.0602
+2422,Crimp A EXP2 10,Crimp A EXP2 10,F,include,1.1760 1.1760 1.7000
+2423,Crimp B EXP2 10,Crimp B EXP2 10,F,include,1.1760 1.8684 2.0602
+2424,Crimp A EXP1 1,Crimp A EXP1 1,F,include,1.1760 1.1760 1.7000
+2425,Crimp B EXP1 1,Crimp B EXP1 1,F,include,1.1760 1.8684 2.0602
+2426,Crimp A EXP1 2,Crimp A EXP1 2,F,include,1.1760 1.1760 1.7000
+2427,Crimp B EXP1 2,Crimp B EXP1 2,F,include,1.1760 1.8684 2.0602
+2428,Crimp A EXP1 3,Crimp A EXP1 3,F,include,1.1760 1.1760 1.7000
+2429,Crimp B EXP1 3,Crimp B EXP1 3,F,include,1.1760 1.8684 2.0602
+2430,Crimp A EXP1 4,Crimp A EXP1 4,F,include,1.1760 1.1760 1.7000
+2431,Crimp B EXP1 4,Crimp B EXP1 4,F,include,1.1760 1.8684 2.0602
+2432,Crimp A EXP1 5,Crimp A EXP1 5,F,include,1.1760 1.1760 1.7000
+2433,Crimp B EXP1 5,Crimp B EXP1 5,F,include,1.1760 1.8684 2.0602
+2434,Crimp A EXP1 6,Crimp A EXP1 6,F,include,1.1760 1.1760 1.7000
+2435,Crimp B EXP1 6,Crimp B EXP1 6,F,include,1.1760 1.8684 2.0602
+2436,Crimp A EXP1 7,Crimp A EXP1 7,F,include,1.1760 1.1760 1.7000
+2437,Crimp B EXP1 7,Crimp B EXP1 7,F,include,1.1760 1.8684 2.0602
+2438,Crimp A EXP1 8,Crimp A EXP1 8,F,include,1.1760 1.1760 1.7000
+2439,Crimp B EXP1 8,Crimp B EXP1 8,F,include,1.1760 1.8684 2.0602
+2440,Crimp A EXP1 9,Crimp A EXP1 9,F,include,1.1760 1.1760 1.7000
+2441,Crimp B EXP1 9,Crimp B EXP1 9,F,include,1.1760 1.8684 2.0602
+2442,Crimp A EXP1 10,Crimp A EXP1 10,F,include,1.1760 1.1760 1.7000
+2443,Crimp B EXP1 10,Crimp B EXP1 10,F,include,1.1760 1.8684 2.0602
+2444,Crimp A Amplifier 1,Crimp A Amplifier 1,F,include,1.4560 1.4560 1.7000
+2445,Crimp B Amplifier 1,Crimp B Amplifier 1,F,include,1.4560 1.4560 1.7000
+2446,Crimp A Amplifier 2,Crimp A Amplifier 2,F,include,1.4560 1.4560 1.7000
+2447,Crimp B Amplifier 2,Crimp B Amplifier 2,F,include,1.4560 1.4560 1.7000
+2448,Crimp A Amplifier 3,Crimp A Amplifier 3,F,include,1.4560 1.4560 1.7000
+2449,Crimp B Amplifier 3,Crimp B Amplifier 3,F,include,1.4560 1.4560 1.7000
+2450,Crimp A X 1,Crimp A X 1,F,include,1.4560 1.4560 1.7000
+2451,Crimp B X 1,Crimp B X 1,F,include,1.4560 1.4560 1.7000
+2452,Crimp A X 2,Crimp A X 2,F,include,1.4560 1.4560 1.7000
+2453,Crimp B X 2,Crimp B X 2,F,include,1.4560 1.4560 1.7000
+2454,Crimp A X 3,Crimp A X 3,F,include,1.4560 1.4560 1.7000
+2455,Crimp B X 3,Crimp B X 3,F,include,1.4560 1.4560 1.7000
+2456,Crimp A X 4,Crimp A X 4,F,include,1.4560 1.4560 1.7000
+2457,Crimp B X 4,Crimp B X 4,F,include,1.4560 1.4560 1.7000
+2458,Crimp A HB-OUT 1,Crimp A HB-OUT 1,F,include,1.7000 2.5760 2.5760
+2459,Crimp B HB-OUT 1,Crimp B HB-OUT 1,F,include,1.7000 2.5760 2.5760
+2460,Crimp A HB-OUT 2,Crimp A HB-OUT 2,F,include,1.7000 2.5760 2.5760
+2461,Crimp B HB-OUT 2,Crimp B HB-OUT 2,F,include,1.7000 2.5760 2.5760
+2462,Crimp A Y stop 1,Crimp A Y stop 1,F,include,1.4560 1.4560 1.7000
+2463,Crimp B Y stop 1,Crimp B Y stop 1,F,include,1.4560 1.4560 1.7000
+2464,Crimp A Y stop 2,Crimp A Y stop 2,F,include,1.4560 1.4560 1.7000
+2465,Crimp B Y stop 2,Crimp B Y stop 2,F,include,1.4560 1.4560 1.7000
+2466,Crimp A THB 1,Crimp A THB 1,F,include,1.4000 1.4000 1.7000
+2467,Crimp B THB 1,Crimp B THB 1,F,include,1.4000 1.4000 1.7000
+2468,Crimp A THB 2,Crimp A THB 2,F,include,1.4000 1.4000 1.7000
+2469,Crimp B THB 2,Crimp B THB 2,F,include,1.4000 1.4000 1.7000
+2470,Crimp A Y 1,Crimp A Y 1,F,include,1.4560 1.4560 1.7000
+2471,Crimp B Y 1,Crimp B Y 1,F,include,1.4560 1.4560 1.7000
+2472,Crimp A Y 2,Crimp A Y 2,F,include,1.4560 1.4560 1.7000
+2473,Crimp B Y 2,Crimp B Y 2,F,include,1.4560 1.4560 1.7000
+2474,Crimp A Y 3,Crimp A Y 3,F,include,1.4560 1.4560 1.7000
+2475,Crimp B Y 3,Crimp B Y 3,F,include,1.4560 1.4560 1.7000
+2476,Crimp A Y 4,Crimp A Y 4,F,include,1.4560 1.4560 1.7000
+2477,Crimp B Y 4,Crimp B Y 4,F,include,1.4560 1.4560 1.7000
+2478,Crimp A E0 1,Crimp A E0 1,F,include,1.2880 1.2880 1.7000
+2479,Crimp B E0 1,Crimp B E0 1,F,include,1.2880 1.2880 1.7000
+2480,Crimp A E0 2,Crimp A E0 2,F,include,1.2880 1.2880 1.7000
+2481,Crimp B E0 2,Crimp B E0 2,F,include,1.2880 1.2880 1.7000
+2482,Crimp A E0 3,Crimp A E0 3,F,include,1.2880 1.2880 1.7000
+2483,Crimp B E0 3,Crimp B E0 3,F,include,1.2880 1.2880 1.7000
+2484,Crimp A E0 4,Crimp A E0 4,F,include,1.2880 1.2880 1.7000
+2485,Crimp B E0 4,Crimp B E0 4,F,include,1.2880 1.2880 1.7000
+2486,Crimp A HE0 1,Crimp A HE0 1,F,include,1.2880 1.2880 1.7000
+2487,Crimp B HE0 1,Crimp B HE0 1,F,include,1.2880 1.2880 1.7000
+2488,Crimp A HE0 2,Crimp A HE0 2,F,include,1.2880 1.2880 1.7000
+2489,Crimp B HE0 2,Crimp B HE0 2,F,include,1.2880 1.2880 1.7000
+2490,Crimp A PT100 1,Crimp A PT100 1,F,include,1.2880 1.2880 1.7000
+2491,Crimp B PT100 1,Crimp B PT100 1,F,include,1.2880 1.2880 1.7000
+2492,Crimp A PT100 2,Crimp A PT100 2,F,include,1.2880 1.2880 1.7000
+2493,Crimp B PT100 2,Crimp B PT100 2,F,include,1.2880 1.2880 1.7000
+2494,Crimp A FAN0 1,Crimp A FAN0 1,F,include,1.2880 1.2880 1.7000
+2495,Crimp B FAN0 1,Crimp B FAN0 1,F,include,1.2880 1.2880 1.7000
+2496,Crimp A FAN0 2,Crimp A FAN0 2,F,include,1.2880 1.2880 1.7000
+2497,Crimp B FAN0 2,Crimp B FAN0 2,F,include,1.2880 1.2880 1.7000
+2498,Crimp A FAN1 1,Crimp A FAN1 1,F,include,1.2880 1.2880 1.7000
+2499,Crimp B FAN1 1,Crimp B FAN1 1,F,include,1.2880 1.2880 1.7000
+2500,Crimp A FAN1 2,Crimp A FAN1 2,F,include,1.2880 1.2880 1.7000
+2501,Crimp B FAN1 2,Crimp B FAN1 2,F,include,1.2880 1.2880 1.7000
+2502,Crimp A X stop 1,Crimp A X stop 1,F,include,1.2880 1.2880 1.7000
+2503,Crimp B X stop 1,Crimp B X stop 1,F,include,1.2880 1.2880 1.7000
+2504,Crimp A X stop 2,Crimp A X stop 2,F,include,1.2880 1.2880 1.7000
+2505,Crimp B X stop 2,Crimp B X stop 2,F,include,1.2880 1.2880 1.7000
+2506,Crimp A Z probe 1,Crimp A Z probe 1,F,include,1.2880 1.2880 1.7000
+2507,Crimp B Z probe 1,Crimp B Z probe 1,F,include,1.2880 1.2880 1.7000
+2508,Crimp A Z probe 2,Crimp A Z probe 2,F,include,1.2880 1.2880 1.7000
+2509,Crimp B Z probe 2,Crimp B Z probe 2,F,include,1.2880 1.2880 1.7000
+2510,Crimp A Z probe 3,Crimp A Z probe 3,F,include,1.2880 1.2880 1.7000
+2511,Crimp B Z probe 3,Crimp B Z probe 3,F,include,1.2880 1.2880 1.7000
+2518,604 ZZ idler,604 ZZ idler,F,include,4.0000 12.0000 12.0000
+2519,604 ZZ idler,604 ZZ idler shield 0,F,include,0.2500 10.0000 10.0000
+2520,604 ZZ idler,604 ZZ idler shield 1,F,include,0.2500 10.0000 10.0000
+2521,Tensioner,Compression spring,F,include,7.1000 7.1000 11.0000
+2522,Tensioner,Spring seat,F,include,1.0000 8.0000 8.0000
+2523,Idler preload screw,Idler preload screw,F,include,5.5000 5.5000 28.0000
+2524,IR probe,IR probe,F,include,1.6000 25.0000 25.0000
+2525,IR probe,IR optic -1,F,include,3.6000 3.6000 4.9000
+2526,IR probe,IR pin -1,F,include,0.6896 0.6896 3.0000
+2527,IR probe,IR optic 0,F,include,3.6000 3.6000 4.9000
+2528,IR probe,IR pin 0,F,include,0.6896 0.6896 3.0000
+2529,IR probe,IR optic 1,F,include,3.6000 3.6000 4.9000
+2530,IR probe,IR pin 1,F,include,0.6896 0.6896 3.0000
+2531,IR probe,Probe silk I 0 0,F,include,0.0250 1.0608 1.7408
+2532,IR probe,Probe silk R 1 0,F,include,0.0250 1.0608 1.7408
+2533,IR probe,IR comparator,F,include,1.3000 4.0000 4.0000
+2534,IR probe,IR probe IC pin -1 0,F,include,0.3000 0.6000 1.0000
+2535,IR probe,IR probe IC pin -1 1,F,include,0.3000 0.6000 1.0000
+2536,IR probe,IR probe IC pin -1 2,F,include,0.3000 0.6000 1.0000
+2537,IR probe,IR probe IC pin -1 3,F,include,0.3000 0.6000 1.0000
+2538,IR probe,IR probe IC pin 1 0,F,include,0.3000 0.6000 1.0000
+2539,IR probe,IR probe IC pin 1 1,F,include,0.3000 0.6000 1.0000
+2540,IR probe,IR probe IC pin 1 2,F,include,0.3000 0.6000 1.0000
+2541,IR probe,IR probe IC pin 1 3,F,include,0.3000 0.6000 1.0000
+2542,PT100 amplifier,PT100 amplifier,F,include,1.6000 19.0000 26.0000
+2543,PT100 amplifier,Amp spacer -1 -1,F,include,4.8000 4.8000 20.2000
+2544,PT100 amplifier,Amp spacer -1 1,F,include,4.8000 4.8000 20.2000
+2545,PT100 amplifier,Amp spacer 1 -1,F,include,4.8000 4.8000 20.2000
+2546,PT100 amplifier,Amp spacer 1 1,F,include,4.8000 4.8000 20.2000
+2547,PT100 amplifier,Conditioner,F,include,1.5000 4.0000 5.0000
+2548,PT100 amplifier,Amp plug -1,F,include,4.0000 5.0000 9.0000
+2549,PT100 amplifier,Amp plug 1,F,include,4.0000 5.0000 9.0000
+2550,PT100 amplifier,Amp silk P 0 0,F,include,0.0250 0.9984 1.6384
+2551,PT100 amplifier,Amp silk T 1 0,F,include,0.0250 0.9984 1.6384
+2552,PT100 amplifier,Amp silk 1 2 0,F,include,0.0250 0.9984 1.6384
+2553,PT100 amplifier,Amp silk 0 3 0,F,include,0.0250 0.9984 1.6384
+2554,PT100 amplifier,Amp silk 0 4 0,F,include,0.0250 0.9984 1.6384
+2555,PT100 amplifier,PT100 amplifier IC pin -1 0,F,include,0.3000 0.6000 1.0000
+2556,PT100 amplifier,PT100 amplifier IC pin -1 1,F,include,0.3000 0.6000 1.0000
+2557,PT100 amplifier,PT100 amplifier IC pin -1 2,F,include,0.3000 0.6000 1.0000
+2558,PT100 amplifier,PT100 amplifier IC pin -1 3,F,include,0.3000 0.6000 1.0000
+2559,PT100 amplifier,PT100 amplifier IC pin 1 0,F,include,0.3000 0.6000 1.0000
+2560,PT100 amplifier,PT100 amplifier IC pin 1 1,F,include,0.3000 0.6000 1.0000
+2561,PT100 amplifier,PT100 amplifier IC pin 1 2,F,include,0.3000 0.6000 1.0000
+2562,PT100 amplifier,PT100 amplifier IC pin 1 3,F,include,0.3000 0.6000 1.0000
+2563,Media reader,SD cage,F,include,15.9641 24.0167 28.0000
+2564,Media reader,SD pin 0,F,include,0.8897 1.0910 4.0000
+2565,Media reader,SD pin 1,F,include,0.8897 1.0910 4.0000
+2566,Media reader,SD pin 2,F,include,0.8897 1.0910 4.0000
+2567,Media reader,SD pin 3,F,include,0.8897 1.0910 4.0000
+2568,Media reader,SD pin 4,F,include,0.8897 1.0910 4.0000
+2569,Media reader,SD pin 5,F,include,0.8897 1.0910 4.0000
+2570,Media reader,SD pin 6,F,include,0.8897 1.0910 4.0000
+2571,Media reader,SD pin 7,F,include,0.8897 1.0910 4.0000
+2572,Media reader,SD pin 8,F,include,0.8897 1.0910 4.0000
+2573,EXP2 LCD,EXP2 LCD,F,include,11.4282 11.7942 19.0000
+2574,EXP2 LCD,EXP2 LCD IDC,F,include,9.1095 9.8782 16.8000
+2575,EXP2 LCD,EXP2 LCD pin 0,F,include,0.6200 3.0369 4.6401
+2576,EXP2 LCD,EXP2 LCD pin 1,F,include,0.6200 3.0369 4.6401
+2577,EXP2 LCD,EXP2 LCD pin 2,F,include,0.6200 3.0369 4.6401
+2578,EXP2 LCD,EXP2 LCD pin 3,F,include,0.6200 3.0369 4.6401
+2579,EXP2 LCD,EXP2 LCD pin 4,F,include,0.6200 3.0369 4.6401
+2580,EXP2 LCD,EXP2 LCD pin 5,F,include,0.6200 3.0369 4.6401
+2581,EXP2 LCD,EXP2 LCD pin 6,F,include,0.6200 3.0369 4.6401
+2582,EXP2 LCD,EXP2 LCD pin 7,F,include,0.6200 3.0369 4.6401
+2583,EXP2 LCD,EXP2 LCD pin 8,F,include,0.6200 3.0369 4.6401
+2584,EXP2 LCD,EXP2 LCD pin 9,F,include,0.6200 3.0369 4.6401
+2585,EXP1 LCD,EXP1 LCD,F,include,11.4282 11.7942 19.0000
+2586,EXP1 LCD,EXP1 LCD IDC,F,include,9.1095 9.8782 16.8000
+2587,EXP1 LCD,EXP1 LCD pin 0,F,include,0.6200 3.0369 4.6401
+2588,EXP1 LCD,EXP1 LCD pin 1,F,include,0.6200 3.0369 4.6401
+2589,EXP1 LCD,EXP1 LCD pin 2,F,include,0.6200 3.0369 4.6401
+2590,EXP1 LCD,EXP1 LCD pin 3,F,include,0.6200 3.0369 4.6401
+2591,EXP1 LCD,EXP1 LCD pin 4,F,include,0.6200 3.0369 4.6401
+2592,EXP1 LCD,EXP1 LCD pin 5,F,include,0.6200 3.0369 4.6401
+2593,EXP1 LCD,EXP1 LCD pin 6,F,include,0.6200 3.0369 4.6401
+2594,EXP1 LCD,EXP1 LCD pin 7,F,include,0.6200 3.0369 4.6401
+2595,EXP1 LCD,EXP1 LCD pin 8,F,include,0.6200 3.0369 4.6401
+2596,EXP1 LCD,EXP1 LCD pin 9,F,include,0.6200 3.0369 4.6401
+2597,M3 nut LCD -1 -1,M3 nut LCD -1 -1,F,include,4.8285 5.9631 6.3509
+2598,M3 nut LCD -1 1,M3 nut LCD -1 -1,F,include,4.8285 5.9631 6.3509
+2599,M3 nut LCD 1 -1,M3 nut LCD -1 -1,F,include,4.8285 5.9631 6.3509
+2600,M3 nut LCD 1 1,M3 nut LCD -1 -1,F,include,4.8285 5.9631 6.3509
+2601,688 ZZ shaft 0,688 ZZ shaft 0,F,include,5.0000 16.0000 16.0000
+2602,688 ZZ shaft 0,688 ZZ shaft 0 shield 0,F,include,0.2500 14.0000 14.0000
+2603,688 ZZ shaft 0,688 ZZ shaft 0 shield 1,F,include,0.2500 14.0000 14.0000
+2604,688 ZZ shaft 1,688 ZZ shaft 1,F,include,5.0000 16.0000 16.0000
+2605,688 ZZ shaft 1,688 ZZ shaft 1 shield 0,F,include,0.2500 14.0000 14.0000
+2606,688 ZZ shaft 1,688 ZZ shaft 1 shield 1,F,include,0.2500 14.0000 14.0000
+2607,634 ZZ roller 74 0,634 ZZ roller 74 0,F,include,5.0000 16.0000 16.0000
+2608,634 ZZ roller 74 0,634 ZZ roller 74 0 shield 0,F,include,0.2500 14.0000 14.0000
+2609,634 ZZ roller 74 0,634 ZZ roller 74 0 shield 1,F,include,0.2500 14.0000 14.0000
+2610,634 ZZ roller 74 1,634 ZZ roller 74 1,F,include,5.0000 16.0000 16.0000
+2611,634 ZZ roller 74 1,634 ZZ roller 74 1 shield 0,F,include,0.2500 14.0000 14.0000
+2612,634 ZZ roller 74 1,634 ZZ roller 74 1 shield 1,F,include,0.2500 14.0000 14.0000
+2613,634 ZZ roller 76 0,634 ZZ roller 76 0,F,include,5.0000 16.0000 16.0000
+2614,634 ZZ roller 76 0,634 ZZ roller 76 0 shield 0,F,include,0.2500 14.0000 14.0000
+2615,634 ZZ roller 76 0,634 ZZ roller 76 0 shield 1,F,include,0.2500 14.0000 14.0000
+2616,634 ZZ roller 76 1,634 ZZ roller 76 1,F,include,5.0000 16.0000 16.0000
+2617,634 ZZ roller 76 1,634 ZZ roller 76 1 shield 0,F,include,0.2500 14.0000 14.0000
+2618,634 ZZ roller 76 1,634 ZZ roller 76 1 shield 1,F,include,0.2500 14.0000 14.0000
+2619,634 ZZ roller 43 0,634 ZZ roller 43 0,F,include,5.0000 16.0000 16.0000
+2620,634 ZZ roller 43 0,634 ZZ roller 43 0 shield 0,F,include,0.2500 14.0000 14.0000
+2621,634 ZZ roller 43 0,634 ZZ roller 43 0 shield 1,F,include,0.2500 14.0000 14.0000
+2622,634 ZZ roller 43 1,634 ZZ roller 43 1,F,include,5.0000 16.0000 16.0000
+2623,634 ZZ roller 43 1,634 ZZ roller 43 1 shield 0,F,include,0.2500 14.0000 14.0000
+2624,634 ZZ roller 43 1,634 ZZ roller 43 1 shield 1,F,include,0.2500 14.0000 14.0000
+2625,634 ZZ roller 44 0,634 ZZ roller 44 0,F,include,5.0000 16.0000 16.0000
+2626,634 ZZ roller 44 0,634 ZZ roller 44 0 shield 0,F,include,0.2500 14.0000 14.0000
+2627,634 ZZ roller 44 0,634 ZZ roller 44 0 shield 1,F,include,0.2500 14.0000 14.0000
+2628,634 ZZ roller 44 1,634 ZZ roller 44 1,F,include,5.0000 16.0000 16.0000
+2629,634 ZZ roller 44 1,634 ZZ roller 44 1 shield 0,F,include,0.2500 14.0000 14.0000
+2630,634 ZZ roller 44 1,634 ZZ roller 44 1 shield 1,F,include,0.2500 14.0000 14.0000
+2631,634 ZZ guide,634 ZZ guide,F,include,5.0000 16.0000 16.0000
+2632,634 ZZ guide,634 ZZ guide shield 0,F,include,0.2500 14.0000 14.0000
+2633,634 ZZ guide,634 ZZ guide shield 1,F,include,0.2500 14.0000 14.0000
+2634,M3 nut corner -161 -111,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2635,M3 nut corner -161 -96,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2636,M3 nut corner -146 -111,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2637,M3 nut rib -175.81 -119.19,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2638,M3 nut rib -194.19 -100.81,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2639,M3 nut rib -30 -19.92,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2640,M3 nut corner -161 111,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2641,M3 nut corner -161 96,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2642,M3 nut corner -146 111,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2643,M3 nut rib -175.81 119.19,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2644,M3 nut rib -194.19 100.81,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2645,M3 nut rib -30 19.92,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2646,M3 nut beam -1,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2647,M3 nut corner 161 -111,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2648,M3 nut corner 161 -96,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2649,M3 nut corner 146 -111,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2650,M3 nut rib 175.81 -119.19,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2651,M3 nut rib 194.19 -100.81,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2652,M3 nut rib 30 -19.92,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2653,M3 nut corner 161 111,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2654,M3 nut corner 161 96,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2655,M3 nut corner 146 111,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2656,M3 nut rib 175.81 119.19,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2657,M3 nut rib 194.19 100.81,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2658,M3 nut rib 30 19.92,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2659,M3 nut beam 1,M3 nut LCD -1 -1,F,include,2.4000 5.5000 6.3509
+2660,Foot screw 13,X mounting screw -1 -1,F,include,5.5000 5.5000 13.0000
+2661,Foot screw 14,X mounting screw -1 -1,F,include,5.5000 5.5000 13.0000
+2662,Foot screw 15,X mounting screw -1 -1,F,include,5.5000 5.5000 13.0000
+2663,Foot screw 16,X mounting screw -1 -1,F,include,5.5000 5.5000 13.0000
+2664,Foot screw 17,X mounting screw -1 -1,F,include,5.5000 5.5000 13.0000
+2665,Foot screw 18,X mounting screw -1 -1,F,include,5.5000 5.5000 13.0000
+2666,Foot screw 19,X mounting screw -1 -1,F,include,5.5000 5.5000 13.0000
+2667,Foot screw 20,X mounting screw -1 -1,F,include,5.5000 5.5000 13.0000
+2668,Y stop fastening 1,Supply screw 0,F,include,5.5000 5.5000 15.0000
+2669,Y stop nut 1,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+2670,Y stop fastening 2,Supply screw 0,F,include,5.5000 5.5000 15.0000
+2671,Y stop nut 2,Square nut Rear 1,F,include,1.8000 5.5000 5.5000
+2672,Y stop adjuster,socket head cap screw M3x20 1,F,include,5.5000 5.5000 23.0000
+2673,Feed grub,Feed grub,F,include,3.0000 3.0000 4.0000
+2674,X stop adjuster,X stop adjuster,F,include,5.5000 5.5000 28.0000
+2675,Wire MAIN-PWR 1,Wire MAIN-PWR 1,F,include,26.3474 100.9422 218.9454
+2676,Wire MAIN-PWR 2,Wire MAIN-PWR 2,F,include,26.8805 105.4028 249.0109
+2677,Wire HB-PWR 1,Wire HB-PWR 1,F,include,26.5264 106.3219 208.0540
+2678,Wire HB-PWR 2,Wire HB-PWR 2,F,include,27.1145 110.4368 238.1553
+2679,Wire Mains 1,Wire Mains 1,F,include,20.9873 102.5373 140.3573
+2680,Wire Mains 2,Wire Mains 2,F,include,20.9953 80.5453 137.4455
+2681,Wire Mains 3,Wire Mains 3,F,include,20.9969 91.5469 130.2788
+2682,Wire Exhaust 1,Wire Exhaust 1,F,include,39.6928 62.1728 99.4700
+2683,Wire Exhaust 2,Wire Exhaust 2,F,include,31.2169 39.6978 101.4700
+2684,Wire 12V 1,Wire 12V 1,F,include,15.0977 15.6805 28.4406
+2685,Wire 12V 2,Wire 12V 2,F,include,12.5501 14.1751 28.3344
+2686,Wire Z left 1,Wire Z left 1,F,include,31.5789 70.4921 196.7589
+2687,Wire Z left 2,Wire Z left 2,F,include,32.1429 70.5284 203.3045
+2688,Wire Z left 3,Wire Z left 3,F,include,32.6488 70.5591 207.8477
+2689,Wire Z left 4,Wire Z left 4,F,include,33.0234 70.5985 214.3918
+2690,Wire Z right 1,Wire Z right 1,F,include,24.2554 74.1167 177.2741
+2691,Wire Z right 2,Wire Z right 2,F,include,24.3951 73.8126 169.7970
+2692,Wire Z right 3,Wire Z right 3,F,include,24.4631 73.3539 164.3205
+2693,Wire Z right 4,Wire Z right 4,F,include,24.6888 73.0245 156.8385
+2694,Wire EXP2 1,Wire EXP2 1,F,include,27.2509 90.3321 184.7935
+2695,Wire EXP2 2,Wire EXP2 2,F,include,27.1941 89.0275 186.5505
+2696,Wire EXP2 3,Wire EXP2 3,F,include,27.1866 90.3735 184.6154
+2697,Wire EXP2 4,Wire EXP2 4,F,include,27.1915 89.1074 186.2854
+2698,Wire EXP2 5,Wire EXP2 5,F,include,27.1893 90.3669 184.3388
+2699,Wire EXP2 6,Wire EXP2 6,F,include,27.1865 89.2890 185.9235
+2700,Wire EXP2 7,Wire EXP2 7,F,include,27.1859 90.4878 184.0163
+2701,Wire EXP2 8,Wire EXP2 8,F,include,27.1870 89.2922 185.5198
+2702,Wire EXP2 9,Wire EXP2 9,F,include,28.4902 92.0652 187.9143
+2703,Wire EXP2 10,Wire EXP2 10,F,include,30.1774 90.8300 188.8973
+2704,Wire EXP1 1,Wire EXP1 1,F,include,29.9713 90.3430 184.7847
+2705,Wire EXP1 2,Wire EXP1 2,F,include,29.9634 89.0475 186.5115
+2706,Wire EXP1 3,Wire EXP1 3,F,include,29.9699 90.4116 184.5476
+2707,Wire EXP1 4,Wire EXP1 4,F,include,29.9632 89.1544 186.1720
+2708,Wire EXP1 5,Wire EXP1 5,F,include,29.9586 90.4193 184.2211
+2709,Wire EXP1 6,Wire EXP1 6,F,include,29.9660 89.3596 185.7738
+2710,Wire EXP1 7,Wire EXP1 7,F,include,29.9641 90.5731 183.8772
+2711,Wire EXP1 8,Wire EXP1 8,F,include,29.9588 89.5341 185.3755
+2712,Wire EXP1 9,Wire EXP1 9,F,include,30.2961 92.1610 187.7101
+2713,Wire EXP1 10,Wire EXP1 10,F,include,31.8302 90.9721 188.6976
+2714,Wire Amplifier 1,Wire Amplifier 1,F,include,15.4671 17.1025 41.8586
+2715,Wire Amplifier 2,Wire Amplifier 2,F,include,15.5905 17.0954 41.8669
+2716,Wire Amplifier 3,Wire Amplifier 3,F,include,15.7670 17.1130 41.8702
+2717,Wire X 1,Wire X 1,F,include,281.5130 283.3750 503.9239
+2718,Wire X 2,Wire X 2,F,include,279.4702 281.5056 503.8866
+2719,Wire X 3,Wire X 3,F,include,275.5649 281.4980 503.8769
+2720,Wire X 4,Wire X 4,F,include,271.6599 282.5191 503.9618
+2721,Wire HB-OUT 1,Wire HB-OUT 1,F,include,64.6304 304.0807 330.9466
+2722,Wire HB-OUT 2,Wire HB-OUT 2,F,include,72.2180 307.4279 330.9594
+2723,Wire Y stop 1,Wire Y stop 1,F,include,276.0228 319.9716 526.1575
+2724,Wire Y stop 2,Wire Y stop 2,F,include,279.8434 317.4496 527.1137
+2725,Wire THB 1,Wire THB 1,F,include,74.5423 289.8651 333.4164
+2726,Wire THB 2,Wire THB 2,F,include,73.0938 289.7263 333.3978
+2727,Wire Y 1,Wire Y 1,F,include,172.7234 242.7158 453.0923
+2728,Wire Y 2,Wire Y 2,F,include,170.1806 242.7178 453.0508
+2729,Wire Y 3,Wire Y 3,F,include,167.6382 242.7408 453.0491
+2730,Wire Y 4,Wire Y 4,F,include,169.0186 242.7334 453.8087
+2731,Wire E0 1,Wire E0 1,F,include,105.0542 262.6231 754.6569
+2732,Wire E0 2,Wire E0 2,F,include,108.8902 262.6225 755.6861
+2733,Wire E0 3,Wire E0 3,F,include,112.5533 262.6220 756.5078
+2734,Wire E0 4,Wire E0 4,F,include,116.4380 262.6216 757.1380
+2735,Wire HE0 1,Wire HE0 1,F,include,109.4479 337.1710 739.2603
+2736,Wire HE0 2,Wire HE0 2,F,include,102.5976 336.8768 741.5303
+2737,Wire PT100 1,Wire PT100 1,F,include,110.1594 279.5614 757.0520
+2738,Wire PT100 2,Wire PT100 2,F,include,119.9265 279.5629 756.6318
+2739,Wire FAN0 1,Wire FAN0 1,F,include,164.7388 338.9273 768.4007
+2740,Wire FAN0 2,Wire FAN0 2,F,include,148.9221 339.0317 761.8992
+2741,Wire FAN1 1,Wire FAN1 1,F,include,144.7071 338.7632 768.9806
+2742,Wire FAN1 2,Wire FAN1 2,F,include,144.7105 338.8572 767.3592
+2743,Wire X stop 1,Wire X stop 1,F,include,147.9994 267.0486 762.7983
+2744,Wire X stop 2,Wire X stop 2,F,include,146.3577 267.0478 764.1491
+2745,Wire Z probe 1,Wire Z probe 1,F,include,144.7112 277.1022 761.0842
+2746,Wire Z probe 2,Wire Z probe 2,F,include,144.7138 277.1037 762.4015
+2747,Wire Z probe 3,Wire Z probe 3,F,include,144.7138 277.1081 763.7126
+2748,PTFE feed tube,PTFE feed tube,F,include,57.7847 163.6024 515.3744
+2749,Amplifier screw 1,Amplifier screw 1,F,include,5.5 5.5 15.0
+2750,Amplifier screw 2,Amplifier screw 2,F,include,5.5 5.5 15.0
+2751,Amplifier screw 3,Amplifier screw 3,F,include,5.5 5.5 15.0
+2752,Amplifier screw 4,Amplifier screw 4,F,include,5.5 5.5 15.0
+2753,Flange screw left 1,Flange screw left 1,F,include,5.5 5.5 13.0
+2754,Flange washer left 1,Flange washer left 1,F,include,0.5 6 6
+2755,Flange screw left 2,Flange screw left 2,F,include,5.5 5.5 13.0
+2756,Flange washer left 2,Flange washer left 2,F,include,0.5 6 6
+2757,Flange screw left 3,Flange screw left 3,F,include,5.5 5.5 13.0
+2758,Flange washer left 3,Flange washer left 3,F,include,0.5 6 6
+2759,Flange screw left 4,Flange screw left 4,F,include,5.5 5.5 13.0
+2760,Flange washer left 4,Flange washer left 4,F,include,0.5 6 6
+2761,Flange screw right 1,Flange screw right 1,F,include,5.5 5.5 13.0
+2762,Flange washer right 1,Flange washer right 1,F,include,0.5 6 6
+2763,Flange screw right 2,Flange screw right 2,F,include,5.5 5.5 13.0
+2764,Flange washer right 2,Flange washer right 2,F,include,0.5 6 6
+2765,Flange screw right 3,Flange screw right 3,F,include,5.5 5.5 13.0
+2766,Flange washer right 3,Flange washer right 3,F,include,0.5 6 6
+2767,Flange screw right 4,Flange screw right 4,F,include,5.5 5.5 13.0
+2768,Flange washer right 4,Flange washer right 4,F,include,0.5 6 6
+2769,Plain hot end,Plain hot end,F,include,24 24 63

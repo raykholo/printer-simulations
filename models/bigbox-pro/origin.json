@@ -1,0 +1,374 @@
+{
+ "kind": "recreation",
+ "name": "BigBox v1.1 Pro",
+ "maker": "Greg Holloway and E3D",
+ "title": "Recreation of the BigBox v1.1 Pro by Greg Holloway and E3D",
+ "source": "https://www.thingiverse.com/thing:1521722",
+ "check": {
+  "on": "2026-12-31",
+  "model_sha256": "1ce0d982a662fe071fc4545f9e7d50054efe10969f2b57e93a987d0c1542981f",
+  "source_sha256": "7ddc830bfaea2534198a390dac201fe95635efa9480dff9c2777497abdc9e129",
+  "design_sha256": "06829facf50041bc0e425edb7ed7190be69f0c1c5310c2d159406fd21c2aa196",
+  "parts_compared_with_design": 86,
+  "unchanged_parts": 86,
+  "bought_parts_replaced": 0,
+  "differences": [
+   {
+    "part": "Camera arm",
+    "what": "absent, optional camera or second reel",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Spool clamp outer 27",
+    "what": "absent, optional camera or second reel",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Spool clamp inner 28",
+    "what": "absent, optional camera or second reel",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "FFC guide 31",
+    "what": "absent, optional camera or second reel",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "FFC guide 32",
+    "what": "absent, optional camera or second reel",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Spool outer 45",
+    "what": "absent, optional camera or second reel",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Spool outer 46",
+    "what": "absent, optional camera or second reel",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Spine vertical 54",
+    "what": "absent, occupied by horizontal clips",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Spine vertical 55",
+    "what": "absent, occupied by horizontal clips",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Camera mount",
+    "what": "absent, optional camera or second reel",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Camera bracket 57",
+    "what": "absent, optional camera or second reel",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Camera bracket 58",
+    "what": "absent, optional camera or second reel",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "X motor carriage",
+    "what": "unchanged individual carriage replaces open assembly shell",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "X idler carriage",
+    "what": "unchanged individual carriage replaces open assembly shell",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Spool inner 77",
+    "what": "absent, optional camera or second reel",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Spool inner 78",
+    "what": "absent, optional camera or second reel",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Spool support 80",
+    "what": "absent, optional camera or second reel",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Spool support 81",
+    "what": "absent, optional camera or second reel",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Rear",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Base",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Cork 53-1",
+    "what": "adapted to installed gap",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Cork 53-2",
+    "what": "adapted to installed gap",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Cork 24-1",
+    "what": "adapted to installed gap",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Cork 42-1",
+    "what": "adapted to installed gap",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Cork 42-2",
+    "what": "adapted to installed gap",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Cork 70-1",
+    "what": "adapted to installed gap",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Cork 33-1",
+    "what": "adapted to installed gap",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Front right",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Front left",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Left",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Lower support",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "LCD vent",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "LCD face",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "LCD right",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "LCD left",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "LCD lid",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Spool bridge 1",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Dock plate 1",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Dock plate 2",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Spool bridge 2",
+    "what": "absent, second reel",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Base strut 1",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Base strut 2",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Base strut 3",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Base strut 4",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Base strut 5",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Right",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Right roof",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Left roof",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Left upper support",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Right upper support",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Bed rib 118-1",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Bed rib 118-2",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Bed rib 118-3",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Bed bottom",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Bed rib 118-4",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Bed rib 90-1",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Bed rib 90-2",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Bed rib 77-1",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Bed rib 77-2",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Corner trap 1",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Bed top",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Corner cap 1",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Corner trap 2",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Corner cap 2",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Corner trap 3",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Corner cap 3",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Corner trap 4",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Corner cap 4",
+    "what": "adapted, reconstructed contours and finish layers",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Purchased equipment and wiring",
+    "what": "Reconstructed from dimensions and photographs",
+    "evidence": "manual"
+   },
+   {
+    "part": "V6 stack and controller artwork",
+    "what": "Excluded for redistribution",
+    "evidence": "licence"
+   },
+   {
+    "part": "PT100 and bed mounts",
+    "what": "Added twelve catalogue screws and eight narrow washers. The lock washer profile and amplifier supports are approximate.",
+    "evidence": "manual"
+   }
+  ]
+ },
+ "licence": "CC BY-SA 4.0"
+}
