@@ -18,11 +18,53 @@ export function spinPose(t,start,from,spin,part,gap=[0,0,0]){
   return {place,angle:turns*2*Math.PI};
 }
 
+// The same part can be on a bench in one frame and installed in another.
+// Compare settled world boxes, including temporary offsets, never fly-in paths.
+export function neighbours(parts,state,override){
+  if(Array.isArray(override))return new Set(override);
+  const active=[],built=[],near=new Set(),radius=15;
+  for(const n in state){
+    const s=state[n];
+    if(s.drawn==='hidden')continue;
+    const {center,size}=parts[n],offset=s.place;
+    const box={id:+n,size,center:offset?center.map((x,i)=>x+offset[i]):center};
+    (s.now?active:built).push(box);
+  }
+  for(const a of built)for(const b of active){
+    let distance=0;
+    for(let i=0;i<3;i++){
+      const gap=Math.abs(a.center[i]-b.center[i])-(a.size[i]+b.size[i])/2;
+      if(gap>0)distance+=gap*gap;
+      if(distance>radius*radius)break;
+    }
+    if(distance<=radius*radius){near.add(a.id);break}
+  }
+  return near;
+}
+
+// Projected extents relative to the camera target, in mm. Keep a clear
+// corner when possible. Otherwise reserve a strip on the longer dimension.
+export function layout(w,h,inset,span,boxes,manual=false){
+  const gap=Math.min(inset+20,Math.min(w,h)*.8);
+  let scale=span/Math.min(w,h);
+  if(!manual)for(const b of boxes)scale=Math.max(scale,2.1*b.x/w,2.1*b.y/h);
+  for(const side of [1,-1]){
+    if(boxes.every(b=>side*b.cx+b.rx<(w/2-gap)*scale||b.cy+b.ry<(h/2-gap)*scale))
+      return {side,scale,x:0,y:0};
+  }
+  const x=w>=h?gap:0,y=x?0:gap;
+  if(manual)return {side:1,scale,x,y};
+  scale=Math.max(scale,span/Math.max(1,Math.min(w-x,h-y)));
+  for(const b of boxes)scale=Math.max(scale,2.1*b.x/(w-x),2.1*b.y/(h-y));
+  return {side:1,scale,x,y};
+}
+
 // Each frame stores settled state. Reconstruct the transient part solely from t.
 export function player(timeline) {
   const {frames,parts}=timeline;
   const states=[];
   for(const f of frames) states.push({...(!f.full && states.at(-1)),...f.delta});
+  const nearby=frames.map((f,i)=>neighbours(parts,states[i],timeline.steps?.[f.page]?.neighbours));
   const amount=(t,start,end)=>end<=start?1:Math.max(0,Math.min(1,(t-start)/(end-start)));
   const mix=(a,b,w)=>a.map((x,i)=>x+(b[i]-x)*w);
   // Interpolate the shortest orbit, including opposite front and back views.
@@ -84,7 +126,7 @@ export function player(timeline) {
             axis:rotation?.axis,pivot:rotation?.pivot};
         }
         if(state[n].now==='arriving'&&t>=track.start&&!reduced){
-          state[n]={...state[n],tint:Math.max(0,1-Math.abs(t-track.end))};
+          state[n]={...state[n],tint:Math.max(0,1-2*Math.abs(t-track.end))};
         }
       }
     }
@@ -102,7 +144,7 @@ export function player(timeline) {
       });
       Object.assign(camera,{center:[0,0,0],span:1.25*spacing*cols,dir:[.65,-1,.4]});
     }
-    return {camera,state,frame:f,detail};
+    return {camera,state,frame:f,detail,near:nearby[i]};
   };
 }
 
@@ -214,7 +256,7 @@ export async function start(){
     #guide #large p{margin:8px 0;font-size:14px}
     #guide #large #credit{font-size:12px;opacity:.8}
     #assembly small{position:absolute;bottom:8px;left:14px;font-size:11px;pointer-events:none}
-    @media(max-width:750px){#guide{grid-template-columns:auto;grid-template-rows:1fr auto;font-size:14px}
+    @media(max-width:750px){#guide{grid-template-columns:auto;grid-template-rows:46% minmax(0,1fr);font-size:14px}
       #guide aside{gap:5px;padding:10px 14px 0;max-height:64dvh}#guide h2{font-size:1.3em}#guide footer{gap:4px;padding:4px 0 10px}
       #guide #parts button{font-size:12px;padding:1px 4px}#parts canvas{width:36px;height:36px}}
     #guide #transfer{position:fixed;inset:0;margin:auto;width:min(92vw,390px);height:fit-content;max-height:95dvh;
@@ -269,6 +311,15 @@ export async function start(){
       #guide aside[data-fit="4"] #parts{grid-template-columns:repeat(3,1fr)}
       #guide aside[data-fit="4"] #parts canvas{display:none}
     }
+    @media(max-width:750px){
+      #guide aside[data-fit="4"] #parts canvas{display:block}
+      #guide aside footer{position:static}
+      #guide aside footer nav:last-child{position:fixed;bottom:0;left:0;right:0;
+        padding:6px 14px max(6px,env(safe-area-inset-bottom));background:var(--paper,#e8eef3);z-index:4}
+      [data-theme=dark] #guide aside footer nav:last-child{background:#202e3c}
+      #guide aside{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
+    }
+    #guide #solid[aria-pressed=true]{background:#046879;color:white}
     #guide #accept{background:#076479;color:white}
     #guide.film{display:block}
     .film #assembly{height:100%;pointer-events:none}
@@ -283,7 +334,7 @@ export async function start(){
     <div id="parts"></div><p id="tools"></p><p id="verify"></p><button id="help" hidden></button><p id="missing"></p><p id="source"></p>
     <footer><p id="notice" role="status"></p>
     <p id="conflict" role="status"></p><nav><button hidden id="accept">Use this as my place</button><button hidden id="return">My saved place</button></nav>
-    <nav><button id="done">I've done this</button><button id="take">Take my place along</button></nav>
+    <nav><button id="solid" aria-pressed="false">Show solid</button><button id="done">I've done this</button><button id="take">Take my place along</button></nav>
     <dialog id="large" aria-label="Photo by the maker"><img alt=""><p id="shows"></p><p id="credit"></p><nav><button id="before">Previous photo</button><button id="after">Next photo</button><button id="shut">Close</button></nav></dialog>
     <dialog id="answers" aria-label="Help with this step"><div></div><nav><button id="enough">Close</button></nav></dialog>
     <section hidden id="transfer" aria-label="Share place"><p id="progress"></p>
@@ -322,9 +373,14 @@ export async function start(){
   const array=attributeReader(new Uint8Array(buffer),gltf,len+28);
   const finishOf=finish.finishes(settings.finishes||[],gltf);
   const edges=new Map(), edgeInk=new T.LineBasicMaterial({color:0x314457,transparent:true,opacity:.66});
-  const edgeNew=new T.LineBasicMaterial({color:0x006f86});
+  const edgeNew=new T.LineBasicMaterial({color:0x006f86,toneMapped:false});
   const geometry=new Map(),materials=new Map(),objects=new Map();
-  const glass=new T.MeshStandardMaterial({transparent:true,opacity:.19,depthWrite:false});
+  const grey=new T.MeshStandardMaterial({color:0xc6cfd6,roughness:.8,side:T.DoubleSide});
+  const lightened=new Map();
+  const white=new T.Color(0xffffff),teal=new T.Color(0x58c4df);
+  const variant=base=>Object.assign(base.clone(),{
+    onBeforeCompile:base.onBeforeCompile,customProgramCacheKey:base.customProgramCacheKey});
+  let solid=false;
   const family=new Map();
   for(const [n,p] of Object.entries(t.parts)){
     if(p.parent===undefined)continue;
@@ -364,8 +420,8 @@ export async function start(){
       mesh.applyMatrix4(home);
       mesh.position.sub(new T.Vector3(...p.center));
       if(p.kind==='plate'){
-        if(!edges.has(pr))edges.set(pr,new T.EdgesGeometry(mesh.geometry,28));
-        const lines=new T.LineSegments(edges.get(pr),edgeInk);
+        if(!edges.has(g))edges.set(g,new T.EdgesGeometry(g,30));
+        const lines=new T.LineSegments(edges.get(g),edgeInk);
         mesh.add(lines);
       }
       group.add(mesh);
@@ -374,13 +430,13 @@ export async function start(){
     objects.set(n,group);
     return group;
   }
-  const strokes=[1.3,2.8,3.5].map(width=>new T.ShaderMaterial({
+  const strokes=[1.3,2.8,3.5,1].map((width,i)=>new T.ShaderMaterial({
     side:T.BackSide,uniforms:{width:{value:width},viewport:{value:new T.Vector2()}},
     vertexShader:`uniform float width;uniform vec2 viewport;
       void main(){vec4 p=projectionMatrix*modelViewMatrix*vec4(position,1.);
       vec2 n=(normalMatrix*normal).xy;
       p.xy+=2.*width*n/max(.1,length(n))/viewport*p.w;gl_Position=p;}`,
-    fragmentShader:'void main(){gl_FragColor=vec4(.016,.408,.475,1.);}'
+    fragmentShader:'void main(){gl_FragColor=vec4('+(i===3?'.31,.39,.46':'.016,.408,.475')+',1.);}'
   }));
   const at=player(t), reduced=matchMedia('(prefers-reduced-motion: reduce)');
   const jump=$('#jump'), scrub=$('#scrub'), key='guide-'+name;
@@ -565,6 +621,7 @@ export async function start(){
   whole.clear();
   mini.setSize(96,96);
   const detail=magnifier(T,stage,renderer.domElement,mini,studio.environment,scene);
+  for(const light of scene.children)if(light.isLight)light.layers.enableAll();
   let time=0,stop=0,last=0,current=-1,link='',dirty=true;
   function draw(now,sample=at(time,reduced.matches)){
     const {state,frame}=sample;
@@ -597,6 +654,12 @@ export async function start(){
     const spot=new T.Vector3(...camera.center).project(overviewCam);
     marker.style.left=(spot.x+1)*50+'%';
     marker.style.top=(1-spot.y)*50+'%';
+    const lastPage=frame.page===t.steps.length-1;
+    overview.hidden=lastPage;
+    const boxes=[];
+    cam.updateMatrixWorld();
+    const right=new T.Vector3().setFromMatrixColumn(cam.matrixWorld,0);
+    const up=new T.Vector3().setFromMatrixColumn(cam.matrixWorld,1);
     const old=new Set(frame.earlier);
     const focus=new Set();
     if(!film && place.show){
@@ -606,21 +669,9 @@ export async function start(){
         }catch{ /* A part may have been renamed in a newer guide. */ }
       }
     }
-    // Compare projected bounding spheres along the viewing direction. Only
-    // foreground neighbours can obscure the selected part.
-    const direction=cam.position.clone().sub(controls.target).normalize();
-    const silhouettes=[...focus].map(n=>({
-      center:new T.Vector3(...t.parts[n].center).add(new T.Vector3(...state[n].place||[0,0,0])),
-      radius:Math.hypot(...t.parts[n].size)/2
-    }));
+    const fade=!solid&&!lastPage;
+    const layers=new Set();
     const delta=new T.Vector3();
-    const obscures=(position,size)=>{
-      const r=Math.hypot(...size)/2;
-      return silhouettes.some(({center,radius})=>{
-        const depth=delta.subVectors(position,center).dot(direction);
-        return depth+r>0 && delta.addScaledVector(direction,-depth).lengthSq()<(radius+r)**2;
-      });
-    };
     for(const [n,s] of Object.entries(state)){
       const selected=focus.has(+n);
       if(!selected && s.drawn==='hidden'){
@@ -640,8 +691,20 @@ export async function start(){
         }
       }
       const strip=s.portion===undefined?null:frame.tracks.find(tr=>tr.parts.includes(+n)).strip;
-      const stroke=focus.size?(selected?2:-1):s.now?1:old.has(+n)?0:-1;
-      const clear=!selected&&(s.drawn==='glass'||(focus.size&&obscures(o.position,p.size)));
+      const stroke=focus.size?(selected?2:-1):lastPage?-1:s.now?1:old.has(+n)?0:-1;
+      const context=fade&&stroke<0;
+      const near=context&&sample.near.has(+n);
+      const layer=!fade?0:!context?4:near?3:2;
+      layers.add(layer);
+      if(!film&&!lastPage&&stroke>=0){
+        const d=delta.subVectors(o.position,controls.target);
+        const half=v=>{
+          const a=v.clone().applyQuaternion(o.quaternion.clone().invert());
+          return (Math.abs(a.x)*p.size[0]+Math.abs(a.y)*p.size[1]+Math.abs(a.z)*p.size[2])/2;
+        };
+        const cx=d.dot(right),cy=d.dot(up),rx=half(right),ry=half(up);
+        boxes.push({cx,cy,rx,ry,x:Math.abs(cx)+rx,y:Math.abs(cy)+ry});
+      }
       for(const mesh of o.children){
         if(strip){
           if(!mesh.userData.strip){
@@ -654,40 +717,74 @@ export async function start(){
           mesh.geometry=mesh.userData.strip.geometry;
           mesh.geometry.setDrawRange(0,3*Math.floor(strip.length*s.portion));
         }else if(mesh.userData.strip)mesh.geometry=mesh.userData.strip.original;
-        // A new part that hides the next one turns clear in its own colour, with its edges drawn.
-        mesh.material=!clear?mesh.userData.base:stroke>=0?mesh.userData.thin??=Object.assign(mesh.userData.base.clone(),{transparent:true,opacity:.42,depthWrite:false}):glass;
-        if((selected||s.tint)&&!clear){
-          const base=mesh.userData.base;
-          const tint=mesh.userData.tint??=Object.assign(base.clone(),{
-            onBeforeCompile:base.onBeforeCompile,customProgramCacheKey:base.customProgramCacheKey});
-          tint.color.copy(mesh.userData.base.color).lerp(new T.Color(0x58c4df),selected ? .5 : .48*s.tint);
+        const base=mesh.userData.base;
+        mesh.material=base;
+        if(context){
+          if(near){
+            if(!lightened.has(base)){
+              const pale=variant(base);
+              pale.color.lerp(white,.09);
+              lightened.set(base,pale);
+            }
+            mesh.material=lightened.get(base);
+          }else mesh.material=grey;
+        }else if(s.tint&&fade){
+          const tint=mesh.userData.tint??=variant(base);
+          tint.color.copy(base.color).lerp(teal,.32*s.tint);
           mesh.material=tint;
         }
-        // The outline is a shell behind the part. Through a clear part it would fill the whole face.
+        // A back-face shell gives the silhouette without triangulation.
+        // Transparent faces need crease lines instead of a filled shell.
+        const clear=mesh.material.transparent;
         if(clear&&stroke>=0&&!mesh.children.some(x=>x.isLineSegments)){
-          const lines=new T.LineSegments(new T.EdgesGeometry(mesh.geometry,28),edgeNew);
-          lines.userData.onlyClear=true;
-          mesh.add(lines);
+          if(!edges.has(mesh.geometry))edges.set(mesh.geometry,new T.EdgesGeometry(mesh.geometry,30));
+          mesh.add(new T.LineSegments(edges.get(mesh.geometry),edgeNew));
         }
-        const see=(clear||mesh.userData.base.transparent)&&mesh.children.some(x=>x.isLineSegments);
-        for(const line of mesh.children)if(line.isLineSegments){
-          line.material=see&&stroke>=0?edgeNew:edgeInk;
-          if(line.userData.onlyClear)line.visible=clear&&stroke>=0;
-        }
-        if(stroke>=0&&!see&&!mesh.userData.outline){
-          const line=new T.Mesh(mesh.geometry,strokes[stroke]);
+        const pen=stroke>=0?stroke:context?3:-1;
+        if(pen>=0&&!clear&&!mesh.userData.outline){
+          const line=new T.Mesh(mesh.geometry,strokes[pen]);
           line.userData.stroke=true;
           mesh.userData.outline=line;
           mesh.add(line);
         }
-        if(mesh.userData.outline){
-          mesh.userData.outline.geometry=mesh.geometry;
-          mesh.userData.outline.visible=stroke>=0&&!see;
-          if(stroke>=0)mesh.userData.outline.material=strokes[stroke];
+        // Layer zero is the complete assembly for the screw close-up.
+        mesh.layers.set(0);
+        mesh.layers.enable(layer);
+        for(const line of mesh.children){
+          line.layers.mask=mesh.layers.mask;
+          if(line.isLineSegments){
+            line.visible=!strip&&(p.kind==='plate'||clear&&stroke>=0);
+            line.material=stroke>=0?edgeNew:edgeInk;
+          }else{
+            line.visible=pen>=0&&!clear;
+            line.geometry=mesh.geometry;
+            if(line.visible)line.material=strokes[pen];
+          }
         }
       }
     }
-    renderer.render(scene,cam);
+    if(!film&&!lastPage&&w&&h){
+      const fit=layout(w,h,overview.offsetWidth,camera.span,boxes,!!place.view);
+      overview.style.right=fit.side===1?'12px':'auto';
+      overview.style.left=fit.side===1?'auto':'12px';
+      const k=fit.scale/2;
+      Object.assign(cam,{left:(fit.x-w)*k,right:(fit.x+w)*k,bottom:(fit.y-h)*k,top:(fit.y+h)*k});
+      cam.updateProjectionMatrix();
+    }
+    // A distant cover must not hide a seat or an arriving screw. Preserve
+    // depth within each group. Solid mode puts everything on layer zero.
+    if(!layers.size)layers.add(0);
+    for(const layer of [0,2,3,4]){
+      if(!layers.has(layer))continue;
+      cam.layers.set(layer);
+      if(!renderer.autoClear)renderer.clearDepth();
+      renderer.render(scene,cam);
+      renderer.autoClear=false;
+      scene.matrixWorldAutoUpdate=false;
+    }
+    cam.layers.set(0);
+    renderer.autoClear=true;
+    scene.matrixWorldAutoUpdate=true;
     // Films show the machine only. The close-up circle belongs to the page.
     detail(film||reduced.matches?undefined:sample.detail,objects,t.parts,frame,cam,w,h);
     scrub.value=time;
@@ -792,10 +889,8 @@ export async function start(){
     last=performance.now();
     return new Promise(resolve=>{
       finishMove=()=>{
-        if(time>=end-.000001 && (direction || end===pageNow().end)){
-          const camera=at(time,reduced.matches).camera;
-          fitStanding(direction||camera.dir);
-        }
+        // Keep the authored close-up at rest. Only refit a reader-chosen angle.
+        if(time>=end-.000001&&direction)fitStanding(direction);
         resolve();
       };
     });
@@ -878,6 +973,11 @@ export async function start(){
   document.querySelector('#guide').addEventListener('keydown',readerAction,true);
   $('#next').onclick=()=>go('next');
   $('#back').onclick=()=>go('back');
+  $('#solid').onclick=()=>{
+    solid=!solid;
+    $('#solid').setAttribute('aria-pressed',String(solid));
+    dirty=true;
+  };
   $('#again').onclick=()=>go('again');
   $('#move').onclick=()=>go('next-move');
   $('#view').onclick=()=>view('step');
@@ -892,10 +992,12 @@ export async function start(){
   scrub.max=t.length;
   scrub.oninput=()=>{interrupt(true);delete place.show;seek(+scrub.value)};
   addEventListener('keydown',e=>{
-    if(e.target.matches('select,input,textarea'))return;
-    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
-      interrupt(true);
-      go(e.key==='ArrowLeft'?'back':'next');
+    if(e.altKey||e.ctrlKey||e.metaKey||e.target.closest('select,input,textarea,dialog,[contenteditable]')||
+       !$('#transfer').hidden)return;
+    const action=e.key==='ArrowLeft'?'back':e.key==='ArrowRight'?'next':e.key===' '?'again':null;
+    if(action){
+      e.preventDefault();
+      if(!e.repeat){interrupt(true);go(action)}
     }
   });
   let x,y;
