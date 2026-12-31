@@ -1,8 +1,11 @@
 import {follow} from "./follow.mjs";
 import {path} from "./channels.mjs";
+import {bowline} from "./bowline.mjs";
+import {clampedBelt} from "./clamped.mjs";
 // Grid order is outer axis first. Preserve the single-axis lerp (including
 // its floating point operation order) for existing recordings.
 export function sampleCable(c,j,Vector3,state) {
+  if(c.bow!==undefined) return bowline(c,j,Vector3,state);
   
   if(c.route){
     const key=c.byAxes.map(a=>j[a]).join();
@@ -43,6 +46,7 @@ export function sampleCable(c,j,Vector3,state) {
 // rest and which points translate. Distance from the first clamp labels
 // the same tooth through all seven wraps, even as the straight runs change.
 export function routedBelt(b,THREE) {
+  if(b.centres) return clampedBelt(b,THREE);
   const g=new THREE.BufferGeometry(), index=[], stations=[[0,.18]];
   for(let t=.3;t<b.length-1.4;t+=2)
     stations.push([t,.18],[t+.3,.83],[t+.95,.83],[t+1.25,.18]);

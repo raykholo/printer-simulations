@@ -1,6 +1,8 @@
+import {delta as paired} from "./arms.mjs";
 // Head coordinates are relative to the saved CAD pose. Parallel rods of a
 // tower have the same vector but different pivots, even at the glass centre.
 export function delta(T, d) {
+  if(d.towers[0].pairs) return paired(T,d);
   const V = T.Vector3, M = T.Matrix4;
   function frame(tangent, z) {
     const y = z.clone().cross(tangent).normalize();

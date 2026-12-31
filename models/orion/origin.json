@@ -1,0 +1,39 @@
+{
+ "kind": "recreation",
+ "maker": "SeeMeCNC",
+ "title": "Recreation of the Orion Delta by SeeMeCNC",
+ "source": "Orion_Delta b9d941266f76f50b008c7c161b50c4f5ea3d7691",
+ "check": {
+  "unchanged_parts": 236,
+  "model_sha256": "e84f6b05cd32538680b2ec38666834cb2a9310f45be6c7bf4f4bb4b7872c98fb",
+  "source_sha256": "fc3c60e64a8f0553ad25eb6f596e7072d8cc32b457050977d821e24f0013e923",
+  "method": "Rebuilt the 237 IGES solids and matched the STEP entities. Verified retained native extents to 0.01 mm. Maximum display extent change 0.0591 mm.",
+  "differences": [
+   {
+    "part": "D1855B1",
+    "what": "Populated RAMBo reconstruction in place of the board envelope",
+    "evidence": "87999 hole frame and RAMBo 1.1b placement table"
+   },
+   {
+    "part": "Fasteners and belts",
+    "what": "Inch seats and belt compression estimated",
+    "evidence": "87999 reference sizes, 87927 rack and 87925 opposing plate"
+   },
+   {
+    "part": "Cables, reel, light and glass",
+    "what": "Added equipment and estimated routing",
+    "evidence": "Orion setup views and connector footprints"
+   },
+   {
+    "part": "Wheel covers, dial caps, bowl and labels",
+    "what": "Display accessories and original lettering",
+    "evidence": "Front appearance and original fluted bowl design"
+   },
+   {
+    "part": "Display meshes",
+    "what": "Rounded to 0.01 mm and simplified for interactive viewing",
+    "evidence": "Compared native and public extents individually"
+   }
+  ]
+ }
+}

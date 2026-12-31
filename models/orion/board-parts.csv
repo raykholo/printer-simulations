@@ -1,0 +1,174 @@
+ref,package,supplier,part_number,shape,author,source,licence
+X18,2X03,not known,not known,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+LED7,CHIP-LED0805,not known,not known,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C6,C0603-ROUND,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C9,C0603-ROUND,TDK,C1608X7R1E103K,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+U2,TQFP100,not known,ATMEGA2560-16AU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C8,C0603-ROUND,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C7,C0603-ROUND,yageo,CC0603JRNPO8BN102,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C1,C0603-ROUND,TDK,C1608C0G1H220J,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C11,C0603-ROUND,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+LED10,CHIP-LED0805,not known,5988140107F,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+LED9,CHIP-LED0805,not known,5988140107F,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X2,PN61729,FCI,61729-0010BLF,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C15,C0603-ROUND,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+LED1,CHIP-LED0805,not known,5988140107F,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C10,C0603-ROUND,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C16,C0603-ROUND,yageo,CC0603ZRY5V6BB105,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+U1,MLF32,Atmega,ATMEGA32U2-MU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X17,2X03,not known,not known,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C13,C0603-ROUND,TDK,C1608C0G1H220J,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C12,C0603-ROUND,TDK,C1608C0G1H220J,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C14,C0603-ROUND,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X8,4POL254,Molex,70543-0038,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C27,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C28,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C29,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C30,153CLV-0605,united chemi-con,emza350ada101mf80g,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C31,C0603,Yageo,CC0603KRX7R7BB224,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R13,R0603,Yageo,RC0603FR-07100KL,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R18,R0603,Bourns,CR0603-J/-000ELF,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X4,4POL254,Molex,70543-0038,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C32,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C33,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C34,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C35,153CLV-0605,united chemi-con,emza350ada101mf80g,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C36,C0603,Yageo,CC0603KRX7R7BB224,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R11,R0603,Yageo,RC0603FR-07100KL,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R12,R0603,Bourns,CR0603-J/-000ELF,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X14,4POL254,Molex,70543-0038,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C37,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C38,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C39,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C40,153CLV-0605,united chemi-con,emza350ada101mf80g,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C41,C0603,Yageo,CC0603KRX7R7BB224,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R16,R0603,Yageo,RC0603FR-07100KL,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R17,R0603,Bourns,CR0603-J/-000ELF,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X6,4POL254,Molex,70543-0038,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C42,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C43,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C44,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C45,153CLV-0605,united chemi-con,emza350ada101mf80g,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C46,C0603,Yageo,CC0603KRX7R7BB224,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R21,R0603,Yageo,RC0603FR-07100KL,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R22,R0603,Bourns,CR0603-J/-000ELF,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X7,4POL254,Molex,70543-0038,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C47,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C48,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C49,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C50,153CLV-0605,united chemi-con,emza350ada101mf80g,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C51,C0603,Yageo,CC0603KRX7R7BB224,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R25,R0603,Yageo,RC0603FR-07100KL,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R26,R0603,Bourns,CR0603-J/-000ELF,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X21,70543-03,Molex,70543-0002,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X22,70543-03,Molex,70543-0002,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X23,70543-03,Molex,70543-0002,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X24,70543-03,Molex,70543-0002,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X25,70543-03,Molex,70543-0002,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X26,70543-03,Molex,70543-0002,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+Q1,SOT669,NXP,"PSMN7R0-60YS,115",redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+Q2,SOT669,NXP,"PSMN7R0-60YS,115",redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+Q3,SOT669,NXP,"PSMN7R0-60YS,115",redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+Q5,SOT669,NXP,"PSMN7R0-60YS,115",redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X27,70543-02,Molex,70543-0001,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X28,70543-02,Molex,70543-0001,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X29,70543-02,Molex,70543-0001,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X30,70543-02,Molex,70543-0001,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X33,MSTBA6,Molex,39532-1006,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+U4,TSSOP24,not known,AD5206BRUZ10,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R30,R0603,panasonic,erj3geyj332v,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C55,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R31,R0603,Panasonic,ERJ3EKF4701V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R32,R0603,Bourns,CG0603MLC-05E,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C57,C0603-ROUND,TDK,C1608C0G1H220J,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C58,C0603-ROUND,TDK,C1608C0G1H220J,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C59,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R33,R0603,Panasonic,ERJ3EKF1001V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R34,R0603,Panasonic,ERJ3EKF1001V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R35,R0603,Panasonic,ERJ3EKF1001V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R36,R0603,Panasonic,ERJ3EKF4701V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R37,R0603,Bourns,CG0603MLC-05E,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C56,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R38,R0603,Panasonic,ERJ3EKF4701V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R39,R0603,Bourns,CG0603MLC-05E,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C64,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X12,2X4,not known,not known,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+LED2,CHIP-LED0805,not known,not known,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R40,R0603,Panasonic,ERJ3EKF1001V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R41,R0603,Panasonic,ERJ3EKF1001V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R42,R0603,Vishay,CRCW060310R0FKEA,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R43,R0603,Yageo,RC0603FR-07100KL,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R44,R0603,Panasonic,ERJ3EKF1002V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R45,R0603,Panasonic,ERJ3EKF1002V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R46,R0603,Panasonic,ERJ3EKF1002V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R47,R0603,Panasonic,ERJ3EKF1002V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R48,R0603,Vishay,CRCW060310R0FKEA,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R49,R0603,Yageo,RC0603FR-07100KL,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+LED3,CHIP-LED0805,not known,not known,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R50,R0603,Panasonic,ERJ3EKF1001V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R51,R0603,Vishay,CRCW060310R0FKEA,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R52,R0603,Yageo,RC0603FR-07100KL,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+LED4,CHIP-LED0805,not known,not known,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R53,R0603,Vishay,CRCW060310R0FKEA,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R54,R0603,Yageo,RC0603FR-07100KL,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+LED5,CHIP-LED0805,not known,not known,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R55,R0603,Panasonic,ERJ3EKF1001V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R56,R0603,Vishay,CRCW060310R0FKEA,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R57,R0603,Yageo,RC0603FR-07100KL,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+LED6,CHIP-LED0805,not known,not known,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R58,R0603,Panasonic,ERJ3EKF1001V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C65,153CLV-0605,united chemi-con,emza350ada101mf80g,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C66,153CLV-0605,united chemi-con,emza350ada101mf80g,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R59,R0603,Yageo,RC0603FR-07100KL,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R60,R0603,Yageo,RC0603FR-07100KL,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R61,R0603,Yageo,RC0603FR-07100KL,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R62,R0603,Yageo,RC0603FR-07100KL,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R63,R0603,Yageo,RC0603FR-07100KL,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X1,70543-02,Molex,70543-0001,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+U3,SOIC127P600X170-9N,Texas Instruments,TPS54332DDA,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C5,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C20,C0603,Murata,GRM1885C1H182JA01D,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C21,C0805,Murata,GRM21BR60J226ME39L,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C22,C0603,TDK,C1608X7R1E103K,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R3,R0603,Panasonic,ERJ3EKF1802V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R5,R0603,Panasonic,ERJ3EKF1802V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R6,R0603,Multicomp,MC0603SAF1053T5E,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R9,R0603,Panasonic,ERJ3EKF1002V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R64,R0603,Vishay,CRCW060353K6FKEA,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X10,70543-04,Molex,70543-0038,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C2,C0805,Kemet,C0805C106K8PACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X15,4POL254,Molex,70543-0038,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X5,70543-02,Molex,70543-0001,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X3,70543-02,Molex,70543-0001,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R27,R0603,Panasonic,ERJ3EKF4701V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R28,R0603,Bourns,CG0603MLC-05E,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C3,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C4,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C17,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C18,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C23,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C24,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R29,R0603,Vishay,CRCW060356R0JNEA,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R65,R0603,Vishay,CRCW060356R0JNEA,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R66,R0603,Vishay,CRCW060356R0JNEA,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R67,R0603,Vishay,CRCW060356R0JNEA,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R68,R0603,Vishay,CRCW060356R0JNEA,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X11,MSTBV10,Molex,39531-1010,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+U5,QFN32TROUND,Allegro,A4982,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+U6,QFN32TROUND,Allegro,A4982,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+U7,QFN32TROUND,Allegro,A4982,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+U8,QFN32TROUND,Allegro,A4982,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+U9,QFN32TROUND,Allegro,A4982,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C25,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C26,C0603-ROUND,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C52,C0603-ROUND,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C53,C0603,TDK,C1608X7R1E103K,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C54,C0603,TDK,C1608X7R1E103K,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C60,C0603,TDK,C1608X7R1E103K,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C61,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+C62,C0603,Kemet,C0603C104K5RACTU,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+X9,70543-02,Molex,70543-0001,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+LED8,CHIP-LED0805,not known,not known,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R69,R0603,Panasonic,ERJ3EKF1001V,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R70,R0603,Vishay,CRCW060310R0FKEA,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
+R71,R0603,Yageo,RC0603FR-07100KL,redrawn,Orion reconstruction,RAMBo 1.1b dimensions,no vendor file included
