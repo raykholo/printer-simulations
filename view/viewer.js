@@ -56,6 +56,7 @@ um?.materials(G,mats);
 const WOOD=mm.wood&&await import("./wood.js"), wooden=WOOD?WOOD.woodMaterials(mm.wood,G):new Map(); for(const [i,k] of wooden) WOOD.woodLook(mats[i],k,mm.wood);
 const SHADE=await import("./shade.js"), FINISH=mm.finishes&&await import("./finish.js"), finishOf=FINISH&&FINISH.finishes(mm.finishes,G), finished=new Map();
 const THREAD=mm.threads&&await import("./thread.js"), threads=(mm.threads||[]).filter(t=>!t.ribbon).map(t=>({...t,is:new RegExp(t.names)}));
+if(mm.rotors||mm.modelOnly) (await import("./rotors.js")).prepare(mm,motion,!!run||!!LIVE);      // turning parts inside one mesh, and parts that only dress the model
 const sets=[...Object.entries(mm.show||{}).map(([k,v])=>[k,v.names&&new RegExp(v.names)]),...(mm.clear?.names?[["~clear",new RegExp(mm.clear.names)]]:[])], groups=new Map(), prim=new Map(), box=new THREE.Box3();
 const artByPart = new Map();
 for (const board of mm.boards || []) {
@@ -72,7 +73,7 @@ for(const p of motion.parts){const own=um?.separate(p)||p.carrier||p.name===mm.k
   const sheet=[], fresh=new Set();
   for(const pr of G.meshes[G.nodes[p.n].mesh].primitives){const id=pr.attributes.POSITION+"|"+pr.attributes.NORMAL+"|"+pr.indices; if(!prim.has(id)) prim.set(id,[arr(pr.attributes.POSITION),arr(pr.attributes.NORMAL),arr(pr.indices)]); const [P,N,I]=prim.get(id), P2=new Float32Array(P.length), N2=new Float32Array(N.length);
     for(let k=0;k<P.length;k+=3){V.fromArray(P,k).applyMatrix4(home).toArray(P2,k); box.expandByPoint(V); seen?.expandByPoint(V); V.fromArray(N,k).applyMatrix3(nm).normalize().toArray(N2,k)} let m=pr.material??0; if(art?.omit.has(m)) continue;
-    const f=finishOf&&!wooden.has(m)?finishOf(p.name,m):-1; if(f>=0){const key=m+"|"+f; if(!finished.has(key)){finished.set(key,mats.push(mats[m].clone())-1); OWN?.surface?.(mats.at(-1),p.name,mm.finishes[f],THREE); FINISH.finishLook(mats.at(-1),mm.finishes[f])} m=finished.get(key)} if(!g.by.has(m)) g.by.set(m,[]); const piece=[P2,N2,art ? art.indices(m,P2,I) : I]; g.by.get(m).push(piece); fresh.add(piece); if(wooden.has(m)) sheet.push(piece)}
+    const f=finishOf&&!wooden.has(m)?finishOf(p.name,m):-1; if(f>=0){const key=m+"|"+f; if(!finished.has(key)){finished.set(key,mats.push(mats[m].clone())-1); OWN?.surface?.(mats.at(-1),p.name,mm.finishes[f],THREE); FINISH.finishLook(mats.at(-1),mm.finishes[f])} m=finished.get(key)} if(!g.by.has(m)) g.by.set(m,[]); const piece=[P2,N2,art ? art.indices(m,P2,I) : p.only ? p.only(P2,I) : I]; g.by.get(m).push(piece); fresh.add(piece); if(wooden.has(m)) sheet.push(piece)}
   if(OWN?.spans) OWN.spans(threads,p.name,g.by,fresh,mats);
   const cut=!OWN?.spans&&threads.find(t=>t.is.test(p.name)); if(cut){const own=[...g.by].map(([m,L])=>[m,L,L.filter(q=>fresh.has(q))]).filter(([,,q])=>q.length), f=THREAD.threadFrame(own.flatMap(([,,q])=>q),cut);
     for(const [m,L,mine] of own){const k=mats.push(mats[m].clone())-1, rest=L.filter(q=>!fresh.has(q)); THREAD.threadLook(mats[k],cut,f); for(const q of mine) q[3]=THREAD.threadCoords(q[0],f); g.by.set(k,mine); if(rest.length) g.by.set(m,rest); else g.by.delete(m)}}

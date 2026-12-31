@@ -47,15 +47,15 @@
    "deg_per_mm": 11.25
   },
   "e": {
-   "deg_per_mm": 1,
+   "deg_per_mm": 47.25,
    "limits": [
     0,
-    360
+    50
    ],
    "zero": 0,
    "sign": 1,
    "start": 0,
-   "label": "Extruder shaft (degrees)"
+   "label": "Filament"
   }
  },
  "nozzle": [
@@ -184,7 +184,8 @@
   },
   "Octopus print": {
    "names": "^Octopus ",
-   "on": true
+   "on": true,
+   "modelOnly": true
   }
  },
  "chains": [
@@ -4024,5 +4025,318 @@
    "names": "^(Plug|Tie|Ferrite|Shrink|Supply|Reel|Rocker tab) ",
    "kind": "plastic"
   }
- ]
+ ],
+ "screens": [
+  {
+   "name": "lcd",
+   "part": "LCD blue",
+   "corners": [
+    [
+     -95.74,
+     -277.27,
+     327.38
+    ],
+    [
+     -24.74,
+     -277.27,
+     327.38
+    ],
+    [
+     -24.74,
+     -277.27,
+     287.38
+    ],
+    [
+     -95.74,
+     -277.27,
+     287.38
+    ]
+   ],
+   "on": "#f0f6ff",
+   "off": "#3a22d8",
+   "colourSource": "assumed, near the model's own idle picture",
+   "dot": 0.92,
+   "brightness": 1
+  }
+ ],
+ "lamps": [
+  {
+   "part": "Einsy LED1 body 2",
+   "at": [
+    -373.3116,
+    -245.665,
+    63.907
+   ],
+   "up": [
+    -1,
+    0,
+    0
+   ],
+   "size": [
+    0.3,
+    1.524,
+    1.27
+   ],
+   "colour": "#ffc21a",
+   "signal": "ACTIVE",
+   "rest": 0
+  },
+  {
+   "part": "Einsy LED2 body 2",
+   "at": [
+    -373.3116,
+    -178.482,
+    97.816
+   ],
+   "up": [
+    -1,
+    0,
+    0
+   ],
+   "size": [
+    0.3,
+    1.524,
+    1.27
+   ],
+   "colour": "#ff4320",
+   "signal": "HEAT-0",
+   "rest": 0
+  },
+  {
+   "part": "Einsy LED3 body 2",
+   "at": [
+    -373.3116,
+    -175.053,
+    78.131
+   ],
+   "up": [
+    -1,
+    0,
+    0
+   ],
+   "size": [
+    0.3,
+    1.524,
+    1.27
+   ],
+   "colour": "#ff4320",
+   "signal": "FAN-1",
+   "rest": 0
+  },
+  {
+   "part": "Einsy LED4 body 2",
+   "at": [
+    -373.3116,
+    -224.132,
+    70.143
+   ],
+   "up": [
+    -1,
+    0,
+    0
+   ],
+   "size": [
+    0.3,
+    1.27,
+    1.524
+   ],
+   "colour": "#ffc21a",
+   "signal": "TXL",
+   "rest": 0
+  },
+  {
+   "part": "Einsy LED5 body 2",
+   "at": [
+    -373.3116,
+    -174.164,
+    80.9758
+   ],
+   "up": [
+    -1,
+    0,
+    0
+   ],
+   "size": [
+    0.3,
+    1.27,
+    1.524
+   ],
+   "colour": "#ff4320",
+   "signal": "FAN-0",
+   "rest": 0
+  },
+  {
+   "part": "Einsy LED6 body 2",
+   "at": [
+    -373.3116,
+    -160.1686,
+    64.2626
+   ],
+   "up": [
+    -1,
+    0,
+    0
+   ],
+   "size": [
+    0.3,
+    1.524,
+    1.27
+   ],
+   "colour": "#ff4320",
+   "signal": "BED-HEAT",
+   "rest": 0
+  },
+  {
+   "part": "Einsy LED7 body 2",
+   "at": [
+    -373.3116,
+    -245.665,
+    65.939
+   ],
+   "up": [
+    -1,
+    0,
+    0
+   ],
+   "size": [
+    0.3,
+    1.524,
+    1.27
+   ],
+   "colour": "#4fe06a",
+   "signal": "power",
+   "rest": 1,
+   "always": true
+  },
+  {
+   "part": "Einsy LED10 body 2",
+   "at": [
+    -373.3116,
+    -224.157,
+    73.843
+   ],
+   "up": [
+    -1,
+    0,
+    0
+   ],
+   "size": [
+    0.3,
+    1.27,
+    1.524
+   ],
+   "colour": "#ffc21a",
+   "signal": "RXL",
+   "rest": 0
+  }
+ ],
+ "fans": {
+  "part": {
+   "by": "fan-part",
+   "label": "Part cooling"
+  },
+  "case": {
+   "by": "fan-case",
+   "label": "Electronics"
+  },
+  "heatsink": {
+   "by": "fan-heatsink",
+   "label": "Hot end",
+   "always": true
+  }
+ },
+ "spinFans": true,
+ "heaters": {
+  "extruder": {
+   "label": "Nozzle",
+   "max": 305
+  },
+  "bed": {
+   "label": "Bed",
+   "max": 150
+  }
+ },
+ "switchAxes": [
+  "x",
+  "y",
+  "z",
+  "washer"
+ ],
+ "rotors": [
+  {
+   "part": "aero033",
+   "by": "fan-part",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "at": [
+    -131.89,
+    -165.705,
+    260.64
+   ]
+  },
+  {
+   "part": "frame104",
+   "by": "fan-case",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "at": [
+    -423.47,
+    -202.06,
+    77.97
+   ],
+   "radius": 37.8
+  },
+  {
+   "part": "aero009",
+   "by": "fan-heatsink",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "at": [
+    -195.535,
+    -130.285,
+    268.04
+   ],
+   "radius": 18.7
+  },
+  {
+   "part": "aero021",
+   "by": "e",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "at": [
+    -162.24,
+    -132.557,
+    264.441
+   ],
+   "rate": 1
+  },
+  {
+   "part": "aero031",
+   "by": "e",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "at": [
+    -164.74,
+    -117,
+    280
+   ],
+   "rate": -0.3333333
+  }
+ ],
+ "modelOnly": "^(Octopus |LCD idle text$)"
 }

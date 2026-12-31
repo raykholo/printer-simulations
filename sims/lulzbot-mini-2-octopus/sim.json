@@ -1,0 +1,11 @@
+{
+ "title": "Octopus on a LulzBot Mini 2",
+ "model": "lulzbot-mini-2",
+ "about": "LulzBot's own Marlin 1.1.9.16 prints LulzBot's octopus from an SD card on a simulated Einsy Retro. X and Y have no switches: the motor drivers feel the end of the axis. The nozzle wipes itself and then touches four washers to find the bed. Octopus (OctopusRev06) by Aleph Objects, derived from work by yeoldebrian, CC BY-SA 4.0.",
+ "start": 0,
+ "colour": "#b7d331",
+ "body": "Arms",
+ "chapters": [
+  ["Head", 8]
+ ]
+}

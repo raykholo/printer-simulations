@@ -1,5 +1,6 @@
 {
  "simulations": [
+  {"sim": "lulzbot-mini-2-octopus", "title": "Octopus on a LulzBot Mini 2", "printer": "LulzBot Mini 2", "firmware": "LulzBot's own Marlin", "board": "its Einsy Retro", "length": "45 min print of LulzBot's octopus", "covers": true, "card_at": 2400, "by": "Aleph Objects and yeoldebrian, CC BY-SA 4.0"},
   {"sim":"ultimaker-original-benchy","title":"3DBenchy on an Ultimaker Original","printer":"Ultimaker Original","firmware":"Ultimaker's own Marlin","board":"its Arduino Mega","length":"58 min print of 3DBenchy","by":"Creative Tools and NTI Group"},
   {"sim": "thing-o-matic-benchy", "title": "3DBenchy on a MakerBot Thing-O-Matic", "printer": "MakerBot Thing-O-Matic", "firmware": "MakerBot's own firmware", "board": "its two Gen4 processors", "length": "36 min print, then the belt carries it out", "card_at": 2061, "covers": true, "by": "Creative Tools and NTI Group"},
   {"sim": "dice-benchy", "title": "3DBenchy on DICE", "printer": "DICE by René Jurack", "firmware": "René Jurack's own Smoothieware", "board": "a Cohesion3D Mini", "length": "57 min print", "card_at": 2500, "covers": true, "by": "Creative Tools and NTI Group"},
