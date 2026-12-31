@@ -154,3 +154,5 @@ heater name follows its duty when the run has no separate LED track.
 ## Links
 
 Share `sims/NAME/` or `models/NAME/`, with `?t=SECONDS` for a moment: each of those pages has its own preview picture. `view/?sim=NAME` goes on to that page by itself; only a page inside another page (`&embed=1`) stays there. Every new simulation or model needs its own `card.jpg` from `tools/cards.mjs`; `tools/pages.py` stops without one.
+
+`machine.siblings` {key: title}: a menu under the title to switch between versions of one printer. `machine.ultimaker` loads `view/ultimaker/`: belts whose own teeth run round, clips that follow the head's sleeve, the vase and spool of the Ultimaker 2 family; cable samples come from `lines.bin.gz`.

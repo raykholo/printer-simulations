@@ -19,6 +19,8 @@ const fail=m=>{$("#load").hidden=false; $("#what").textContent=m; $("#load div")
 let got=0; async function packed(u,kind){const r=await fetch(u,{cache:"no-cache"}); if(!r.ok) fail(`Could not load ${u.split("/").slice(-2).join("/")} (${r.status}).`); const b=await new Response(r.body.pipeThrough(new DecompressionStream("gzip")))[kind](); $("#load i").style.width=(got+=33)+"%"; return b}
 const meta=LIVE||(simName?await fetch(`../sims/${simName}/sim.json`,{cache:"no-cache"}).then(r=>r.ok?r.json():fail("There is no simulation with this name.")):{model:word(q.get("model")||PAGE.model)}); if(!meta.model) fail("This address names no simulation. Go back to the list and pick one.");
 const base=`../models/${meta.model}/`, motion=await fetch(base+"motion.json",{cache:"no-cache"}).then(r=>r.ok?r.json():fail("There is no model with this name.")), mm=motion.machine, AX=mm.axes, manual=!simName&&!LIVE, available=!embed&&!LIVE&&meta.model==="printrbot-play", XYZ=["x","y","z"].filter(a=>AX[a]), HEAD=mm.head||["x","z"], BED=XYZ.filter(a=>!HEAD.includes(a));      // the axes that move the nozzle; the others move the bed
+if(mm.ultimaker) await (await import("./ultimaker/cable-lines.mjs")).unpackLines(motion,await fetch(base+"lines.bin.gz",{cache:"no-cache"}));
+if(mm.siblings){const box=document.createElement("label"), pick=document.createElement("select"); box.className="siblings"; box.append("Model ",pick); for(const [k,t] of Object.entries(mm.siblings)) pick.add(new Option(t,k,false,k===meta.model)); pick.onchange=()=>location.assign("../view/?model="+pick.value); $("#title").after(box);}
 const delta=mm.delta&&(await import("./delta.js")).delta(THREE,mm.delta);      // three towers and tilting rods
 const [glb,run,gtext]=await Promise.all([packed(base+"model.glb.gz","arrayBuffer").then(b=>new Uint8Array(b)),simName?packed(`../sims/${simName}/run.json.gz`,"json"):null,simName?packed(`../sims/${simName}/print.gcode.gz`,"text"):null]);
 // Tool offsets are in G-code coordinates, relative to the reference tip.
@@ -48,6 +50,8 @@ S.add(new THREE.HemisphereLight(0xffffff,0x8a8f99,.55)); for(const [x,y,z,i] of 
 const dv=new DataView(glb.buffer), jl=dv.getUint32(12,true), G=JSON.parse(new TextDecoder().decode(glb.subarray(20,20+jl))), B0=28+jl;
 const arr=attributeReader(glb,G,B0);
 const mats=G.materials.map(m=>{const p=m.pbrMetallicRoughness||{}, c=p.baseColorFactor||[.6,.6,.6,1]; return new THREE.MeshStandardMaterial({color:new THREE.Color(c[0],c[1],c[2]),metalness:Math.min(.75,p.metallicFactor??0),roughness:clamp(p.roughnessFactor??.6,.32,.9),transparent:c[3]<1,opacity:c[3],side:THREE.DoubleSide,...(c[3]<1&&{polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1})})});      // glass that lies on a plate wins over the plate's top
+const um=mm.ultimaker?(await import("./ultimaker/ultimaker.mjs")).family(THREE,mm):null;
+um?.materials(G,mats);
 const WOOD=mm.wood&&await import("./wood.js"), wooden=WOOD?WOOD.woodMaterials(mm.wood,G):new Map(); for(const [i,k] of wooden) WOOD.woodLook(mats[i],k,mm.wood);
 const SHADE=await import("./shade.js"), FINISH=mm.finishes&&await import("./finish.js"), finishOf=FINISH&&FINISH.finishes(mm.finishes,G), finished=new Map();
 const THREAD=mm.threads&&await import("./thread.js"), threads=(mm.threads||[]).filter(t=>!t.ribbon).map(t=>({...t,is:new RegExp(t.names)}));
@@ -60,7 +64,7 @@ for (const board of mm.boards || []) {
 }
 const looked=new Set(Object.values(mm.views||{}).map(v=>v.part)), boxes={};
 if(!mm.switches) for(const p of motion.parts){if(p.spin?.by==="lever") p.spin.by="lever0"; if(p.button) p.button=0}      // a file from before both switches moved
-for(const p of motion.parts){const own=p.carrier||p.name===mm.knob?.part||p.spin||p.button!==undefined||(mm.belts||[]).some(b=>b.name===p.name), vis=sets.filter(([k,r])=>p.show&&k!=="~clear"?p.show.includes(k):r?.test(p.name)).map(([k])=>k).join(), key=p.arm!=null?"arm"+p.arm+"|"+vis:own?"p"+p.n:p.slide.join("+")+"|"+vis; let g=groups.get(key); if(!g) groups.set(key,g={...p,names:[],vis,by:new Map()}); g.names.push(p.name);
+for(const p of motion.parts){const own=um?.separate(p)||p.carrier||p.name===mm.knob?.part||p.spin||p.button!==undefined||(mm.belts||[]).some(b=>b.name===p.name), vis=sets.filter(([k,r])=>p.show&&k!=="~clear"?p.show.includes(k):r?.test(p.name)).map(([k])=>k).join(), key=p.arm!=null?"arm"+p.arm+"|"+vis:own?"p"+p.n:p.slide.join("+")+"|"+vis; let g=groups.get(key); if(!g) groups.set(key,g={...p,names:[],vis,by:new Map()}); g.names.push(p.name);
   const art = artByPart.get(p.name);
   if (art) (g.art ||= []).push(art.group);
   const seen=looked.has(p.name)?(boxes[p.name]??=new THREE.Box3()):null, home=new THREE.Matrix4().fromArray(p.m), nm=new THREE.Matrix3().getNormalMatrix(home), V=new THREE.Vector3();
@@ -75,7 +79,7 @@ const moving=[], everything=[];
 for(const g of groups.values()){const o=new THREE.Group(); o.matrixAutoUpdate=false; for(const [m,L] of g.by){let np=0,ni=0; for(const [P,,I] of L){np+=P.length; ni+=I.length} const P=new Float32Array(np), N=new Float32Array(np), I=new Uint32Array(ni), Q=L[0][3]&&new Float32Array(np); let a=0,b=0; for(const [p,n,i,q] of L){P.set(p,a); N.set(n,a); if(Q) Q.set(q,a); for(let k=0;k<i.length;k++) I[b+k]=i[k]+a/3; a+=p.length; b+=i.length}
     const e=new THREE.BufferGeometry(); e.setAttribute("position",new THREE.BufferAttribute(P,3)); e.setAttribute("normal",new THREE.BufferAttribute(N,3)); if(Q) e.setAttribute("grain",new THREE.BufferAttribute(Q,3)); e.setIndex(new THREE.BufferAttribute(I,1)); o.add(new THREE.Mesh(e,mats[m]))}
   for (const layer of g.art || []) o.add(layer);
-  S.add(o); everything.push({o,vis:g.vis.split(",").filter(Boolean),names:g.names}); if(g.carrier||g.arm!=null||g.slide.length||g.spin||g.button!==undefined) moving.push({o,arm:g.arm,name:g.name,names:g.names,slide:g.slide,button:g.button,by:g.spin?.by,rate:g.spin?.rate,also:Object.entries(g.spin?.also||{}),u:g.spin&&new THREE.Vector3(...g.spin.axis),c:g.spin&&new THREE.Vector3(...g.spin.at)})}
+  if(um)g.clipObject=o; S.add(o); everything.push({o,vis:g.vis.split(",").filter(Boolean),names:g.names}); if(g.carrier||g.arm!=null||g.slide.length||g.spin||g.button!==undefined) moving.push({o,arm:g.arm,name:g.name,names:g.names,slide:g.slide,button:g.button,by:g.spin?.by,rate:g.spin?.rate,also:Object.entries(g.spin?.also||{}),u:g.spin&&new THREE.Vector3(...g.spin.axis),c:g.spin&&new THREE.Vector3(...g.spin.at)})}
 prim.clear();
 const roll=carriers(THREE,mm.chains||[],moving);
 // a lead above the machine counts for the camera too, in every place of both its axes
@@ -90,7 +94,7 @@ const routed=(mm.routedBelts||[]).map(b=>{
 // a belt with "phases" has its real teeth in the mesh: teeth.mjs moves them
 const toothed=(mm.belts||[]).filter(b=>b.phases), DRIVE=toothed.length&&await import("./teeth.mjs"), drives=toothed.map(b=>DRIVE.makeDrive(b,everything.find(e=>e.names[0]===b.name)?.o,arr));
 const belts=(mm.belts||[]).filter(b=>!b.phases).map(b=>{const g=everything.find(e=>e.names[0]===b.name); if(!g) return null; const u={shift:{value:0}}, L=[]; for(const m of g.o.children){const P=m.geometry.attributes.position, I=[]; for(let i=0;i<P.count;i++){const v=P.array[i*3+b.along]; if((b.only==null||P.array[i*3+b.across]>b.only)&&b.ends.some(([lo,hi])=>v>=lo&&v<=hi)) I.push([i*3+b.along,v])} m.frustumCulled=false; L.push({P,I});
-   const c="xyz"[b.along], q="xyz"[b.across]; m.material=m.material.clone(); const frame=b.frame?"mat3("+b.frame.map(x=>x.toFixed(8)).join(",")+")*":""; if(b.frame) m.material.customProgramCacheKey=()=>JSON.stringify(b); m.material.onBeforeCompile=s=>{s.uniforms.shift=u.shift; s.vertexShader="varying vec3 vAt,vN0;\n"+s.vertexShader.replace("#include <begin_vertex>","#include <begin_vertex>\nvAt="+frame+"position; vN0="+frame+"normal;"); s.fragmentShader="varying vec3 vAt,vN0; uniform float shift;\n"+s.fragmentShader.replace("#include <color_fragment>",`#include <color_fragment>
+   const c="xyz"[b.along], q="xyz"[b.across]; m.material=m.material.clone(); const frame=b.frame?"mat3("+b.frame.map(x=>x.toFixed(8)).join(",")+")*":""; m.material.customProgramCacheKey=()=>JSON.stringify(b); m.material.onBeforeCompile=s=>{s.uniforms.shift=u.shift; s.vertexShader="varying vec3 vAt,vN0;\n"+s.vertexShader.replace("#include <begin_vertex>","#include <begin_vertex>\nvAt="+frame+"position; vN0="+frame+"normal;"); s.fragmentShader="varying vec3 vAt,vN0; uniform float shift;\n"+s.fragmentShader.replace("#include <color_fragment>",`#include <color_fragment>
     float run=vAt.${c}+((vAt.${q}>${b.back[0].toFixed(1)}&&vAt.${q}<${b.back[1].toFixed(1)})?shift:-shift), blur=fwidth(vAt.${c})*1.2, tooth=smoothstep(-.25-blur,.25+blur,sin(run*${(2*Math.PI/(b.pitch||2)).toFixed(8)})); float back=step(.5,vN0.${q}*sign(vAt.${q}-(${b.middle.toFixed(1)})));
     diffuseColor.rgb*=mix(1.,mix(.55,3.2,tooth),(1.-back)*clamp(1.6-blur,0.,1.));`)}}
   return {b,L,u,was:0}}).filter(Boolean);
@@ -120,7 +124,7 @@ let floorShade;      // the soft shade under the machine, gone when the machine 
 const joint=(a,p)=>AX[a].zero+AX[a].sign*p, back=(a,j)=>(j-AX[a].zero)/AX[a].sign, dir={}; for(const a in AX) if(AX[a].dir) dir[a]=new THREE.Vector3(...AX[a].dir);
 const off=new THREE.Vector3(), M1=new THREE.Matrix4(), fanAngle={}, SW=mm.switches||(mm.lever?[{axis:"x",...mm.lever,press:mm.button}]:[]), swv={}
 // ---------- cables that bend: SolidCraft's own shapes at some places of the axis, and between them a blend
-const cables=(motion.cables||[]).map(c=>{c.channels=motion.channels; const n=c.route?sampleCable(c,{x:0,y:0,z:0},THREE.Vector3,{}).length:(c.grid?c.lines[0][0]:c.lines[0]).length, K=12, g=new THREE.BufferGeometry(), I=[]; for(let i=0;i<n-1;i++) for(let k=0;k<K;k++){const a=i*K+k, b=i*K+(k+1)%K; I.push(a,b,b+K,a,b+K,a+K)}
+const cables=(um?um.routes(motion.cables):motion.cables||[]).map(c=>{c.channels=motion.channels; const n=c.route?sampleCable(c,{x:0,y:0,z:0},THREE.Vector3,{}).length:(c.grid?c.lines[0][0]:c.lines[0]).length, K=um?64:12, g=new THREE.BufferGeometry(), I=[]; for(let i=0;i<n-1;i++) for(let k=0;k<K;k++){const a=i*K+k, b=i*K+(k+1)%K; I.push(a,b,b+K,a,b+K,a+K)}
   for(const s of ["position","normal"]) g.setAttribute(s,new THREE.BufferAttribute(new Float32Array(n*K*3),3)); g.setIndex(I); const mesh=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:c.colour,roughness:.75,side:THREE.DoubleSide})), o=new THREE.Group(); if(c.stripe){
     const rgb=new Float32Array(n*K*3);
     for(let i=0;i<n*K;i++) rgb.set(i%K<4?[.92,.68,.02]:[.01,.29,.07],3*i);
@@ -128,22 +132,24 @@ const cables=(motion.cables||[]).map(c=>{c.channels=motion.channels; const n=c.r
     mesh.material.color.set(0xffffff); mesh.material.vertexColors=true;
   }
   mesh.frustumCulled=false; o.matrixAutoUpdate=false; o.add(mesh); S.add(o);
+  um?.finish(c,mesh,n,K);
   everything.push({o,vis:sets.filter(([,r])=>r?.test(c.name)).map(([k])=>k),names:[c.name]}); return {c,o,g,n,K,was:null}});
 function bend(j){for(const L of cables){const {c,o,g,n,K}=L; off.set(0,0,0); for(const a of c.slide) off.addScaledVector(dir[a],j[a]); o.matrix.makeTranslation(off.x,off.y,off.z); o.matrixWorldNeedsUpdate=true;
   const P=sampleCable(c,j,THREE.Vector3,L);
-  if(!P) continue;
+  if(!P) continue; if(um)L.points=P;
   const X=g.attributes.position.array, N=g.attributes.normal.array;
   const t=new THREE.Vector3(), u=new THREE.Vector3(), w=new THREE.Vector3(); t.subVectors(P[1],P[0]).normalize(); u.set(Math.abs(t.x)<.8?1:0,Math.abs(t.x)<.8?0:1,0);
   for(let k=0,m=0;k<n;k++){t.subVectors(P[Math.min(n-1,k+1)],P[Math.max(0,k-1)]).normalize(); u.addScaledVector(t,-u.dot(t)).normalize(); w.crossVectors(t,u); for(let q=0;q<K;q++,m+=3){const a=q/K*2*Math.PI, x=Math.cos(a), y=Math.sin(a); for(const [d,e] of [[0,"x"],[1,"y"],[2,"z"]]){N[m+d]=u[e]*x+w[e]*y; X[m+d]=P[k][e]+c.radius*N[m+d]}}}
   g.attributes.position.needsUpdate=g.attributes.normal.needsUpdate=true}}
 const sleeve=mm.sleeve&&(await import("./sleeve.mjs")).headSleeve(THREE,S,everything,G,arr,mm.sleeve), taped=mm.tape&&(await import("./tape.mjs")).harness(THREE,cables,S,everything,mm.tape);
+const updateUM=um?.setup(S,everything,groups);
 function pose(P){const j={}; for(const a of XYZ) j[a]=joint(a,P[a]); SW.forEach((w,i)=>{const a=swv["lever"+i]=clamp(w.per_mm*j[w.axis]+w.offset,0,w.max); swv["b"+i]=clamp(w.press.per_deg*a+w.press.offset,0,w.press.max)});
-  const turn={e:AX.e?P.e*AX.e.deg_per_mm:0,...swv,...fanAngle}; for(const a of XYZ) turn[a]=j[a]*(AX[a].deg_per_mm||0); for(const {axis} of feeds) turn[axis]=P[axis]*(AX[axis]||AX.e).deg_per_mm;
+  const turn={feeler:um?.follower(j.y),e:AX.e?P.e*AX.e.deg_per_mm:0,...swv,...fanAngle}; for(const a of XYZ) turn[a]=j[a]*(AX[a].deg_per_mm||0); for(const {axis} of feeds) turn[axis]=P[axis]*(AX[axis]||AX.e).deg_per_mm;
   if(AX.b?.conveyor) turn.b=(P.b||0)*AX.b.deg_per_mm;
   const arms=delta?.solve(j,turn);
   for(const p of moving){off.set(0,0,0); for(const a of p.slide) off.addScaledVector(dir[a],j[a]); if(p.button!==undefined) off.addScaledVector(new THREE.Vector3(...SW[p.button].press.dir),swv["b"+p.button]); const m=p.o.matrix;
     if(p.arm!=null) m.copy(arms[p.arm]); else if(p.u){let w=(turn[p.by]||0)*p.rate; for(const [a,k] of p.also) w+=turn[a]*k; m.makeRotationAxis(p.u,w*Math.PI/180); const c=p.c.clone().applyMatrix4(m); m.setPosition(off.x+p.c.x-c.x,off.y+p.c.y-c.y,off.z+p.c.z-c.z)} else m.makeTranslation(off.x,off.y,off.z); p.o.matrixWorldNeedsUpdate=true}
-  roll(j); if(cables.length) bend(j); if(belts.length) run2(j); for(const d of drives) d.update(j); taped?.(); sleeve?.(j); for(const belt of routed) belt.update(j);
+  roll(j); if(cables.length) bend(j); updateUM?.(j,cables); if(belts.length) run2(j); for(const d of drives) d.update(j); taped?.(); sleeve?.(j); for(const belt of routed) belt.update(j);
   off.set(0,0,0); for(const a of BED) off.addScaledVector(dir[a],j[a]);
   if(meta.conveyor?.ramp&&P.b>0) carry(P.b); else {if(meta.conveyor) off.addScaledVector(dir.y,-(P.b||0)); bed.matrix.makeTranslation(off.x,off.y,off.z)} bed.matrixWorldNeedsUpdate=true; return j}
 // a conveyor carries the part over its front roller and down the slope behind it: sim.json conveyor.ramp {axle:[y,z], lift:[from,to,mm], tip:[from,to], angle, out}, all in mm of belt travel
@@ -319,7 +325,7 @@ for(const {c} of cables) if(c.grid) {
 }
 const mid=box.getCenter(new THREE.Vector3()), size=box.getSize(new THREE.Vector3()), dist=(v="Whole printer")=>{const d=new THREE.Vector3(...VIEWS[v]).normalize(), u=new THREE.Vector3(0,0,1).addScaledVector(d,-d.z).normalize(), w=u.clone().cross(d), f=Math.tan(cam.fov*Math.PI/360)*.9, c=new THREE.Vector3(); let L=0; for(let i=0;i<8;i++){c.set(i&1?1:-1,i&2?1:-1,i&4?1:-1).multiply(size).multiplyScalar(.5); L=Math.max(L,c.dot(d)+Math.max(Math.abs(c.dot(u))/f,Math.abs(c.dot(w))/f/cam.aspect))} return L}; let chase=false, fly=null; const tipV=new THREE.Vector3(), tip0=new THREE.Vector3();
 const goto=(d,at,l,now)=>{const p=at.clone().addScaledVector(d.clone().normalize(),l); if(now||matchMedia("(prefers-reduced-motion:reduce)").matches){cam.position.copy(p); ctl.target.copy(at)} else fly={p0:cam.position.clone(),t0:ctl.target.clone(),p,t:at.clone(),k:0}};
-const VIEWS={"Whole printer":[.42,-1,.36],"Front":[0,-1,.06],"Side":[1,-.02,.08],"Top":[.001,-.05,1]}; {const f=(mm.front||0)*Math.PI/180; for(const v of Object.values(VIEWS)) [v[0],v[1]]=[v[0]*Math.cos(f)-v[1]*Math.sin(f),v[0]*Math.sin(f)+v[1]*Math.cos(f)]} ctl.maxDistance=Math.max(2500,size.length()*4); cam.far=ctl.maxDistance*2.5; for(const k in VIEWS){const b=el(`<button title="${k}">${k.split(" ")[0]}</button>`); b.onclick=()=>{chase=false; nz.setAttribute("aria-pressed",false); goto(new THREE.Vector3(...VIEWS[k]),mid,dist(k))}; $("#views").append(b)}
+const VIEWS={"Whole printer":mm.ultimaker?[-.32,-1,.07]:[.42,-1,.36],"Front":[0,-1,.06],"Side":[1,-.02,.08],"Top":[.001,-.05,1]}; {const f=(mm.front||0)*Math.PI/180; for(const v of Object.values(VIEWS)) [v[0],v[1]]=[v[0]*Math.cos(f)-v[1]*Math.sin(f),v[0]*Math.sin(f)+v[1]*Math.cos(f)]} ctl.maxDistance=Math.max(2500,size.length()*4); cam.far=ctl.maxDistance*2.5; for(const k in VIEWS){const b=el(`<button title="${k}">${k.split(" ")[0]}</button>`); b.onclick=()=>{chase=false; nz.setAttribute("aria-pressed",false); goto(new THREE.Vector3(...VIEWS[k]),mid,dist(k))}; $("#views").append(b)}
 const nz=el(`<button class="check" aria-pressed="false" title="The camera travels with it">${esc(mm.follow||"Follow nozzle")}</button>`); nz.onclick=()=>{chase=!chase; nz.setAttribute("aria-pressed",chase); if(chase){tip0.copy(tipV); goto(new THREE.Vector3(1,-.62,.34).applyAxisAngle(cam.up,(mm.front||0)*Math.PI/180),tipV,200)} else {fly=null; touched=true}}; $("#hint").textContent=(matchMedia("(pointer:coarse)").matches?"One finger turns, two fingers move and zoom.":"Two fingers move, Shift and two fingers turn, pinch zooms. With a mouse: drag turns, middle button moves, wheel zooms.");
 // a view of one part, such as the control board under the base; it can put away what covers the part
 for(const [k,v] of Object.entries(mm.views||{})){const B=boxes[v.part]; if(!B) continue; const b=el(`<button>${esc(k)}</button>`), c=B.getCenter(new THREE.Vector3()), l=B.getSize(new THREE.Vector3()).length()/2; b.onclick=()=>{chase=false; nz.setAttribute("aria-pressed",false); for(const h of v.hide||[]) showing(h,false); goto(new THREE.Vector3(...v.dir),c,l/Math.sin(cam.fov*Math.PI/360)/Math.min(1,cam.aspect)*(v.back||.8))}; $("#views").append(b)}

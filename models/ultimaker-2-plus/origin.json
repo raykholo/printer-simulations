@@ -1,0 +1,39 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the Ultimaker 2+ by Ultimaker",
+ "name": "Ultimaker 2+",
+ "maker": "Ultimaker",
+ "source": "https://github.com/Ultimaker/Ultimaker2ExtendedPlus/tree/2c9bd49dd562e6d5974d0ed5b4fb57d2ee41cb5e",
+ "check": {
+  "unchanged_parts": 291,
+  "source_sha256": "8e50a092a2af6d1a0a8d27e731d62c36ea0f320683438caee7ac5007c89849e3",
+  "model_sha256": "ca38b71d41d49123f5ab66b809e5897cc72c7e917221787c8a78666b6b3be2fa",
+  "method": "Active embedded assembly STEP indices with a surviving body, rigid offset and no later feature participant. Separate imports and shared copies excluded.",
+  "differences": [
+   {
+    "part": "Frame",
+    "what": "1230, 1232, 1233, 1273 and 1169-E. Derived 1231 perimeter with 2211-H apertures.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Drive",
+    "what": "1159-B2P-D dimensions, separate shaft and cosmetic thread.",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Installed details",
+    "what": "Clips, springs, switch, wire dressing, LEDs, fan terminations and graphics include estimates.",
+    "evidence": "guesses.csv"
+   },
+   {
+    "part": "Graphics",
+    "what": "Logos and circuit artwork omitted.",
+    "evidence": "CREDITS.md"
+   }
+  ],
+  "on": "2026-12-31",
+  "native_sha256": "866412a73e35614b4c096222a8fa85243d5e79f4c94a860e59c66e5d52bae3a6",
+  "bought_parts_replaced": 106,
+  "replacement_basis": "Native screw occurrences. Other approximations listed separately."
+ }
+}

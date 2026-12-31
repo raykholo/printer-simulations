@@ -1,0 +1,34 @@
+{
+ "kind": "recreation",
+ "name": "Ultimaker 2 Extended+",
+ "maker": "Ultimaker",
+ "source": "https://github.com/Ultimaker/Ultimaker2ExtendedPlus/tree/2c9bd49dd562e6d5974d0ed5b4fb57d2ee41cb5e",
+ "title": "Recreation of the Ultimaker 2 Extended+ by Ultimaker",
+ "check": {
+  "unchanged_parts": 320,
+  "method": "Active embedded assembly STEP indices with a surviving body, rigid offset and no later feature participant. Separate imports and shared copies excluded.",
+  "differences": [
+   {
+    "part": "Assembly",
+    "what": "Estimated harness. Belt teeth follow pitch on straight runs. 223 x 223 x 305 mm. Y feeler estimated. Park bed low before showing vase. See layers.csv for clip exclusions.",
+    "evidence": "FAMILY.md"
+   },
+   {
+    "part": "Fan leads",
+    "what": "Six estimated tinned ends on 126–128.",
+    "evidence": "guesses.csv"
+   },
+   {
+    "part": "Graphics",
+    "what": "Logos and circuit artwork omitted.",
+    "evidence": "CREDITS.md"
+   }
+  ],
+  "model_sha256": "357887f4b59ff2cfbca5d2c8ae6f62ea54190c25e05c22d390e44bfc01f47b81",
+  "source_sha256": "8e50a092a2af6d1a0a8d27e731d62c36ea0f320683438caee7ac5007c89849e3",
+  "on": "2026-12-31",
+  "native_sha256": "4687b8b6b96cd5320a92de654db173f8f4ff4f3c42a625b493bed3e1a49d3393",
+  "bought_parts_replaced": 106,
+  "replacement_basis": "Native screw occurrences. Other approximations listed separately."
+ }
+}

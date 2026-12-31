@@ -22,6 +22,8 @@
   {"model": "mendelmax", "title": "MendelMax 1.0", "about": "The Mendel with an aluminium frame, move X, Y and Z by hand"},
   {"model": "orca-v0-2", "title": "ORCA 0.2", "about": "Mendel-parts' printer of 2011, move X, Y and Z by hand", "covers": true},
   {"model": "orion", "title": "SeeMeCNC Orion Delta", "about": "A small delta printer of 2013, move X, Y and Z by hand", "covers": true},
+  {"model": "ultimaker-2-plus", "title": "Ultimaker 2+", "about": "Ultimaker's printer of 2016, move X, Y and Z by hand", "covers": true},
+  {"model": "ultimaker-2-ext-plus", "title": "Ultimaker 2 Extended+", "about": "The taller Ultimaker 2+ of 2016, move X, Y and Z by hand", "covers": true},
   {"model": "lulzbot-mini-2", "title": "LulzBot Mini 2", "about": "Move X, Y and Z by hand, with every wire and cable chain", "covers": true},
   {"model": "e3d-toolchanger", "title": "E3D ToolChanger", "about": "CoreXY with four tools, move X, Y and Z by hand"},
   {"model": "reprap-darwin", "title": "RepRap Darwin", "about": "The first RepRap, move X, Y and Z by hand"},
@@ -33,6 +35,8 @@
   {"build": "lulzbot-mini-2", "title": "Build the LulzBot Mini 2", "about": "Aleph Objects' desktop printer in 156 steps, each with its parts", "card": "Put a LulzBot Mini 2 together step by step: 156 steps in 3D, each with the parts you need. The order is ours, not the factory's."},
   {"build": "mendelmax", "title": "Build the MendelMax 1.0", "about": "Maxbots' Mendel on aluminium rails in 110 steps, each with its parts", "card": "Put a MendelMax 1.0 together step by step: 110 steps in 3D, each with the parts you need. The order is ours, not the maker's."},
   {"build": "orca-v0-2", "title": "Build the ORCA 0.2", "about": "Mendel-parts' printer of 2011 in 93 steps, each with its parts", "card": "Put an ORCA 0.2 by Mendel-parts together step by step: 93 steps in 3D, each with the parts you need."},
-  {"build": "orion", "title": "Build the Orion Delta", "about": "SeeMeCNC's small delta printer in 110 steps, each with its parts", "card": "Put a SeeMeCNC Orion Delta together step by step: 110 steps in 3D, each with the parts you need. The order is ours, not the maker's."}
+  {"build": "orion", "title": "Build the Orion Delta", "about": "SeeMeCNC's small delta printer in 110 steps, each with its parts", "card": "Put a SeeMeCNC Orion Delta together step by step: 110 steps in 3D, each with the parts you need. The order is ours, not the maker's."},
+  {"build": "ultimaker-2-plus", "title": "Build the Ultimaker 2+", "about": "Ultimaker's printer of 2016 in 130 steps, each with its parts", "card": "Put an Ultimaker 2+ together step by step: 130 steps in 3D, each with the parts you need."},
+  {"build": "ultimaker-2-ext-plus", "title": "Build the Ultimaker 2 Extended+", "about": "The taller Ultimaker 2+ of 2016 in 130 steps, each with its parts", "card": "Put an Ultimaker 2 Extended+ together step by step: 130 steps in 3D, each with the parts you need."}
  ]
 }

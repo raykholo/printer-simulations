@@ -102,3 +102,4 @@ body.embed .back{display:none}
 .feed.active b{font-weight:700;color:var(--ink)}
 .feed.active b:before{outline:1px solid var(--ink);outline-offset:2px}
 #left .in:has(.feed){gap:8px}
+.siblings{display:block;margin:8px 0}.siblings select{font:inherit;max-width:100%}
