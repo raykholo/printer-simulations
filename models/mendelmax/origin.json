@@ -1,0 +1,15 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the MendelMax 1.0 by Maxbots",
+ "name": "MendelMax 1.0",
+ "maker": "Maxbots",
+ "source": "MendelMax 1.0 assembly, MendelMax.stp, published by Maxbots as Thingiverse thing 12645. No licence statement found in the files",
+ "check": {
+  "on": "2026-12-31",
+  "model_sha256": "4699ab5e56dc23ecf1915248d0bb989bc260521a1b20281ed6a1dee2a4b98007",
+  "source_sha256": "c219a0687a229ff949828894230483611c02163d3f3ec5292aa187bbd404c393",
+  "unchanged_parts": 26,
+  "differences": [],
+  "note": "26 printed parts compared by vertex and triangle with the STEP file. Boards, wiring, switches, supply and reel are ours or estimated."
+ }
+}

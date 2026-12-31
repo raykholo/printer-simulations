@@ -1,0 +1,40 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the ORCA 0.2 by Mendel-parts",
+ "name": "ORCA 0.2",
+ "maker": "Mendel-parts (Gubbels Engineering)",
+ "source": "ORCA 0.2 CAD of Gubbels Engineering, 2011. No licence statement found in the files",
+ "check": {
+  "on": "2026-12-31",
+  "model_sha256": "4482e067258fbda5bcb6b78fcfca9ecbe75b624a1fd3672f069b5464afec4d83",
+  "unchanged_parts": 1244,
+  "note": "Outer sizes compared with the maker's file, within 0.01 mm.",
+  "differences": [
+   {
+    "part": "fan",
+    "what": "the open sheet of the fan is drawn with solid blades",
+    "evidence": "own-design"
+   },
+   {
+    "part": "belts",
+    "what": "three belts drawn with their teeth",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "H21LOB light barriers",
+    "what": "three housings with their legs",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Gen6 board and wiring",
+    "what": "parts of the board, the harness and one supply are estimated from photos",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "reel and two printed saddles",
+    "what": "ours, not part of the Orca; hidden at the start",
+    "evidence": "own-design"
+   }
+  ]
+ }
+}

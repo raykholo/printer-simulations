@@ -19,6 +19,8 @@
   {"model": "printrbot-play", "title": "Printrbot Play", "about": "Move X, Y and Z by hand"},
   {"model": "thing-o-matic", "title": "MakerBot Thing-O-Matic", "about": "Move X, Y, Z and the conveyor by hand", "covers": true},
   {"model": "ultimaker-original", "title": "Ultimaker Original", "about": "Move X, Y, Z and the feeder by hand"},
+  {"model": "mendelmax", "title": "MendelMax 1.0", "about": "The Mendel with an aluminium frame, move X, Y and Z by hand"},
+  {"model": "orca-v0-2", "title": "ORCA 0.2", "about": "Mendel-parts' printer of 2011, move X, Y and Z by hand", "covers": true},
   {"model": "lulzbot-mini-2", "title": "LulzBot Mini 2", "about": "Move X, Y and Z by hand, with every wire and cable chain", "covers": true},
   {"model": "e3d-toolchanger", "title": "E3D ToolChanger", "about": "CoreXY with four tools, move X, Y and Z by hand"},
   {"model": "reprap-darwin", "title": "RepRap Darwin", "about": "The first RepRap, move X, Y and Z by hand"},
@@ -27,6 +29,8 @@
  ],
  "guides": [
   {"build": "engravinator", "title": "Build the Engravinator", "about": "A small laser engraver from printer parts, by Maniacal Labs: 127 steps", "card": "Build Maniacal Labs' laser engraver step by step: 127 steps in 3D, each with the parts you need and the maker's own photo."},
-  {"build": "lulzbot-mini-2", "title": "Build the LulzBot Mini 2", "about": "Aleph Objects' desktop printer in 156 steps, each with its parts", "card": "Put a LulzBot Mini 2 together step by step: 156 steps in 3D, each with the parts you need. The order is ours, not the factory's."}
+  {"build": "lulzbot-mini-2", "title": "Build the LulzBot Mini 2", "about": "Aleph Objects' desktop printer in 156 steps, each with its parts", "card": "Put a LulzBot Mini 2 together step by step: 156 steps in 3D, each with the parts you need. The order is ours, not the factory's."},
+  {"build": "mendelmax", "title": "Build the MendelMax 1.0", "about": "Maxbots' Mendel on aluminium rails in 110 steps, each with its parts", "card": "Put a MendelMax 1.0 together step by step: 110 steps in 3D, each with the parts you need. The order is ours, not the maker's."},
+  {"build": "orca-v0-2", "title": "Build the ORCA 0.2", "about": "Mendel-parts' printer of 2011 in 86 steps, each with its parts", "card": "Put an ORCA 0.2 by Mendel-parts together step by step: 86 steps in 3D, each with the parts you need."}
  ]
 }
