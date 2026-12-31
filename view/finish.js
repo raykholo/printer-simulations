@@ -48,6 +48,7 @@ const LAYERS=`
 `;
 export function finishLook(material,f){
   const k=KINDS[f.kind]; if(f.tone) material.color.setRGB(...f.tone); material.metalness=k.metal; material.roughness=f.rough??k.rough; material.side=2;
+  if(f.opacity!=null){material.opacity=f.opacity; material.transparent=true; material.depthWrite=false}
   if(f.kind==="clear"){material.transparent=true; material.depthWrite=false; material.opacity=1; if(!f.tone) material.color.setRGB(.86,.93,.96);
     material.customProgramCacheKey=()=>"finish clear"; material.onBeforeCompile=s=>{s.fragmentShader=s.fragmentShader.replace("#include <normal_fragment_maps>","#include <normal_fragment_maps>\n {float g=1.-abs(dot(normalize(normal),normalize(vViewPosition))); diffuseColor.a=mix(.13,.62,g*g*g);}")}; return}
   const body=k.lines?LINES:k.layers?LAYERS:k.grain?GRAIN:k.cloud?CLOUD:"", a=f.along||(k.layers?"z":"");

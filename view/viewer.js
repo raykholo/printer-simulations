@@ -1,3 +1,4 @@
+import {carriers} from "./chains.mjs";
 // A printer's CAD model, moved by a recording of its real firmware on a simulated board, or by hand.
 //   ?sim=NAME      ../sims/NAME/      a recorded print
 //   ?model=NAME    ../models/NAME/    only the machine, with a slider for each axis
@@ -59,7 +60,7 @@ for (const board of mm.boards || []) {
 }
 const looked=new Set(Object.values(mm.views||{}).map(v=>v.part)), boxes={};
 if(!mm.switches) for(const p of motion.parts){if(p.spin?.by==="lever") p.spin.by="lever0"; if(p.button) p.button=0}      // a file from before both switches moved
-for(const p of motion.parts){const own=p.name===mm.knob?.part||p.spin||p.button!==undefined||(mm.belts||[]).some(b=>b.name===p.name), vis=sets.filter(([k,r])=>p.show&&k!=="~clear"?p.show.includes(k):r?.test(p.name)).map(([k])=>k).join(), key=p.arm!=null?"arm"+p.arm+"|"+vis:own?"p"+p.n:p.slide.join("+")+"|"+vis; let g=groups.get(key); if(!g) groups.set(key,g={...p,names:[],vis,by:new Map()}); g.names.push(p.name);
+for(const p of motion.parts){const own=p.carrier||p.name===mm.knob?.part||p.spin||p.button!==undefined||(mm.belts||[]).some(b=>b.name===p.name), vis=sets.filter(([k,r])=>p.show&&k!=="~clear"?p.show.includes(k):r?.test(p.name)).map(([k])=>k).join(), key=p.arm!=null?"arm"+p.arm+"|"+vis:own?"p"+p.n:p.slide.join("+")+"|"+vis; let g=groups.get(key); if(!g) groups.set(key,g={...p,names:[],vis,by:new Map()}); g.names.push(p.name);
   const art = artByPart.get(p.name);
   if (art) (g.art ||= []).push(art.group);
   const seen=looked.has(p.name)?(boxes[p.name]??=new THREE.Box3()):null, home=new THREE.Matrix4().fromArray(p.m), nm=new THREE.Matrix3().getNormalMatrix(home), V=new THREE.Vector3();
@@ -74,8 +75,9 @@ const moving=[], everything=[];
 for(const g of groups.values()){const o=new THREE.Group(); o.matrixAutoUpdate=false; for(const [m,L] of g.by){let np=0,ni=0; for(const [P,,I] of L){np+=P.length; ni+=I.length} const P=new Float32Array(np), N=new Float32Array(np), I=new Uint32Array(ni), Q=L[0][3]&&new Float32Array(np); let a=0,b=0; for(const [p,n,i,q] of L){P.set(p,a); N.set(n,a); if(Q) Q.set(q,a); for(let k=0;k<i.length;k++) I[b+k]=i[k]+a/3; a+=p.length; b+=i.length}
     const e=new THREE.BufferGeometry(); e.setAttribute("position",new THREE.BufferAttribute(P,3)); e.setAttribute("normal",new THREE.BufferAttribute(N,3)); if(Q) e.setAttribute("grain",new THREE.BufferAttribute(Q,3)); e.setIndex(new THREE.BufferAttribute(I,1)); o.add(new THREE.Mesh(e,mats[m]))}
   for (const layer of g.art || []) o.add(layer);
-  S.add(o); everything.push({o,vis:g.vis.split(",").filter(Boolean),names:g.names}); if(g.arm!=null||g.slide.length||g.spin||g.button!==undefined) moving.push({o,arm:g.arm,name:g.name,names:g.names,slide:g.slide,button:g.button,by:g.spin?.by,rate:g.spin?.rate,also:Object.entries(g.spin?.also||{}),u:g.spin&&new THREE.Vector3(...g.spin.axis),c:g.spin&&new THREE.Vector3(...g.spin.at)})}
+  S.add(o); everything.push({o,vis:g.vis.split(",").filter(Boolean),names:g.names}); if(g.carrier||g.arm!=null||g.slide.length||g.spin||g.button!==undefined) moving.push({o,arm:g.arm,name:g.name,names:g.names,slide:g.slide,button:g.button,by:g.spin?.by,rate:g.spin?.rate,also:Object.entries(g.spin?.also||{}),u:g.spin&&new THREE.Vector3(...g.spin.axis),c:g.spin&&new THREE.Vector3(...g.spin.at)})}
 prim.clear();
+const roll=carriers(THREE,mm.chains||[],moving);
 // a lead above the machine counts for the camera too, in every place of both its axes
 for(const c of motion.cables||[]) {const p=new THREE.Vector3(), d=new THREE.Vector3(); if(c.offsets) for(const l of c.lines) for(const o of c.offsets.lines) l.forEach((q,k)=>box.expandByPoint(p.fromArray(q).add(d.fromArray(o[k])))); else if(c.guide) for(const l of c.lines) for(const q of l) box.expandByPoint(p.fromArray(q))}
 // belts: the clamped ends go with the carriage or the bed, the rest runs round the pulleys. The teeth are drawn, 2 mm apart
@@ -116,8 +118,14 @@ let floorShade;      // the soft shade under the machine, gone when the machine 
 const joint=(a,p)=>AX[a].zero+AX[a].sign*p, back=(a,j)=>(j-AX[a].zero)/AX[a].sign, dir={}; for(const a in AX) if(AX[a].dir) dir[a]=new THREE.Vector3(...AX[a].dir);
 const off=new THREE.Vector3(), M1=new THREE.Matrix4(), fanAngle={}, SW=mm.switches||(mm.lever?[{axis:"x",...mm.lever,press:mm.button}]:[]), swv={}
 // ---------- cables that bend: SolidCraft's own shapes at some places of the axis, and between them a blend
-const cables=(motion.cables||[]).map(c=>{const n=(c.grid?c.lines[0][0]:c.lines[0]).length, K=12, g=new THREE.BufferGeometry(), I=[]; for(let i=0;i<n-1;i++) for(let k=0;k<K;k++){const a=i*K+k, b=i*K+(k+1)%K; I.push(a,b,b+K,a,b+K,a+K)}
-  for(const s of ["position","normal"]) g.setAttribute(s,new THREE.BufferAttribute(new Float32Array(n*K*3),3)); g.setIndex(I); const mesh=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:c.colour,roughness:.75,side:THREE.DoubleSide})), o=new THREE.Group(); mesh.frustumCulled=false; o.matrixAutoUpdate=false; o.add(mesh); S.add(o);
+const cables=(motion.cables||[]).map(c=>{c.channels=motion.channels; const n=c.route?sampleCable(c,{x:0,y:0,z:0},THREE.Vector3,{}).length:(c.grid?c.lines[0][0]:c.lines[0]).length, K=12, g=new THREE.BufferGeometry(), I=[]; for(let i=0;i<n-1;i++) for(let k=0;k<K;k++){const a=i*K+k, b=i*K+(k+1)%K; I.push(a,b,b+K,a,b+K,a+K)}
+  for(const s of ["position","normal"]) g.setAttribute(s,new THREE.BufferAttribute(new Float32Array(n*K*3),3)); g.setIndex(I); const mesh=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:c.colour,roughness:.75,side:THREE.DoubleSide})), o=new THREE.Group(); if(c.stripe){
+    const rgb=new Float32Array(n*K*3);
+    for(let i=0;i<n*K;i++) rgb.set(i%K<4?[.92,.68,.02]:[.01,.29,.07],3*i);
+    g.setAttribute("color",new THREE.BufferAttribute(rgb,3));
+    mesh.material.color.set(0xffffff); mesh.material.vertexColors=true;
+  }
+  mesh.frustumCulled=false; o.matrixAutoUpdate=false; o.add(mesh); S.add(o);
   everything.push({o,vis:sets.filter(([,r])=>r?.test(c.name)).map(([k])=>k),names:[c.name]}); return {c,o,g,n,K,was:null}});
 function bend(j){for(const L of cables){const {c,o,g,n,K}=L; off.set(0,0,0); for(const a of c.slide) off.addScaledVector(dir[a],j[a]); o.matrix.makeTranslation(off.x,off.y,off.z); o.matrixWorldNeedsUpdate=true;
   const P=sampleCable(c,j,THREE.Vector3,L);
@@ -132,7 +140,7 @@ function pose(P){const j={}; for(const a of XYZ) j[a]=joint(a,P[a]); SW.forEach(
   const arms=delta?.solve(j,turn);
   for(const p of moving){off.set(0,0,0); for(const a of p.slide) off.addScaledVector(dir[a],j[a]); if(p.button!==undefined) off.addScaledVector(new THREE.Vector3(...SW[p.button].press.dir),swv["b"+p.button]); const m=p.o.matrix;
     if(p.arm!=null) m.copy(arms[p.arm]); else if(p.u){let w=(turn[p.by]||0)*p.rate; for(const [a,k] of p.also) w+=turn[a]*k; m.makeRotationAxis(p.u,w*Math.PI/180); const c=p.c.clone().applyMatrix4(m); m.setPosition(off.x+p.c.x-c.x,off.y+p.c.y-c.y,off.z+p.c.z-c.z)} else m.makeTranslation(off.x,off.y,off.z); p.o.matrixWorldNeedsUpdate=true}
-  if(cables.length) bend(j); if(belts.length) run2(j); for(const belt of routed) belt.update(j);
+  roll(j); if(cables.length) bend(j); if(belts.length) run2(j); for(const belt of routed) belt.update(j);
   off.set(0,0,0); for(const a of BED) off.addScaledVector(dir[a],j[a]);
   if(meta.conveyor?.ramp&&P.b>0) carry(P.b); else {if(meta.conveyor) off.addScaledVector(dir.y,-(P.b||0)); bed.matrix.makeTranslation(off.x,off.y,off.z)} bed.matrixWorldNeedsUpdate=true; return j}
 // a conveyor carries the part over its front roller and down the slope behind it: sim.json conveyor.ramp {axle:[y,z], lift:[from,to,mm], tip:[from,to], angle, out}, all in mm of belt travel

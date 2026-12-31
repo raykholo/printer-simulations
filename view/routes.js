@@ -1,6 +1,21 @@
+import {follow} from "./follow.mjs";
+import {path} from "./channels.mjs";
 // Grid order is outer axis first. Preserve the single-axis lerp (including
 // its floating point operation order) for existing recordings.
 export function sampleCable(c,j,Vector3,state) {
+  
+  if(c.route){
+    const key=c.byAxes.map(a=>j[a]).join();
+    if(state.was===key) return;
+    state.was=key;
+    return follow(c,j,c.channels).map(p=>new Vector3(...p));
+  }
+  if(c.channel){
+    const d=j[c.by];
+    if(state.was===d) return;
+    state.was=d;
+    return path(c.channel,d).map(p=>new Vector3(...p));
+  }
   if(c.offsets) return sampleOffsets(c,j,Vector3,state);
   const axes=c.grid||[c], values=axes.map(a=>Math.max(a.at[0],Math.min(a.at.at(-1),j[a.by])));
   if(c.guide) values.push(j.x,j.y);

@@ -1,0 +1,1031 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the LulzBot Mini 2 by Aleph Objects",
+ "name": "LulzBot Mini 2",
+ "maker": "Aleph Objects",
+ "source": "Aleph Objects, Mini 2 release 2.0.7, hibiscus_assembled.fcstd (9 February 2018), imported and not touched",
+ "check": {
+  "on": "2026-12-31",
+  "model_sha256": "8840f533d143b18cb1a753b90d5d9ddc9916383be6fac66ff15cf4986267d45e",
+  "source_sha256": "5ed3f0dad1e4a57eedb802ee9b4824c7c9cdeffb665065036270e60612d12690",
+  "unchanged_parts": 646,
+  "bought_parts_replaced": 0,
+  "differences": [
+   {
+    "part": "frame055",
+    "what": "the motor shaft is a separate body so that it can turn; same size",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "left007",
+    "what": "bought M3 set screw: closed shape with its socket in place of the thread drawing",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "left009",
+    "what": "bought M3 set screw: closed shape with its socket in place of the thread drawing",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "left023",
+    "what": "the motor shaft is a separate body so that it can turn; same size",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "right004",
+    "what": "bought M3 set screw: closed shape with its socket in place of the thread drawing",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "right028",
+    "what": "bought M3 set screw: closed shape with its socket in place of the thread drawing",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "right030",
+    "what": "the motor shaft is a separate body so that it can turn; same size",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "bed002",
+    "what": "LulzBot's later single bearing holder v0.3 (August 2018) in place of the double one",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "bed002",
+    "what": "LulzBot's later single bearing holder v0.3 (August 2018) in place of the double one",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "bed002",
+    "what": "LulzBot's later single bearing holder v0.3 (August 2018) in place of the double one",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "bed002",
+    "what": "LulzBot's later single bearing holder v0.3 (August 2018) in place of the double one",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "bed002",
+    "what": "LulzBot's later single bearing holder v0.3 (August 2018) in place of the double one",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "bed002",
+    "what": "LulzBot's later single bearing holder v0.3 (August 2018) in place of the double one",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "bed002",
+    "what": "LulzBot's later single bearing holder v0.3 (August 2018) in place of the double one",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "bed002",
+    "what": "LulzBot's later single bearing holder v0.3 (August 2018) in place of the double one",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "bed002",
+    "what": "LulzBot's later single bearing holder v0.3 (August 2018) in place of the double one",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "bed024",
+    "what": "bearing left out: the 2019 parts list has one fewer here",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "bed028",
+    "what": "its retaining ring left out with it",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "bed043",
+    "what": "screw or insert of the older bearing holder, gone with it",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "bed044",
+    "what": "screw or insert of the older bearing holder, gone with it",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "bed078",
+    "what": "screw or insert of the older bearing holder, gone with it",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "bed079",
+    "what": "screw or insert of the older bearing holder, gone with it",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "gantry003",
+    "what": "bought M2 brass insert: 1.9 mm3 of knurl simplified",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "gantry006",
+    "what": "bought M2 brass insert: 1.9 mm3 of knurl simplified",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "gantry007",
+    "what": "bought M3 set screw: closed shape with its socket in place of the thread drawing",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "gantry014",
+    "what": "bought M2 brass insert: 1.9 mm3 of knurl simplified",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "gantry049",
+    "what": "the motor shaft is a separate body so that it can turn; same size",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "gantry095",
+    "what": "bought M3 set screw: closed shape with its socket in place of the thread drawing",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "gantry098",
+    "what": "bought M2 brass insert: 1.9 mm3 of knurl simplified",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero002",
+    "what": "washer that LulzBot's March 2018 tool head no longer has",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero003",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero003",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero003",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero003",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero004",
+    "what": "bought M3 set screw: closed shape with its socket in place of the thread drawing",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero008",
+    "what": "washer that LulzBot's March 2018 tool head no longer has",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero009",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero009",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero009",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero009",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero009",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero009",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero009",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero009",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero009",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero012",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero012",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero012",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero012",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero019",
+    "what": "washer that LulzBot's March 2018 tool head no longer has",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero021",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero031",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero035",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero035",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero035",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero035",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero036",
+    "what": "washer that LulzBot's March 2018 tool head no longer has",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero038",
+    "what": "the motor shaft is a separate body so that it can turn; same size",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero040",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero040",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero040",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "aero040",
+    "what": "fan, screws and gearbox shells of LulzBot's later (March 2018) tool head file",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "carriage014",
+    "what": "bearing left out: the 2019 parts list has one fewer here",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "carriage015",
+    "what": "LulzBot's later printed bearing holder v3.8.1 (October 2018) in place of v3.7.3",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "carriage015",
+    "what": "LulzBot's later printed bearing holder v3.8.1 (October 2018) in place of v3.7.3",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "carriage015",
+    "what": "LulzBot's later printed bearing holder v3.8.1 (October 2018) in place of v3.7.3",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "carriage015",
+    "what": "LulzBot's later printed bearing holder v3.8.1 (October 2018) in place of v3.7.3",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "carriage025",
+    "what": "screw or insert of the older bearing holder, gone with it",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "carriage028",
+    "what": "screw or insert of the older bearing holder, gone with it",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "carriage030",
+    "what": "screw or insert of the older bearing holder, gone with it",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "carriage043",
+    "what": "bought M3x10 countersunk screw: socket 1.5 mm3 shallower",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "carriage049",
+    "what": "screw or insert of the older bearing holder, gone with it",
+    "evidence": "maker-file"
+   }
+  ]
+ }
+}
