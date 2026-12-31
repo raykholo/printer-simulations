@@ -542,7 +542,7 @@ Fix the Mega on its posts outside the right diagonal.
 
 ### [89. Motor shield](../../view/?build=mendelmax&step=wiring-s089)
 
-Align the RAMPS pins with the two rows on the controller.
+Align the RAMPS pins with the two rows on the controller. Check that all eight driver sockets face out.
 
 **Check** Check both rows for offset or bent pins.
 
@@ -646,7 +646,7 @@ Fit the clips beside the heater, up the feeder and at the upper rail.
 
 ### [105. Head sleeve](../../view/?build=mendelmax&step=wiring-s105)
 
-Take the motor, heater and sensor leads up together in one sleeve. Fold it along the top rail and secure the fixed run to the board.
+Take the motor, heater and sensor leads up together in one sleeve. Arch it over the top rail and secure the fixed run to the board.
 
 **Check** Keep the moving fold free of ties.
 
@@ -660,7 +660,7 @@ Keep mains disconnected throughout.
 
 ### [107. Low voltage leads](../../view/?build=mendelmax&step=wiring-s107)
 
-Seat the ferrules between the supply and the shield terminal banks.
+Dress the two supply pairs together down the diagonal. Tie them along the lower rail and seat the ferrules at both banks.
 
 Illustration only. Verify polarity independently.
 

@@ -2,14 +2,24 @@
  "kind": "recreation",
  "title": "Recreation of the MendelMax 1.0 by Maxbots",
  "name": "MendelMax 1.0",
- "maker": "Maxbots",
- "source": "MendelMax 1.0 assembly, MendelMax.stp, published by Maxbots as Thingiverse thing 12645. No licence statement found in the files",
+ "maker": "Maxbots (kludgineer)",
+ "licence": "No licence statement found in the MendelMax files.",
+ "makers": [
+  "Maxbots (kludgineer)",
+  "Josef Průša",
+  "Wade Bortz",
+  "Greg Frost",
+  "Johnny Russell (UltiMachine)"
+ ],
+ "licence_scope": "Standalone MendelMax maker files. See CREDITS.md for separate component terms.",
+ "source": "MendelMax.stp, Thingiverse 12645 and PrusaMendel 2a33775. No licence statement found in the MendelMax files.",
  "check": {
   "on": "2026-12-31",
-  "model_sha256": "4699ab5e56dc23ecf1915248d0bb989bc260521a1b20281ed6a1dee2a4b98007",
-  "source_sha256": "c219a0687a229ff949828894230483611c02163d3f3ec5292aa187bbd404c393",
-  "unchanged_parts": 26,
+  "model_sha256": "1c7509b4dd09c42381407d19d39a7aeca686cfd6911497a4ba6b31f3bafee779",
+  "source_sha256": "97a4ed02c2a48f7839f59f0350e9e7ff5470f428c449c26f7ec5b3214a97f128",
+  "unchanged_parts": 63,
   "differences": [],
-  "note": "26 printed parts compared by vertex and triangle with the STEP file. Boards, wiring, switches, supply and reel are ours or estimated."
+  "ours": 1147,
+  "scope": "47 exact STEP occurrence meshes, a second upper Y bracket and 15 STL placements by volume. See parts.csv."
  }
 }
