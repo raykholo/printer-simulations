@@ -1,0 +1,2610 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the Rostock MAX v3 by SeeMeCNC",
+ "maker": "SeeMeCNC",
+ "name": "Rostock MAX v3",
+ "source": "https://github.com/seemecnc/Rostock-MAX-v3/tree/7565734bc1b962a3cf26159bd01bd19f8cf28af3",
+ "files": [
+  "Solidworks Files/84498_99 Assembled Rostock Max v3.SLDASM",
+  "Solidworks Files/Spool Holder Final.SLDASM"
+ ],
+ "licence": "GPL 3.0",
+ "ours": "Installed assembly, joints, wiring, cosmetic threads, surfaces, operating limits and assembly guide. Modified 2026-12-31.",
+ "units": "mm",
+ "origin": [
+  0,
+  0,
+  0
+ ],
+ "up": "Z",
+ "check": {
+  "on": "Installed triangle sets versus maker display records at 0.001 mm, see maker-parts.csv",
+  "unchanged_parts": 0,
+  "differences": [
+   {
+    "part": "84402 Base Bottom Plate 790-7",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/7 in maker-parts.csv"
+   },
+   {
+    "part": "84403 Base Top Plate 790-10",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/10 in maker-parts.csv"
+   },
+   {
+    "part": "84407 Injection Molded Motor Mou 790-18-21",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/18/21 in maker-parts.csv"
+   },
+   {
+    "part": "84407 Injection Molded Motor Mou 790-87-21",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/87/21 in maker-parts.csv"
+   },
+   {
+    "part": "84407 Injection Molded Motor Mou 790-88-21",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/88/21 in maker-parts.csv"
+   },
+   {
+    "part": "84407 Injection Molded Motor Mou 791-364-366",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/364/366 in maker-parts.csv"
+   },
+   {
+    "part": "84407 Injection Molded Motor Mou 791-402-366",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/402/366 in maker-parts.csv"
+   },
+   {
+    "part": "84407 Injection Molded Motor Mou 791-403-366",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/403/366 in maker-parts.csv"
+   },
+   {
+    "part": "84408 Injection Molded TSLOT Mou 790-18-24",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/18/24 in maker-parts.csv"
+   },
+   {
+    "part": "84408 Injection Molded TSLOT Mou 790-87-24",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/87/24 in maker-parts.csv"
+   },
+   {
+    "part": "84408 Injection Molded TSLOT Mou 790-88-24",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/88/24 in maker-parts.csv"
+   },
+   {
+    "part": "84408 Injection Molded TSLOT Mou 791-364-367",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/364/367 in maker-parts.csv"
+   },
+   {
+    "part": "84408 Injection Molded TSLOT Mou 791-402-367",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/402/367 in maker-parts.csv"
+   },
+   {
+    "part": "84408 Injection Molded TSLOT Mou 791-403-367",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/403/367 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 790-18-27",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/790/18/27 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 790-18-30",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/790/18/30 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 790-18-31",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/790/18/31 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 790-18-32",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/790/18/32 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 790-87-27",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/790/87/27 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 790-87-30",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/790/87/30 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 790-87-31",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/790/87/31 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 790-87-32",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/790/87/32 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 790-88-27",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/790/88/27 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 790-88-30",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/790/88/30 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 790-88-31",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/790/88/31 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 790-88-32",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/790/88/32 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 791-364-368",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/364/368 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 791-364-369",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/364/369 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 791-364-370",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/364/370 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 791-364-371",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/364/371 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 791-402-368",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/402/368 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 791-402-369",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/402/369 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 791-402-370",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/402/370 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 791-402-371",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/402/371 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 791-403-368",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/403/368 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 791-403-369",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/403/369 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 791-403-370",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/403/370 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 791-403-371",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/403/371 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 790-18-33",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/18/33 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 790-18-36",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/18/36 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 790-18-37",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/18/37 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 790-18-38",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/18/38 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 790-87-33",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/87/33 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 790-87-36",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/87/36 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 790-87-37",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/87/37 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 790-87-38",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/87/38 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 790-88-33",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/88/33 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 790-88-36",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/88/36 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 790-88-37",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/88/37 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 790-88-38",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/88/38 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 791-364-372",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/364/372 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 791-364-373",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/364/373 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 791-364-374",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/364/374 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 791-364-375",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/364/375 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 791-402-372",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/402/372 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 791-402-373",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/402/373 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 791-402-374",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/402/374 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 791-402-375",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/402/375 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 791-403-372",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/403/372 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 791-403-373",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/403/373 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 791-403-374",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/403/374 in maker-parts.csv"
+   },
+   {
+    "part": "0250-20 T-slot Nut 791-403-375",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/403/375 in maker-parts.csv"
+   },
+   {
+    "part": "39756 Pulley Bearing Cover for R 790-18-45-48",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/18/45/48 in maker-parts.csv"
+   },
+   {
+    "part": "39756 Pulley Bearing Cover for R 790-87-45-48",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/87/45/48 in maker-parts.csv"
+   },
+   {
+    "part": "39756 Pulley Bearing Cover for R 790-88-45-48",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/88/45/48 in maker-parts.csv"
+   },
+   {
+    "part": "39756 Pulley Bearing Cover for R 791-364-378-48",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/364/378/48 in maker-parts.csv"
+   },
+   {
+    "part": "39756 Pulley Bearing Cover for R 791-364-379-48",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/364/379/48 in maker-parts.csv"
+   },
+   {
+    "part": "39756 Pulley Bearing Cover for R 791-402-378-48",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/402/378/48 in maker-parts.csv"
+   },
+   {
+    "part": "39756 Pulley Bearing Cover for R 791-402-379-48",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/402/379/48 in maker-parts.csv"
+   },
+   {
+    "part": "39756 Pulley Bearing Cover for R 791-403-378-48",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/403/378/48 in maker-parts.csv"
+   },
+   {
+    "part": "39756 Pulley Bearing Cover for R 791-403-379-48",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/403/379/48 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 790-18-45-51",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/18/45/51 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 790-87-45-51",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/87/45/51 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 790-88-45-51",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/88/45/51 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 791-364-378-51",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/364/378/51 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 791-364-379-51",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/364/379/51 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 791-402-378-51",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/402/378/51 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 791-402-379-51",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/402/379/51 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 791-403-378-51",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/403/378/51 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 791-403-379-51",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/403/379/51 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 795-652",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/795/652 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 795-653",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/795/653 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 795-654",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/795/654 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 795-655",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/795/655 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 804-652",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/804/652 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 804-653",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/804/653 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 804-654",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/804/654 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 804-655",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/804/655 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 805-652",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/805/652 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 805-653",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/805/653 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 805-654",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/805/654 in maker-parts.csv"
+   },
+   {
+    "part": "0250ID - 0625OD - 0196W 805-655",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/805/655 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-18-58",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/18/58 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-18-61",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/18/61 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-18-62",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/18/62 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-18-75",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/18/75 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-87-58",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/87/58 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-87-61",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/87/61 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-87-62",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/87/62 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-87-75",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/87/75 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-88-58",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/88/58 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-88-61",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/88/61 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-88-62",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/88/62 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-88-75",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/88/75 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-113",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/113 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-114",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/114 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-115",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/115 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-116",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/116 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-117",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/117 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-118",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/118 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-271",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/271 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-272",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/272 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-273",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/273 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-274",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/274 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-279",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/279 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-280",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/280 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-281",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/281 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-282",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/282 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-283",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/283 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-284",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/284 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-293",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/293 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-294",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/294 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-299",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/299 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-331",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/331 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-340",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/340 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 790-341",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/341 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-364-381",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/364/381 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-402-381",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/402/381 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-403-381",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/403/381 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-414",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/414 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-415",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/415 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-503",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/503 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-504",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/504 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-505",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/505 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-506",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/506 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-519",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/519 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-520",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/520 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-521",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/521 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-522",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/522 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-523",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/523 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-524",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/524 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-525",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/525 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-526",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/526 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-527",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/527 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-528",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/528 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-529",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/529 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 6-32 Nylon Lock Nut Stainles 791-530",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/530 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 790-18-80",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/790/18/80 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 790-18-83",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/790/18/83 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 790-87-80",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/790/87/80 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 790-87-83",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/790/87/83 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 790-88-80",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/790/88/80 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 790-88-83",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/790/88/83 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 791-364-395",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/364/395 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 791-364-396",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/364/396 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 791-402-395",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/402/395 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 791-402-396",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/402/396 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 791-403-395",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/403/395 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 791-403-396",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/403/396 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 791-407-183",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/407/183 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 791-407-184",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/407/184 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 791-407-185",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/407/185 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 791-407-186",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/407/186 in maker-parts.csv"
+   },
+   {
+    "part": "Automation Technology  KL-350-12 790-89",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/89 in maker-parts.csv"
+   },
+   {
+    "part": "Injection Molded Top Cover 790-95",
+    "what": "installed flexible cover position",
+    "evidence": "/790/95 in maker-parts.csv"
+   },
+   {
+    "part": "Injection Molded Top Cover 790-96",
+    "what": "installed flexible cover position",
+    "evidence": "/790/96 in maker-parts.csv"
+   },
+   {
+    "part": "Injection Molded Top Cover 791-363",
+    "what": "installed flexible cover position",
+    "evidence": "/791/363 in maker-parts.csv"
+   },
+   {
+    "part": "Injection Molded Top Cover 791-400",
+    "what": "installed flexible cover position",
+    "evidence": "/791/400 in maker-parts.csv"
+   },
+   {
+    "part": "Injection Molded Top Cover 791-401",
+    "what": "installed flexible cover position",
+    "evidence": "/791/401 in maker-parts.csv"
+   },
+   {
+    "part": "Injection Molded Top Cover 790-96r",
+    "what": "installed flexible cover position",
+    "evidence": "/790/96r in maker-parts.csv"
+   },
+   {
+    "part": "84412 Solid Side Cover 790-100",
+    "what": "estimated installed panel section",
+    "evidence": "/790/100 in maker-parts.csv"
+   },
+   {
+    "part": "84412 Solid Side Cover 790-103",
+    "what": "estimated installed panel section",
+    "evidence": "/790/103 in maker-parts.csv"
+   },
+   {
+    "part": "84412 Solid Side Cover 791-411",
+    "what": "estimated installed panel section",
+    "evidence": "/791/411 in maker-parts.csv"
+   },
+   {
+    "part": "84411 Power Input Side Cover 790-104",
+    "what": "installed inlet, switch and terminal alignment",
+    "evidence": "/790/104 in maker-parts.csv"
+   },
+   {
+    "part": "86014 Build Plate Clamp 790-107",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/107 in maker-parts.csv"
+   },
+   {
+    "part": "86014 Build Plate Clamp 790-124",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/124 in maker-parts.csv"
+   },
+   {
+    "part": "86014 Build Plate Clamp 790-125",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/125 in maker-parts.csv"
+   },
+   {
+    "part": "86014 Build Plate Clamp 790-126",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/126 in maker-parts.csv"
+   },
+   {
+    "part": "86014 Build Plate Clamp 790-127",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/127 in maker-parts.csv"
+   },
+   {
+    "part": "86014 Build Plate Clamp 790-128",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/128 in maker-parts.csv"
+   },
+   {
+    "part": "86014 Build Plate Clamp 791-429",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/429 in maker-parts.csv"
+   },
+   {
+    "part": "86014 Build Plate Clamp 791-430",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/430 in maker-parts.csv"
+   },
+   {
+    "part": "86014 Build Plate Clamp 791-431",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/431 in maker-parts.csv"
+   },
+   {
+    "part": "86014 Build Plate Clamp 791-432",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/432 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-110",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/110 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-119",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/119 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-120",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/120 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-121",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/121 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-122",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/122 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-123",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/123 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-239",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/239 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-240",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/240 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-241",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/241 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-242",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/242 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-243",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/243 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-244",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/244 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-245",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/245 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-246",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/246 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-255",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/255 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-256",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/256 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-257",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/257 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-258",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/258 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-267",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/267 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-268",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/268 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-269",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/269 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-270",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/270 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-285",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/285 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-286",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/286 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-287",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/287 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-288",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/288 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-289",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/289 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-290",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/290 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-291",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/291 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-292",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/292 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-319",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/319 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-320",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/320 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-412",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/412 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-413",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/413 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-425",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/425 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-426",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/426 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-427",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/427 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-428",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/428 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-442",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/442 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-443",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/443 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-444",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/444 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-445",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/445 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-495",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/495 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-496",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/496 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-497",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/497 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-498",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/498 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-499",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/499 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-500",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/500 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-501",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/501 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-502",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/502 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-507",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/507 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-508",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/508 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-509",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/509 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-510",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/510 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-511",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/511 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-512",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/512 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-513",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/513 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-514",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/514 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-515",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/515 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-516",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/516 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-517",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/517 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 791-518",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/518 in maker-parts.csv"
+   },
+   {
+    "part": "84405 Injection Molded Side 790-129",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/129 in maker-parts.csv"
+   },
+   {
+    "part": "84405 Injection Molded Side 790-132",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/132 in maker-parts.csv"
+   },
+   {
+    "part": "84405 Injection Molded Side 790-133",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/133 in maker-parts.csv"
+   },
+   {
+    "part": "84405 Injection Molded Side 791-422",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/422 in maker-parts.csv"
+   },
+   {
+    "part": "84405 Injection Molded Side 791-423",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/423 in maker-parts.csv"
+   },
+   {
+    "part": "84405 Injection Molded Side 791-424",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/424 in maker-parts.csv"
+   },
+   {
+    "part": "Fan 60mm X 60mm X25mmT DC12V 790-134",
+    "what": "fan frame and rotor separated",
+    "evidence": "/790/134 in maker-parts.csv"
+   },
+   {
+    "part": "Switch Rocker SPST SW-122 790-137",
+    "what": "installed inlet, switch and terminal alignment",
+    "evidence": "/790/137 in maker-parts.csv"
+   },
+   {
+    "part": "84406 Bed Insulator 790-149",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/149 in maker-parts.csv"
+   },
+   {
+    "part": "84414 Bed Support Clip Injection 790-152",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/152 in maker-parts.csv"
+   },
+   {
+    "part": "84414 Bed Support Clip Injection 790-211",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/211 in maker-parts.csv"
+   },
+   {
+    "part": "84414 Bed Support Clip Injection 790-212",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/212 in maker-parts.csv"
+   },
+   {
+    "part": "84414 Bed Support Clip Injection 790-213",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/213 in maker-parts.csv"
+   },
+   {
+    "part": "84414 Bed Support Clip Injection 790-214",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/214 in maker-parts.csv"
+   },
+   {
+    "part": "84414 Bed Support Clip Injection 790-215",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/215 in maker-parts.csv"
+   },
+   {
+    "part": "Qualtek AC Receptacle 703W_00_08 790-155",
+    "what": "installed inlet, switch and terminal alignment",
+    "evidence": "/790/155 in maker-parts.csv"
+   },
+   {
+    "part": "4-40 X 075 PHILLIP FLAT HEAD 790-158",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/158 in maker-parts.csv"
+   },
+   {
+    "part": "4-40 X 075 PHILLIP FLAT HEAD 790-161",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/161 in maker-parts.csv"
+   },
+   {
+    "part": "1mm Onyx Heated Bed Model Only 790-216",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/216 in maker-parts.csv"
+   },
+   {
+    "part": "84415 PSU Blocker 790-219",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/219 in maker-parts.csv"
+   },
+   {
+    "part": "84415 PSU Blocker 790-222",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/222 in maker-parts.csv"
+   },
+   {
+    "part": "17505 LEG 790-223",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/223 in maker-parts.csv"
+   },
+   {
+    "part": "17505 LEG 790-226",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/226 in maker-parts.csv"
+   },
+   {
+    "part": "17505 LEG 790-251",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/251 in maker-parts.csv"
+   },
+   {
+    "part": "17505 LEG 790-252",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/252 in maker-parts.csv"
+   },
+   {
+    "part": "17505 LEG 790-261",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/261 in maker-parts.csv"
+   },
+   {
+    "part": "17505 LEG 790-262",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/262 in maker-parts.csv"
+   },
+   {
+    "part": "10-32 790-227",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/227 in maker-parts.csv"
+   },
+   {
+    "part": "10-32 790-230",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/230 in maker-parts.csv"
+   },
+   {
+    "part": "10-32 790-247",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/247 in maker-parts.csv"
+   },
+   {
+    "part": "10-32 790-248",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/248 in maker-parts.csv"
+   },
+   {
+    "part": "10-32 790-265",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/265 in maker-parts.csv"
+   },
+   {
+    "part": "10-32 790-266",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/266 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 10-32 Nylon Nut 790-231",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/231 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 10-32 Nylon Nut 790-234",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/234 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 10-32 Nylon Nut 790-249",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/249 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 10-32 Nylon Nut 790-250",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/250 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 10-32 Nylon Nut 790-263",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/263 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 10-32 Nylon Nut 790-264",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/264 in maker-parts.csv"
+   },
+   {
+    "part": "44010 FOOT 790-235",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/235 in maker-parts.csv"
+   },
+   {
+    "part": "44010 FOOT 790-238",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/238 in maker-parts.csv"
+   },
+   {
+    "part": "44010 FOOT 790-253",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/253 in maker-parts.csv"
+   },
+   {
+    "part": "44010 FOOT 790-254",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/254 in maker-parts.csv"
+   },
+   {
+    "part": "44010 FOOT 790-259",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/259 in maker-parts.csv"
+   },
+   {
+    "part": "44010 FOOT 790-260",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/260 in maker-parts.csv"
+   },
+   {
+    "part": "10-32 790-275",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/275 in maker-parts.csv"
+   },
+   {
+    "part": "10-32 790-278",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/278 in maker-parts.csv"
+   },
+   {
+    "part": "10-32 790-296",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/296 in maker-parts.csv"
+   },
+   {
+    "part": "10-32 790-298",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/298 in maker-parts.csv"
+   },
+   {
+    "part": "10-12awg Ring Terminal #8 Stud 790-300",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/300 in maker-parts.csv"
+   },
+   {
+    "part": "10-12awg Ring Terminal #8 Stud 790-303",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/303 in maker-parts.csv"
+   },
+   {
+    "part": "10-12awg Ring Terminal #8 Stud 790-304",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/304 in maker-parts.csv"
+   },
+   {
+    "part": "16-22awg Ring Terminal #8 Stud 790-305",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/305 in maker-parts.csv"
+   },
+   {
+    "part": "16-22awg Ring Terminal #8 Stud 790-308",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/308 in maker-parts.csv"
+   },
+   {
+    "part": "16-22awg Ring Terminal #8 Stud 790-309",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/309 in maker-parts.csv"
+   },
+   {
+    "part": "16-22awg Ring Terminal #8 Stud 790-310",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/310 in maker-parts.csv"
+   },
+   {
+    "part": "16-22awg Ring Terminal #8 Stud 790-311",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/311 in maker-parts.csv"
+   },
+   {
+    "part": "Spade Terminal Red Insulated for 790-312",
+    "what": "installed inlet, switch and terminal alignment",
+    "evidence": "/790/312 in maker-parts.csv"
+   },
+   {
+    "part": "Spade Terminal Red Insulated for 790-315",
+    "what": "installed inlet, switch and terminal alignment",
+    "evidence": "/790/315 in maker-parts.csv"
+   },
+   {
+    "part": "Spade Terminal Red Insulated for 790-316",
+    "what": "installed inlet, switch and terminal alignment",
+    "evidence": "/790/316 in maker-parts.csv"
+   },
+   {
+    "part": "Spade Terminal Red Insulated for 790-317",
+    "what": "installed inlet, switch and terminal alignment",
+    "evidence": "/790/317 in maker-parts.csv"
+   },
+   {
+    "part": "Spade Terminal Red Insulated for 790-318",
+    "what": "installed inlet, switch and terminal alignment",
+    "evidence": "/790/318 in maker-parts.csv"
+   },
+   {
+    "part": "M4-0.7 790-321",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/321 in maker-parts.csv"
+   },
+   {
+    "part": "M4-0.7 790-324",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/324 in maker-parts.csv"
+   },
+   {
+    "part": "M4-0.7 790-325",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/325 in maker-parts.csv"
+   },
+   {
+    "part": "M4-0.7 790-326",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/326 in maker-parts.csv"
+   },
+   {
+    "part": "10-32 790-327",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/327 in maker-parts.csv"
+   },
+   {
+    "part": "10-32 790-330",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/330 in maker-parts.csv"
+   },
+   {
+    "part": "10-32 791-416",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/416 in maker-parts.csv"
+   },
+   {
+    "part": "10-32 791-417",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/417 in maker-parts.csv"
+   },
+   {
+    "part": "10-32 791-418",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/418 in maker-parts.csv"
+   },
+   {
+    "part": "10-32 791-419",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/419 in maker-parts.csv"
+   },
+   {
+    "part": "10-32 791-420",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/420 in maker-parts.csv"
+   },
+   {
+    "part": "10-32 791-421",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/421 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 4-40 790-332",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/332 in maker-parts.csv"
+   },
+   {
+    "part": "Nut 4-40 790-335",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/790/335 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-336",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/336 in maker-parts.csv"
+   },
+   {
+    "part": "6-32 790-339",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/790/339 in maker-parts.csv"
+   },
+   {
+    "part": "310mm Boro Glass Built Plate 790-342",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/790/342 in maker-parts.csv"
+   },
+   {
+    "part": "84401 Top Base Plate 791-357",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/357 in maker-parts.csv"
+   },
+   {
+    "part": "84400 Top Top Plate 791-360",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/360 in maker-parts.csv"
+   },
+   {
+    "part": "NEMA 17 Stepper 5mmShaft wFlat 4 791-364-376",
+    "what": "drive details separated for motion",
+    "evidence": "/791/364/376 in maker-parts.csv"
+   },
+   {
+    "part": "NEMA 17 Stepper 5mmShaft wFlat 4 791-402-376",
+    "what": "drive details separated for motion",
+    "evidence": "/791/402/376 in maker-parts.csv"
+   },
+   {
+    "part": "NEMA 17 Stepper 5mmShaft wFlat 4 791-403-376",
+    "what": "drive details separated for motion",
+    "evidence": "/791/403/376 in maker-parts.csv"
+   },
+   {
+    "part": "NEMA 17 Stepper 5mmShaft wFlat 4 791-446-449",
+    "what": "drive details separated for motion",
+    "evidence": "/791/446/449 in maker-parts.csv"
+   },
+   {
+    "part": "Switch Micro Lever 791-364-377",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/364/377 in maker-parts.csv"
+   },
+   {
+    "part": "Switch Micro Lever 791-402-377",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/402/377 in maker-parts.csv"
+   },
+   {
+    "part": "Switch Micro Lever 791-403-377",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/403/377 in maker-parts.csv"
+   },
+   {
+    "part": "39835 Timing Pulley 20T GT2-2 791-364-380",
+    "what": "drive details separated for motion",
+    "evidence": "/791/364/380 in maker-parts.csv"
+   },
+   {
+    "part": "39835 Timing Pulley 20T GT2-2 791-402-380",
+    "what": "drive details separated for motion",
+    "evidence": "/791/402/380 in maker-parts.csv"
+   },
+   {
+    "part": "39835 Timing Pulley 20T GT2-2 791-403-380",
+    "what": "drive details separated for motion",
+    "evidence": "/791/403/380 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 791-364-384",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/364/384 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 791-364-386",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/364/386 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 791-364-387",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/364/387 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 791-364-388",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/364/388 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 791-402-384",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/402/384 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 791-402-386",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/402/386 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 791-402-387",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/402/387 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 791-402-388",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/402/388 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 791-403-384",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/403/384 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 791-403-386",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/403/386 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 791-403-387",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/403/387 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 791-403-388",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/403/388 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 791-446-468",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/446/468 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 791-446-469",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/446/469 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 791-446-470",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/446/470 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 791-446-471",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/446/471 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 791-534",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/534 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 791-535",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/791/535 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 810-739",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/810/739 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 810-740",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/810/740 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 791-364-385",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/364/385 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 791-364-389",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/364/389 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 791-364-390",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/364/390 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 791-364-391",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/364/391 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 791-402-385",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/402/385 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 791-402-389",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/402/389 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 791-402-390",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/402/390 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 791-402-391",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/402/391 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 791-403-385",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/403/385 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 791-403-389",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/403/389 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 791-403-390",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/403/390 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 791-403-391",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/403/391 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 795-662",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/795/662 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 795-663",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/795/663 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 804-662",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/804/662 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 804-663",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/804/663 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 805-662",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/805/662 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 805-663",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/805/663 in maker-parts.csv"
+   },
+   {
+    "part": "Washer No 4 SAE Washer Stainless 810-735",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/810/735 in maker-parts.csv"
+   },
+   {
+    "part": "2-56 791-364-393",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/364/393 in maker-parts.csv"
+   },
+   {
+    "part": "2-56 791-364-394",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/364/394 in maker-parts.csv"
+   },
+   {
+    "part": "2-56 791-402-393",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/402/393 in maker-parts.csv"
+   },
+   {
+    "part": "2-56 791-402-394",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/402/394 in maker-parts.csv"
+   },
+   {
+    "part": "2-56 791-403-393",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/403/393 in maker-parts.csv"
+   },
+   {
+    "part": "2-56 791-403-394",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/791/403/394 in maker-parts.csv"
+   },
+   {
+    "part": "84417 LCD Side Cover 791-404",
+    "what": "estimated installed panel section",
+    "evidence": "/791/404 in maker-parts.csv"
+   },
+   {
+    "part": "MAIN_BOARD_reprapdiscount_smart_ 791-407-168-171",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/407/168/171 in maker-parts.csv"
+   },
+   {
+    "part": "Piezo Beeper HSD 791-407-168-174",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/407/168/174 in maker-parts.csv"
+   },
+   {
+    "part": "LCD 4 Line reprapdiscount style 791-407-168-177",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/407/168/177 in maker-parts.csv"
+   },
+   {
+    "part": "59105 Plastic Button 791-407-180",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/407/180 in maker-parts.csv"
+   },
+   {
+    "part": "68431 LCD Control Knob 791-407-187",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/407/187 in maker-parts.csv"
+   },
+   {
+    "part": "26667 LCD Back Cover 791-407-200",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/407/200 in maker-parts.csv"
+   },
+   {
+    "part": "26668 LCD Front Cover 791-407-203",
+    "what": "bezel moved 0.50 mm for clearance",
+    "evidence": "/791/407/203 in maker-parts.csv"
+   },
+   {
+    "part": "84413 EZStruder Side Cover 791-408",
+    "what": "estimated installed panel section",
+    "evidence": "/791/408 in maker-parts.csv"
+   },
+   {
+    "part": "84409 RAMBo Cover 791-433",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/433 in maker-parts.csv"
+   },
+   {
+    "part": "84410 RAMBo Cover Stop 791-436",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/436 in maker-parts.csv"
+   },
+   {
+    "part": "84410 RAMBo Cover Stop 791-439",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/439 in maker-parts.csv"
+   },
+   {
+    "part": "84410 RAMBo Cover Stop 791-440",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/440 in maker-parts.csv"
+   },
+   {
+    "part": "84410 RAMBo Cover Stop 791-441",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/441 in maker-parts.csv"
+   },
+   {
+    "part": "70782 Drive Roller 791-446-450",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/446/450 in maker-parts.csv"
+   },
+   {
+    "part": "Ball Bearing 0125ID - 0375OD - 0 791-446-456",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/446/456 in maker-parts.csv"
+   },
+   {
+    "part": "70603 EZR Struder Spring Lever 791-446-459",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/446/459 in maker-parts.csv"
+   },
+   {
+    "part": "70604 EZR PTC Adapter 791-446-465",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/446/465 in maker-parts.csv"
+   },
+   {
+    "part": "70601 EZR Struder Base 791-446-472",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/446/472 in maker-parts.csv"
+   },
+   {
+    "part": "70602 EZR Struder Cover 791-446-475",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/446/475 in maker-parts.csv"
+   },
+   {
+    "part": "70710 Stepper Motor Knob 791-446-478",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/446/478 in maker-parts.csv"
+   },
+   {
+    "part": "SPRING 300OD X 045WIRE X 1000L G 791-446-481",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/446/481 in maker-parts.csv"
+   },
+   {
+    "part": "John Guest Brass Insert_Model On 791-446-484",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/446/484 in maker-parts.csv"
+   },
+   {
+    "part": "John Guest Plastic Insert_Model 791-446-487",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/446/487 in maker-parts.csv"
+   },
+   {
+    "part": "John Guest Plastic Insert_Model 810-722",
+    "what": "head raised to study start and display tessellation",
+    "evidence": "/810/722 in maker-parts.csv"
+   },
+   {
+    "part": "Heyco-Tite Cordgrip -m3231-m3232 791-531",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/531 in maker-parts.csv"
+   },
+   {
+    "part": "Heyco-Tite Cordgrip Nut for m323 791-536",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/536 in maker-parts.csv"
+   },
+   {
+    "part": "Fan 25mm X 25mm X 10mmT DC12V-01 791-542",
+    "what": "40 mm fan from guide 3 replaces 25 mm assembly fan",
+    "evidence": "/791/542 in maker-parts.csv"
+   },
+   {
+    "part": "Fan 25mm X 25mm X 10mmT DC12V-01 810-715",
+    "what": "fan frame and rotor separated",
+    "evidence": "/810/715 in maker-parts.csv"
+   },
+   {
+    "part": "Fan 25mm X 25mm X 10mmT DC12V-01 810-741",
+    "what": "fan frame and rotor separated",
+    "evidence": "/810/741 in maker-parts.csv"
+   },
+   {
+    "part": "Fan 25mm X 25mm X 10mmT DC12V-01 810-747",
+    "what": "fan frame and rotor separated",
+    "evidence": "/810/747 in maker-parts.csv"
+   },
+   {
+    "part": "Fan 25mm X 25mm X 10mmT DC12V-01 810-748",
+    "what": "fan frame and rotor separated",
+    "evidence": "/810/748 in maker-parts.csv"
+   },
+   {
+    "part": "TCEHCBS-12-01 Board Support 075 791-545",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/545 in maker-parts.csv"
+   },
+   {
+    "part": "TCEHCBS-12-01 Board Support 075 791-548",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/548 in maker-parts.csv"
+   },
+   {
+    "part": "TCEHCBS-12-01 Board Support 075 791-549",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/549 in maker-parts.csv"
+   },
+   {
+    "part": "TCEHCBS-12-01 Board Support 075 791-550",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/550 in maker-parts.csv"
+   },
+   {
+    "part": "RAMBo Board Model Only 791-551",
+    "what": "controller mounting holes and installed board outline",
+    "evidence": "/791/551 in maker-parts.csv"
+   },
+   {
+    "part": "No 6 791-552",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/552 in maker-parts.csv"
+   },
+   {
+    "part": "No 6 791-555",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/555 in maker-parts.csv"
+   },
+   {
+    "part": "No 6 791-556",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/556 in maker-parts.csv"
+   },
+   {
+    "part": "No 6 791-557",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/791/557 in maker-parts.csv"
+   },
+   {
+    "part": "TSLOT 792",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/792 in maker-parts.csv"
+   },
+   {
+    "part": "TSLOT 793",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/793 in maker-parts.csv"
+   },
+   {
+    "part": "TSLOT 794",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/794 in maker-parts.csv"
+   },
+   {
+    "part": "70852 Carriage Inner 795-627",
+    "what": "carriage raised to study start",
+    "evidence": "/795/627 in maker-parts.csv"
+   },
+   {
+    "part": "70852 Carriage Inner 804-627",
+    "what": "carriage raised to study start",
+    "evidence": "/804/627 in maker-parts.csv"
+   },
+   {
+    "part": "70852 Carriage Inner 805-627",
+    "what": "carriage raised to study start",
+    "evidence": "/805/627 in maker-parts.csv"
+   },
+   {
+    "part": "70851 Carriage Outer 795-630",
+    "what": "carriage raised to study start",
+    "evidence": "/795/630 in maker-parts.csv"
+   },
+   {
+    "part": "70851 Carriage Outer 804-630",
+    "what": "carriage raised to study start",
+    "evidence": "/804/630 in maker-parts.csv"
+   },
+   {
+    "part": "70851 Carriage Outer 805-630",
+    "what": "carriage raised to study start",
+    "evidence": "/805/630 in maker-parts.csv"
+   },
+   {
+    "part": "70855 Carriage Ball Joints 795-633",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/795/633 in maker-parts.csv"
+   },
+   {
+    "part": "70855 Carriage Ball Joints 804-633",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/804/633 in maker-parts.csv"
+   },
+   {
+    "part": "70855 Carriage Ball Joints 805-633",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/805/633 in maker-parts.csv"
+   },
+   {
+    "part": "70855 Carriage Ball Joints 810-744",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/810/744 in maker-parts.csv"
+   },
+   {
+    "part": "70855 Carriage Ball Joints 810-745",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/810/745 in maker-parts.csv"
+   },
+   {
+    "part": "70855 Carriage Ball Joints 810-746",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/810/746 in maker-parts.csv"
+   },
+   {
+    "part": "70853  Outer Carriage Spring Arm 795-636",
+    "what": "carriage raised to study start",
+    "evidence": "/795/636 in maker-parts.csv"
+   },
+   {
+    "part": "70853  Outer Carriage Spring Arm 804-636",
+    "what": "carriage raised to study start",
+    "evidence": "/804/636 in maker-parts.csv"
+   },
+   {
+    "part": "70853  Outer Carriage Spring Arm 805-636",
+    "what": "carriage raised to study start",
+    "evidence": "/805/636 in maker-parts.csv"
+   },
+   {
+    "part": "70854 Inner Carriage Spring Arm 795-639",
+    "what": "carriage raised to study start",
+    "evidence": "/795/639 in maker-parts.csv"
+   },
+   {
+    "part": "70854 Inner Carriage Spring Arm 804-639",
+    "what": "carriage raised to study start",
+    "evidence": "/804/639 in maker-parts.csv"
+   },
+   {
+    "part": "70854 Inner Carriage Spring Arm 805-639",
+    "what": "carriage raised to study start",
+    "evidence": "/805/639 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 795-642",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/795/642 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 795-645",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/795/645 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 795-646",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/795/646 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 795-647",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/795/647 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 795-648",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/795/648 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 795-649",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/795/649 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 795-650",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/795/650 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 795-651",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/795/651 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 804-642",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/804/642 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 804-645",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/804/645 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 804-646",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/804/646 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 804-647",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/804/647 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 804-648",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/804/648 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 804-649",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/804/649 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 804-650",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/804/650 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 804-651",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/804/651 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 805-642",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/805/642 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 805-645",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/805/645 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 805-646",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/805/646 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 805-647",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/805/647 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 805-648",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/805/648 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 805-649",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/805/649 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 805-650",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/805/650 in maker-parts.csv"
+   },
+   {
+    "part": "87941 Bearing Sleeve 805-651",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/805/651 in maker-parts.csv"
+   },
+   {
+    "part": "4-40 X 0500 PHILLIP FLAT HEAD 795-667",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/795/667 in maker-parts.csv"
+   },
+   {
+    "part": "4-40 X 0500 PHILLIP FLAT HEAD 804-667",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/804/667 in maker-parts.csv"
+   },
+   {
+    "part": "4-40 X 0500 PHILLIP FLAT HEAD 805-667",
+    "what": "hardware seat and display tessellation",
+    "evidence": "/805/667 in maker-parts.csv"
+   },
+   {
+    "part": "70859 Belt Clip rev2 795-670",
+    "what": "carriage raised to study start",
+    "evidence": "/795/670 in maker-parts.csv"
+   },
+   {
+    "part": "70859 Belt Clip rev2 795-673",
+    "what": "carriage raised to study start",
+    "evidence": "/795/673 in maker-parts.csv"
+   },
+   {
+    "part": "70859 Belt Clip rev2 804-670",
+    "what": "carriage raised to study start",
+    "evidence": "/804/670 in maker-parts.csv"
+   },
+   {
+    "part": "70859 Belt Clip rev2 804-673",
+    "what": "carriage raised to study start",
+    "evidence": "/804/673 in maker-parts.csv"
+   },
+   {
+    "part": "70859 Belt Clip rev2 805-670",
+    "what": "carriage raised to study start",
+    "evidence": "/805/670 in maker-parts.csv"
+   },
+   {
+    "part": "70859 Belt Clip rev2 805-673",
+    "what": "carriage raised to study start",
+    "evidence": "/805/673 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 795-674",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/795/674 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 795-677",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/795/677 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 795-678",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/795/678 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 795-679",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/795/679 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 795-680",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/795/680 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 804-674",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/804/674 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 804-677",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/804/677 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 804-678",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/804/678 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 804-679",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/804/679 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 804-680",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/804/680 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 805-674",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/805/674 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 805-677",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/805/677 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 805-678",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/805/678 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 805-679",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/805/679 in maker-parts.csv"
+   },
+   {
+    "part": "No 4 805-680",
+    "what": "separate head, shank and thread for assembly",
+    "evidence": "/805/680 in maker-parts.csv"
+   },
+   {
+    "part": "Belt Sample 796",
+    "what": "installed route and moving folds",
+    "evidence": "/796 in maker-parts.csv"
+   },
+   {
+    "part": "Belt Sample 796r1",
+    "what": "installed route and moving folds",
+    "evidence": "/796r1 in maker-parts.csv"
+   },
+   {
+    "part": "Belt Sample 796r2",
+    "what": "installed route and moving folds",
+    "evidence": "/796r2 in maker-parts.csv"
+   },
+   {
+    "part": "70856 Rostock Max Ball Joint Arm 797",
+    "what": "ball placement, split shading normals",
+    "evidence": "/797 in maker-parts.csv"
+   },
+   {
+    "part": "70856 Rostock Max Ball Joint Arm 798",
+    "what": "ball placement, split shading normals",
+    "evidence": "/798 in maker-parts.csv"
+   },
+   {
+    "part": "70856 Rostock Max Ball Joint Arm 806",
+    "what": "ball placement, split shading normals",
+    "evidence": "/806 in maker-parts.csv"
+   },
+   {
+    "part": "70856 Rostock Max Ball Joint Arm 807",
+    "what": "ball placement, split shading normals",
+    "evidence": "/807 in maker-parts.csv"
+   },
+   {
+    "part": "70856 Rostock Max Ball Joint Arm 808",
+    "what": "ball placement, split shading normals",
+    "evidence": "/808 in maker-parts.csv"
+   },
+   {
+    "part": "70856 Rostock Max Ball Joint Arm 809",
+    "what": "ball placement, split shading normals",
+    "evidence": "/809 in maker-parts.csv"
+   },
+   {
+    "part": "70860 Tension Spring for Arms 799",
+    "what": "arm springs follow raised head",
+    "evidence": "/799 in maker-parts.csv"
+   },
+   {
+    "part": "70857 Ball Joint Platform_Fan Sh 810-706",
+    "what": "head raised to study start and display tessellation",
+    "evidence": "/810/706 in maker-parts.csv"
+   },
+   {
+    "part": "71210 HE280PCB r5c 810-709",
+    "what": "HE280 component shells separated from PCB",
+    "evidence": "/810/709 in maker-parts.csv"
+   },
+   {
+    "part": "71232 Heat Sink 810-712",
+    "what": "head raised to study start and display tessellation",
+    "evidence": "/810/712 in maker-parts.csv"
+   },
+   {
+    "part": "70602 EZR PTC Adapter 810-716",
+    "what": "head raised to study start and display tessellation",
+    "evidence": "/810/716 in maker-parts.csv"
+   },
+   {
+    "part": "Half Cartridge Brass Fitting 810-719",
+    "what": "head raised to study start and display tessellation",
+    "evidence": "/810/719 in maker-parts.csv"
+   },
+   {
+    "part": "71216 Heater Block 6X15 810-723",
+    "what": "head raised to study start and display tessellation",
+    "evidence": "/810/723 in maker-parts.csv"
+   },
+   {
+    "part": "Heater Cartridge 6 X 15 810-726",
+    "what": "head raised to study start and display tessellation",
+    "evidence": "/810/726 in maker-parts.csv"
+   },
+   {
+    "part": "71204 HE280 050mm Nozzle 810-729",
+    "what": "head raised to study start and display tessellation",
+    "evidence": "/810/729 in maker-parts.csv"
+   },
+   {
+    "part": "71202 HE280 Heat Break 810-732",
+    "what": "head raised to study start and display tessellation",
+    "evidence": "/810/732 in maker-parts.csv"
+   },
+   {
+    "part": "M3-0.5 810-736",
+    "what": "separate screw and cosmetic thread, public head redrawn",
+    "evidence": "/810/736 in maker-parts.csv"
+   },
+   {
+    "part": "84421 Spool Holder Side 791-492-4",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/492/4 in maker-parts.csv"
+   },
+   {
+    "part": "84421 Spool Holder Side 791-492-13",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/492/13 in maker-parts.csv"
+   },
+   {
+    "part": "84420 Spool Holder Cross Brace 791-492-10",
+    "what": "display mesh repacked, rounded or simplified",
+    "evidence": "/791/492/10 in maker-parts.csv"
+   }
+  ],
+  "native_unchanged_parts": 265,
+  "native_changed_parts": 250,
+  "changed_parts": 515,
+  "model_sha256": "71e71e2136013bc121b45fc22d7fc55cf166f44bc2cc7072ae36b02d24345a3b"
+ },
+ "notices": [
+  "No warranty. Estimated wiring and travel. Do not use as electrical instructions.",
+  "Three.js authors, MIT, see view/lib/LICENSE-three",
+  "See COPYING, CREDITS.md and SOURCE.md here. Simplified controller. No manufacturer photographs or logo artwork."
+ ]
+}

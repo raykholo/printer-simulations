@@ -1,0 +1,22 @@
+# Rostock MAX v3 · credits and rights
+
+**SeeMeCNC** released the September 2016 single-extruder design. Source revision [7565734](https://github.com/seemecnc/Rostock-MAX-v3/tree/7565734bc1b962a3cf26159bd01bd19f8cf28af3) is identified in inputs/rostock-max-v3/museum/files.yaml. The README in inputs/rostock-max-v3/files/Rostock-MAX-v3 identifies this release. Its LICENSE is GNU GPL version 3. Sections 4–6 allow redistribution with notices, the licence, dated modifications, the same licence for adaptations and corresponding source. See COPYING. No warranty or manufacturer endorsement.
+
+**Individual credits** are part of this document. assets.csv lists all 1,643 named inputs to the model, their authors or suppliers, source, rights and public disposition. maker-parts.csv identifies all 515 selected occurrences by maker designation, model ID, source filename and assembly occurrence. Its two source files are in the release's Solidworks Files directory. These are SeeMeCNC's assembly representations of both fabricated and purchased parts. No independent grant by the supplier of a depicted product is inferred. Unknown individual authors are not attributed to the component maker.
+
+**Changes dated 2026-12-31** by the printer reconstruction team include installed placements, display tessellation and normals, mechanical estimates, fastener drawings, wiring, cable motion, assembly sequencing, original instructions, coloured surfaces and schematic warnings. The public adaptation is GPL-3.0. Product names identify the machine and compatible hardware.
+
+| Material | Author and evidence | Public treatment |
+|---|---|---|
+| Onyx heater 217, HE280 r5c 710, display controller 172, LCD 178, RAMBo outline 93 | SeeMeCNC assembly representations, same GPL notice | Mechanical geometry and independent component shapes. No copied PCB artwork. |
+| RAMBo 1.1b population, labels and board picture d-board.png | UltiMachine board. Contributor to inputs/rambo-from-taz-1/board.csv, board-fit.json and picture unnamed. No licence supplied there. | Exclude picture, legend, circuit population and layout files. Retain independently drawn mechanical mounting outline, adapter and generic sockets at measured interface positions. No traces or schematic. |
+| 6-32 UNC cross head screw | Unnamed kit contributor. kit/parts/index.json states CC BY-SA 3.0. | Separately shareable under its terms. Exclude the kit mesh and redraw from diameter and seat length. |
+| ISO 7045 pan and ISO 4026 set screws | Native catalogue, contributor and separate mesh terms unconfirmed | Replace with original cylindrical shanks, tapered cross heads or hex recesses. Thread ribbons are original display geometry. |
+| 16-rostock-max-v3.jpg | SeeMeCNC, manufacturer photograph in museum/photos/photos.yaml. “Manufacturer photo” gives no redistribution grant. | Comparison only. No photo or comparison sheet on the site. |
+| SeeMeCNC eye mark, bed name, CE mark, front badge and motor lettering | Manufacturer marks or estimated lettering, reconstructed from the product view. No mark licence or certification claim. | Removed. Two original warning triangles replace the heater print. The model name on the illustrative LCD is plain text. |
+| Power warning, hand and bolt, generic fan lettering, LCD readings | Original pictograms, lettering and example data by the reconstruction team | Included as geometry. No image files or fonts distributed. |
+| Manuals and photographs within them | SeeMeCNC documents revision f9757df433d232028e776a3785359023f4f34a0e. museum/files.yaml lists licence unknown. | Facts and step citations only. No scans, manual wording or illustrations included. |
+| Viewer and guide player | Owner-supplied viewer-2026-12-31b/view. No separate grant for independent redistribution found. | Use unchanged on the owner's site. The model licence does not relicense the player. |
+| Three.js, controls and environment | Three.js authors, 2010–2026. MIT in view/lib/LICENSE-three. | Included with notice. |
+
+The SeeMeCNC source guides are Introduction and PreAssembly (72), REV2 Base (66), REV2 Top (67), REV2 Final (68), Carriage Assembly (59), LCD Enclosure (57), EZR Struder (42), HE280 Assembly (45), RAMBo Control Firmware (50) and the Rostock Max v3 RTP User Guide. Illustrations in the round folder are private renders by the reconstruction team. The comparison also contains the manufacturer photo. None are public site assets.

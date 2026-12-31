@@ -1,0 +1,204 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the UltiBots Mini Kossel V-Slot by UltiBots",
+ "maker": "UltiBots",
+ "name": "UltiBots Mini Kossel V-Slot",
+ "source": "https://github.com/printermuseum/MKVS",
+ "licence": "No licence statement found",
+ "files": [
+  "mk_carriage_back.stl",
+  "mk_carriage_front.stl",
+  "mk_effector.stl",
+  "mk_endstop_mount.stl",
+  "mk_extruder_body.stl",
+  "mk_extruder_idler.stl",
+  "mk_extruder_motor_fan_duct.stl",
+  "mk_frame_motor.stl",
+  "mk_frame_top.stl",
+  "mk_heat_bed_clamp.stl",
+  "mk_heat_bed_mount.stl",
+  "mk_lcd_controller_back.stl",
+  "mk_lcd_controller_front.stl",
+  "mk_lcd_controller_knob.stl",
+  "mk_lcd_controller_stop_button.stl",
+  "mk_parts_fan_duct.stl",
+  "mk_psu_box.stl",
+  "mk_ramps_mount.stl",
+  "mk_spool_guide.stl",
+  "mk_spool_mount.stl"
+ ],
+ "ours": "Reconstruction, placements, hardware details, wiring, motion, materials and assembly guide.",
+ "check": {
+  "on": "Installed display against 20 supplied STL designs. Maximum sampled distance at vertices and face centres in mm. Every mesh was reconstructed.",
+  "unchanged_parts": 0,
+  "model_sha256": "41659d6411b416a967293575dff27364d74bfde7c35798a192bd4ede382bf99e",
+  "differences": [
+   {
+    "part": "mk_carriage_back",
+    "what": "Changed mesh. No deliberate installation change. The surface was reconstructed and tessellated.",
+    "evidence": "mk_carriage_back.stl",
+    "sha256": "7027d0802bec35de3075e60d1dc12b4d8b2a9699c050eb027d8ff2c729d29e86",
+    "source_to_display_mm": 0.05395,
+    "display_to_source_mm": 0.04817
+   },
+   {
+    "part": "mk_carriage_front",
+    "what": "Changed mesh. No deliberate installation change. The surface was reconstructed and tessellated.",
+    "evidence": "mk_carriage_front.stl",
+    "sha256": "82658da66ae93992422015ecaf41c8ce1a8857dd5dd50bb232d05b2230ff8d4a",
+    "source_to_display_mm": 0.02025,
+    "display_to_source_mm": 0.02016
+   },
+   {
+    "part": "mk_effector",
+    "what": "Changed mesh. No deliberate installation change. The surface was reconstructed and tessellated.",
+    "evidence": "mk_effector.stl",
+    "sha256": "10d24ecbcdf3ca4b3154c1d5af2fc5962650f7e361cf3fe38c9b0b082a15688b",
+    "source_to_display_mm": 0.01095,
+    "display_to_source_mm": 0.01029
+   },
+   {
+    "part": "mk_endstop_mount",
+    "what": "Changed mesh. No deliberate installation change. The surface was reconstructed and tessellated.",
+    "evidence": "mk_endstop_mount.stl",
+    "sha256": "d77e0f2e91a74f07da0ce553a334534efb11f3cb681c1352e079b426e1cdf31e",
+    "source_to_display_mm": 0.10706,
+    "display_to_source_mm": 0.09483
+   },
+   {
+    "part": "mk_extruder_body",
+    "what": "Changed mesh. Two print webs hidden. Display mesh reduced.",
+    "evidence": "mk_extruder_body.stl",
+    "sha256": "97276f728d2a1ce73fb7bcf8c61f9fa34aa4acef3aa87b92d33378b264aab34e",
+    "source_to_display_mm": 2.40337,
+    "display_to_source_mm": 0.16359
+   },
+   {
+    "part": "mk_extruder_idler",
+    "what": "Changed mesh. Print web hidden at the roller.",
+    "evidence": "mk_extruder_idler.stl",
+    "sha256": "8e3bc5b73d631ecfe59cacba4012b019e27f29ed59b60459aaaf37446dff4570",
+    "source_to_display_mm": 2.32333,
+    "display_to_source_mm": 0.12572
+   },
+   {
+    "part": "mk_extruder_motor_fan_duct",
+    "what": "Changed mesh. No deliberate installation change. The surface was reconstructed and tessellated.",
+    "evidence": "mk_extruder_motor_fan_duct.stl",
+    "sha256": "c6e2bd5905f1ec1125735eef036f58ba2972245b73fc4317513af4551a69bf83",
+    "source_to_display_mm": 0.01674,
+    "display_to_source_mm": 0.0134
+   },
+   {
+    "part": "mk_frame_motor",
+    "what": "Changed mesh. Four breakaway discs suppressed for installation. Display mesh reduced.",
+    "evidence": "mk_frame_motor.stl",
+    "sha256": "0f2c38deb5cfe3074996c574fb35b71ea633405fc11c6f63969c3ed1097f523c",
+    "source_to_display_mm": 5.01117,
+    "display_to_source_mm": 0.20344
+   },
+   {
+    "part": "mk_frame_top",
+    "what": "Changed mesh. Four breakaway discs suppressed for installation.",
+    "evidence": "mk_frame_top.stl",
+    "sha256": "9c9c40deea7d03ba427936562c96f28580a210f42a3f5925a8828f73318c6620",
+    "source_to_display_mm": 5.02572,
+    "display_to_source_mm": 0.16667
+   },
+   {
+    "part": "mk_heat_bed_clamp",
+    "what": "Changed mesh. No deliberate installation change. The surface was reconstructed and tessellated.",
+    "evidence": "mk_heat_bed_clamp.stl",
+    "sha256": "377f5e399334e4bb1264258d56fa4956bfa50d561543977d58ee6c484d855163",
+    "source_to_display_mm": 0.05696,
+    "display_to_source_mm": 0.05064
+   },
+   {
+    "part": "mk_heat_bed_mount",
+    "what": "Changed mesh. No deliberate installation change. The surface was reconstructed and tessellated.",
+    "evidence": "mk_heat_bed_mount.stl",
+    "sha256": "8617c0ae744b77376ef693b7b9151bab4b36bce415a9fc2e5e90ab9d912b097f",
+    "source_to_display_mm": 0.09337,
+    "display_to_source_mm": 0.08287
+   },
+   {
+    "part": "mk_lcd_controller_back",
+    "what": "Changed mesh. No deliberate installation change. The surface was reconstructed and tessellated.",
+    "evidence": "mk_lcd_controller_back.stl",
+    "sha256": "e65e9edfc036aa3d7e404a0caf62b0cc7384c90cfdcc40240401da5d61474b62",
+    "source_to_display_mm": 0.05755,
+    "display_to_source_mm": 0.05124
+   },
+   {
+    "part": "mk_lcd_controller_front",
+    "what": "Changed mesh. Temporary window bridge hidden. Display mesh reduced.",
+    "evidence": "mk_lcd_controller_front.stl",
+    "sha256": "ede018b586eb7dfadb52b04f7510dcfe0df6a1922061df8320f2a7a62a4c5ba8",
+    "source_to_display_mm": 20.37198,
+    "display_to_source_mm": 0.19341
+   },
+   {
+    "part": "mk_lcd_controller_knob",
+    "what": "Changed mesh. No deliberate installation change. The surface was reconstructed and tessellated.",
+    "evidence": "mk_lcd_controller_knob.stl",
+    "sha256": "bb80ce166487fbe02dfd0751670665791069af20ffff0be59002ca7093b38d1a",
+    "source_to_display_mm": 0.11996,
+    "display_to_source_mm": 0.1077
+   },
+   {
+    "part": "mk_lcd_controller_stop_button",
+    "what": "Changed mesh. No deliberate installation change. The surface was reconstructed and tessellated.",
+    "evidence": "mk_lcd_controller_stop_button.stl",
+    "sha256": "53497889419c223dc769a32b2717d234fd1c2ebd845af2883ae7d79b8b24fd19",
+    "source_to_display_mm": 0.04297,
+    "display_to_source_mm": 0.03667
+   },
+   {
+    "part": "mk_parts_fan_duct",
+    "what": "Changed mesh. Temporary duct opening web hidden. Display mesh reduced.",
+    "evidence": "mk_parts_fan_duct.stl",
+    "sha256": "c3246f6687bde12a55b2a8d4f228475325827876b00d37357c851a9ce40215ee",
+    "source_to_display_mm": 12.29052,
+    "display_to_source_mm": 0.23071
+   },
+   {
+    "part": "mk_psu_box",
+    "what": "Changed mesh. No deliberate installation change. The surface was reconstructed and tessellated. Display mesh reduced.",
+    "evidence": "mk_psu_box.stl",
+    "sha256": "58fed79c032e885fea068528407d54c79149af885ea864c5143bfe024e067ef9",
+    "source_to_display_mm": 0.02914,
+    "display_to_source_mm": 0.02436
+   },
+   {
+    "part": "mk_ramps_mount",
+    "what": "Changed mesh. Temporary fan opening web hidden. Display mesh reduced.",
+    "evidence": "mk_ramps_mount.stl",
+    "sha256": "e00b978dae18c6bd930fcddf03a4805ca90681897ba7d14b309058616a1ccda3",
+    "source_to_display_mm": 12.62626,
+    "display_to_source_mm": 0.24744
+   },
+   {
+    "part": "mk_spool_guide",
+    "what": "Changed mesh. No deliberate installation change. The surface was reconstructed and tessellated.",
+    "evidence": "mk_spool_guide.stl",
+    "sha256": "4a316827908d35f9af078a05ce03984e49d3a6ff5bf56ad25f8166d3986d4f4c",
+    "source_to_display_mm": 0.08285,
+    "display_to_source_mm": 0.07366
+   },
+   {
+    "part": "mk_spool_mount",
+    "what": "Changed mesh. No deliberate installation change. The surface was reconstructed and tessellated. Display mesh reduced.",
+    "evidence": "mk_spool_mount.stl",
+    "sha256": "1331c1174e59767500716d124b9b952c0fb46939c638fc73fd4180d6fdb54a3b",
+    "source_to_display_mm": 0.04885,
+    "display_to_source_mm": 0.04441
+   }
+  ]
+ },
+ "notices": [
+  "The MKVS archive supplies no redistribution grant. See CREDITS.md for component terms.",
+  "Arduino Mega adaptation, CC BY-SA 4.0. Printrbot adaptations, CC BY-SA 3.0. Printer parts library, CC0 1.0.",
+  "Johnny Russell, RAMPS 1.4, GPL per supplied board notice. Version and component terms unconfirmed.",
+  "Three.js authors, MIT. No endorsement implied."
+ ]
+}

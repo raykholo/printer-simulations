@@ -1,0 +1,67 @@
+{
+ "kind": "recreation",
+ "maker": "Ultimaker",
+ "title": "Recreation of the Ultimaker 3 Extended by Ultimaker",
+ "check": {
+  "model_sha256": "c6d5980df7888afbfb989bdc8723be7cf67a70669d0aa8266993dab243934dcf",
+  "unchanged_parts": 71,
+  "status": "9066 bodies matched by measurements through M2 occurrence names. Count includes only unchanged pose, closure, faces, volume, area, centre and bounds before tessellation.",
+  "differences": [
+   {
+    "part": "2154 and 2078",
+    "what": "Installed pad thickness",
+    "evidence": "9066 floor underside at 44 mm and board planes at 36 and 37 mm"
+   },
+   {
+    "part": "Harness and IDC",
+    "what": "Installed routes and connector poses estimated",
+    "evidence": "9066 loose harness and board locations, ends.csv"
+   },
+   {
+    "part": "2585-D",
+    "what": "Five package profiles estimated",
+    "evidence": "2585-D STEP package extents, guesses.csv"
+   },
+   {
+    "part": "Hardware and drives",
+    "what": "Native profiles, installed belts and rotating shafts",
+    "evidence": "9066 axes and Round D screws.csv"
+   },
+   {
+    "part": "1726 and head",
+    "what": "Closed copies, fitted tails and markings",
+    "evidence": "Round D NOTES.md and museum front"
+   },
+   {
+    "part": "Accessories",
+    "what": "Estimated reels and supply, optional original print",
+    "evidence": "guesses.csv and glass plane"
+   },
+   {
+    "part": "Extended",
+    "what": "Derived longer panels, rods, screw and cables",
+    "evidence": "100 mm published height difference, differences.csv"
+   },
+   {
+    "part": "Markings",
+    "what": "Plain public surfaces",
+    "evidence": "Brand and photo-based graphics omitted"
+   },
+   {
+    "part": "2192",
+    "what": "Raised terminal bend",
+    "evidence": "Same terminal positions and 207.139 mm tail length"
+   },
+   {
+    "part": "Web surfaces",
+    "what": "Reduced tessellation",
+    "evidence": "0.025 mm local simplification tolerance before rounding to 1/256 mm"
+   }
+  ],
+  "on": "2026-12-31"
+ },
+ "license": "Ultimaker, CC BY-NC 3.0. Adapted from assembly 9066. non-commercial use only. See ../../credits.txt",
+ "name": "Ultimaker 3 Extended",
+ "source": "https://github.com/Ultimaker/Ultimaker3",
+ "licence": "CC BY-NC 3.0, non-commercial use only"
+}

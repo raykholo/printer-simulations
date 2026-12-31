@@ -157,3 +157,4 @@ Share `sims/NAME/` or `models/NAME/`, with `?t=SECONDS` for a moment: each of th
 
 `machine.siblings` {key: title}: a menu under the title to switch between versions of one printer. `machine.ultimaker` loads `view/ultimaker/`: belts whose own teeth run round, clips that follow the head's sleeve, the vase and spool of the Ultimaker 2 family; cable samples come from `lines.bin.gz`.
 `machine.miniSkin` loads `view/skinned.mjs`: joints, skinned wires and chains keyed per axis inside the glTF (LulzBot Mini).
+`machine.special`: rules of one printer (`view/kossel/`, `view/tiny-m.mjs`). `machine.palettes`: colour choices (`view/palettes.mjs`). A cable grid may have three axes.
