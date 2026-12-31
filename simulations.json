@@ -23,5 +23,8 @@
   {"model": "reprap-darwin", "title": "RepRap Darwin", "about": "The first RepRap, move X, Y and Z by hand"},
   {"model": "reprap-mendel", "title": "RepRap Mendel", "about": "Move X, Y and Z by hand"},
   {"model": "reprap-huxley", "title": "RepRap Huxley", "about": "The small Mendel, move X, Y and Z by hand"}
+ ],
+ "guides": [
+  {"build": "engravinator", "title": "Build the Engravinator", "about": "A small laser engraver from printer parts, by Maniacal Labs: 127 steps", "card": "Build Maniacal Labs' laser engraver step by step: 127 steps in 3D, each with the parts you need and the maker's own photo."}
  ]
 }
