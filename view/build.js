@@ -328,6 +328,7 @@ export async function start(){
       [data-theme=dark] #guide aside footer nav:last-child{background:#202e3c}
       #guide aside{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
     }
+    #guide #printer{align-self:flex-start;color:inherit;font-weight:600;font-size:.86em}
     #guide #solid[aria-pressed=true]{background:#046879;color:white}
     #guide #accept{background:#076479;color:white}
     #guide.film{display:block}
@@ -339,7 +340,7 @@ export async function start(){
   document.head.append(css);
   document.body.innerHTML=`<main id="guide"><div id="assembly"><div hidden id="guided">guided by AI <button id="stopAI">Stop</button></div><button id="overview" aria-label="Show the whole machine"><canvas width="310" height="310"></canvas><i></i></button><small></small></div>
     <aside><nav><span id="status"></span><select aria-label="All steps" id="jump"></select></nav>
-    <h2 aria-live="polite"></h2><p id="review"></p><p id="hold"></p><div id="photos" hidden></div><p id="instruction"></p><p id="warning" role="alert"></p>
+    ${t.printer?`<a id="printer" href="../models/${encodeURIComponent(name)}/">← The printer</a>`:''}<h2 aria-live="polite"></h2><p id="review"></p><p id="hold"></p><div id="photos" hidden></div><p id="instruction"></p><p id="warning" role="alert"></p>
     <div id="parts"></div><p id="tools"></p><p id="verify"></p><button id="help" hidden></button><p id="missing"></p><p id="source"></p>
     <footer><p id="notice" role="status"></p>
     <p id="conflict" role="status"></p><nav><button hidden id="accept">Use this as my place</button><button hidden id="return">My saved place</button></nav>
@@ -567,6 +568,11 @@ export async function start(){
         const shorter=parseFloat(part.size_shown.split('×')[1])<parseFloat(part.size_needed.split('×')[1]);
         note.textContent=(shorter?'drawn shorter':'drawn longer')+' · '+part.size_shown;
         text.append(note);
+      }
+      if(t.part_numbers?.[label]){
+        const number=document.createElement('small');
+        number.textContent=t.part_numbers[label];
+        text.append(number);
       }
       button.append(canvas,text);
       const members=n=>(kits.get(n)?.nodes||[n]).flatMap(expand);
