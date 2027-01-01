@@ -1,0 +1,85 @@
+{
+ "kind": "recreation",
+ "maker": "Prusa Research",
+ "name": "Original Prusa i3 (1.75 mm)",
+ "title": "Recreation of the Original Prusa i3 (1.75 mm) by Prusa Research",
+ "source": "https://github.com/josefprusa/Prusa3-vanilla",
+ "licence": "GPL-3.0 and GPL-2.0, each for its own parts. See CREDITS.md",
+ "files": [
+  "Original-Prusa-i3/5015housing-MK3.stl",
+  "Original-Prusa-i3/LCD_Knob.stl",
+  "Original-Prusa-i3/LCD_Support.stl",
+  "Original-Prusa-i3/PSU-cover-NODRILL.stl",
+  "Original-Prusa-i3/extruder-carriage-side.stl",
+  "Original-Prusa-i3/extruder-idler.stl",
+  "Original-Prusa-i3/extruder-motor-side.stl",
+  "Original-Prusa-i3/rambo-mini-cover-left.stl",
+  "Original-Prusa-i3/spool holdahMK3.stl",
+  "Original-Prusa-i3/x-carriage.stl",
+  "Original-Prusa-i3/x-end-idler.stl",
+  "Original-Prusa-i3/x-end-motor.stl",
+  "Original-Prusa-i3/y-belt-holder.stl",
+  "Original-Prusa-i3/y-motor.stl",
+  "Original-Prusa-i3/z-adjuster.stl",
+  "Original-Prusa-i3/z-axis-top.stl",
+  "Original-Prusa-i3/z-endstop-holder.stl",
+  "Prusa3-vanilla/rambo-mini-cover/rambo-mini-cover-back.stl",
+  "Prusa3-vanilla/src/alu-frame.dxf",
+  "Prusa3-vanilla/src/rambo-mini-cover/rambo-mini-cover-right.scad",
+  "Prusa3-vanilla/y-corners.stl",
+  "Prusa3-vanilla/y-idler.stl",
+  "Prusa3-vanilla/z-axis-bottom.stl"
+ ],
+ "ours": "Placement, hardware, cables, motion, finishes, reel, vase and interactive assembly",
+ "check": {
+  "on": "Placed printed bodies against STL volumes and extents before lossless instancing",
+  "unchanged_parts": 27,
+  "model_sha256": "a01495a01b4b23afa047f694641c7f8a64f91b155cc48d58ec045813e0f77605",
+  "differences": [
+   {
+    "part": "X carriage 175",
+    "what": "welded seams, removed degenerate or isolated facets",
+    "evidence": "maker-measurements.csv"
+   },
+   {
+    "part": "Extruder body carriage side",
+    "what": "welded seams, removed degenerate or isolated facets, two isolated specks excluded at seam, see volume delta after mesh repair and float conversion",
+    "evidence": "maker-measurements.csv"
+   },
+   {
+    "part": "Extruder body motor side",
+    "what": "welded seams, removed degenerate or isolated facets, two isolated specks excluded at seam, see volume delta after mesh repair and float conversion",
+    "evidence": "maker-measurements.csv"
+   },
+   {
+    "part": "Extruder idler 175",
+    "what": "welded seams, removed degenerate or isolated facets",
+    "evidence": "maker-measurements.csv"
+   },
+   {
+    "part": "LCD cover",
+    "what": "new plain enclosure to omit lettering",
+    "evidence": "maker-measurements.csv"
+   },
+   {
+    "part": "Spool holder right",
+    "what": "reflected for the opposite arm",
+    "evidence": "maker-measurements.csv"
+   },
+   {
+    "part": "Frame",
+    "what": "Unmarked plate with photo-located supply seats",
+    "evidence": "alu-frame.dxf"
+   },
+   {
+    "part": "Mini-RAMBo",
+    "what": "Plain substrate with separate housings and contacts",
+    "evidence": "Board hole and connector pitch measurements"
+   }
+  ]
+ },
+ "notices": [
+  "Original-Prusa-i3 by Prusa Research",
+  "Reconstruction for study. No endorsement."
+ ]
+}
