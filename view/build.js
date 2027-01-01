@@ -201,9 +201,11 @@ export async function start(){
     if(!r.ok)throw Error('No build available for this model');
     return new Response(r.body.pipeThrough(new DecompressionStream('gzip')))[as]();
   }
+  const machine=fetch(base+'machine.json').then(r=>r.json());
+  // "guide_model":"model" in machine.json: the guide uses the printer's own file. Without it, stock.glb.gz holds the guide's copy.
   const [T,{OrbitControls},{RoomEnvironment},{attributeReader},finish,t,buffer,settings]=await Promise.all([
     import('three'),import('orbit'),import('room'),import('./attributes.js'),import('./finish.js'),
-    unpack('timeline.json','json'),unpack('stock.glb','arrayBuffer'),fetch(base+'machine.json').then(r=>r.json())]);
+    unpack('timeline.json','json'),machine.then(m=>unpack(m.guide_model==='model'?'model.glb':'stock.glb','arrayBuffer')),machine]);
   document.title=t.title;
   const css=document.createElement('style');
   css.textContent=`
