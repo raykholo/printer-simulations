@@ -18,12 +18,14 @@ const word=s=>/^[\w.-]+$/.test(s||"")&&!s.includes("..")?s:null, PAGE=window.SIM
 const fail=m=>{$("#load").hidden=false; $("#what").textContent=m; $("#load div").hidden=true; throw new Error(m)};
 let got=0; async function packed(u,kind){const r=await fetch(u,{cache:"no-cache"}); if(!r.ok) fail(`Could not load ${u.split("/").slice(-2).join("/")} (${r.status}).`); const b=await new Response(r.body.pipeThrough(new DecompressionStream("gzip")))[kind](); $("#load i").style.width=(got+=33)+"%"; return b}
 const meta=LIVE||(simName?await fetch(`../sims/${simName}/sim.json`,{cache:"no-cache"}).then(r=>r.ok?r.json():fail("There is no simulation with this name.")):{model:word(q.get("model")||PAGE.model)}); if(!meta.model) fail("This address names no simulation. Go back to the list and pick one.");
-const base=`../models/${meta.model}/`, motion=await fetch(base+"motion.json",{cache:"no-cache"}).then(r=>r.ok?r.json():fail("There is no model with this name.")), mm=motion.machine, AX=mm.axes, manual=!simName&&!LIVE, available=!embed&&!LIVE&&meta.model==="printrbot-play", XYZ=["x","y","z"].filter(a=>AX[a]), HEAD=mm.head||["x","z"], BED=XYZ.filter(a=>!HEAD.includes(a));      // the axes that move the nozzle; the others move the bed
+const base=`../models/${meta.model}/`, manifest=await fetch(base+"motion.json",{cache:"no-cache"}).then(r=>r.ok?r.json():fail("There is no model with this name."));
+const extension=manifest.machine.special==="bigbox-idex"?await import("./bigbox-idex.mjs"):null;
+const motion=extension?await extension.load(base,packed,q):manifest, mm=motion.machine, AX=mm.axes, manual=!simName&&!LIVE, available=!embed&&!LIVE&&meta.model==="printrbot-play", XYZ=["x","y","z"].filter(a=>AX[a]), HEAD=mm.head||["x","z"], BED=XYZ.filter(a=>!HEAD.includes(a));      // the axes that move the nozzle; the others move the bed
 if(mm.ultimaker) await (await import("./ultimaker/cable-lines.mjs")).unpackLines(motion,await fetch(base+"lines.bin.gz",{cache:"no-cache"}));
 if(mm.siblings){const box=document.createElement("label"), pick=document.createElement("select"); box.className="siblings"; box.append("Model ",pick); for(const [k,t] of Object.entries(mm.siblings)) pick.add(new Option(t,k,false,k===meta.model)); pick.onchange=()=>location.assign("../view/?model="+pick.value); $("#title").after(box);}
-const OWN=mm.special==="kossel"?await import("./kossel/kossel.mjs"):mm.special==="tiny-m"?await import("./tiny-m.mjs"):null, sampleCable=(c,...a)=>{const P=laidCable(c,...a); return OWN?OWN.fixed(c,P):P};      // one printer's own rules
+const OWN=extension|| (mm.special==="kossel"?await import("./kossel/kossel.mjs"):mm.special==="tiny-m"?await import("./tiny-m.mjs"):null), sampleCable=(c,...a)=>{const P=laidCable(c,...a); return OWN?OWN.fixed(c,P,...a):P};      // one printer's own rules
 const delta=mm.delta&&(await import("./delta.js")).delta(THREE,mm.delta); if(delta&&OWN?.floor) OWN.floor(delta,mm.delta);      // three towers and tilting rods
-const [glb,run,gtext]=await Promise.all([packed(base+"model.glb.gz","arrayBuffer").then(b=>new Uint8Array(b)),simName?packed(`../sims/${simName}/run.json.gz`,"json"):null,simName?packed(`../sims/${simName}/print.gcode.gz`,"text"):null]);
+const [glb,run,gtext]=await Promise.all([packed(base+(extension?.geometry||"model.glb.gz"),"arrayBuffer").then(b=>new Uint8Array(b)),simName?packed(`../sims/${simName}/run.json.gz`,"json"):null,simName?packed(`../sims/${simName}/print.gcode.gz`,"text"):null]);
 // Tool offsets are in G-code coordinates, relative to the reference tip.
 const multi=!!run?.tools && mm.tools?.length>1, changes=multi?run.tools.map(q=>q[0]):[];
 const activeAt=t=>multi?run.tools[Math.max(0,count(changes,t)-1)][1]:0;
@@ -49,6 +51,7 @@ const cam=new THREE.PerspectiveCamera(32,1,5,6000); cam.up.set(0,0,1); const ctl
 S.add(new THREE.HemisphereLight(0xffffff,0x8a8f99,.55)); for(const [x,y,z,i] of [[350,-500,700,1.7],[-600,-150,250,.6]]){const l=new THREE.DirectionalLight(0xffffff,i); l.position.set(x,y,z); S.add(l)}
 // ---------- the machine: SolidCraft's export, parts that move alike in one mesh
 const dv=new DataView(glb.buffer), jl=dv.getUint32(12,true), G=JSON.parse(new TextDecoder().decode(glb.subarray(20,20+jl))), B0=28+jl;
+extension?.finish(mm,G,q.get("finish"));
 const arr=attributeReader(glb,G,B0);
 const mats=G.materials.map(m=>{const p=m.pbrMetallicRoughness||{}, c=p.baseColorFactor||[.6,.6,.6,1]; return new THREE.MeshStandardMaterial({color:new THREE.Color(c[0],c[1],c[2]),metalness:Math.min(.75,p.metallicFactor??0),roughness:clamp(p.roughnessFactor??.6,.32,.9),transparent:c[3]<1,opacity:c[3],side:THREE.DoubleSide,...(c[3]<1&&{polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1})})});      // glass that lies on a plate wins over the plate's top
 const um=mm.ultimaker?(await import("./ultimaker/ultimaker.mjs")).family(THREE,mm):null;
@@ -66,7 +69,7 @@ for (const board of mm.boards || []) {
 }
 const looked=new Set(Object.values(mm.views||{}).map(v=>v.part)), boxes={};
 if(!mm.switches) for(const p of motion.parts){if(p.spin?.by==="lever") p.spin.by="lever0"; if(p.button) p.button=0}      // a file from before both switches moved
-for(const p of motion.parts){const own=um?.separate(p)||p.carrier||p.name===mm.knob?.part||p.spin||p.button!==undefined||(mm.belts||[]).some(b=>b.name===p.name), vis=sets.filter(([k,r])=>p.show&&k!=="~clear"?p.show.includes(k):r?.test(p.name)).map(([k])=>k).join(), key=p.arm!=null?"arm"+p.arm+"|"+vis:own?"p"+p.n:p.slide.join("+")+"|"+vis; let g=groups.get(key); if(!g) groups.set(key,g={...p,names:[],vis,by:new Map()}); g.names.push(p.name);
+for(const p of motion.parts){const own=um?.separate(p)||p.carrier||p.name===mm.knob?.part||p.spin||p.button!==undefined||(mm.belts||[]).some(b=>b.name===p.name), vis=sets.filter(([k,r])=>p.show&&k!=="~clear"?p.show.includes(k):r?.test(p.name)).map(([k])=>k).join(), key=extension&&p.carrier?"link"+p.carrier:p.arm!=null?"arm"+p.arm+"|"+vis:own?"p"+p.n:p.slide.join("+")+"|"+vis; let g=groups.get(key); if(!g) groups.set(key,g={...p,names:[],vis,by:new Map()}); g.names.push(p.name);
   const art = artByPart.get(p.name);
   if (art) (g.art ||= []).push(art.group);
   const seen=looked.has(p.name)?(boxes[p.name]??=new THREE.Box3()):null, home=new THREE.Matrix4().fromArray(p.m), nm=new THREE.Matrix3().getNormalMatrix(home), V=new THREE.Vector3();
@@ -82,7 +85,7 @@ const moving=[], everything=[];
 for(const g of groups.values()){const o=new THREE.Group(); o.matrixAutoUpdate=false; for(const [m,L] of g.by){let np=0,ni=0; for(const [P,,I] of L){np+=P.length; ni+=I.length} const P=new Float32Array(np), N=new Float32Array(np), I=new Uint32Array(ni), Q=L[0][3]&&new Float32Array(np); let a=0,b=0; for(const [p,n,i,q] of L){P.set(p,a); N.set(n,a); if(Q) Q.set(q,a); for(let k=0;k<i.length;k++) I[b+k]=i[k]+a/3; a+=p.length; b+=i.length}
     const e=new THREE.BufferGeometry(); e.setAttribute("position",new THREE.BufferAttribute(P,3)); e.setAttribute("normal",new THREE.BufferAttribute(N,3)); if(Q) e.setAttribute("grain",new THREE.BufferAttribute(Q,3)); e.setIndex(new THREE.BufferAttribute(I,1)); o.add(new THREE.Mesh(e,mats[m]))}
   for (const layer of g.art || []) o.add(layer);
-  if(um)g.clipObject=o; S.add(o); everything.push({o,vis:g.vis.split(",").filter(Boolean),names:g.names}); if(g.carrier||g.arm!=null||g.slide.length||g.spin||g.button!==undefined) moving.push({o,arm:g.arm,name:g.name,names:g.names,slide:g.slide,button:g.button,by:g.spin?.by,rate:g.spin?.rate,also:Object.entries(g.spin?.also||{}),u:g.spin&&new THREE.Vector3(...g.spin.axis),c:g.spin&&new THREE.Vector3(...g.spin.at)})}
+  if(um)g.clipObject=o; S.add(o); everything.push({o,vis:g.vis.split(",").filter(Boolean),names:g.names}); if(g.carrier||g.arm!=null||g.slide.length||g.spin||g.button!==undefined) moving.push({o,arm:g.arm,name:extension&&g.carrier||g.name,names:g.names,slide:g.slide,button:g.button,by:g.spin?.by,rate:g.spin?.rate,also:Object.entries(g.spin?.also||{}),u:g.spin&&new THREE.Vector3(...g.spin.axis),c:g.spin&&new THREE.Vector3(...g.spin.at)})}
 prim.clear();
 const roll=mm.miniSkin?(await import("./skinned.mjs")).animate(glb,G,B0,arr,mm.miniSkin,moving):(OWN?.carriers||carriers)(THREE,mm.chains||[],moving);
 // a lead above the machine counts for the camera too, in every place of both its axes
@@ -100,7 +103,7 @@ const belts=(mm.belts||[]).filter(b=>!b.phases).map(b=>{const g=everything.find(
    const c="xyz"[b.along], q="xyz"[b.across]; m.material=m.material.clone(); const frame=b.frame?"mat3("+b.frame.map(x=>x.toFixed(8)).join(",")+")*":""; m.material.customProgramCacheKey=()=>JSON.stringify(b); m.material.onBeforeCompile=s=>{s.uniforms.shift=u.shift; s.vertexShader="varying vec3 vAt,vN0;\n"+s.vertexShader.replace("#include <begin_vertex>","#include <begin_vertex>\nvAt="+frame+"position; vN0="+frame+"normal;"); s.fragmentShader="varying vec3 vAt,vN0; uniform float shift;\n"+s.fragmentShader.replace("#include <color_fragment>",`#include <color_fragment>
     float run=vAt.${c}+((vAt.${q}>${b.back[0].toFixed(1)}&&vAt.${q}<${b.back[1].toFixed(1)})?shift:-shift), blur=fwidth(vAt.${c})*1.2, tooth=smoothstep(-.25-blur,.25+blur,sin(run*${(2*Math.PI/(b.pitch||2)).toFixed(8)})); float back=step(.5,vN0.${q}*sign(vAt.${q}-(${b.middle.toFixed(1)})));
     diffuseColor.rgb*=mix(1.,mix(.55,3.2,tooth),(1.-back)*clamp(1.6-blur,0.,1.));`)}}
-  return {b,L,u,was:0}}).filter(Boolean);
+  return {b,L,u,was:0,loop:extension?.movingLoop(THREE,g.o.children[0],b,motion.parts)}}).filter(Boolean);
 // lamps on parts, down to a 1 mm LED on a board. All lamps of a part are three draws: the lens, the light on the surface round it, the halo
 const lampSets=[], lampAll=(mm.lamps||[]).map(l=>({l,v:-1,set:null,i:0}));
 {const by=new Map(), pxl={value:.001}; for(const q of lampAll){const g=everything.find(e=>e.names.includes(q.l.part)); if(!g) continue; const k=(q.l.size?"box":"ball"); let m=by.get(g); if(!m) by.set(g,m={}); (m[k]??=[]).push(q)}
@@ -121,7 +124,7 @@ const lampSets=[], lampAll=(mm.lamps||[]).map(l=>({l,v:-1,set:null,i:0}));
   const flat=(mat,lamp,face,l,t,k,order)=>{const G=new THREE.InstancedBufferGeometry(); G.index=quad.index; G.setAttribute("position",quad.attributes.position); G.setAttribute("lamp",new THREE.InstancedBufferAttribute(lamp,4)); if(face) G.setAttribute("face",new THREE.InstancedBufferAttribute(face,3)); G.setAttribute("tint",t); G.setAttribute("lit",l); G.instanceCount=k; const m=new THREE.Mesh(G,mat); m.frustumCulled=false; m.raycast=()=>{}; m.renderOrder=order; m.visible=false; m.onBeforeRender=()=>pxl.value=2*Math.tan(cam.fov*Math.PI/360)/R.domElement.clientHeight; g.o.add(m); set.glow.push(m)};
   if(foot.length===n) flat(pool,new Float32Array(foot.flatMap(f=>f[1])),new Float32Array(foot.flatMap(f=>f[2])),lit,tint,n,2);
   flat(halo,at,null,lit,tint,n,3); lampSets.push(set)}}
-function run2(j){for(const e of belts){const d=j[e.b.axis]; if(Math.abs(d-e.was)<.002) continue; e.was=d; e.u.shift.value=d*(e.b.rate??1); for(const {P,I} of e.L){for(const [i,v] of I) P.array[i]=v+d; P.needsUpdate=true}}}
+function run2(j){for(const e of belts){const d=j[e.b.axis]; e.loop?.(d); if(Math.abs(d-e.was)<.002) continue; e.was=d; e.u.shift.value=d*(e.b.rate??1); for(const {P,I} of e.L){for(const [i,v] of I) P.array[i]=v+d; P.needsUpdate=true}}}
 let floorShade;      // the soft shade under the machine, gone when the machine itself is hidden
 {const c=document.createElement("canvas"); c.width=c.height=128; const x=c.getContext("2d"), g=x.createRadialGradient(64,64,8,64,64,64); g.addColorStop(0,"rgba(0,0,0,.42)"); g.addColorStop(.55,"rgba(0,0,0,.2)"); g.addColorStop(1,"rgba(0,0,0,0)"); x.fillStyle=g; x.fillRect(0,0,128,128); const s=box.getSize(new THREE.Vector3()), m=new THREE.Mesh(new THREE.PlaneGeometry(s.x*1.5,s.y*1.5),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c),transparent:true,depthWrite:false})); m.position.set((box.min.x+box.max.x)/2,(box.min.y+box.max.y)/2,box.min.z-.5); S.add(m); floorShade=m}
 const joint=(a,p)=>AX[a].zero+AX[a].sign*p, back=(a,j)=>(j-AX[a].zero)/AX[a].sign, dir={}; for(const a in AX) if(AX[a].dir) dir[a]=new THREE.Vector3(...AX[a].dir);
@@ -146,8 +149,8 @@ function bend(j){for(const L of cables){const {c,o,g,n,K}=L; off.set(0,0,0); for
   g.attributes.position.needsUpdate=g.attributes.normal.needsUpdate=true}}
 const sleeve=mm.sleeve&&(await import(mm.sleeve.loops?"./ultimaker/um3.mjs":"./sleeve.mjs")).headSleeve(THREE,S,everything,G,arr,mm.sleeve), taped=mm.tape&&(await import("./tape.mjs")).harness(THREE,cables,S,everything,mm.tape);
 const updateUM=um?.setup(S,everything,groups);
-function pose(P){const j={}; for(const a of XYZ) j[a]=joint(a,P[a]); SW.forEach((w,i)=>{const a=swv["lever"+i]=clamp(w.per_mm*j[w.axis]+w.offset,0,w.max); swv["b"+i]=clamp(w.press.per_deg*a+w.press.offset,0,w.press.max)});
-  const turn={feeler:um?.follower(j.y),e:AX.e?P.e*AX.e.deg_per_mm:0,...swv,...fanAngle}; for(const a of XYZ) turn[a]=j[a]*(AX[a].deg_per_mm||0); for(const {axis} of feeds) turn[axis]=P[axis]*(AX[axis]||AX.e).deg_per_mm;
+function pose(P){const j={}; for(const a of extension?.axes||XYZ) j[a]=joint(a,P[a]); SW.forEach((w,i)=>{const a=swv["lever"+i]=clamp(w.per_mm*j[w.axis]+w.offset,0,w.max); swv["b"+i]=clamp(w.press.per_deg*a+w.press.offset,0,w.press.max)});
+  const turn={feeler:um?.follower(j.y),e:AX.e?P.e*AX.e.deg_per_mm:0,...swv,...fanAngle}; for(const a of extension?.axes||XYZ) turn[a]=j[a]*(AX[a].deg_per_mm||0); for(const {axis} of feeds) turn[axis]=P[axis]*(AX[axis]||AX.e).deg_per_mm;
   if(AX.b?.conveyor) turn.b=(P.b||0)*AX.b.deg_per_mm;
   const arms=delta?.solve(j,turn);
   for(const p of moving){off.set(0,0,0); for(const a of p.slide) off.addScaledVector(dir[a],j[a]); if(p.button!==undefined) off.addScaledVector(new THREE.Vector3(...SW[p.button].press.dir),swv["b"+p.button]); const m=p.o.matrix;
@@ -264,9 +267,10 @@ let spinning=!!mm.spinFans;
   for(const m of [...p.o.children]){m.material=m.material.clone(); m.material.onBeforeCompile=s=>{s.uniforms.on=on; s.uniforms.mid={value:mid}; s.uniforms.ax={value:p.u}; s.vertexShader="varying vec3 vAt;\n"+s.vertexShader.replace("#include <begin_vertex>","#include <begin_vertex>\nvAt=position;"); s.fragmentShader="varying vec3 vAt; uniform vec3 mid,ax; uniform float on;\n"+s.fragmentShader.replace("#include <emissivemap_fragment>",`#include <emissivemap_fragment>
    totalEmissiveRadiance+=vec3(.25,.55,1.)*on*.045*smoothstep(.6,1.,length(cross(vAt-mid,ax))/${(d/2).toFixed(3)});`)}}
   for(const k of [-1,1]){const h=new THREE.Mesh(new THREE.PlaneGeometry(d*1.24,d*1.24),new THREE.MeshBasicMaterial({map,transparent:true,depthWrite:false,side:THREE.DoubleSide,toneMapped:false})); h.raycast=()=>{}; h.quaternion.setFromUnitVectors(z,p.u); h.position.copy(mid).addScaledVector(p.u,k*(Math.min(deep,d*.4)/2+.4)); p.o.add(h); f.glow.push(v=>{h.visible=v>.004; h.material.opacity=v*.5})}}}
-const hand=Object.fromEntries(Object.keys(AX).map(a=>[a,AX[a].start||0])), rowsOf=MODEL?[...XYZ,...(AX.e?.limits?["e"]:[]),...(AX.b?.conveyor?["b"]:[])]:XYZ; let dirty=true; const span=a=>AX[a].limits.map(l=>back(a,l)).sort((p,r)=>p-r);
+const hand=Object.fromEntries(Object.keys(AX).map(a=>[a,AX[a].start||0])), rowsOf=MODEL?[...(extension?.axes||XYZ),...(AX.e?.limits?["e"]:[]),...(AX.b?.conveyor?["b"]:[])]:XYZ; let dirty=true; const span=a=>AX[a].limits.map(l=>back(a,l)).sort((p,r)=>p-r);
 let narrowText=""; const NARROW=MODEL&&mm.narrow&&await import("./narrow.mjs");
 for(const a of rowsOf){const [lo,hi]=span(a), o=el(`<div class="axis"><b title="${esc(AX[a].label||"")}">${a.toUpperCase()}</b>${MODEL?`<input type="range" min="${lo.toFixed(1)}" max="${hi.toFixed(1)}" step="0.1" value="${hand[a]}" aria-label="${esc(AX[a].label||a.toUpperCase())} position">`:'<div class="rail"><i></i></div>'}<span class="num"></span></div>`); $("#axes div").append(o); X[a]={o,slider:o.querySelector("input"),i:o.querySelector(".rail i"),n:o.querySelector("span"),lo,hi}; if(MODEL) X[a].slider.oninput=e=>{hand[a]=+e.target.value; for(const k of mm.put_away||[]) if(vis[k]!==false) showing(k,false); if(NARROW) narrowText=NARROW.narrow(mm.narrow,a,hand,AX[mm.narrow.axis].start,X); if(delta){delta.limit(hand,a); for(const k of XYZ) X[k].slider.value=hand[k]} dirty=true}}
+if(MODEL) extension?.panel(AX,X,hand,()=>{dirty=true},q);
 if(!MODEL&&!multi){const o=el(`<div class="axis"><b>E</b><span class="dim">Filament pushed</span><span class="num"></span></div>`); $("#axes div").append(o); X.e={o,n:o.querySelector(".num")}}
 if(MODEL){for(const h of document.querySelectorAll("#axes h2,#fans h2")) h.className=""; $("#axes h2").textContent="Move it"; $("#switches").hidden=$("#heaters").hidden=true; $("#phase").hidden=true; $("#fans h2").textContent="Fans, press to switch"}
 if(!multi&&!Object.keys(H).length) $("#heaters").hidden=true; if(!Object.keys(F).length) $("#fans").hidden=true;

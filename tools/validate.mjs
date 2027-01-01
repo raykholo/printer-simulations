@@ -21,7 +21,9 @@ function mesh(reader,p) {
 assert.throws(()=>mesh(i=>i, {attributes:{POSITION:[0,0,0],NORMAL:[0,0,1]},indices:[0,0,1]}),/outside/);
 for(const {model} of index.models) {
   const base="models/"+model+"/";
-  const {machine,parts}=json(base+"motion.json");
+  const stub=json(base+"motion.json");
+  // the BigBox IDEX keeps one motion file for each way to build it
+  const builds=stub.machine.special==="bigbox-idex"?["bowden","direct"].map(v=>JSON.parse(gunzipSync(read(base+v+".json.gz")))):[stub];
   // A model is a recreation (the maker's parts exactly as the maker made them) or a mod with a name on it. See ADDING.md, "Recreation or mod".
   let origin; try{origin=json(base+"origin.json")}catch{throw Error(model+": no origin.json. Run the maker check first")}
   assert.ok(["recreation","mod"].includes(origin.kind) && origin.title && origin.maker && origin.check, model+": origin.json is incomplete");
@@ -33,15 +35,17 @@ for(const {model} of index.models) {
   assert.equal(b.readUInt32LE(8),b.length);
   const end=20+b.readUInt32LE(12);
   const gltf=JSON.parse(b.subarray(20,end));
-  assert.deepEqual(smoothSensors({machine,parts},gltf),[],model+": a sensor without its thread");
   const reader=attributeReader(b,gltf,end+8);
   for(const m of gltf.meshes) for(const p of m.primitives) mesh(reader,p);
+  for(const {machine,parts} of builds) {
+  assert.deepEqual(smoothSensors({machine,parts},gltf),[],model+": a sensor without its thread");
   for(const p of parts) {
     assert.ok(gltf.meshes[gltf.nodes[p.n].mesh],model+" "+p.name);
     for(const axis of p.slide) assert.ok(machine.axes[axis],axis);
   }
   machines.set(model,machine);
   console.log(model,parts.length,"parts");
+  }
 }
 for(const {sim} of index.simulations) {
   const base="sims/"+sim+"/";

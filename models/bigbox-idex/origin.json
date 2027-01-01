@@ -1,0 +1,62 @@
+{
+ "title": "BigBox IDEX, a mod by Greg Holloway",
+ "variants": [
+  {
+   "title": "BigBox IDEX, a mod by Greg Holloway",
+   "source": "Thingiverse 1521722 + 2073946, 2117523 + 1531536",
+   "variant": "bowden",
+   "check": {
+    "unchanged_parts": 100,
+    "differences": [
+     "Counts refer to matching STEP source members before import. See CREDITS.md for profiles, changed parts and conversions.",
+     "Rear feeder placement and purge details estimated from the February 2017 photograph.",
+     "Printed markings, cable dressing and the probe are estimates. See CREDITS.md."
+    ]
+   }
+  },
+  {
+   "title": "BigBox IDEX, a mod by Greg Holloway",
+   "source": "Thingiverse 1521722 + 2039361 + 1531536",
+   "variant": "direct",
+   "check": {
+    "unchanged_parts": 98,
+    "differences": [
+     "Counts refer to matching STEP source members before import. See CREDITS.md for profiles, changed parts and conversions.",
+     "The direct model uses the moved bed. Its side wiper file is missing.",
+     "Printed markings, cable dressing and the probe are estimates. See CREDITS.md."
+    ]
+   }
+  }
+ ],
+ "check": {
+  "unchanged_parts": 107,
+  "differences": [
+   {
+    "part": "Counted",
+    "what": "Counted unique STEP source members only. The web model is tessellated and quantized.",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Direct",
+    "what": "Direct uses alternate sheets. Carriages include repaired imports. Sensor, wiring, stops and finishes are estimated.",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Titan,",
+    "what": "Titan, V6 and brand graphics omitted for distribution.",
+    "evidence": "CREDITS.md"
+   }
+  ],
+  "guide": "Stock Dual v1.0 STEP, member 14 is open. Printed parts shown for removal only.",
+  "model_sha256": "5f3abfffcf7dd06a6f8084a1bf3faabd409833dd4acb9f5281395b4357eb55c4",
+  "on": "2026-12-31"
+ },
+ "credit": "E3D, BigBox, Greg Holloway. Adapted model under CC BY-SA 4.0. See CREDITS.md.",
+ "kind": "mod",
+ "name": "BigBox IDEX",
+ "maker": "Greg Holloway and E3D",
+ "of": "BigBox by E3D",
+ "by": "Greg Holloway",
+ "source": "Thingiverse 1521722, 2073946, 2117523, 2039361 and 1531536",
+ "licence": "CC BY-SA 4.0"
+}
