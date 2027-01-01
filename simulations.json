@@ -63,7 +63,7 @@
   {"build": "bigbox-pro", "title": "Build the BigBox v1.1 Pro", "about": "E3D's wooden printer of 2016 in 124 steps, each with its parts", "card": "Put a BigBox v1.1 Pro by Greg Holloway and E3D together step by step: 124 steps in 3D, each with the parts you need."},
   {"build": "printrbot-plus", "title": "Build the Printrbot Plus 1306", "about": "Printrbot's big wooden printer of 2013 in 104 steps, each with its parts", "card": "Put a Printrbot Plus 1306 by Printrbot together step by step: 104 steps in 3D, each with the parts you need."},
   {"build": "ultimaker-original", "title": "Build the Ultimaker Original", "about": "Ultimaker's first printer, plywood, 2011 in 148 steps, each with its parts", "card": "Put a Ultimaker Original by Ultimaker together step by step: 148 steps in 3D, each with the parts you need."},
-  {"build": "e3d-toolchanger", "title": "Build the E3D ToolChanger", "about": "E3D's CoreXY printer with four tools in 163 steps, each with its parts", "card": "Put a E3D ToolChanger by E3D-Online together step by step: 163 steps in 3D, each with the parts you need."},
+  {"build": "e3d-toolchanger", "title": "Build the E3D ToolChanger", "about": "E3D's CoreXY printer with four tools in 147 steps, each with its parts", "card": "Put an E3D ToolChanger together step by step: 147 steps in 3D, each with the parts you need."},
   {"build": "lulzbot-mini", "title": "Build the LulzBot Mini 1.04", "about": "LulzBot's small printer of 2015 in 93 steps, each with its parts", "card": "Put a LulzBot Mini 1.04 by Aleph Objects together step by step: 93 steps in 3D, each with the parts you need."}
  ]
 }

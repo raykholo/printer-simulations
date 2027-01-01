@@ -5,11 +5,12 @@
  "maker": "E3D-Online",
  "source": "E3D-Online (parts) and EdwardMakesThings (assembly)",
  "check": {
-  "on": "2026-12-27",
-  "model_sha256": "25b538702dac546f90a056f8326858106ddd4562ff73a07e9b70e62acb45581b",
+  "on": "2026-12-31",
+  "model_sha256": "85f5ae043a8a8872dc07178fa22e218ce18b77ef5c815c32eada6ca969fed3be",
   "source_sha256": "8b2e46e29d75201a4064550425880a7d5682e9d0917dd11a042a1b7d46345eca",
   "unchanged_parts": 1442,
   "bought_parts_replaced": 55,
   "differences": []
- }
+ },
+ "licence": "GPL-3.0-or-later"
 }
