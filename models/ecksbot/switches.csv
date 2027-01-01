@@ -1,0 +1,16 @@
+part,author,licence,source,source sketch spans and depth mm,fitted sketch spans and depth mm,change
+X switch,Printrbot,CC BY-SA 3.0,Lever end stop.sc,19.800 × 11.000 × 6.400,19.800 × 11.000 × 6.400,"Same plane, profile and depth"
+X switch lever,Printrbot,CC BY-SA 3.0,Lever end stop.sc,16.000 × 3.200 × 3.200,16.450 × 3.200 × 3.200,Rebuilt spring leaf with curled pivot and hole
+X switch terminal 1,Printrbot,CC BY-SA 3.0,Lever end stop.sc,4.900 × 3.000 × 0.400,4.900 × 3.000 × 0.400,"Same plane, profile and depth"
+X switch terminal 2,Printrbot,CC BY-SA 3.0,Lever end stop.sc,4.900 × 3.000 × 0.400,4.900 × 3.000 × 0.400,"Same plane, profile and depth"
+X switch terminal 3,Printrbot,CC BY-SA 3.0,Lever end stop.sc,4.900 × 3.000 × 0.400,4.900 × 3.000 × 0.400,"Same plane, profile and depth"
+Y switch,Printrbot,CC BY-SA 3.0,Lever end stop.sc,19.800 × 11.000 × 6.400,19.800 × 11.000 × 6.400,"Same plane, profile and depth"
+Y switch lever,Printrbot,CC BY-SA 3.0,Lever end stop.sc,16.000 × 3.200 × 3.200,16.450 × 3.200 × 3.200,Rebuilt spring leaf with curled pivot and hole
+Y switch terminal 1,Printrbot,CC BY-SA 3.0,Lever end stop.sc,4.900 × 3.000 × 0.400,4.900 × 3.000 × 0.400,"Same plane, profile and depth"
+Y switch terminal 2,Printrbot,CC BY-SA 3.0,Lever end stop.sc,4.900 × 3.000 × 0.400,4.900 × 3.000 × 0.400,"Same plane, profile and depth"
+Y switch terminal 3,Printrbot,CC BY-SA 3.0,Lever end stop.sc,4.900 × 3.000 × 0.400,4.900 × 3.000 × 0.400,"Same plane, profile and depth"
+Z switch,Printrbot,CC BY-SA 3.0,Lever end stop.sc,19.800 × 11.000 × 6.400,19.800 × 11.000 × 6.400,"Same plane, profile and depth"
+Z switch lever,Printrbot,CC BY-SA 3.0,Lever end stop.sc,16.000 × 3.200 × 3.200,16.450 × 3.200 × 3.200,Rebuilt spring leaf with curled pivot and hole
+Z switch terminal 1,Printrbot,CC BY-SA 3.0,Lever end stop.sc,4.900 × 3.000 × 0.400,4.900 × 3.000 × 0.400,"Same plane, profile and depth"
+Z switch terminal 2,Printrbot,CC BY-SA 3.0,Lever end stop.sc,4.900 × 3.000 × 0.400,4.900 × 3.000 × 0.400,"Same plane, profile and depth"
+Z switch terminal 3,Printrbot,CC BY-SA 3.0,Lever end stop.sc,4.900 × 3.000 × 0.400,4.900 × 3.000 × 0.400,"Same plane, profile and depth"

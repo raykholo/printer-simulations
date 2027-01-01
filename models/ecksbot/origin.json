@@ -1,0 +1,43 @@
+{
+ "kind": "recreation",
+ "name": "Ecksbot",
+ "maker": "EckerTech",
+ "title": "Recreation of the Ecksbot by EckerTech",
+ "source": "EckerTech ecksbot 3aa1234577d6150ddb9be365742b67c07ddf60de, Assembly.STEP",
+ "check": {
+  "on": "2026-12-31",
+  "model_sha256": "27846719899d7d1838a77e96b79e87ddb02a7f7ab76a9eacc3be46d5893e66a8",
+  "source_sha256": "a83e49beffc947a8c407ccfe8a23e6fe992fbc452efb90dc559697e24e986fe6",
+  "unchanged_parts": 91,
+  "bought_parts_replaced": 4,
+  "differences": [
+   {
+    "part": "M8 nuts and washers",
+    "what": "Four stock occurrences replaced with catalogue hardware",
+    "evidence": "maker-file"
+   },
+   {
+    "part": "Stop holder and idler",
+    "what": "Adjusted mounting poses. Shapes retained.",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Bed, feed, controller and cables",
+    "what": "Reconstructed from kit dimensions and views. Flexible harness with ties.",
+    "evidence": "maker-photo"
+   },
+   {
+    "part": "Lever switches",
+    "what": "Adapted Printrbot switch and lever",
+    "evidence": "bought"
+   },
+   {
+    "part": "Display",
+    "what": "Simplified tessellation for the public page. Native source remains intact.",
+    "evidence": "maker-file"
+   }
+  ],
+  "method": "Native import and STEP measurements in maker-parts.csv. Maker geometry retained byte for byte from measured display."
+ },
+ "licence": "GPL 3.0 (EckerTech says GPL, without a version)"
+}
