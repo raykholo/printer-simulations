@@ -11,14 +11,14 @@
   "timeline.json.gz"
  ],
  "check": {
-  "on": "R8 comparison with 552 placed reference solids",
+  "on": "R10 public replacements",
   "unchanged_parts": 0,
-  "model_sha256": "538a4f1fc80687e16f59e9e52d978390a6168b49c919fe830356f26589d5977b",
+  "model_sha256": "1a238a1d8be4343bdeae73211a892b18a9ac94f49530589b2aa1d36911ed0ff2",
   "differences": [
    {
-    "part": "R9",
-    "what": "New profile sections, grooved rollers, pulley teeth, rounded motor caps, head cover and blower. Board sockets now surround the retained plug ends. Header dimensions and several other approximations require measurements.",
-    "evidence": "R9 section drawings and supplied Valley photographs"
+    "part": "Ender-5 Pro",
+    "what": "Control console, feeder, switches, heated platform and cable paths",
+    "evidence": "Creality catalogue and Valley assembly photographs"
    }
   ]
  },

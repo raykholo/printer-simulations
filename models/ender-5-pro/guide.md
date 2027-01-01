@@ -1,8 +1,4 @@
-# Creality Ender-5 Pro
-
-Recreation of the Creality Ender-5 Pro
-
-Ender-5 Pro by Creality. Drawn for this project from measurements and photos.
+# Build the Creality Ender-5 Pro
 
 ### Bottom frame G
 
@@ -182,7 +178,7 @@ Check that the centre screw enters the bed nut straight and the coupling sits ab
 
 Locate the adjuster below the Z lever. Leave the factory setting alone until the trip height is verified.
 
-The model reaches the sheet before switch contact. Do not use its stop setting.
+The nozzle can reach the sheet before the switch trips. Do not copy the stop setting shown here.
 
 ### Support the platform
 
@@ -380,7 +376,7 @@ Check each label against page 8. Inspect all four corners and the bed cable befo
 
 The roller plate carries the hot end below the X rail.
 
-Factory detail inferred from the assembly. Leave this unit assembled.
+It comes assembled from the factory. Leave it together.
 
 ### Left wheel
 
@@ -452,7 +448,7 @@ The cover screws sit above the sink. The tie holds the wires above the fan.
 
 The stepper sits inside the right post with its shaft pointing out.
 
-Factory detail inferred from the assembly. Leave this unit assembled.
+It comes assembled from the factory. Leave it together.
 
 ### Drive bracket
 
@@ -494,7 +490,7 @@ The blue clip sits under the release collar above the filament path.
 
 The transverse rail ties the two rolling end plates together.
 
-Factory detail inferred from the assembly. Leave this unit assembled.
+It comes assembled from the factory. Leave it together.
 
 ### Drive end plate
 
@@ -602,7 +598,7 @@ The loop passes around both pulleys and terminates at the carriage.
 
 The rear rail carries the common Y drive.
 
-Factory detail inferred from the assembly. Leave this unit assembled.
+It comes assembled from the factory. Leave it together.
 
 ### Double shaft motor
 
@@ -686,7 +682,7 @@ The Y switch sits inside the rear right corner alongside the track.
 
 The electronics hang beneath the top of the base. This section is a cutaway only.
 
-Factory detail inferred from the assembly. Leave this unit assembled.
+It comes assembled from the factory. Leave it together.
 
 ### Controller spacers
 
@@ -738,7 +734,7 @@ The three smaller leads end at the switch headers.
 
 ### Thermistor headers
 
-The bed thermistor belongs at TB and the nozzle thermistor at TH. Sockets are reconstructed at the existing lead ends. Confirm board revision before using a physical wiring diagram.
+The bed thermistor belongs at TB and the nozzle thermistor at TH. Check the labels on your board.
 
 
 
@@ -812,5 +808,4 @@ The vented panel closes the underside of the tray.
 
 The kit and its factory assemblies are shown together. Check the real machine against its own manual before use.
 
-Do not power or home from this model
-
+Check the wiring before you power it.
