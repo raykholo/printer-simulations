@@ -1,0 +1,2949 @@
+{
+ "name": "Rostock MAX v2",
+ "units": "mm",
+ "origin": [
+  252.47139040629068,
+  229.68804931640625,
+  0.0
+ ],
+ "up": [
+  0,
+  0,
+  1
+ ],
+ "camera": {
+  "eye": [
+   -0.12566443528648247,
+   0.8366171767112259,
+   1.3458778910701488
+  ],
+  "target": [
+   0.2524713904062907,
+   0.525,
+   -0.22968804931640627
+  ],
+  "units": "m"
+ },
+ "title": "Recreation of the Rostock MAX v2 by SeeMeCNC",
+ "check": {
+  "unchanged_parts": 103,
+  "matched": [
+   "843XX Rostock Max v2 Assembly - 84302 Base Bottom-Plate-1",
+   "843XX Rostock Max v2 Assembly - 17505 LEG-1",
+   "843XX Rostock Max v2 Assembly - 17505 LEG-2",
+   "843XX Rostock Max v2 Assembly - 17505 LEG-3",
+   "843XX Rostock Max v2 Assembly - 17505 LEG-4",
+   "843XX Rostock Max v2 Assembly - 17505 LEG-5",
+   "843XX Rostock Max v2 Assembly - 17505 LEG-6",
+   "843XX Rostock Max v2 Assembly - 44010 FOOT-1",
+   "843XX Rostock Max v2 Assembly - 44010 FOOT-2",
+   "843XX Rostock Max v2 Assembly - 44010 FOOT-3",
+   "843XX Rostock Max v2 Assembly - 44010 FOOT-4",
+   "843XX Rostock Max v2 Assembly - 44010 FOOT-5",
+   "843XX Rostock Max v2 Assembly - 44010 FOOT-6",
+   "843XX Rostock Max v2 Assembly - 58763 Bed Insulator for Onyx R5-1",
+   "843XX Rostock Max v2 Assembly - 68340 Bushing Washer 3mm-1",
+   "843XX Rostock Max v2 Assembly - 68340 Bushing Washer 3mm-2",
+   "843XX Rostock Max v2 Assembly - 68340 Bushing Washer 3mm-3",
+   "843XX Rostock Max v2 Assembly - 68340 Bushing Washer 3mm-4",
+   "843XX Rostock Max v2 Assembly - 68340 Bushing Washer 3mm-5",
+   "843XX Rostock Max v2 Assembly - 68340 Bushing Washer 3mm-6",
+   "843XX Rostock Max v2 Assembly - 70769 Spacer-1",
+   "843XX Rostock Max v2 Assembly - 70769 Spacer-2",
+   "843XX Rostock Max v2 Assembly - 70769 Spacer-3",
+   "843XX Rostock Max v2 Assembly - 70770 Support-1",
+   "843XX Rostock Max v2 Assembly - 70777 Motor Support-1",
+   "843XX Rostock Max v2 Assembly - 70780 EZStruder-1 70782 Drive Roller-1",
+   "843XX Rostock Max v2 Assembly - 70780 EZStruder-1 70785 Cover-1",
+   "843XX Rostock Max v2 Assembly - 70780 EZStruder-1 70788 1750 Bowden Adapter-2",
+   "843XX Rostock Max v2 Assembly - 70780 EZStruder-1 Ball Bearing 0125ID - 0375OD - 0156W-1",
+   "843XX Rostock Max v2 Assembly - 70780 EZStruder-1 NEMA 17 Stepper 5mmShaft wFlat 42BYGHW811P1-2",
+   "843XX Rostock Max v2 Assembly - 70780 EZStruder-1 Washer No 4 SAE Washer Stainless-2",
+   "843XX Rostock Max v2 Assembly - 70780 EZStruder-1 compressed SPRING 300OD X 045WIRE X 1000L GROUND EACH END - 72602 union PR spring-1",
+   "843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-1",
+   "843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-10",
+   "843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-11",
+   "843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-7",
+   "843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-8",
+   "843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-9",
+   "843XX Rostock Max v2 Assembly - 84300 Top Top-Plate-1",
+   "843XX Rostock Max v2 Assembly - 84303 Base Top-Plate-1",
+   "843XX Rostock Max v2 Assembly - 84304 Top Base-Plate-1",
+   "843XX Rostock Max v2 Assembly - 84305 Side-1",
+   "843XX Rostock Max v2 Assembly - 84305 Side-2",
+   "843XX Rostock Max v2 Assembly - 84305 Side-3",
+   "843XX Rostock Max v2 Assembly - 84309 Upper Tower Support-1",
+   "843XX Rostock Max v2 Assembly - 84309 Upper Tower Support-2",
+   "843XX Rostock Max v2 Assembly - 84309 Upper Tower Support-3",
+   "843XX Rostock Max v2 Assembly - 84309 Upper Tower Support-4",
+   "843XX Rostock Max v2 Assembly - 84309 Upper Tower Support-5",
+   "843XX Rostock Max v2 Assembly - 84309 Upper Tower Support-6",
+   "843XX Rostock Max v2 Assembly - 84310 Top Vertical Support-1",
+   "843XX Rostock Max v2 Assembly - 84310 Top Vertical Support-2",
+   "843XX Rostock Max v2 Assembly - 84310 Top Vertical Support-3",
+   "843XX Rostock Max v2 Assembly - 84311 Side Cover-1",
+   "843XX Rostock Max v2 Assembly - 84314 Power Input Side Cover-1",
+   "843XX Rostock Max v2 Assembly - 84326 Upper Tower Support Spacer-1",
+   "843XX Rostock Max v2 Assembly - 84326 Upper Tower Support Spacer-2",
+   "843XX Rostock Max v2 Assembly - 84326 Upper Tower Support Spacer-3",
+   "843XX Rostock Max v2 Assembly - 84328 Rambo Mounting Plate-1",
+   "843XX Rostock Max v2 Assembly - 84330 ATX Power Supply Mount_Old Style-1",
+   "843XX Rostock Max v2 Assembly - 84341 Left Acrylic LCD Cover-1",
+   "843XX Rostock Max v2 Assembly - 84342 Right Acrylic LCD Cover-1",
+   "843XX Rostock Max v2 Assembly - 87340 LCD Face Plate-1",
+   "843XX Rostock Max v2 Assembly - 87912 LCD Frame-1",
+   "843XX Rostock Max v2 Assembly - 87913 LCD Left-1",
+   "843XX Rostock Max v2 Assembly - 87914 LCD Right-1",
+   "843XX Rostock Max v2 Assembly - 87915 Control Catch-1",
+   "843XX Rostock Max v2 Assembly - 87915 Control Catch-2",
+   "843XX Rostock Max v2 Assembly - Spool Holder Assembly-1 84321 Spool Holder Brace-1",
+   "843XX Rostock Max v2 Assembly - Spool Holder Assembly-1 84322 Spool Support Arm-1",
+   "843XX Rostock Max v2 Assembly - Spool Holder Assembly-1 84322 Spool Support Arm-2",
+   "843XX Rostock Max v2 Assembly - Spool Holder Assembly-1 84323 Inner Spool Holder Support-1",
+   "843XX Rostock Max v2 Assembly - Spool Holder Assembly-1 84324 Outer Spool Holder Support-1",
+   "843XX Rostock Max v2 Assembly - TSLOT-1",
+   "843XX Rostock Max v2 Assembly - TSLOT-2",
+   "843XX Rostock Max v2 Assembly - TSLOT-3",
+   "843XX Rostock Max v2 Assembly - Top Smoke Cover-3",
+   "843XX Rostock Max v2 Assembly - Top Smoke Cover-4",
+   "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 68340 Bushing Washer 3mm-1",
+   "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 68340 Bushing Washer 3mm-2",
+   "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 68340 Bushing Washer 3mm-3",
+   "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 68340 Bushing Washer 3mm-4",
+   "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 84307Motor Mount-1",
+   "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 84308 Rail Support-1",
+   "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 NEMA 17 Stepper 5mmShaft wFlat 42BYGHW811P1-1",
+   "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 68340 Bushing Washer 3mm-1",
+   "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 68340 Bushing Washer 3mm-2",
+   "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 68340 Bushing Washer 3mm-3",
+   "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 68340 Bushing Washer 3mm-4",
+   "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 84307Motor Mount-1",
+   "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 84308 Rail Support-1",
+   "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 NEMA 17 Stepper 5mmShaft wFlat 42BYGHW811P1-1",
+   "843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 68340 Bushing Washer 3mm-1",
+   "843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 68340 Bushing Washer 3mm-2",
+   "843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 68340 Bushing Washer 3mm-3",
+   "843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 68340 Bushing Washer 3mm-4",
+   "843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 84307Motor Mount-1",
+   "843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 84308 Rail Support-1",
+   "843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 NEMA 17 Stepper 5mmShaft wFlat 42BYGHW811P1-1",
+   "Board spacer -1 -1",
+   "Board spacer -1 1",
+   "Board spacer 1 -1",
+   "Board spacer 1 1"
+  ],
+  "differences": [
+   {
+    "part": "P014",
+    "what": "P014 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P015",
+    "what": "P015 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P016",
+    "what": "P016 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P017",
+    "what": "P017 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P018",
+    "what": "P018 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P019",
+    "what": "P019 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - 608-bearing-1 — Belt and idler pose",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - 608-bearing-2 — Belt and idler pose",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - 608-bearing-3 — Belt and idler pose",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - 70780 EZStruder-1 70781 Drive Base Plate-1 — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - 70780 EZStruder-1 70783 Arm-1 — Seam repair or re-triangulation and placement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - 70780 EZStruder-1 70784 HEMA-1 — Seam repair or re-triangulation and placement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - 70780 EZStruder-1 71566 Gear 15T 0950PD-1 — Seam repair or re-triangulation and placement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P042",
+    "what": "P042 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P043",
+    "what": "P043 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P044",
+    "what": "P044 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P045",
+    "what": "P045 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P047",
+    "what": "P047 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P048",
+    "what": "P048 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P049",
+    "what": "P049 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - Base Smoke Cover RL-2 — Seated acrylic",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - Smart Controller reprapdiscount-1 LCD 4 Line reprapdiscount style-1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - Smart Controller reprapdiscount-1 MAIN_BOARD_reprapdiscount_smart_controller-1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - Smart Controller reprapdiscount-1 Piezo Beeper HSD-1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 39835 Timing Pulley 20T GT2-2-1 — Belt and idler pose",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 608-bearing-1 — Belt and idler pose",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 608-bearing-2 — Belt and idler pose",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P195",
+    "what": "P195 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P196",
+    "what": "P196 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P197",
+    "what": "P197 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P198",
+    "what": "P198 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P200",
+    "what": "P200 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 39835 Timing Pulley 20T GT2-2-1 — Belt and idler pose",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 608-bearing-1 — Belt and idler pose",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 608-bearing-2 — Belt and idler pose",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P210",
+    "what": "P210 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P211",
+    "what": "P211 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P212",
+    "what": "P212 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P213",
+    "what": "P213 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P215",
+    "what": "P215 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 39835 Timing Pulley 20T GT2-2-1 — Belt and idler pose",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 608-bearing-1 — Belt and idler pose",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "843XX",
+    "what": "843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 608-bearing-2 — Belt and idler pose",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P225",
+    "what": "P225 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P226",
+    "what": "P226 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P227",
+    "what": "P227 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P228",
+    "what": "P228 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P230",
+    "what": "P230 — Native thread and drive replacement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Platform",
+    "what": "Platform — Seam repair or re-triangulation and placement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X inner plate — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X outer plate — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X carrier — Seam repair or re-triangulation and placement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X upper axle — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X lower axle — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X left bottom bearing — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X left bottom inside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X left bottom outside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X left bottom bush — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X left bottom outer bush — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X left top bearing — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X left top inside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X left top outside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X left top bush — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X left top outer bush — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X left upper joint — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X left lower joint — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X left arm — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X right bottom bearing — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X right bottom inside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X right bottom outside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X right bottom outer cam — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X right bottom cam — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X right top bearing — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X right top inside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X right top outside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X right top outer cam — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X right top cam — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X right upper joint — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X right lower joint — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X right arm — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "X",
+    "what": "X spacer — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y inner plate — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y outer plate — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y carrier — Seam repair or re-triangulation and placement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y upper axle — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y lower axle — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y left bottom bearing — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y left bottom inside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y left bottom outside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y left bottom bush — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y left bottom outer bush — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y left top bearing — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y left top inside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y left top outside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y left top bush — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y left top outer bush — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y left upper joint — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y left lower joint — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y left arm — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y right bottom bearing — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y right bottom inside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y right bottom outside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y right bottom outer cam — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y right bottom cam — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y right top bearing — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y right top inside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y right top outside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y right top outer cam — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y right top cam — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y right upper joint — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y right lower joint — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y right arm — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Y",
+    "what": "Y spacer — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z inner plate — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z outer plate — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z carrier — Seam repair or re-triangulation and placement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z upper axle — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z lower axle — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z left bottom bearing — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z left bottom inside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z left bottom outside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z left bottom bush — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z left bottom outer bush — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z left top bearing — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z left top inside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z left top outside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z left top bush — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z left top outer bush — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z left upper joint — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z left lower joint — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z left arm — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z right bottom bearing — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z right bottom inside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z right bottom outside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z right bottom outer cam — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z right bottom cam — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z right top bearing — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z right top inside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z right top outside — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z right top outer cam — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z right top cam — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z right upper joint — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z right lower joint — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z right arm — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Z",
+    "what": "Z spacer — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Head",
+    "what": "Head mount — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Mount",
+    "what": "Mount spacer — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Bowden",
+    "what": "Bowden adapter — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "PEEK",
+    "what": "PEEK — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Heater",
+    "what": "Heater head — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Nozzle",
+    "what": "Nozzle — Seam repair or re-triangulation and placement",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "PTFE",
+    "what": "PTFE liner — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Onyx",
+    "what": "Onyx R5 — Installed pose or tessellation differs from reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo LED7 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C6 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C9 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U2 ATMEGA2560-16AU — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U2 index — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U2 leads 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U2 leads 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U2 leads 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U2 leads 3 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C8 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C7 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C11 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo LED10 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo LED9 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo USB B shell — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo USB B insulator — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo USB pin -1 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo USB pin -1 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo USB pin 1 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo USB pin 1 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C15 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo LED1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C10 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C16 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U1 ATMEGA32U2-MUR — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U1 index — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C13 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C12 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C14 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X8 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X8 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C27 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C28 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C29 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C30 100uF — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C31 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R13 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R18 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X4 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X4 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C32 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C33 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C34 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C35 100uF — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C36 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R11 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R12 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X14 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X14 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C37 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C38 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C39 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C40 100uF — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C41 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R16 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R17 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X6 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X6 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C42 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C43 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C44 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C45 100uF — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C46 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R21 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R22 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X7 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X7 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C47 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C48 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C49 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C50 100uF — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C51 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R25 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R26 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X21 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X21 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X22 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X22 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X23 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X23 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X24 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X24 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X25 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X25 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X26 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X26 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo Q1 PSMN7R0-60YS — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo Q1 index — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo Q2 PSMN7R0-60YS — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo Q2 index — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo Q3 PSMN7R0-60YS — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo Q3 index — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo Q5 PSMN7R0-60YS — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo Q5 index — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X27 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X27 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X28 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X28 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X29 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X29 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X30 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X30 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X33 terminal — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X33 ferrule 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X33 ferrule 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X33 ferrule 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X33 ferrule 3 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X33 ferrule 4 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X33 ferrule 5 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U4 AD5206 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U4 index — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R30 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C55 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R31 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R32 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C57 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C58 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C59 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R33 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R34 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R35 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R36 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R37 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C56 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R38 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R39 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C64 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo LED2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R40 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R41 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R42 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R43 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R44 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R45 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R46 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R47 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R48 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R49 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo LED3 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R50 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R51 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R52 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo LED4 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R53 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R54 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo LED5 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R55 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R56 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R57 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo LED6 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R58 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C65 100uF — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C66 100uF — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R59 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R60 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R61 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R62 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R63 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X1 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X1 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U3 TPS54332DDA — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U3 index — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C5 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C20 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C21 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C22 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R3 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R5 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R6 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R9 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R64 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X10 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X10 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X15 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X15 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X5 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X5 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X3 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X3 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R27 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R28 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C3 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C4 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C17 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C18 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C23 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C24 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R29 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R65 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R66 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R67 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R68 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X11 terminal — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X11 ferrule 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X11 ferrule 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X11 ferrule 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X11 ferrule 3 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X11 ferrule 4 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X11 ferrule 5 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X11 ferrule 6 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X11 ferrule 7 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X11 ferrule 8 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X11 ferrule 9 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U5 A4982 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U5 index — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U6 A4982 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U6 index — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U7 A4982 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U7 index — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U8 A4982 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U8 index — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U9 A4982 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo U9 index — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C25 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C26 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C52 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C53 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C54 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C60 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C61 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo C62 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X9 shroud — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X9 key — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo LED8 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R69 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R70 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo R71 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X18 post 0 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X18 post 0 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X18 post 1 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X18 post 1 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X18 post 2 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X18 post 2 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X18 header — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X17 post 0 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X17 post 0 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X17 post 1 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X17 post 1 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X17 post 2 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X17 post 2 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X17 header — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X8 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X8 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X8 pin 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X8 pin 3 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X8 socket 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X8 socket 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X8 socket 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X8 socket 3 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X8 housing — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X4 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X4 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X4 pin 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X4 pin 3 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X4 socket 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X4 socket 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X4 socket 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X4 socket 3 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X4 housing — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X14 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X14 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X14 pin 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X14 pin 3 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X14 socket 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X14 socket 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X14 socket 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X14 socket 3 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X14 housing — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X6 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X6 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X6 pin 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X6 pin 3 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X6 socket 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X6 socket 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X6 socket 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X6 socket 3 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X6 housing — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X7 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X7 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X7 pin 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X7 pin 3 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X21 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X21 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X21 pin 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X22 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X22 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X22 pin 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X23 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X23 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X23 pin 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X24 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X24 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X24 pin 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X24 socket 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X24 socket 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X24 socket 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X24 housing — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X25 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X25 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X25 pin 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X25 socket 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X25 socket 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X25 socket 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X25 housing — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X26 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X26 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X26 pin 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X26 socket 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X26 socket 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X26 socket 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X26 housing — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X27 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X27 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X27 socket 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X27 socket 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X27 housing — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X28 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X28 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X29 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X29 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X29 socket 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X29 socket 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X29 housing — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X30 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X30 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X30 socket 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X30 socket 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X30 housing — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X12 post 0 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X12 post 0 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X12 post 1 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X12 post 1 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X12 post 2 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X12 post 2 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X12 post 3 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X12 post 3 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X12 header — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 0 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 0 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 1 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 1 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 2 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 2 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 3 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 3 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 4 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 4 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 5 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 5 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 6 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 6 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 7 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 7 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 8 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 8 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 9 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 post 9 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X13 header — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X1 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X1 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X10 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X10 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X10 pin 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X10 pin 3 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X15 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X15 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X15 pin 2 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X15 pin 3 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X5 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X5 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X3 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X3 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X39 post 0 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X39 post 0 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X39 post 1 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X39 post 1 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X39 post 2 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X39 post 2 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X39 post 3 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X39 post 3 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X39 post 4 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X39 post 4 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X39 header — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X16 post 0 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X16 post 0 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X16 post 1 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X16 post 1 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X16 post 2 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X16 post 2 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X16 post 3 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X16 post 3 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X16 post 4 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X16 post 4 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X16 post 5 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X16 post 5 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X16 post 6 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X16 post 6 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X16 post 7 -1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X16 post 7 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X16 header — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X9 pin 0 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo X9 pin 1 — plain board illustration",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P161",
+    "what": "P161 right acrylic — Opposite panel drawn from left reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "P184",
+    "what": "P184 right acrylic — Opposite panel drawn from left reference",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "RAMBo",
+    "what": "RAMBo silk — plain board illustration",
+    "evidence": "CREDITS.md"
+   }
+  ],
+  "method": "Only named assembly STL files with identical triangles in place at 0.001 mm rounding count. A different mesh may reflect placement, seam repair or another revision.",
+  "model_sha256": "bc69ce67f11fc62d5c80461b0a32cd49d4245dbfe2c4a1806302180c0974af11",
+  "on": "2026-12-31"
+ },
+ "kind": "recreation",
+ "maker": "SeeMeCNC",
+ "licence": "GPL 3.0 (the files say GPL, without a version)"
+}

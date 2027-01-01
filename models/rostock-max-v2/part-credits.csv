@@ -1,0 +1,1057 @@
+node,part,authority,source,private comparison,reason,reference XYZ mm,private XYZ mm,public XYZ mm,public action
+597,843XX Rostock Max v2 Assembly - 84302 Base Bottom-Plate-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84302 Base Bottom-Plate-1.STL,unchanged,Triangle match in assembly frame,419.881 399.348 6.800,419.881 399.348 6.800,419.881 399.348 6.800,retained
+598,843XX Rostock Max v2 Assembly - 17505 LEG-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 17505 LEG-1.STL,unchanged,Triangle match in assembly frame,20.193 20.193 7.620,20.193 20.193 7.620,20.193 20.193 7.620,retained
+599,843XX Rostock Max v2 Assembly - 17505 LEG-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 17505 LEG-2.STL,unchanged,Triangle match in assembly frame,20.193 20.193 7.620,20.193 20.193 7.620,20.193 20.193 7.620,retained
+600,843XX Rostock Max v2 Assembly - 17505 LEG-3,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 17505 LEG-3.STL,unchanged,Triangle match in assembly frame,20.192 20.192 7.620,20.192 20.192 7.620,20.192 20.192 7.620,retained
+601,843XX Rostock Max v2 Assembly - 17505 LEG-4,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 17505 LEG-4.STL,unchanged,Triangle match in assembly frame,20.191 20.192 7.620,20.191 20.192 7.620,20.191 20.192 7.620,retained
+602,843XX Rostock Max v2 Assembly - 17505 LEG-5,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 17505 LEG-5.STL,unchanged,Triangle match in assembly frame,20.191 20.191 7.620,20.191 20.191 7.620,20.191 20.191 7.620,retained
+603,843XX Rostock Max v2 Assembly - 17505 LEG-6,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 17505 LEG-6.STL,unchanged,Triangle match in assembly frame,20.191 20.192 7.620,20.191 20.192 7.620,20.191 20.192 7.620,retained
+604,843XX Rostock Max v2 Assembly - 44010 FOOT-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 44010 FOOT-1.STL,unchanged,Triangle match in assembly frame,24.634 24.630 7.620,24.634 24.630 7.620,24.634 24.630 7.620,retained
+605,843XX Rostock Max v2 Assembly - 44010 FOOT-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 44010 FOOT-2.STL,unchanged,Triangle match in assembly frame,24.634 24.630 7.620,24.634 24.630 7.620,24.634 24.630 7.620,retained
+606,843XX Rostock Max v2 Assembly - 44010 FOOT-3,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 44010 FOOT-3.STL,unchanged,Triangle match in assembly frame,24.634 24.630 7.620,24.634 24.630 7.620,24.634 24.630 7.620,retained
+607,843XX Rostock Max v2 Assembly - 44010 FOOT-4,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 44010 FOOT-4.STL,unchanged,Triangle match in assembly frame,24.634 24.630 7.620,24.634 24.630 7.620,24.634 24.630 7.620,retained
+608,843XX Rostock Max v2 Assembly - 44010 FOOT-5,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 44010 FOOT-5.STL,unchanged,Triangle match in assembly frame,24.634 24.630 7.620,24.634 24.630 7.620,24.634 24.630 7.620,retained
+609,843XX Rostock Max v2 Assembly - 44010 FOOT-6,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 44010 FOOT-6.STL,unchanged,Triangle match in assembly frame,24.634 24.630 7.620,24.634 24.630 7.620,24.634 24.630 7.620,retained
+610,843XX Rostock Max v2 Assembly - 58763 Bed Insulator for Onyx R5-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 58763 Bed Insulator for Onyx R5-1.STL,unchanged,Triangle match in assembly frame,275.806 316.000 6.900,275.806 316.000 6.900,275.806 316.000 6.900,retained
+611,P014,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 6-32 X 0500 Phillip Flat Head Screw Stainless-1.STL,changed,Native thread and drive replacement,12.631 10.002 6.856,13.589 10.837 6.858,13.589 10.837 6.858,retained
+612,P015,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 6-32 X 0500 Phillip Flat Head Screw Stainless-2.STL,changed,Native thread and drive replacement,12.631 10.002 6.856,13.589 10.837 6.858,13.589 10.837 6.858,retained
+613,P016,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 6-32 X 0500 Phillip Flat Head Screw Stainless-3.STL,changed,Native thread and drive replacement,6.854 12.192 6.856,6.858 12.700 6.858,6.858 12.700 6.858,retained
+614,P017,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 6-32 X 0500 Phillip Flat Head Screw Stainless-4.STL,changed,Native thread and drive replacement,6.854 12.192 6.856,6.858 12.700 6.858,6.858 12.700 6.858,retained
+615,P018,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 6-32 X 0500 Phillip Flat Head Screw Stainless-5.STL,changed,Native thread and drive replacement,12.633 9.999 6.856,13.589 10.837 6.858,13.589 10.837 6.858,retained
+616,P019,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 6-32 X 0500 Phillip Flat Head Screw Stainless-6.STL,changed,Native thread and drive replacement,12.633 9.999 6.856,13.589 10.838 6.858,13.589 10.838 6.858,retained
+617,843XX Rostock Max v2 Assembly - 608-bearing-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 608-bearing-1.STL,changed,Belt and idler pose,22.184 16.694 22.000,22.186 16.692 21.999,22.186 16.692 21.999,retained
+618,843XX Rostock Max v2 Assembly - 608-bearing-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 608-bearing-2.STL,changed,Belt and idler pose,22.183 16.695 22.000,22.180 16.696 21.999,22.180 16.696 21.999,retained
+619,843XX Rostock Max v2 Assembly - 608-bearing-3,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 608-bearing-3.STL,changed,Belt and idler pose,7.000 21.997 22.000,7.000 21.999 21.999,7.000 21.999 21.999,retained
+620,843XX Rostock Max v2 Assembly - 68340 Bushing Washer 3mm-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 68340 Bushing Washer 3mm-1.STL,unchanged,Triangle match in assembly frame,24.130 18.790 24.702,24.130 18.790 24.702,24.130 18.790 24.702,retained
+621,843XX Rostock Max v2 Assembly - 68340 Bushing Washer 3mm-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 68340 Bushing Washer 3mm-2.STL,unchanged,Triangle match in assembly frame,24.128 18.787 24.699,24.128 18.787 24.699,24.128 18.787 24.699,retained
+622,843XX Rostock Max v2 Assembly - 68340 Bushing Washer 3mm-3,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 68340 Bushing Washer 3mm-3.STL,unchanged,Triangle match in assembly frame,24.132 18.789 24.702,24.132 18.789 24.702,24.132 18.789 24.702,retained
+623,843XX Rostock Max v2 Assembly - 68340 Bushing Washer 3mm-4,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 68340 Bushing Washer 3mm-4.STL,unchanged,Triangle match in assembly frame,12.419 24.703 24.702,12.419 24.703 24.702,12.419 24.703 24.702,retained
+624,843XX Rostock Max v2 Assembly - 68340 Bushing Washer 3mm-5,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 68340 Bushing Washer 3mm-5.STL,unchanged,Triangle match in assembly frame,24.128 18.787 24.699,24.128 18.787 24.699,24.128 18.787 24.699,retained
+625,843XX Rostock Max v2 Assembly - 68340 Bushing Washer 3mm-6,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 68340 Bushing Washer 3mm-6.STL,unchanged,Triangle match in assembly frame,12.419 24.703 24.699,12.419 24.703 24.699,12.419 24.703 24.699,retained
+626,843XX Rostock Max v2 Assembly - 70769 Spacer-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70769 Spacer-1.STL,unchanged,Triangle match in assembly frame,50.648 33.226 23.750,50.648 33.226 23.750,50.648 33.226 23.750,retained
+627,843XX Rostock Max v2 Assembly - 70769 Spacer-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70769 Spacer-2.STL,unchanged,Triangle match in assembly frame,50.648 33.226 23.750,50.648 33.226 23.750,50.648 33.226 23.750,retained
+628,843XX Rostock Max v2 Assembly - 70769 Spacer-3,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70769 Spacer-3.STL,unchanged,Triangle match in assembly frame,50.648 33.226 23.750,50.648 33.226 23.750,50.648 33.226 23.750,retained
+629,843XX Rostock Max v2 Assembly - 70770 Support-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70770 Support-1.STL,unchanged,Triangle match in assembly frame,41.976 65.804 40.500,41.976 65.804 40.500,41.976 65.804 40.500,retained
+630,843XX Rostock Max v2 Assembly - 70777 Motor Support-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70777 Motor Support-1.STL,unchanged,Triangle match in assembly frame,93.950 58.226 166.000,93.950 58.226 166.000,93.950 58.226 166.000,retained
+631,843XX Rostock Max v2 Assembly - 70780 EZStruder-1 70781 Drive Base Plate-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70780 EZStruder-1 70781 Drive Base Plate-1.STL,changed,Installed pose or tessellation differs from reference,37.623 28.136 33.207,37.623 28.136 33.207,37.623 28.136 33.207,retained
+632,843XX Rostock Max v2 Assembly - 70780 EZStruder-1 70782 Drive Roller-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70780 EZStruder-1 70782 Drive Roller-1.STL,unchanged,Triangle match in assembly frame,15.748 15.662 11.994,15.748 15.662 11.994,15.748 15.662 11.994,retained
+633,843XX Rostock Max v2 Assembly - 70780 EZStruder-1 70783 Arm-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70780 EZStruder-1 70783 Arm-1.STL,changed,Seam repair or re-triangulation and placement,36.580 32.180 37.112,36.580 32.180 37.112,36.580 32.180 37.112,retained
+634,843XX Rostock Max v2 Assembly - 70780 EZStruder-1 70784 HEMA-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70780 EZStruder-1 70784 HEMA-1.STL,changed,Seam repair or re-triangulation and placement,42.294 32.750 40.026,42.294 32.750 40.026,42.294 32.750 40.026,retained
+635,843XX Rostock Max v2 Assembly - 70780 EZStruder-1 70785 Cover-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70780 EZStruder-1 70785 Cover-1.STL,unchanged,Triangle match in assembly frame,41.413 30.271 29.557,41.413 30.271 29.557,41.413 30.271 29.557,retained
+636,843XX Rostock Max v2 Assembly - 70780 EZStruder-1 70788 1750 Bowden Adapter-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70780 EZStruder-1 70788 1750 Bowden Adapter-2.STL,unchanged,Triangle match in assembly frame,15.871 15.875 14.160,15.871 15.875 14.160,15.871 15.875 14.160,retained
+637,843XX Rostock Max v2 Assembly - 70780 EZStruder-1 71566 Gear 15T 0950PD-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70780 EZStruder-1 71566 Gear 15T 0950PD-1.STL,changed,Seam repair or re-triangulation and placement,25.488 23.172 27.088,25.488 23.172 27.088,25.488 23.172 27.088,retained
+638,843XX Rostock Max v2 Assembly - 70780 EZStruder-1 Ball Bearing 0125ID - 0375OD - 0156W-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70780 EZStruder-1 Ball Bearing 0125ID - 0375OD - 0156W-1.STL,unchanged,Triangle match in assembly frame,10.094 8.067 9.523,10.094 8.067 9.523,10.094 8.067 9.523,retained
+639,P042,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70780 EZStruder-1 M3-0.5 x 10mm L Phillip Pan Head Stainless-3.STL,changed,Native thread and drive replacement,9.800 12.836 5.968,9.340 12.003 5.600,9.340 12.003 5.600,retained
+640,P043,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70780 EZStruder-1 M3-0.5 x 10mm L Phillip Pan Head Stainless-4.STL,changed,Native thread and drive replacement,9.800 12.836 5.969,9.340 12.003 5.600,9.340 12.003 5.600,retained
+641,P044,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70780 EZStruder-1 M3-0.5 x 10mm L Phillip Pan Head Stainless-5.STL,changed,Native thread and drive replacement,9.798 12.835 5.969,9.340 12.003 5.600,9.340 12.003 5.600,retained
+642,P045,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70780 EZStruder-1 M3-0.5 x 18mm L Phillip Pan Head Stainless-7.STL,changed,Native thread and drive replacement,13.736 19.655 5.968,13.340 18.931 5.600,13.340 18.931 5.600,retained
+643,843XX Rostock Max v2 Assembly - 70780 EZStruder-1 NEMA 17 Stepper 5mmShaft wFlat 42BYGHW811P1-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70780 EZStruder-1 NEMA 17 Stepper 5mmShaft wFlat 42BYGHW811P1-2.STL,unchanged,Triangle match in assembly frame,59.630 72.207 42.164,59.630 72.207 42.164,59.630 72.207 42.164,retained
+644,P047,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70780 EZStruder-1 No 4 x 0375L PANHTS SS Sheet Metal PANHTS 0.112-24-type II-B-0.375-N-2.STL,changed,Native thread and drive replacement,8.509 11.244 5.562,8.972 11.572 5.562,8.972 11.572 5.562,retained
+645,P048,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70780 EZStruder-1 No 4 x 0375L PANHTS SS Sheet Metal PANHTS 0.112-24-type II-B-0.375-N-4.STL,changed,Native thread and drive replacement,8.511 11.244 5.561,8.973 11.571 5.562,8.973 11.571 5.562,retained
+646,P049,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70780 EZStruder-1 No 4 x 0375L PANHTS SS Sheet Metal PANHTS 0.112-24-type II-B-0.375-N-5.STL,changed,Native thread and drive replacement,8.511 11.244 5.561,8.972 11.572 5.562,8.972 11.572 5.562,retained
+647,843XX Rostock Max v2 Assembly - 70780 EZStruder-1 Washer No 4 SAE Washer Stainless-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70780 EZStruder-1 Washer No 4 SAE Washer Stainless-2.STL,unchanged,Triangle match in assembly frame,7.195 4.594 7.873,7.195 4.594 7.873,7.195 4.594 7.873,retained
+648,843XX Rostock Max v2 Assembly - 70780 EZStruder-1 compressed SPRING 300OD X 045WIRE X 1000L GROUND EACH END - 72602 union PR spring-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 70780 EZStruder-1 compressed SPRING 300OD X 045WIRE X 1000L GROUND EACH END - 72602 union PR spring-1.STL,unchanged,Triangle match in assembly frame,9.998 8.821 14.543,9.998 8.821 14.543,9.998 8.821 14.543,retained
+649,843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-1.STL,unchanged,Triangle match in assembly frame,9.522 9.520 3.969,9.522 9.520 3.969,9.522 9.520 3.969,retained
+650,843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-10,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-10.STL,unchanged,Triangle match in assembly frame,9.519 9.522 3.969,9.519 9.522 3.969,9.519 9.522 3.969,retained
+651,843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-11,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-11.STL,unchanged,Triangle match in assembly frame,9.521 9.521 3.969,9.521 9.521 3.969,9.521 9.521 3.969,retained
+652,843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-7,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-7.STL,unchanged,Triangle match in assembly frame,9.519 9.522 3.969,9.519 9.522 3.969,9.519 9.522 3.969,retained
+653,843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-8,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-8.STL,unchanged,Triangle match in assembly frame,9.521 9.521 3.969,9.521 9.521 3.969,9.521 9.521 3.969,retained
+654,843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-9,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-9.STL,unchanged,Triangle match in assembly frame,9.522 9.520 3.969,9.522 9.520 3.969,9.522 9.520 3.969,retained
+655,843XX Rostock Max v2 Assembly - 84300 Top Top-Plate-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84300 Top Top-Plate-1.STL,unchanged,Triangle match in assembly frame,425.741 405.613 6.800,425.741 405.613 6.800,425.741 405.613 6.800,retained
+656,843XX Rostock Max v2 Assembly - 84303 Base Top-Plate-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84303 Base Top-Plate-1.STL,unchanged,Triangle match in assembly frame,419.881 399.348 6.800,419.881 399.348 6.800,419.881 399.348 6.800,retained
+657,843XX Rostock Max v2 Assembly - 84304 Top Base-Plate-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84304 Top Base-Plate-1.STL,unchanged,Triangle match in assembly frame,425.741 405.613 6.800,425.741 405.613 6.800,425.741 405.613 6.800,retained
+658,Roof gland,OWN,M15.sc roof gland on P133,original drawing,No external solid,,8.620 8.620 3.800,8.620 8.620 3.800,retained
+659,843XX Rostock Max v2 Assembly - 84305 Side-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84305 Side-1.STL,unchanged,Triangle match in assembly frame,108.958 181.841 128.000,108.958 181.841 128.000,108.958 181.841 128.000,retained
+660,843XX Rostock Max v2 Assembly - 84305 Side-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84305 Side-2.STL,unchanged,Triangle match in assembly frame,108.958 181.841 128.000,108.958 181.841 128.000,108.958 181.841 128.000,retained
+661,843XX Rostock Max v2 Assembly - 84305 Side-3,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84305 Side-3.STL,unchanged,Triangle match in assembly frame,206.000 6.880 128.000,206.000 6.880 128.000,206.000 6.880 128.000,retained
+662,843XX Rostock Max v2 Assembly - 84309 Upper Tower Support-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84309 Upper Tower Support-1.STL,unchanged,Triangle match in assembly frame,66.098 42.134 114.858,66.098 42.134 114.858,66.098 42.134 114.858,retained
+663,843XX Rostock Max v2 Assembly - 84309 Upper Tower Support-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84309 Upper Tower Support-2.STL,unchanged,Triangle match in assembly frame,66.098 42.134 114.858,66.098 42.134 114.858,66.098 42.134 114.858,retained
+664,843XX Rostock Max v2 Assembly - 84309 Upper Tower Support-3,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84309 Upper Tower Support-3.STL,unchanged,Triangle match in assembly frame,66.098 42.134 114.858,66.098 42.134 114.858,66.098 42.134 114.858,retained
+665,843XX Rostock Max v2 Assembly - 84309 Upper Tower Support-4,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84309 Upper Tower Support-4.STL,unchanged,Triangle match in assembly frame,6.880 72.351 114.858,6.880 72.351 114.858,6.880 72.351 114.858,retained
+666,843XX Rostock Max v2 Assembly - 84309 Upper Tower Support-5,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84309 Upper Tower Support-5.STL,unchanged,Triangle match in assembly frame,66.098 42.134 114.858,66.098 42.134 114.858,66.098 42.134 114.858,retained
+667,843XX Rostock Max v2 Assembly - 84309 Upper Tower Support-6,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84309 Upper Tower Support-6.STL,unchanged,Triangle match in assembly frame,6.880 72.351 114.858,6.880 72.351 114.858,6.880 72.351 114.858,retained
+668,843XX Rostock Max v2 Assembly - 84310 Top Vertical Support-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84310 Top Vertical Support-1.STL,unchanged,Triangle match in assembly frame,193.000 6.800 66.700,193.000 6.800 66.700,193.000 6.800 66.700,retained
+669,843XX Rostock Max v2 Assembly - 84310 Top Vertical Support-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84310 Top Vertical Support-2.STL,unchanged,Triangle match in assembly frame,102.389 170.543 66.700,102.389 170.543 66.700,102.389 170.543 66.700,retained
+670,843XX Rostock Max v2 Assembly - 84310 Top Vertical Support-3,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84310 Top Vertical Support-3.STL,unchanged,Triangle match in assembly frame,102.389 170.543 66.700,102.389 170.543 66.700,102.389 170.543 66.700,retained
+671,843XX Rostock Max v2 Assembly - 84311 Side Cover-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84311 Side Cover-1.STL,unchanged,Triangle match in assembly frame,105.889 176.605 114.300,105.889 176.605 114.300,105.889 176.605 114.300,retained
+672,843XX Rostock Max v2 Assembly - 84314 Power Input Side Cover-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84314 Power Input Side Cover-1.STL,unchanged,Triangle match in assembly frame,105.889 176.605 114.300,105.889 176.605 114.300,105.889 176.605 114.300,retained
+673,843XX Rostock Max v2 Assembly - 84326 Upper Tower Support Spacer-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84326 Upper Tower Support Spacer-1.STL,unchanged,Triangle match in assembly frame,34.497 38.732 6.800,34.497 38.732 6.800,34.497 38.732 6.800,retained
+674,843XX Rostock Max v2 Assembly - 84326 Upper Tower Support Spacer-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84326 Upper Tower Support Spacer-2.STL,unchanged,Triangle match in assembly frame,34.497 38.732 6.800,34.497 38.732 6.800,34.497 38.732 6.800,retained
+675,843XX Rostock Max v2 Assembly - 84326 Upper Tower Support Spacer-3,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84326 Upper Tower Support Spacer-3.STL,unchanged,Triangle match in assembly frame,38.600 25.400 6.800,38.600 25.400 6.800,38.600 25.400 6.800,retained
+676,843XX Rostock Max v2 Assembly - 84328 Rambo Mounting Plate-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84328 Rambo Mounting Plate-1.STL,unchanged,Triangle match in assembly frame,110.000 32.186 113.471,110.000 32.186 113.471,110.000 32.186 113.471,retained
+677,843XX Rostock Max v2 Assembly - 84330 ATX Power Supply Mount_Old Style-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84330 ATX Power Supply Mount_Old Style-1.STL,unchanged,Triangle match in assembly frame,240.000 6.880 128.000,240.000 6.880 128.000,240.000 6.880 128.000,retained
+678,843XX Rostock Max v2 Assembly - 84341 Left Acrylic LCD Cover-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84341 Left Acrylic LCD Cover-1.STL,unchanged,Triangle match in assembly frame,3.200 54.670 109.683,3.200 54.670 109.683,3.200 54.670 109.683,retained
+679,843XX Rostock Max v2 Assembly - 84342 Right Acrylic LCD Cover-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 84342 Right Acrylic LCD Cover-1.STL,unchanged,Triangle match in assembly frame,3.200 54.670 109.683,3.200 54.670 109.683,3.200 54.670 109.683,retained
+680,843XX Rostock Max v2 Assembly - 87340 LCD Face Plate-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 87340 LCD Face Plate-1.STL,unchanged,Triangle match in assembly frame,159.000 50.793 110.490,159.000 50.793 110.490,159.000 50.793 110.490,retained
+681,843XX Rostock Max v2 Assembly - 87912 LCD Frame-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 87912 LCD Frame-1.STL,unchanged,Triangle match in assembly frame,206.000 6.900 117.500,206.000 6.900 117.500,206.000 6.900 117.500,retained
+682,843XX Rostock Max v2 Assembly - 87913 LCD Left-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 87913 LCD Left-1.STL,unchanged,Triangle match in assembly frame,6.860 63.014 108.770,6.860 63.014 108.770,6.860 63.014 108.770,retained
+683,843XX Rostock Max v2 Assembly - 87914 LCD Right-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 87914 LCD Right-1.STL,unchanged,Triangle match in assembly frame,6.860 63.014 108.770,6.860 63.014 108.770,6.860 63.014 108.770,retained
+684,843XX Rostock Max v2 Assembly - 87915 Control Catch-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 87915 Control Catch-1.STL,unchanged,Triangle match in assembly frame,6.900 29.000 23.000,6.900 29.000 23.000,6.900 29.000 23.000,retained
+685,843XX Rostock Max v2 Assembly - 87915 Control Catch-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 87915 Control Catch-2.STL,unchanged,Triangle match in assembly frame,6.900 29.000 23.000,6.900 29.000 23.000,6.900 29.000 23.000,retained
+686,843XX Rostock Max v2 Assembly - Base Smoke Cover RL-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Base Smoke Cover RL-2.STL,changed,Seated acrylic,119.556 145.500 113.500,119.556 145.500 113.500,119.556 145.500 113.500,retained
+687,843XX Rostock Max v2 Assembly - Smart Controller reprapdiscount-1 LCD 4 Line reprapdiscount style-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Smart Controller reprapdiscount-1 LCD 4 Line reprapdiscount style-1.STL,unchanged,Triangle match in assembly frame,98.044 34.753 52.888,98.044 34.753 52.888,98.000 32.062 48.533,plain replacement
+688,843XX Rostock Max v2 Assembly - Smart Controller reprapdiscount-1 MAIN_BOARD_reprapdiscount_smart_controller-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Smart Controller reprapdiscount-1 MAIN_BOARD_reprapdiscount_smart_controller-1.STL,unchanged,Triangle match in assembly frame,150.500 38.748 48.568,150.500 38.748 48.568,150.000 28.386 47.565,plain replacement
+689,843XX Rostock Max v2 Assembly - Smart Controller reprapdiscount-1 Piezo Beeper HSD-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Smart Controller reprapdiscount-1 Piezo Beeper HSD-1.STL,unchanged,Triangle match in assembly frame,11.900 14.264 15.106,11.900 14.264 15.106,11.900 16.862 16.606,plain replacement
+690,843XX Rostock Max v2 Assembly - Spool Holder Assembly-1 84321 Spool Holder Brace-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Spool Holder Assembly-1 84321 Spool Holder Brace-1.STL,unchanged,Triangle match in assembly frame,59.265 52.051 46.701,59.265 52.051 46.701,59.265 52.051 46.701,retained
+691,843XX Rostock Max v2 Assembly - Spool Holder Assembly-1 84322 Spool Support Arm-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Spool Holder Assembly-1 84322 Spool Support Arm-1.STL,unchanged,Triangle match in assembly frame,140.154 84.844 30.181,140.154 84.844 30.181,140.154 84.844 30.181,retained
+692,843XX Rostock Max v2 Assembly - Spool Holder Assembly-1 84322 Spool Support Arm-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Spool Holder Assembly-1 84322 Spool Support Arm-2.STL,unchanged,Triangle match in assembly frame,140.154 84.844 30.181,140.154 84.844 30.181,140.154 84.844 30.181,retained
+693,843XX Rostock Max v2 Assembly - Spool Holder Assembly-1 84323 Inner Spool Holder Support-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Spool Holder Assembly-1 84323 Inner Spool Holder Support-1.STL,unchanged,Triangle match in assembly frame,57.389 92.601 202.051,57.389 92.601 202.051,57.389 92.601 202.051,retained
+694,843XX Rostock Max v2 Assembly - Spool Holder Assembly-1 84324 Outer Spool Holder Support-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Spool Holder Assembly-1 84324 Outer Spool Holder Support-1.STL,unchanged,Triangle match in assembly frame,57.389 92.601 195.400,57.389 92.601 195.400,57.389 92.601 195.400,retained
+695,843XX Rostock Max v2 Assembly - TSLOT-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - TSLOT-1.STL,unchanged,Triangle match in assembly frame,33.581 33.581 812.800,33.581 33.581 812.800,33.581 33.581 812.800,retained
+696,843XX Rostock Max v2 Assembly - TSLOT-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - TSLOT-2.STL,unchanged,Triangle match in assembly frame,33.581 33.581 812.800,33.581 33.581 812.800,33.581 33.581 812.800,retained
+697,843XX Rostock Max v2 Assembly - TSLOT-3,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - TSLOT-3.STL,unchanged,Triangle match in assembly frame,25.400 25.400 812.800,25.400 25.400 812.800,25.400 25.400 812.800,retained
+698,843XX Rostock Max v2 Assembly - Top Smoke Cover-3,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Top Smoke Cover-3.STL,unchanged,Triangle match in assembly frame,116.428 183.732 53.000,116.428 183.732 53.000,116.428 183.732 53.000,retained
+699,843XX Rostock Max v2 Assembly - Top Smoke Cover-4,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Top Smoke Cover-4.STL,unchanged,Triangle match in assembly frame,211.553 55.216 53.000,211.553 55.216 53.000,211.553 55.216 53.000,retained
+700,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 39835 Timing Pulley 20T GT2-2-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 39835 Timing Pulley 20T GT2-2-1.STL,changed,Belt and idler pose,21.555 20.701 17.400,21.567 20.703 17.391,21.567 20.703 17.391,retained
+701,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 608-bearing-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 608-bearing-1.STL,changed,Belt and idler pose,22.183 16.694 22.000,22.185 16.693 22.000,22.185 16.693 22.000,retained
+702,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 608-bearing-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 608-bearing-2.STL,changed,Belt and idler pose,22.183 16.694 22.000,22.186 16.692 21.999,22.186 16.692 21.999,retained
+703,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 68340 Bushing Washer 3mm-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 68340 Bushing Washer 3mm-1.STL,unchanged,Triangle match in assembly frame,24.128 18.787 24.699,24.128 18.787 24.699,24.128 18.787 24.699,retained
+704,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 68340 Bushing Washer 3mm-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 68340 Bushing Washer 3mm-2.STL,unchanged,Triangle match in assembly frame,24.128 18.787 24.699,24.128 18.787 24.699,24.128 18.787 24.699,retained
+705,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 68340 Bushing Washer 3mm-3,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 68340 Bushing Washer 3mm-3.STL,unchanged,Triangle match in assembly frame,23.877 18.654 24.703,23.877 18.654 24.703,23.877 18.654 24.703,retained
+706,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 68340 Bushing Washer 3mm-4,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 68340 Bushing Washer 3mm-4.STL,unchanged,Triangle match in assembly frame,23.877 18.654 24.703,23.877 18.654 24.703,23.877 18.654 24.703,retained
+707,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 84307Motor Mount-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 84307Motor Mount-1.STL,unchanged,Triangle match in assembly frame,69.258 43.958 128.000,69.258 43.958 128.000,69.258 43.958 128.000,retained
+708,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 84308 Rail Support-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 84308 Rail Support-1.STL,unchanged,Triangle match in assembly frame,51.071 33.458 128.000,51.071 33.458 128.000,51.071 33.458 128.000,retained
+709,P195,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 M3-0.5 x 10mm L Phillip Pan Head Stainless-1.STL,changed,Native thread and drive replacement,9.799 12.836 5.968,9.340 12.003 5.600,9.340 12.003 5.600,retained
+710,P196,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 M3-0.5 x 10mm L Phillip Pan Head Stainless-2.STL,changed,Native thread and drive replacement,9.799 12.836 5.968,9.340 12.003 5.600,9.340 12.003 5.600,retained
+711,P197,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 M3-0.5 x 10mm L Phillip Pan Head Stainless-3.STL,changed,Native thread and drive replacement,9.799 12.836 5.968,9.340 12.003 5.600,9.340 12.003 5.600,retained
+712,P198,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 M3-0.5 x 10mm L Phillip Pan Head Stainless-4.STL,changed,Native thread and drive replacement,9.799 12.836 5.968,9.340 12.003 5.600,9.340 12.003 5.600,retained
+713,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 NEMA 17 Stepper 5mmShaft wFlat 42BYGHW811P1-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 NEMA 17 Stepper 5mmShaft wFlat 42BYGHW811P1-1.STL,unchanged,Triangle match in assembly frame,68.764 74.843 52.711,68.764 74.843 52.711,68.764 74.843 52.711,retained
+714,P200,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-1 No 4 x 0375L PANHTS SS Sheet Metal PANHTS 0.112-24-type II-B-0.375-N-1.STL,changed,Native thread and drive replacement,8.510 11.245 5.562,8.973 11.572 5.562,8.973 11.572 5.562,retained
+715,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 39835 Timing Pulley 20T GT2-2-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 39835 Timing Pulley 20T GT2-2-1.STL,changed,Belt and idler pose,14.300 17.374 17.400,14.300 17.396 17.391,14.300 17.396 17.391,retained
+716,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 608-bearing-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 608-bearing-1.STL,changed,Belt and idler pose,7.000 21.996 22.000,7.000 21.998 22.000,7.000 21.998 22.000,retained
+717,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 608-bearing-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 608-bearing-2.STL,changed,Belt and idler pose,7.000 21.996 22.000,7.000 21.999 21.999,7.000 21.999 21.999,retained
+718,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 68340 Bushing Washer 3mm-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 68340 Bushing Washer 3mm-1.STL,unchanged,Triangle match in assembly frame,12.419 24.703 24.699,12.419 24.703 24.699,12.419 24.703 24.699,retained
+719,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 68340 Bushing Washer 3mm-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 68340 Bushing Washer 3mm-2.STL,unchanged,Triangle match in assembly frame,12.419 24.703 24.699,12.419 24.703 24.699,12.419 24.703 24.699,retained
+720,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 68340 Bushing Washer 3mm-3,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 68340 Bushing Washer 3mm-3.STL,unchanged,Triangle match in assembly frame,12.419 24.701 24.703,12.419 24.701 24.703,12.419 24.701 24.703,retained
+721,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 68340 Bushing Washer 3mm-4,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 68340 Bushing Washer 3mm-4.STL,unchanged,Triangle match in assembly frame,12.419 24.701 24.703,12.419 24.701 24.703,12.419 24.701 24.703,retained
+722,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 84307Motor Mount-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 84307Motor Mount-1.STL,unchanged,Triangle match in assembly frame,6.880 76.000 128.000,6.880 76.000 128.000,6.880 76.000 128.000,retained
+723,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 84308 Rail Support-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 84308 Rail Support-1.STL,unchanged,Triangle match in assembly frame,6.880 55.000 128.000,6.880 55.000 128.000,6.880 55.000 128.000,retained
+724,P210,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 M3-0.5 x 10mm L Phillip Pan Head Stainless-1.STL,changed,Native thread and drive replacement,12.776 5.967 5.968,12.350 5.600 5.600,12.350 5.600 5.600,retained
+725,P211,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 M3-0.5 x 10mm L Phillip Pan Head Stainless-2.STL,changed,Native thread and drive replacement,12.776 5.967 5.968,12.350 5.600 5.600,12.350 5.600 5.600,retained
+726,P212,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 M3-0.5 x 10mm L Phillip Pan Head Stainless-3.STL,changed,Native thread and drive replacement,12.776 5.967 5.968,12.350 5.600 5.600,12.350 5.600 5.600,retained
+727,P213,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 M3-0.5 x 10mm L Phillip Pan Head Stainless-4.STL,changed,Native thread and drive replacement,12.776 5.967 5.968,12.350 5.600 5.600,12.350 5.600 5.600,retained
+728,843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 NEMA 17 Stepper 5mmShaft wFlat 42BYGHW811P1-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 NEMA 17 Stepper 5mmShaft wFlat 42BYGHW811P1-1.STL,unchanged,Triangle match in assembly frame,70.307 52.711 52.711,70.307 52.711 52.711,70.307 52.711 52.711,retained
+729,P215,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - XZ Stepper Motor Assembly-2 No 4 x 0375L PANHTS SS Sheet Metal PANHTS 0.112-24-type II-B-0.375-N-1.STL,changed,Native thread and drive replacement,11.252 5.561 5.562,11.252 5.562 5.562,11.252 5.562 5.562,retained
+730,843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 39835 Timing Pulley 20T GT2-2-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 39835 Timing Pulley 20T GT2-2-1.STL,changed,Belt and idler pose,21.555 20.705 17.399,21.563 20.704 17.397,21.563 20.704 17.397,retained
+731,843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 608-bearing-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 608-bearing-1.STL,changed,Belt and idler pose,22.186 16.691 21.998,22.187 16.690 21.997,22.187 16.690 21.997,retained
+732,843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 608-bearing-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 608-bearing-2.STL,changed,Belt and idler pose,22.185 16.693 22.000,22.177 16.696 21.998,22.177 16.696 21.998,retained
+733,843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 68340 Bushing Washer 3mm-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 68340 Bushing Washer 3mm-1.STL,unchanged,Triangle match in assembly frame,24.128 18.787 24.699,24.128 18.787 24.699,24.128 18.787 24.699,retained
+734,843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 68340 Bushing Washer 3mm-2,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 68340 Bushing Washer 3mm-2.STL,unchanged,Triangle match in assembly frame,24.128 18.787 24.699,24.128 18.787 24.699,24.128 18.787 24.699,retained
+735,843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 68340 Bushing Washer 3mm-3,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 68340 Bushing Washer 3mm-3.STL,unchanged,Triangle match in assembly frame,23.883 18.651 24.703,23.883 18.651 24.703,23.883 18.651 24.703,retained
+736,843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 68340 Bushing Washer 3mm-4,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 68340 Bushing Washer 3mm-4.STL,unchanged,Triangle match in assembly frame,23.883 18.651 24.703,23.883 18.651 24.703,23.883 18.651 24.703,retained
+737,843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 84307Motor Mount-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 84307Motor Mount-1.STL,unchanged,Triangle match in assembly frame,69.258 43.958 128.000,69.258 43.958 128.000,69.258 43.958 128.000,retained
+738,843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 84308 Rail Support-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 84308 Rail Support-1.STL,unchanged,Triangle match in assembly frame,51.071 33.458 128.000,51.071 33.458 128.000,51.071 33.458 128.000,retained
+739,P225,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 M3-0.5 x 10mm L Phillip Pan Head Stainless-1.STL,changed,Native thread and drive replacement,9.798 12.837 5.967,9.340 12.003 5.600,9.340 12.003 5.600,retained
+740,P226,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 M3-0.5 x 10mm L Phillip Pan Head Stainless-2.STL,changed,Native thread and drive replacement,9.798 12.837 5.967,9.340 12.003 5.600,9.340 12.003 5.600,retained
+741,P227,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 M3-0.5 x 10mm L Phillip Pan Head Stainless-3.STL,changed,Native thread and drive replacement,9.798 12.837 5.967,9.340 12.003 5.600,9.340 12.003 5.600,retained
+742,P228,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 M3-0.5 x 10mm L Phillip Pan Head Stainless-4.STL,changed,Native thread and drive replacement,9.798 12.837 5.967,9.340 12.003 5.600,9.340 12.003 5.600,retained
+743,843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 NEMA 17 Stepper 5mmShaft wFlat 42BYGHW811P1-1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 NEMA 17 Stepper 5mmShaft wFlat 42BYGHW811P1-1.STL,unchanged,Triangle match in assembly frame,68.764 74.844 52.711,68.764 74.844 52.711,68.764 74.844 52.711,retained
+744,P230,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Y Stepper Motor Assembly-1 No 4 x 0375L PANHTS SS Sheet Metal PANHTS 0.112-24-type II-B-0.375-N-1.STL,changed,Native thread and drive replacement,8.511 11.245 5.560,8.973 11.572 5.562,8.973 11.572 5.562,retained
+745,Platform,V2,files/RostockMAXv2/CAD_FILES/STL/70832 platform r2.STL,changed,Seam repair or re-triangulation and placement,86.935 89.401 8.500,86.935 89.401 8.500,86.935 89.401 8.500,retained
+746,Head gland,OWN,M15.sc and guesses.csv,original drawing,No external solid,,8.620 8.620 3.800,8.620 8.620 3.800,retained
+747,X inner plate,V2,files/RostockMAXv2/CAD_FILES/Lasercut Files/REV4/SHEET4.DXF,changed,Installed pose or tessellation differs from reference,48.276 76.716 83.857,48.276 76.716 83.857,48.276 76.716 83.857,retained
+748,X outer plate,V2,files/RostockMAXv2/CAD_FILES/Lasercut Files/REV4/SHEET4.DXF,changed,Installed pose or tessellation differs from reference,48.276 76.716 83.857,48.276 76.716 83.857,48.276 76.716 83.857,retained
+749,X carrier,V1,more/RostockMAX/CAD_FILES/IGES/68332 U Mount Base.IGS,changed,Seam repair or re-triangulation and placement,55.547 77.889 11.860,55.547 77.889 11.860,55.547 77.889 11.860,retained
+750,X upper axle,V1,more/RostockMAX/CAD_FILES/IGES/68325 U Shaft Axle.IGS,changed,Installed pose or tessellation differs from reference,42.437 70.328 3.174,42.437 70.328 3.173,42.437 70.328 3.173,retained
+751,X lower axle,V1,more/RostockMAX/CAD_FILES/IGES/68325 U Shaft Axle.IGS,changed,Installed pose or tessellation differs from reference,42.437 70.328 3.173,42.437 70.328 3.173,42.437 70.328 3.173,retained
+752,X left bottom bearing,ORION,more/Orion_Delta/CAD/IGES/608-bearing.IGS,changed,Installed pose or tessellation differs from reference,16.696 22.186 21.990,16.562 22.052 21.994,16.562 22.052 21.994,retained
+753,X left bottom inside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,15.841 23.487 25.400,15.844 23.491 25.399,15.844 23.491 25.399,retained
+754,X left bottom outside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,15.841 23.487 25.400,15.844 23.491 25.399,15.844 23.491 25.399,retained
+755,X left bottom bush,V1,more/RostockMAX/CAD_FILES/IGES/68326 Bushing 3mm.IGS,changed,Installed pose or tessellation differs from reference,16.018 13.578 9.995,16.018 13.578 9.995,16.018 13.578 9.995,retained
+756,X left bottom outer bush,V1,more/RostockMAX/CAD_FILES/IGES/68326 Bushing 3mm.IGS,changed,Installed pose or tessellation differs from reference,16.018 13.578 9.995,16.018 13.578 9.995,16.018 13.578 9.995,retained
+757,X left top bearing,ORION,more/Orion_Delta/CAD/IGES/608-bearing.IGS,changed,Installed pose or tessellation differs from reference,16.696 22.186 21.990,16.562 22.052 21.994,16.562 22.052 21.994,retained
+758,X left top inside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,15.841 23.487 25.400,15.844 23.491 25.399,15.844 23.491 25.399,retained
+759,X left top outside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,15.841 23.487 25.400,15.844 23.491 25.399,15.844 23.491 25.399,retained
+760,X left top bush,V1,more/RostockMAX/CAD_FILES/IGES/68326 Bushing 3mm.IGS,changed,Installed pose or tessellation differs from reference,16.018 13.578 9.995,16.018 13.578 9.995,16.018 13.578 9.995,retained
+761,X left top outer bush,V1,more/RostockMAX/CAD_FILES/IGES/68326 Bushing 3mm.IGS,changed,Installed pose or tessellation differs from reference,16.018 13.578 9.995,16.018 13.578 9.995,16.018 13.578 9.995,retained
+762,X left upper joint,V1,more/RostockMAX/CAD_FILES/STLs/68309 Universal Joint.STL,changed,Installed pose or tessellation differs from reference,14.832 15.966 16.442,14.832 15.966 16.442,14.832 15.966 16.442,retained
+763,X left lower joint,V1,more/RostockMAX/CAD_FILES/STLs/68309 Universal Joint.STL,changed,Installed pose or tessellation differs from reference,14.832 15.966 16.442,14.832 15.966 16.442,14.832 15.966 16.442,retained
+764,X left arm,V1,more/RostockMAX/CAD_FILES/STLs/68303 Rod-ARM.STL,changed,Installed pose or tessellation differs from reference,128.434 78.492 251.298,128.434 78.492 251.298,128.434 78.492 251.298,retained
+765,X right bottom bearing,ORION,more/Orion_Delta/CAD/IGES/608-bearing.IGS,changed,Installed pose or tessellation differs from reference,16.696 22.186 21.990,16.562 22.052 21.994,16.562 22.052 21.994,retained
+766,X right bottom inside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,15.841 23.487 25.400,15.844 23.491 25.399,15.844 23.491 25.399,retained
+767,X right bottom outside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,15.841 23.487 25.400,15.844 23.491 25.399,15.844 23.491 25.399,retained
+768,X right bottom outer cam,V1,more/RostockMAX/CAD_FILES/IGES/68315 Eccentric Spacer.IGS,changed,Installed pose or tessellation differs from reference,16.972 16.696 12.000,16.972 16.696 12.000,16.972 16.696 12.000,retained
+769,X right bottom cam,V1,more/RostockMAX/CAD_FILES/IGES/68315 Eccentric Spacer.IGS,changed,Installed pose or tessellation differs from reference,16.972 16.696 12.000,16.972 16.696 12.000,16.972 16.696 12.000,retained
+770,X right top bearing,ORION,more/Orion_Delta/CAD/IGES/608-bearing.IGS,changed,Installed pose or tessellation differs from reference,16.696 22.186 21.990,16.562 22.052 21.994,16.562 22.052 21.994,retained
+771,X right top inside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,15.841 23.487 25.400,15.844 23.491 25.399,15.844 23.491 25.399,retained
+772,X right top outside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,15.841 23.487 25.400,15.844 23.491 25.399,15.844 23.491 25.399,retained
+773,X right top outer cam,V1,more/RostockMAX/CAD_FILES/IGES/68315 Eccentric Spacer.IGS,changed,Installed pose or tessellation differs from reference,16.972 16.696 12.000,16.972 16.696 12.000,16.972 16.696 12.000,retained
+774,X right top cam,V1,more/RostockMAX/CAD_FILES/IGES/68315 Eccentric Spacer.IGS,changed,Installed pose or tessellation differs from reference,16.972 16.696 12.000,16.972 16.696 12.000,16.972 16.696 12.000,retained
+775,X right upper joint,V1,more/RostockMAX/CAD_FILES/STLs/68309 Universal Joint.STL,changed,Installed pose or tessellation differs from reference,14.832 15.966 16.442,14.832 15.966 16.442,14.832 15.966 16.442,retained
+776,X right lower joint,V1,more/RostockMAX/CAD_FILES/STLs/68309 Universal Joint.STL,changed,Installed pose or tessellation differs from reference,14.832 15.966 16.442,14.832 15.966 16.442,14.832 15.966 16.442,retained
+777,X right arm,V1,more/RostockMAX/CAD_FILES/STLs/68303 Rod-ARM.STL,changed,Installed pose or tessellation differs from reference,128.434 78.492 251.298,128.434 78.492 251.298,128.434 78.492 251.298,retained
+778,X spacer,V1,more/RostockMAX/CAD_FILES/IGES/68334 hot end Standoff.IGS,changed,Installed pose or tessellation differs from reference,9.525 9.520 25.400,9.525 9.520 25.400,9.525 9.520 25.400,retained
+779,X belt,OWN,M15.sc and guesses.csv,original drawing,No external solid,,52.359 33.694 870.895,52.359 33.694 870.895,retained
+780,Y inner plate,V2,files/RostockMAXv2/CAD_FILES/Lasercut Files/REV4/SHEET4.DXF,changed,Installed pose or tessellation differs from reference,48.276 76.716 83.857,48.276 76.716 83.857,48.276 76.716 83.857,retained
+781,Y outer plate,V2,files/RostockMAXv2/CAD_FILES/Lasercut Files/REV4/SHEET4.DXF,changed,Installed pose or tessellation differs from reference,48.276 76.716 83.857,48.276 76.716 83.857,48.276 76.716 83.857,retained
+782,Y carrier,V1,more/RostockMAX/CAD_FILES/IGES/68332 U Mount Base.IGS,changed,Seam repair or re-triangulation and placement,55.547 77.889 11.860,55.547 77.889 11.860,55.547 77.889 11.860,retained
+783,Y upper axle,V1,more/RostockMAX/CAD_FILES/IGES/68325 U Shaft Axle.IGS,changed,Installed pose or tessellation differs from reference,42.437 70.328 3.174,42.437 70.328 3.173,42.437 70.328 3.173,retained
+784,Y lower axle,V1,more/RostockMAX/CAD_FILES/IGES/68325 U Shaft Axle.IGS,changed,Installed pose or tessellation differs from reference,42.437 70.328 3.173,42.437 70.328 3.173,42.437 70.328 3.173,retained
+785,Y left bottom bearing,ORION,more/Orion_Delta/CAD/IGES/608-bearing.IGS,changed,Installed pose or tessellation differs from reference,16.696 22.186 21.990,16.562 22.052 21.994,16.562 22.052 21.994,retained
+786,Y left bottom inside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,15.841 23.487 25.400,15.844 23.491 25.399,15.844 23.491 25.399,retained
+787,Y left bottom outside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,15.841 23.487 25.400,15.844 23.491 25.399,15.844 23.491 25.399,retained
+788,Y left bottom bush,V1,more/RostockMAX/CAD_FILES/IGES/68326 Bushing 3mm.IGS,changed,Installed pose or tessellation differs from reference,16.018 13.578 9.995,16.018 13.578 9.995,16.018 13.578 9.995,retained
+789,Y left bottom outer bush,V1,more/RostockMAX/CAD_FILES/IGES/68326 Bushing 3mm.IGS,changed,Installed pose or tessellation differs from reference,16.018 13.578 9.995,16.018 13.578 9.995,16.018 13.578 9.995,retained
+790,Y left top bearing,ORION,more/Orion_Delta/CAD/IGES/608-bearing.IGS,changed,Installed pose or tessellation differs from reference,16.696 22.186 21.990,16.562 22.052 21.994,16.562 22.052 21.994,retained
+791,Y left top inside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,15.841 23.487 25.400,15.844 23.491 25.399,15.844 23.491 25.399,retained
+792,Y left top outside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,15.841 23.487 25.400,15.844 23.491 25.399,15.844 23.491 25.399,retained
+793,Y left top bush,V1,more/RostockMAX/CAD_FILES/IGES/68326 Bushing 3mm.IGS,changed,Installed pose or tessellation differs from reference,16.018 13.578 9.995,16.018 13.578 9.995,16.018 13.578 9.995,retained
+794,Y left top outer bush,V1,more/RostockMAX/CAD_FILES/IGES/68326 Bushing 3mm.IGS,changed,Installed pose or tessellation differs from reference,16.018 13.578 9.995,16.018 13.578 9.995,16.018 13.578 9.995,retained
+795,Y left upper joint,V1,more/RostockMAX/CAD_FILES/STLs/68309 Universal Joint.STL,changed,Installed pose or tessellation differs from reference,14.832 15.966 16.442,14.832 15.966 16.442,14.832 15.966 16.442,retained
+796,Y left lower joint,V1,more/RostockMAX/CAD_FILES/STLs/68309 Universal Joint.STL,changed,Installed pose or tessellation differs from reference,14.832 15.966 16.442,14.832 15.966 16.442,14.832 15.966 16.442,retained
+797,Y left arm,V1,more/RostockMAX/CAD_FILES/STLs/68303 Rod-ARM.STL,changed,Installed pose or tessellation differs from reference,128.435 78.492 251.298,128.435 78.492 251.298,128.435 78.492 251.298,retained
+798,Y right bottom bearing,ORION,more/Orion_Delta/CAD/IGES/608-bearing.IGS,changed,Installed pose or tessellation differs from reference,16.696 22.186 21.990,16.562 22.052 21.994,16.562 22.052 21.994,retained
+799,Y right bottom inside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,15.841 23.487 25.400,15.844 23.491 25.399,15.844 23.491 25.399,retained
+800,Y right bottom outside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,15.841 23.487 25.400,15.844 23.491 25.399,15.844 23.491 25.399,retained
+801,Y right bottom outer cam,V1,more/RostockMAX/CAD_FILES/IGES/68315 Eccentric Spacer.IGS,changed,Installed pose or tessellation differs from reference,16.972 16.696 12.000,16.972 16.696 12.000,16.972 16.696 12.000,retained
+802,Y right bottom cam,V1,more/RostockMAX/CAD_FILES/IGES/68315 Eccentric Spacer.IGS,changed,Installed pose or tessellation differs from reference,16.972 16.696 12.000,16.972 16.696 12.000,16.972 16.696 12.000,retained
+803,Y right top bearing,ORION,more/Orion_Delta/CAD/IGES/608-bearing.IGS,changed,Installed pose or tessellation differs from reference,16.696 22.186 21.990,16.562 22.052 21.994,16.562 22.052 21.994,retained
+804,Y right top inside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,15.841 23.487 25.400,15.844 23.491 25.399,15.844 23.491 25.399,retained
+805,Y right top outside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,15.841 23.487 25.400,15.844 23.491 25.399,15.844 23.491 25.399,retained
+806,Y right top outer cam,V1,more/RostockMAX/CAD_FILES/IGES/68315 Eccentric Spacer.IGS,changed,Installed pose or tessellation differs from reference,16.972 16.696 12.000,16.972 16.696 12.000,16.972 16.696 12.000,retained
+807,Y right top cam,V1,more/RostockMAX/CAD_FILES/IGES/68315 Eccentric Spacer.IGS,changed,Installed pose or tessellation differs from reference,16.972 16.696 12.000,16.972 16.696 12.000,16.972 16.696 12.000,retained
+808,Y right upper joint,V1,more/RostockMAX/CAD_FILES/STLs/68309 Universal Joint.STL,changed,Installed pose or tessellation differs from reference,14.832 15.966 16.442,14.832 15.966 16.442,14.832 15.966 16.442,retained
+809,Y right lower joint,V1,more/RostockMAX/CAD_FILES/STLs/68309 Universal Joint.STL,changed,Installed pose or tessellation differs from reference,14.832 15.966 16.442,14.832 15.966 16.442,14.832 15.966 16.442,retained
+810,Y right arm,V1,more/RostockMAX/CAD_FILES/STLs/68303 Rod-ARM.STL,changed,Installed pose or tessellation differs from reference,128.435 78.492 251.298,128.435 78.492 251.298,128.435 78.492 251.298,retained
+811,Y spacer,V1,more/RostockMAX/CAD_FILES/IGES/68334 hot end Standoff.IGS,changed,Installed pose or tessellation differs from reference,9.525 9.520 25.400,9.525 9.520 25.400,9.525 9.520 25.400,retained
+812,Y belt,OWN,M15.sc and guesses.csv,original drawing,No external solid,,52.359 33.694 870.895,52.359 33.694 870.895,retained
+813,Z inner plate,V2,files/RostockMAXv2/CAD_FILES/Lasercut Files/REV4/SHEET4.DXF,changed,Installed pose or tessellation differs from reference,84.600 6.900 83.857,84.600 6.900 83.857,84.600 6.900 83.857,retained
+814,Z outer plate,V2,files/RostockMAXv2/CAD_FILES/Lasercut Files/REV4/SHEET4.DXF,changed,Installed pose or tessellation differs from reference,84.600 6.900 83.857,84.600 6.900 83.857,84.600 6.900 83.857,retained
+815,Z carrier,V1,more/RostockMAX/CAD_FILES/IGES/68332 U Mount Base.IGS,changed,Seam repair or re-triangulation and placement,79.860 21.250 11.860,79.860 21.250 11.860,79.860 21.250 11.860,retained
+816,Z upper axle,V1,more/RostockMAX/CAD_FILES/IGES/68325 U Shaft Axle.IGS,changed,Installed pose or tessellation differs from reference,79.375 3.175 3.174,79.375 3.175 3.173,79.375 3.175 3.173,retained
+817,Z lower axle,V1,more/RostockMAX/CAD_FILES/IGES/68325 U Shaft Axle.IGS,changed,Installed pose or tessellation differs from reference,79.375 3.175 3.173,79.375 3.175 3.173,79.375 3.175 3.173,retained
+818,Z left bottom bearing,ORION,more/Orion_Delta/CAD/IGES/608-bearing.IGS,changed,Installed pose or tessellation differs from reference,22.000 7.000 21.990,21.999 7.000 21.994,21.999 7.000 21.994,retained
+819,Z left bottom inside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,25.388 4.500 25.400,25.393 4.500 25.399,25.393 4.500 25.399,retained
+820,Z left bottom outside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,25.388 4.500 25.400,25.393 4.500 25.399,25.393 4.500 25.399,retained
+821,Z left bottom bush,V1,more/RostockMAX/CAD_FILES/IGES/68326 Bushing 3mm.IGS,changed,Installed pose or tessellation differs from reference,10.000 14.300 9.995,10.000 14.300 9.995,10.000 14.300 9.995,retained
+822,Z left bottom outer bush,V1,more/RostockMAX/CAD_FILES/IGES/68326 Bushing 3mm.IGS,changed,Installed pose or tessellation differs from reference,10.000 14.300 9.995,10.000 14.300 9.995,10.000 14.300 9.995,retained
+823,Z left top bearing,ORION,more/Orion_Delta/CAD/IGES/608-bearing.IGS,changed,Installed pose or tessellation differs from reference,22.000 7.000 21.990,21.999 7.000 21.994,21.999 7.000 21.994,retained
+824,Z left top inside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,25.388 4.500 25.400,25.393 4.500 25.399,25.393 4.500 25.399,retained
+825,Z left top outside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,25.388 4.500 25.400,25.393 4.500 25.399,25.393 4.500 25.399,retained
+826,Z left top bush,V1,more/RostockMAX/CAD_FILES/IGES/68326 Bushing 3mm.IGS,changed,Installed pose or tessellation differs from reference,10.000 14.300 9.995,10.000 14.300 9.995,10.000 14.300 9.995,retained
+827,Z left top outer bush,V1,more/RostockMAX/CAD_FILES/IGES/68326 Bushing 3mm.IGS,changed,Installed pose or tessellation differs from reference,10.000 14.300 9.995,10.000 14.300 9.995,10.000 14.300 9.995,retained
+828,Z left upper joint,V1,more/RostockMAX/CAD_FILES/STLs/68309 Universal Joint.STL,changed,Installed pose or tessellation differs from reference,13.000 13.240 16.442,13.000 13.240 16.442,13.000 13.240 16.442,retained
+829,Z left lower joint,V1,more/RostockMAX/CAD_FILES/STLs/68309 Universal Joint.STL,changed,Installed pose or tessellation differs from reference,13.000 13.240 16.442,13.000 13.240 16.442,13.000 13.240 16.442,retained
+830,Z left arm,V1,more/RostockMAX/CAD_FILES/STLs/68303 Rod-ARM.STL,changed,Installed pose or tessellation differs from reference,8.000 144.593 251.298,8.000 144.593 251.298,8.000 144.593 251.298,retained
+831,Z right bottom bearing,ORION,more/Orion_Delta/CAD/IGES/608-bearing.IGS,changed,Installed pose or tessellation differs from reference,22.000 7.000 21.990,21.999 7.000 21.994,21.999 7.000 21.994,retained
+832,Z right bottom inside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,25.388 4.500 25.400,25.393 4.500 25.399,25.393 4.500 25.399,retained
+833,Z right bottom outside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,25.388 4.500 25.400,25.393 4.500 25.399,25.393 4.500 25.399,retained
+834,Z right bottom outer cam,V1,more/RostockMAX/CAD_FILES/IGES/68315 Eccentric Spacer.IGS,changed,Installed pose or tessellation differs from reference,13.856 13.500 12.000,13.856 13.500 12.000,13.856 13.500 12.000,retained
+835,Z right bottom cam,V1,more/RostockMAX/CAD_FILES/IGES/68315 Eccentric Spacer.IGS,changed,Installed pose or tessellation differs from reference,13.856 13.500 12.000,13.856 13.500 12.000,13.856 13.500 12.000,retained
+836,Z right top bearing,ORION,more/Orion_Delta/CAD/IGES/608-bearing.IGS,changed,Installed pose or tessellation differs from reference,22.000 7.000 21.990,21.999 7.000 21.994,21.999 7.000 21.994,retained
+837,Z right top inside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,25.388 4.500 25.400,25.393 4.500 25.399,25.393 4.500 25.399,retained
+838,Z right top outside,V1,more/RostockMAX/CAD_FILES/IGES/68336 Bearing Sleeve.IGS,changed,Installed pose or tessellation differs from reference,25.388 4.500 25.400,25.393 4.500 25.399,25.393 4.500 25.399,retained
+839,Z right top outer cam,V1,more/RostockMAX/CAD_FILES/IGES/68315 Eccentric Spacer.IGS,changed,Installed pose or tessellation differs from reference,13.856 13.500 12.000,13.856 13.500 12.000,13.856 13.500 12.000,retained
+840,Z right top cam,V1,more/RostockMAX/CAD_FILES/IGES/68315 Eccentric Spacer.IGS,changed,Installed pose or tessellation differs from reference,13.856 13.500 12.000,13.856 13.500 12.000,13.856 13.500 12.000,retained
+841,Z right upper joint,V1,more/RostockMAX/CAD_FILES/STLs/68309 Universal Joint.STL,changed,Installed pose or tessellation differs from reference,13.000 13.240 16.442,13.000 13.240 16.442,13.000 13.240 16.442,retained
+842,Z right lower joint,V1,more/RostockMAX/CAD_FILES/STLs/68309 Universal Joint.STL,changed,Installed pose or tessellation differs from reference,13.000 13.240 16.442,13.000 13.240 16.442,13.000 13.240 16.442,retained
+843,Z right arm,V1,more/RostockMAX/CAD_FILES/STLs/68303 Rod-ARM.STL,changed,Installed pose or tessellation differs from reference,8.000 144.593 251.298,8.000 144.593 251.298,8.000 144.593 251.298,retained
+844,Z spacer,V1,more/RostockMAX/CAD_FILES/IGES/68334 hot end Standoff.IGS,changed,Installed pose or tessellation differs from reference,9.525 9.520 25.400,9.525 9.520 25.400,9.525 9.520 25.400,retained
+845,Z belt,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.000 56.995 870.895,6.000 56.995 870.895,retained
+846,Head mount,V2,files/RostockMAXv2/CAD_FILES/Lasercut Files/REV4/SHEET4.DXF,changed,Installed pose or tessellation differs from reference,59.936 56.988 6.900,59.936 56.988 6.900,59.936 56.988 6.900,retained
+847,Mount spacer,V1,more/RostockMAX/CAD_FILES/IGES/68324 Hot End Spacer.IGS,changed,Installed pose or tessellation differs from reference,19.991 20.000 6.909,19.991 20.000 6.909,19.991 20.000 6.909,retained
+848,Bowden adapter,V1,more/RostockMAX/CAD_FILES/IGES/68316 Bowden Hot End PTC adapter.IGS,changed,Installed pose or tessellation differs from reference,24.626 24.638 25.400,24.626 24.638 25.400,24.626 24.638 25.400,retained
+849,PEEK,ORION,more/Orion_Delta/CAD/IGES/68449 Feed Tube Insulator 1750mm.IGS,changed,Installed pose or tessellation differs from reference,12.440 12.446 35.560,12.440 12.446 35.560,12.440 12.446 35.560,retained
+850,Heater head,ORION,more/Orion_Delta/CAD/IGES/68447 Heater Head 1750mm.IGS,changed,Installed pose or tessellation differs from reference,24.892 24.892 26.035,24.892 24.892 26.035,24.892 24.892 26.035,retained
+851,Nozzle,ORION,more/Orion_Delta/CAD/IGES/68451 NO22LE 050mm.IGS,changed,Seam repair or re-triangulation and placement,10.999 9.525 23.876,10.999 9.525 23.876,10.999 9.525 23.876,retained
+852,PTFE liner,ORION,more/Orion_Delta/CAD/IGES/68448 Teflon Tube 2mm ID x 4mm OD for 1750mm filament.IGS,changed,Installed pose or tessellation differs from reference,3.998 4.000 47.500,3.998 4.000 47.500,3.998 4.000 47.500,retained
+853,Onyx R5,ONYX,more/Onyx/58742 Onyx rev 5/BoardOutline + NC Drill,changed,Installed pose or tessellation differs from reference,310.002 310.002 1.600,310.002 310.002 1.600,310.002 310.002 1.600,retained
+854,Glass,OWN,M15.sc and guesses.csv,original drawing,No external solid,,300.000 300.000 3.000,300.000 300.000 3.000,retained
+855,RAMBo,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,104.140 24.453 100.646,104.000 24.260 99.798,plain replacement
+856,RAMBo LED7,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+857,RAMBo C6,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+858,RAMBo C9,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+859,RAMBo U2 ATMEGA2560-16AU,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,14.000 4.383 13.938,14.000 4.383 13.938,plain replacement
+860,RAMBo U2 index,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.440 0.137 0.438,0.440 0.137 0.438,plain replacement
+861,RAMBo U2 leads 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,12.300 0.543 1.649,12.300 0.543 1.649,plain replacement
+862,RAMBo U2 leads 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.650 2.913 12.032,1.650 2.913 12.032,plain replacement
+863,RAMBo U2 leads 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,12.300 0.543 1.649,12.300 0.543 1.649,plain replacement
+864,RAMBo U2 leads 3,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.650 2.913 12.032,1.650 2.913 12.032,plain replacement
+865,RAMBo C8,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+866,RAMBo C7,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+867,RAMBo C1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+868,RAMBo C11,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+869,RAMBo LED10,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+870,RAMBo LED9,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+871,RAMBo USB B shell,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,14.500 12.710 13.462,14.500 13.155 13.908,plain replacement
+872,RAMBo USB B insulator,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,11.000 5.135 6.189,11.000 5.580 6.634,plain replacement
+873,RAMBo USB pin -1 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,8.000 0.368 0.638,0.600 0.361 0.610,plain replacement
+874,RAMBo USB pin -1 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,8.000 0.368 0.638,0.600 0.361 0.610,plain replacement
+875,RAMBo USB pin 1 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,8.000 0.368 0.638,0.600 0.361 0.610,plain replacement
+876,RAMBo USB pin 1 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,8.000 0.368 0.638,0.600 0.361 0.610,plain replacement
+877,RAMBo C15,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+878,RAMBo LED1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+879,RAMBo C10,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+880,RAMBo C16,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+881,RAMBo U1 ATMEGA32U2-MUR,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,5.000 2.380 5.164,5.000 2.380 5.164,plain replacement
+882,RAMBo U1 index,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.440 0.137 0.438,0.440 0.137 0.438,plain replacement
+883,RAMBo C13,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+884,RAMBo C12,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+885,RAMBo C14,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+886,RAMBo X8 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,10.160 7.062 6.649,10.160 7.062 6.649,plain replacement
+887,RAMBo X8 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,2.000 2.050 0.884,2.000 2.050 0.884,plain replacement
+888,RAMBo C27,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+889,RAMBo C28,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+890,RAMBo C29,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+891,RAMBo C30 100uF,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,6.300 6.773 7.277,6.300 6.862 7.388,plain replacement
+892,RAMBo C31,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+893,RAMBo R13,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+894,RAMBo R18,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+895,RAMBo X4 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,10.160 7.062 6.649,10.160 7.062 6.649,plain replacement
+896,RAMBo X4 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,2.000 2.050 0.884,2.000 2.050 0.884,plain replacement
+897,RAMBo C32,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+898,RAMBo C33,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+899,RAMBo C34,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+900,RAMBo C35 100uF,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,6.300 6.773 7.277,6.300 6.862 7.388,plain replacement
+901,RAMBo C36,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+902,RAMBo R11,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+903,RAMBo R12,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+904,RAMBo X14 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,10.160 7.062 6.649,10.160 7.062 6.649,plain replacement
+905,RAMBo X14 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,2.000 2.050 0.884,2.000 2.050 0.884,plain replacement
+906,RAMBo C37,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+907,RAMBo C38,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+908,RAMBo C39,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+909,RAMBo C40 100uF,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,6.300 6.773 7.277,6.300 6.862 7.388,plain replacement
+910,RAMBo C41,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+911,RAMBo R16,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+912,RAMBo R17,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+913,RAMBo X6 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,10.160 7.062 6.649,10.160 7.062 6.649,plain replacement
+914,RAMBo X6 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,2.000 2.050 0.884,2.000 2.050 0.884,plain replacement
+915,RAMBo C42,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+916,RAMBo C43,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+917,RAMBo C44,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+918,RAMBo C45 100uF,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,6.300 6.773 7.277,6.300 6.862 7.388,plain replacement
+919,RAMBo C46,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+920,RAMBo R21,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+921,RAMBo R22,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+922,RAMBo X7 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,10.160 7.062 6.649,10.160 7.062 6.649,plain replacement
+923,RAMBo X7 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,2.000 2.050 0.884,2.000 2.050 0.884,plain replacement
+924,RAMBo C47,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+925,RAMBo C48,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+926,RAMBo C49,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+927,RAMBo C50 100uF,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,6.300 6.773 7.277,6.300 6.862 7.388,plain replacement
+928,RAMBo C51,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+929,RAMBo R25,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+930,RAMBo R26,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+931,RAMBo X21 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,7.620 7.062 6.649,7.620 7.062 6.649,plain replacement
+932,RAMBo X21 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,2.000 2.050 0.884,2.000 2.050 0.884,plain replacement
+933,RAMBo X22 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,7.620 7.062 6.649,7.620 7.062 6.649,plain replacement
+934,RAMBo X22 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,2.000 2.050 0.884,2.000 2.050 0.884,plain replacement
+935,RAMBo X23 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,7.620 7.062 6.649,7.620 7.062 6.649,plain replacement
+936,RAMBo X23 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,2.000 2.050 0.884,2.000 2.050 0.884,plain replacement
+937,RAMBo X24 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,7.620 7.062 6.649,7.620 7.062 6.649,plain replacement
+938,RAMBo X24 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,2.000 2.050 0.884,2.000 2.050 0.884,plain replacement
+939,RAMBo X25 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,7.620 7.062 6.649,7.620 7.062 6.649,plain replacement
+940,RAMBo X25 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,2.000 2.050 0.884,2.000 2.050 0.884,plain replacement
+941,RAMBo X26 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,7.620 7.062 6.649,7.620 7.062 6.649,plain replacement
+942,RAMBo X26 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,2.000 2.050 0.884,2.000 2.050 0.884,plain replacement
+943,RAMBo Q1 PSMN7R0-60YS,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,4.800 2.135 4.092,4.800 2.135 4.092,plain replacement
+944,RAMBo Q1 index,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.440 0.137 0.438,0.440 0.137 0.438,plain replacement
+945,RAMBo Q2 PSMN7R0-60YS,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,4.800 2.135 4.092,4.800 2.135 4.092,plain replacement
+946,RAMBo Q2 index,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.440 0.137 0.438,0.440 0.137 0.438,plain replacement
+947,RAMBo Q3 PSMN7R0-60YS,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,4.800 2.135 4.092,4.800 2.135 4.092,plain replacement
+948,RAMBo Q3 index,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.440 0.137 0.438,0.440 0.137 0.438,plain replacement
+949,RAMBo Q5 PSMN7R0-60YS,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,4.800 2.135 4.092,4.800 2.135 4.092,plain replacement
+950,RAMBo Q5 index,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.440 0.137 0.438,0.440 0.137 0.438,plain replacement
+951,RAMBo X27 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,5.450 6.980 6.288,5.450 6.980 6.288,plain replacement
+952,RAMBo X27 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.450 2.395 2.395,0.450 2.395 2.395,plain replacement
+953,RAMBo X28 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,5.450 6.980 6.288,5.450 6.980 6.288,plain replacement
+954,RAMBo X28 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.450 2.395 2.395,0.450 2.395 2.395,plain replacement
+955,RAMBo X29 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,5.450 6.980 6.288,5.450 6.980 6.288,plain replacement
+956,RAMBo X29 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.450 2.395 2.395,0.450 2.395 2.395,plain replacement
+957,RAMBo X30 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,5.080 7.062 6.649,5.080 7.062 6.649,plain replacement
+958,RAMBo X30 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,2.000 2.050 0.884,2.000 2.050 0.884,plain replacement
+959,RAMBo X33 terminal,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,7.000 14.738 32.178,7.000 14.738 32.178,plain replacement
+960,RAMBo X33 ferrule 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,3.200 6.562 4.455,3.200 6.562 4.455,plain replacement
+961,RAMBo X33 ferrule 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,3.200 6.562 4.455,3.200 6.562 4.455,plain replacement
+962,RAMBo X33 ferrule 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,3.200 6.562 4.455,3.200 6.562 4.455,plain replacement
+963,RAMBo X33 ferrule 3,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,3.200 6.562 4.455,3.200 6.562 4.455,plain replacement
+964,RAMBo X33 ferrule 4,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,3.200 6.562 4.455,3.200 6.562 4.455,plain replacement
+965,RAMBo X33 ferrule 5,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,3.200 6.562 4.455,3.200 6.562 4.455,plain replacement
+966,RAMBo U4 AD5206,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,4.400 3.003 7.894,4.400 3.003 7.894,plain replacement
+967,RAMBo U4 index,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.440 0.137 0.438,0.440 0.137 0.438,plain replacement
+968,RAMBo R30,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+969,RAMBo C55,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+970,RAMBo R31,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+971,RAMBo R32,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+972,RAMBo C57,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+973,RAMBo C58,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+974,RAMBo C59,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+975,RAMBo R33,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+976,RAMBo R34,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+977,RAMBo R35,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+978,RAMBo R36,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+979,RAMBo R37,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+980,RAMBo C56,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+981,RAMBo R38,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+982,RAMBo R39,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+983,RAMBo C64,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+984,RAMBo LED2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+985,RAMBo R40,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+986,RAMBo R41,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+987,RAMBo R42,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+988,RAMBo R43,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+989,RAMBo R44,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+990,RAMBo R45,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+991,RAMBo R46,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+992,RAMBo R47,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+993,RAMBo R48,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+994,RAMBo R49,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+995,RAMBo LED3,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+996,RAMBo R50,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+997,RAMBo R51,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+998,RAMBo R52,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+999,RAMBo LED4,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1000,RAMBo R53,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+1001,RAMBo R54,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1002,RAMBo LED5,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1003,RAMBo R55,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+1004,RAMBo R56,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+1005,RAMBo R57,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+1006,RAMBo LED6,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+1007,RAMBo R58,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1008,RAMBo C65 100uF,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,6.300 6.773 7.277,6.300 6.862 7.388,plain replacement
+1009,RAMBo C66 100uF,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,6.300 6.773 7.277,6.300 6.862 7.388,plain replacement
+1010,RAMBo R59,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1011,RAMBo R60,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1012,RAMBo R61,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1013,RAMBo R62,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1014,RAMBo R63,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1015,RAMBo X1 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,5.080 7.062 6.649,5.080 7.062 6.649,plain replacement
+1016,RAMBo X1 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,2.000 2.050 0.884,2.000 2.050 0.884,plain replacement
+1017,RAMBo U3 TPS54332DDA,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,4.000 2.380 5.164,4.000 2.380 5.164,plain replacement
+1018,RAMBo U3 index,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.440 0.137 0.438,0.440 0.137 0.438,plain replacement
+1019,RAMBo C5,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1020,RAMBo C20,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+1021,RAMBo C21,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1022,RAMBo C22,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+1023,RAMBo R3,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+1024,RAMBo R5,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1025,RAMBo R6,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1026,RAMBo R9,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+1027,RAMBo R64,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+1028,RAMBo X10 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,10.160 7.062 6.649,10.160 7.062 6.649,plain replacement
+1029,RAMBo X10 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,2.000 2.050 0.884,2.000 2.050 0.884,plain replacement
+1030,RAMBo C2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+1031,RAMBo X15 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,10.160 7.062 6.649,10.160 7.062 6.649,plain replacement
+1032,RAMBo X15 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,2.000 2.050 0.884,2.000 2.050 0.884,plain replacement
+1033,RAMBo X5 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,5.450 6.980 6.288,5.450 6.980 6.288,plain replacement
+1034,RAMBo X5 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.450 2.395 2.395,0.450 2.395 2.395,plain replacement
+1035,RAMBo X3 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,5.450 6.980 6.288,5.450 6.980 6.288,plain replacement
+1036,RAMBo X3 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.450 2.395 2.395,0.450 2.395 2.395,plain replacement
+1037,RAMBo R27,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+1038,RAMBo R28,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+1039,RAMBo C3,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+1040,RAMBo C4,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1041,RAMBo C17,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1042,RAMBo C18,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1043,RAMBo C23,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1044,RAMBo C24,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1045,RAMBo R29,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1046,RAMBo R65,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1047,RAMBo R66,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1048,RAMBo R67,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1049,RAMBo R68,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1050,RAMBo X11 terminal,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,51.500 9.357 8.605,51.500 9.357 8.605,plain replacement
+1051,RAMBo X11 ferrule 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,3.200 6.562 4.455,3.200 6.562 4.455,plain replacement
+1052,RAMBo X11 ferrule 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,3.200 6.562 4.455,3.200 6.562 4.455,plain replacement
+1053,RAMBo X11 ferrule 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,3.200 6.562 4.455,3.200 6.562 4.455,plain replacement
+1054,RAMBo X11 ferrule 3,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,3.200 6.562 4.455,3.200 6.562 4.455,plain replacement
+1055,RAMBo X11 ferrule 4,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,3.200 6.562 4.455,3.200 6.562 4.455,plain replacement
+1056,RAMBo X11 ferrule 5,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,3.200 6.562 4.455,3.200 6.562 4.455,plain replacement
+1057,RAMBo X11 ferrule 6,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,3.200 6.562 4.455,3.200 6.562 4.455,plain replacement
+1058,RAMBo X11 ferrule 7,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,3.200 6.562 4.455,3.200 6.562 4.455,plain replacement
+1059,RAMBo X11 ferrule 8,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,3.200 6.562 4.455,3.200 6.562 4.455,plain replacement
+1060,RAMBo X11 ferrule 9,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,3.200 6.562 4.455,3.200 6.562 4.455,plain replacement
+1061,RAMBo U5 A4982,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,5.000 2.380 5.164,5.000 2.380 5.164,plain replacement
+1062,RAMBo U5 index,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.440 0.137 0.438,0.440 0.137 0.438,plain replacement
+1063,RAMBo U6 A4982,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,5.000 2.380 5.164,5.000 2.380 5.164,plain replacement
+1064,RAMBo U6 index,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.440 0.137 0.438,0.440 0.137 0.438,plain replacement
+1065,RAMBo U7 A4982,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,5.000 2.380 5.164,5.000 2.380 5.164,plain replacement
+1066,RAMBo U7 index,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.440 0.137 0.438,0.440 0.137 0.438,plain replacement
+1067,RAMBo U8 A4982,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,5.000 2.380 5.164,5.000 2.380 5.164,plain replacement
+1068,RAMBo U8 index,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.440 0.137 0.438,0.440 0.137 0.438,plain replacement
+1069,RAMBo U9 A4982,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,5.000 2.380 5.164,5.000 2.380 5.164,plain replacement
+1070,RAMBo U9 index,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.440 0.137 0.438,0.440 0.137 0.438,plain replacement
+1071,RAMBo C25,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1072,RAMBo C26,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1073,RAMBo C52,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+1074,RAMBo C53,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1075,RAMBo C54,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1076,RAMBo C60,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1077,RAMBo C61,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1078,RAMBo C62,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1079,RAMBo X9 shroud,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,5.080 7.062 6.649,5.080 7.062 6.649,plain replacement
+1080,RAMBo X9 key,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,2.000 2.050 0.884,2.000 2.050 0.884,plain replacement
+1081,RAMBo LED8,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.800 0.990 1.705,0.800 0.990 1.705,plain replacement
+1082,RAMBo R69,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+1083,RAMBo R70,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+1084,RAMBo R71,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 0.812 0.925,1.600 0.812 0.925,plain replacement
+1085,RAMBo X18 post 0 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1086,RAMBo X18 post 0 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1087,RAMBo X18 post 1 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1088,RAMBo X18 post 1 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1089,RAMBo X18 post 2 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1090,RAMBo X18 post 2 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1091,RAMBo X18 header,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,7.620 2.965 5.297,7.620 2.965 5.297,plain replacement
+1092,RAMBo X17 post 0 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1093,RAMBo X17 post 0 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1094,RAMBo X17 post 1 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1095,RAMBo X17 post 1 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1096,RAMBo X17 post 2 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1097,RAMBo X17 post 2 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1098,RAMBo X17 header,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,7.620 2.965 5.297,7.620 2.965 5.297,plain replacement
+1099,RAMBo X8 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1100,RAMBo X8 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1101,RAMBo X8 pin 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1102,RAMBo X8 pin 3,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1103,RAMBo X8 socket 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1104,RAMBo X8 socket 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1105,RAMBo X8 socket 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1106,RAMBo X8 socket 3,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1107,RAMBo X8 housing,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,9.160 8.592 6.066,9.160 8.759 6.389,plain replacement
+1108,RAMBo X4 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1109,RAMBo X4 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1110,RAMBo X4 pin 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1111,RAMBo X4 pin 3,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1112,RAMBo X4 socket 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1113,RAMBo X4 socket 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1114,RAMBo X4 socket 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1115,RAMBo X4 socket 3,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1116,RAMBo X4 housing,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,9.160 8.592 6.066,9.160 8.759 6.389,plain replacement
+1117,RAMBo X14 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1118,RAMBo X14 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1119,RAMBo X14 pin 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1120,RAMBo X14 pin 3,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1121,RAMBo X14 socket 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1122,RAMBo X14 socket 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1123,RAMBo X14 socket 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1124,RAMBo X14 socket 3,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1125,RAMBo X14 housing,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,9.160 8.592 6.066,9.160 8.759 6.389,plain replacement
+1126,RAMBo X6 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1127,RAMBo X6 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1128,RAMBo X6 pin 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1129,RAMBo X6 pin 3,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1130,RAMBo X6 socket 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1131,RAMBo X6 socket 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1132,RAMBo X6 socket 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1133,RAMBo X6 socket 3,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1134,RAMBo X6 housing,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,9.160 8.592 6.066,9.160 8.759 6.389,plain replacement
+1135,RAMBo X7 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1136,RAMBo X7 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1137,RAMBo X7 pin 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1138,RAMBo X7 pin 3,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1139,RAMBo X21 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1140,RAMBo X21 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1141,RAMBo X21 pin 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1142,RAMBo X22 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1143,RAMBo X22 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1144,RAMBo X22 pin 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1145,RAMBo X23 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1146,RAMBo X23 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1147,RAMBo X23 pin 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1148,RAMBo X24 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1149,RAMBo X24 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1150,RAMBo X24 pin 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1151,RAMBo X24 socket 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1152,RAMBo X24 socket 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1153,RAMBo X24 socket 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1154,RAMBo X24 housing,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,6.620 8.592 6.066,6.620 8.759 6.389,plain replacement
+1155,RAMBo X25 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1156,RAMBo X25 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1157,RAMBo X25 pin 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1158,RAMBo X25 socket 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1159,RAMBo X25 socket 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1160,RAMBo X25 socket 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1161,RAMBo X25 housing,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,6.620 8.592 6.066,6.620 8.759 6.389,plain replacement
+1162,RAMBo X26 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1163,RAMBo X26 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1164,RAMBo X26 pin 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1165,RAMBo X26 socket 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1166,RAMBo X26 socket 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1167,RAMBo X26 socket 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1168,RAMBo X26 housing,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,6.620 8.592 6.066,6.620 8.759 6.389,plain replacement
+1169,RAMBo X27 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1170,RAMBo X27 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1171,RAMBo X27 socket 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1172,RAMBo X27 socket 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1173,RAMBo X27 housing,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,4.750 8.610 5.736,4.750 8.610 5.736,plain replacement
+1174,RAMBo X28 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1175,RAMBo X28 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1176,RAMBo X29 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1177,RAMBo X29 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1178,RAMBo X29 socket 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1179,RAMBo X29 socket 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1180,RAMBo X29 housing,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,4.750 8.610 5.736,4.750 8.610 5.736,plain replacement
+1181,RAMBo X30 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1182,RAMBo X30 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1183,RAMBo X30 socket 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1184,RAMBo X30 socket 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,1.600 7.181 3.118,1.600 7.181 3.118,plain replacement
+1185,RAMBo X30 housing,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,4.080 8.592 6.066,4.080 8.759 6.389,plain replacement
+1186,RAMBo X12 post 0 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1187,RAMBo X12 post 0 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1188,RAMBo X12 post 1 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1189,RAMBo X12 post 1 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1190,RAMBo X12 post 2 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1191,RAMBo X12 post 2 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1192,RAMBo X12 post 3 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1193,RAMBo X12 post 3 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1194,RAMBo X12 header,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,10.160 2.965 5.297,10.160 2.965 5.297,plain replacement
+1195,RAMBo X13 post 0 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1196,RAMBo X13 post 0 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1197,RAMBo X13 post 1 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1198,RAMBo X13 post 1 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1199,RAMBo X13 post 2 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1200,RAMBo X13 post 2 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1201,RAMBo X13 post 3 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1202,RAMBo X13 post 3 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1203,RAMBo X13 post 4 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1204,RAMBo X13 post 4 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1205,RAMBo X13 post 5 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1206,RAMBo X13 post 5 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1207,RAMBo X13 post 6 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1208,RAMBo X13 post 6 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1209,RAMBo X13 post 7 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1210,RAMBo X13 post 7 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1211,RAMBo X13 post 8 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1212,RAMBo X13 post 8 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1213,RAMBo X13 post 9 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1214,RAMBo X13 post 9 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1215,RAMBo X13 header,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,25.400 2.965 5.297,25.400 2.965 5.297,plain replacement
+1216,RAMBo X1 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1217,RAMBo X1 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1218,RAMBo X10 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1219,RAMBo X10 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1220,RAMBo X10 pin 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1221,RAMBo X10 pin 3,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1222,RAMBo X15 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1223,RAMBo X15 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1224,RAMBo X15 pin 2,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1225,RAMBo X15 pin 3,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1226,RAMBo X5 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1227,RAMBo X5 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1228,RAMBo X3 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1229,RAMBo X3 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1230,RAMBo X39 post 0 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1231,RAMBo X39 post 0 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1232,RAMBo X39 post 1 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1233,RAMBo X39 post 1 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1234,RAMBo X39 post 2 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1235,RAMBo X39 post 2 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1236,RAMBo X39 post 3 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1237,RAMBo X39 post 3 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1238,RAMBo X39 post 4 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1239,RAMBo X39 post 4 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1240,RAMBo X39 header,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,12.700 2.965 5.297,12.700 2.965 5.297,plain replacement
+1241,RAMBo X16 post 0 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1242,RAMBo X16 post 0 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1243,RAMBo X16 post 1 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1244,RAMBo X16 post 1 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1245,RAMBo X16 post 2 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1246,RAMBo X16 post 2 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1247,RAMBo X16 post 3 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1248,RAMBo X16 post 3 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1249,RAMBo X16 post 4 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1250,RAMBo X16 post 4 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1251,RAMBo X16 post 5 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1252,RAMBo X16 post 5 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1253,RAMBo X16 post 6 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1254,RAMBo X16 post 6 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1255,RAMBo X16 post 7 -1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1256,RAMBo X16 post 7 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.620 5.793 1.895,0.620 5.793 1.895,plain replacement
+1257,RAMBo X16 header,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,5.000 6.374 20.233,5.000 6.375 20.233,plain replacement
+1258,RAMBo X9 pin 0,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1259,RAMBo X9 pin 1,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,0.660 5.996 1.979,0.660 5.989 1.947,plain replacement
+1260,Board spacer -1 -1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-1.STL,unchanged,Triangle match in assembly frame,9.522 5.988 10.165,9.522 5.988 10.165,9.522 5.988 10.165,retained
+1261,Board spacer -1 1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-1.STL,unchanged,Triangle match in assembly frame,9.522 5.988 10.165,9.522 5.988 10.165,9.522 5.988 10.165,retained
+1262,Board spacer 1 -1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-1.STL,unchanged,Triangle match in assembly frame,9.522 5.988 10.165,9.522 5.988 10.165,9.522 5.988 10.165,retained
+1263,Board spacer 1 1,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - 71505 Plastic Bearing 0125ID x 0375OD x 0156W-1.STL,unchanged,Triangle match in assembly frame,9.522 5.988 10.165,9.522 5.988 10.165,9.522 5.988 10.165,retained
+1264,Controller fan,OWN,M15.sc and guesses.csv,original drawing,No external solid,,40.000 18.651 41.222,40.000 18.651 41.222,retained
+1265,Number 6 washer,KIT,kit/parts/own/Number 6 washer.sc,library,Native part mounted at kit seat,,8.627 5.443 9.500,8.627 5.443 9.500,retained
+1266,Number 6 washer,KIT,kit/parts/own/Number 6 washer.sc,library,Native part mounted at kit seat,,8.627 5.443 9.500,8.627 5.443 9.500,retained
+1267,6-32 UNC cross head screw,KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,27.928 43.173 6.896,27.928 43.173 6.896,retained
+1268,Number 6 washer,KIT,kit/parts/own/Number 6 washer.sc,library,Native part mounted at kit seat,,8.627 5.443 9.500,8.627 5.443 9.500,retained
+1269,Number 6 washer,KIT,kit/parts/own/Number 6 washer.sc,library,Native part mounted at kit seat,,8.627 5.443 9.500,8.627 5.443 9.500,retained
+1270,6-32 UNC cross head screw,KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,27.928 43.173 6.896,27.928 43.173 6.896,retained
+1271,Number 6 washer,KIT,kit/parts/own/Number 6 washer.sc,library,Native part mounted at kit seat,,8.627 5.443 9.500,8.627 5.443 9.500,retained
+1272,Number 6 washer,KIT,kit/parts/own/Number 6 washer.sc,library,Native part mounted at kit seat,,8.627 5.443 9.500,8.627 5.443 9.500,retained
+1273,6-32 UNC cross head screw,KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,27.928 43.173 6.896,27.928 43.173 6.896,retained
+1274,Number 6 washer,KIT,kit/parts/own/Number 6 washer.sc,library,Native part mounted at kit seat,,8.627 5.443 9.500,8.627 5.443 9.500,retained
+1275,Number 6 washer,KIT,kit/parts/own/Number 6 washer.sc,library,Native part mounted at kit seat,,8.627 5.443 9.500,8.627 5.443 9.500,retained
+1276,6-32 UNC cross head screw,KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,27.928 43.173 6.896,27.928 43.173 6.896,retained
+1277,Number 6 washer,KIT,kit/parts/own/Number 6 washer.sc,library,Native part mounted at kit seat,,8.627 5.443 9.500,8.627 5.443 9.500,retained
+1278,Number 6 washer,KIT,kit/parts/own/Number 6 washer.sc,library,Native part mounted at kit seat,,8.627 5.443 9.500,8.627 5.443 9.500,retained
+1279,6-32 UNC cross head screw,KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,27.928 43.173 6.896,27.928 43.173 6.896,retained
+1280,Number 6 washer,KIT,kit/parts/own/Number 6 washer.sc,library,Native part mounted at kit seat,,8.627 5.443 9.500,8.627 5.443 9.500,retained
+1281,Number 6 washer,KIT,kit/parts/own/Number 6 washer.sc,library,Native part mounted at kit seat,,8.627 5.443 9.500,8.627 5.443 9.500,retained
+1282,6-32 UNC cross head screw,KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,27.928 43.173 6.896,27.928 43.173 6.896,retained
+1283,Number 6 washer,KIT,kit/parts/own/Number 6 washer.sc,library,Native part mounted at kit seat,,0.800 9.500 9.500,0.800 9.500 9.500,retained
+1284,Number 6 washer,KIT,kit/parts/own/Number 6 washer.sc,library,Native part mounted at kit seat,,0.800 9.500 9.500,0.800 9.500 9.500,retained
+1285,6-32 UNC cross head screw,KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,46.850 6.896 6.896,46.850 6.896 6.896,retained
+1286,Number 6 washer,KIT,kit/parts/own/Number 6 washer.sc,library,Native part mounted at kit seat,,0.800 9.500 9.500,0.800 9.500 9.500,retained
+1287,Number 6 washer,KIT,kit/parts/own/Number 6 washer.sc,library,Native part mounted at kit seat,,0.800 9.500 9.500,0.800 9.500 9.500,retained
+1288,6-32 UNC cross head screw,KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,46.850 6.896 6.896,46.850 6.896 6.896,retained
+1289,Number 6 washer,KIT,kit/parts/own/Number 6 washer.sc,library,Native part mounted at kit seat,,0.800 9.500 9.500,0.800 9.500 9.500,retained
+1290,Number 6 washer,KIT,kit/parts/own/Number 6 washer.sc,library,Native part mounted at kit seat,,0.800 9.500 9.500,0.800 9.500 9.500,retained
+1291,6-32 UNC cross head screw,KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,46.850 6.896 6.896,46.850 6.896 6.896,retained
+1292,6-32 UNC cross head screw (2),KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,48.672 31.103 6.896,48.672 31.103 6.896,retained
+1293,6-32 UNC cross head screw (2),KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,48.672 31.103 6.896,48.672 31.103 6.896,retained
+1294,6-32 UNC cross head screw (2),KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,48.672 31.103 6.896,48.672 31.103 6.896,retained
+1295,6-32 UNC cross head screw (2),KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,48.672 31.103 6.896,48.672 31.103 6.896,retained
+1296,6-32 UNC cross head screw,KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,6.896 6.896 46.850,6.896 6.896 46.850,retained
+1297,6-32 UNC cross head screw (2),KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,48.672 31.103 6.896,48.672 31.103 6.896,retained
+1298,6-32 UNC cross head screw (2),KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,48.672 31.103 6.896,48.672 31.103 6.896,retained
+1299,6-32 UNC cross head screw (2),KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,48.672 31.103 6.896,48.672 31.103 6.896,retained
+1300,6-32 UNC cross head screw (2),KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,48.672 31.103 6.896,48.672 31.103 6.896,retained
+1301,6-32 UNC cross head screw,KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,6.896 6.896 46.850,6.896 6.896 46.850,retained
+1302,6-32 UNC cross head screw (2),KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,6.896 53.200 6.896,6.896 53.200 6.896,retained
+1303,6-32 UNC cross head screw (2),KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,6.896 53.200 6.896,6.896 53.200 6.896,retained
+1304,6-32 UNC cross head screw (2),KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,6.896 53.200 6.896,6.896 53.200 6.896,retained
+1305,6-32 UNC cross head screw (2),KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,6.896 53.200 6.896,6.896 53.200 6.896,retained
+1306,6-32 UNC cross head screw,KIT,kit/parts/own/6-32 UNC cross head screw.sc,library,Native part mounted at kit seat,,6.896 6.896 46.850,6.896 6.896 46.850,retained
+1307,X switch screw 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,11.151 16.357 4.100,11.151 16.357 4.100,retained
+1308,X switch screw 2,OWN,M15.sc and guesses.csv,original drawing,No external solid,,11.151 16.357 4.100,11.151 16.357 4.100,retained
+1309,Y switch screw 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,11.151 16.357 4.100,11.151 16.357 4.100,retained
+1310,Y switch screw 2,OWN,M15.sc and guesses.csv,original drawing,No external solid,,11.151 16.357 4.100,11.151 16.357 4.100,retained
+1311,Z switch screw 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,17.325 4.100 4.100,17.325 4.100 4.100,retained
+1312,Z switch screw 2,OWN,M15.sc and guesses.csv,original drawing,No external solid,,17.325 4.100 4.100,17.325 4.100 4.100,retained
+1313,Wheel locknut 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.741 8.476 9.168,6.741 8.476 9.168,retained
+1314,Wheel locknut 1 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.713 7.063 7.520,4.713 7.063 7.520,retained
+1315,Wheel locknut 1 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.167 5.928 6.100,4.167 5.928 6.100,retained
+1316,Wheel locknut 2,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.741 8.476 9.168,6.741 8.476 9.168,retained
+1317,Wheel locknut 2 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.713 7.063 7.520,4.713 7.063 7.520,retained
+1318,Wheel locknut 2 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.167 5.928 6.100,4.167 5.928 6.100,retained
+1319,Wheel locknut 3,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.741 8.476 9.168,6.741 8.476 9.168,retained
+1320,Wheel locknut 3 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.713 7.063 7.520,4.713 7.063 7.520,retained
+1321,Wheel locknut 3 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.167 5.928 6.100,4.167 5.928 6.100,retained
+1322,Wheel locknut 4,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.741 8.476 9.168,6.741 8.476 9.168,retained
+1323,Wheel locknut 4 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.713 7.063 7.520,4.713 7.063 7.520,retained
+1324,Wheel locknut 4 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.167 5.928 6.100,4.167 5.928 6.100,retained
+1325,Wheel locknut 6,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.741 8.476 9.168,6.741 8.476 9.168,retained
+1326,Wheel locknut 6 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.713 7.063 7.520,4.713 7.063 7.520,retained
+1327,Wheel locknut 6 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.167 5.928 6.100,4.167 5.928 6.100,retained
+1328,Wheel locknut 7,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.741 8.476 9.168,6.741 8.476 9.168,retained
+1329,Wheel locknut 7 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.713 7.063 7.520,4.713 7.063 7.520,retained
+1330,Wheel locknut 7 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.167 5.928 6.100,4.167 5.928 6.100,retained
+1331,Wheel locknut 8,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.741 8.476 9.168,6.741 8.476 9.168,retained
+1332,Wheel locknut 8 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.713 7.063 7.520,4.713 7.063 7.520,retained
+1333,Wheel locknut 8 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.167 5.928 6.100,4.167 5.928 6.100,retained
+1334,Wheel locknut 9,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.741 8.476 9.168,6.741 8.476 9.168,retained
+1335,Wheel locknut 9 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.713 7.063 7.520,4.713 7.063 7.520,retained
+1336,Wheel locknut 9 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.167 5.928 6.100,4.167 5.928 6.100,retained
+1337,Wheel locknut 11,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.940 3.200 9.168,7.940 3.200 9.168,retained
+1338,Wheel locknut 11 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.520 1.100 7.520,7.520 1.100 7.520,retained
+1339,Wheel locknut 11 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.100 1.290 6.100,6.100 1.290 6.100,retained
+1340,Wheel locknut 12,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.940 3.200 9.168,7.940 3.200 9.168,retained
+1341,Wheel locknut 12 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.520 1.100 7.520,7.520 1.100 7.520,retained
+1342,Wheel locknut 12 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.100 1.290 6.100,6.100 1.290 6.100,retained
+1343,Wheel locknut 13,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.940 3.200 9.168,7.940 3.200 9.168,retained
+1344,Wheel locknut 13 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.520 1.100 7.520,7.520 1.100 7.520,retained
+1345,Wheel locknut 13 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.100 1.290 6.100,6.100 1.290 6.100,retained
+1346,Wheel locknut 14,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.940 3.200 9.168,7.940 3.200 9.168,retained
+1347,Wheel locknut 14 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.520 1.100 7.520,7.520 1.100 7.520,retained
+1348,Wheel locknut 14 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.100 1.290 6.100,6.100 1.290 6.100,retained
+1349,Idler locknut 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,8.476 6.741 9.168,8.476 6.741 9.168,retained
+1350,Idler locknut 1 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.063 4.713 7.520,7.063 4.713 7.520,retained
+1351,Idler locknut 1 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.928 4.167 6.100,5.928 4.167 6.100,retained
+1352,Idler locknut 2,OWN,M15.sc and guesses.csv,original drawing,No external solid,,8.476 6.741 9.168,8.476 6.741 9.168,retained
+1353,Idler locknut 2 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.063 4.713 7.520,7.063 4.713 7.520,retained
+1354,Idler locknut 2 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.928 4.167 6.100,5.928 4.167 6.100,retained
+1355,Idler locknut 3,OWN,M15.sc and guesses.csv,original drawing,No external solid,,8.476 6.741 9.168,8.476 6.741 9.168,retained
+1356,Idler locknut 3 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.063 4.713 7.520,7.063 4.713 7.520,retained
+1357,Idler locknut 3 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.928 4.167 6.100,5.928 4.167 6.100,retained
+1358,Idler locknut 4,OWN,M15.sc and guesses.csv,original drawing,No external solid,,8.476 6.741 9.168,8.476 6.741 9.168,retained
+1359,Idler locknut 4 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.063 4.713 7.520,7.063 4.713 7.520,retained
+1360,Idler locknut 4 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.928 4.167 6.100,5.928 4.167 6.100,retained
+1361,Idler locknut 5,OWN,M15.sc and guesses.csv,original drawing,No external solid,,8.476 6.741 9.168,8.476 6.741 9.168,retained
+1362,Idler locknut 5 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.063 4.713 7.520,7.063 4.713 7.520,retained
+1363,Idler locknut 5 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.928 4.167 6.100,5.928 4.167 6.100,retained
+1364,Idler locknut 6,OWN,M15.sc and guesses.csv,original drawing,No external solid,,8.476 6.741 9.168,8.476 6.741 9.168,retained
+1365,Idler locknut 6 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.063 4.713 7.520,7.063 4.713 7.520,retained
+1366,Idler locknut 6 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.928 4.167 6.100,5.928 4.167 6.100,retained
+1367,Idler locknut 7,OWN,M15.sc and guesses.csv,original drawing,No external solid,,3.200 7.940 9.168,3.200 7.940 9.168,retained
+1368,Idler locknut 7 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.100 7.520 7.520,1.100 7.520 7.520,retained
+1369,Idler locknut 7 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.290 6.100 6.100,1.290 6.100 6.100,retained
+1370,Idler locknut 8,OWN,M15.sc and guesses.csv,original drawing,No external solid,,3.200 7.940 9.168,3.200 7.940 9.168,retained
+1371,Idler locknut 8 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.100 7.520 7.520,1.100 7.520 7.520,retained
+1372,Idler locknut 8 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.290 6.100 6.100,1.290 6.100 6.100,retained
+1373,Idler locknut 9,OWN,M15.sc and guesses.csv,original drawing,No external solid,,3.200 7.940 9.168,3.200 7.940 9.168,retained
+1374,Idler locknut 9 collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.100 7.520 7.520,1.100 7.520 7.520,retained
+1375,Idler locknut 9 insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.290 6.100 6.100,1.290 6.100 6.100,retained
+1376,X carrier cap -1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,18.981 13.573 5.700,18.981 13.573 5.700,retained
+1377,X carrier cap -1 nut,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.741 8.476 9.168,6.741 8.476 9.168,retained
+1378,X carrier cap -1 nut collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.713 7.063 7.520,4.713 7.063 7.520,retained
+1379,X carrier cap -1 nut insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.167 5.928 6.100,4.167 5.928 6.100,retained
+1380,X carrier cap 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,18.981 13.573 5.700,18.981 13.573 5.700,retained
+1381,X carrier cap 1 nut,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.741 8.476 9.168,6.741 8.476 9.168,retained
+1382,X carrier cap 1 nut collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.713 7.063 7.520,4.713 7.063 7.520,retained
+1383,X carrier cap 1 nut insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.167 5.928 6.100,4.167 5.928 6.100,retained
+1384,Y carrier cap -1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,18.981 13.573 5.700,18.981 13.573 5.700,retained
+1385,Y carrier cap -1 nut,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.741 8.476 9.168,6.741 8.476 9.168,retained
+1386,Y carrier cap -1 nut collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.713 7.063 7.520,4.713 7.063 7.520,retained
+1387,Y carrier cap -1 nut insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.167 5.928 6.100,4.167 5.928 6.100,retained
+1388,Y carrier cap 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,18.981 13.573 5.700,18.981 13.573 5.700,retained
+1389,Y carrier cap 1 nut,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.741 8.476 9.168,6.741 8.476 9.168,retained
+1390,Y carrier cap 1 nut collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.713 7.063 7.520,4.713 7.063 7.520,retained
+1391,Y carrier cap 1 nut insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.167 5.928 6.100,4.167 5.928 6.100,retained
+1392,Z carrier cap -1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.700 19.375 5.700,5.700 19.375 5.700,retained
+1393,Z carrier cap -1 nut,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.940 3.200 9.168,7.940 3.200 9.168,retained
+1394,Z carrier cap -1 nut collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.520 1.100 7.520,7.520 1.100 7.520,retained
+1395,Z carrier cap -1 nut insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.100 1.290 6.100,6.100 1.290 6.100,retained
+1396,Z carrier cap 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.700 19.375 5.700,5.700 19.375 5.700,retained
+1397,Z carrier cap 1 nut,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.940 3.200 9.168,7.940 3.200 9.168,retained
+1398,Z carrier cap 1 nut collar,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.520 1.100 7.520,7.520 1.100 7.520,retained
+1399,Z carrier cap 1 nut insert,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.100 1.290 6.100,6.100 1.290 6.100,retained
+1400,Onyx screw 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.560 5.560 19.050,5.560 5.560 19.050,retained
+1401,Onyx screw 2,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.560 5.560 19.050,5.560 5.560 19.050,retained
+1402,Onyx screw 3,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.560 5.560 19.050,5.560 5.560 19.050,retained
+1403,Onyx screw 4,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.560 5.560 19.050,5.560 5.560 19.050,retained
+1404,Onyx screw 5,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.560 5.560 19.050,5.560 5.560 19.050,retained
+1405,Onyx screw 6,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.560 5.560 19.050,5.560 5.560 19.050,retained
+1406,Board screw -1 -1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.560 19.507 8.337,5.560 19.507 8.337,retained
+1407,Board screw -1 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.560 19.507 8.337,5.560 19.507 8.337,retained
+1408,Board screw 1 -1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.560 19.507 8.337,5.560 19.507 8.337,retained
+1409,Board screw 1 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.560 19.507 8.337,5.560 19.507 8.337,retained
+1410,X limit switch,OWN,M15.sc and guesses.csv,original drawing,No external solid,,19.997 14.836 10.300,19.997 14.836 10.300,retained
+1411,X button,OWN,M15.sc and guesses.csv,original drawing,No external solid,,3.652 3.725 2.600,3.652 3.725 2.600,retained
+1412,X spring lever,OWN,M15.sc and guesses.csv,original drawing,No external solid,,16.423 11.560 5.079,16.423 11.560 5.079,retained
+1413,X blade -1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.848 1.933 5.400,2.848 1.933 5.400,retained
+1414,X blade 0,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.848 1.933 5.400,2.848 1.933 5.400,retained
+1415,X blade 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.848 1.933 5.400,2.848 1.933 5.400,retained
+1416,X white spade,OWN,M15.sc and guesses.csv,original drawing,No external solid,,3.821 2.968 9.750,3.821 2.968 9.750,retained
+1417,X white insulator,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.687 3.919 6.500,4.687 3.919 6.500,retained
+1418,X limit white,OWN,M15.sc and guesses.csv,original drawing,No external solid,,131.385 79.486 837.196,131.385 79.486 837.196,retained
+1419,X black spade,OWN,M15.sc and guesses.csv,original drawing,No external solid,,3.821 2.968 9.750,3.821 2.968 9.750,retained
+1420,X black insulator,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.687 3.919 6.500,4.687 3.919 6.500,retained
+1421,X limit black,OWN,M15.sc and guesses.csv,original drawing,No external solid,,134.660 76.225 836.174,134.660 76.225 836.174,retained
+1422,X trigger,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.860 6.860 12.700,6.860 6.860 12.700,retained
+1423,Y limit switch,OWN,M15.sc and guesses.csv,original drawing,No external solid,,19.997 14.836 10.300,19.997 14.836 10.300,retained
+1424,Y button,OWN,M15.sc and guesses.csv,original drawing,No external solid,,3.652 3.725 2.600,3.652 3.725 2.600,retained
+1425,Y spring lever,OWN,M15.sc and guesses.csv,original drawing,No external solid,,16.423 11.560 5.079,16.423 11.560 5.079,retained
+1426,Y blade -1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.848 1.933 5.400,2.848 1.933 5.400,retained
+1427,Y blade 0,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.848 1.933 5.400,2.848 1.933 5.400,retained
+1428,Y blade 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.848 1.933 5.400,2.848 1.933 5.400,retained
+1429,Y white spade,OWN,M15.sc and guesses.csv,original drawing,No external solid,,3.821 2.968 9.750,3.821 2.968 9.750,retained
+1430,Y white insulator,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.687 3.919 6.500,4.687 3.919 6.500,retained
+1431,Y limit white,OWN,M15.sc and guesses.csv,original drawing,No external solid,,321.040 74.892 836.404,321.040 74.892 836.404,retained
+1432,Y black spade,OWN,M15.sc and guesses.csv,original drawing,No external solid,,3.821 2.968 9.750,3.821 2.968 9.750,retained
+1433,Y black insulator,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.687 3.919 6.500,4.687 3.919 6.500,retained
+1434,Y limit black,OWN,M15.sc and guesses.csv,original drawing,No external solid,,328.516 74.136 834.558,328.516 74.136 834.558,retained
+1435,Y trigger,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.860 6.860 12.700,6.860 6.860 12.700,retained
+1436,Z limit switch,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.700 19.800 10.300,5.700 19.800 10.300,retained
+1437,Z button,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.800 2.600 2.600,2.800 2.600 2.600,retained
+1438,Z spring lever,OWN,M15.sc and guesses.csv,original drawing,No external solid,,3.600 16.885 5.079,3.600 16.885 5.079,retained
+1439,Z blade -1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.500 3.000 5.400,0.500 3.000 5.400,retained
+1440,Z blade 0,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.500 3.000 5.400,0.500 3.000 5.400,retained
+1441,Z blade 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.500 3.000 5.400,0.500 3.000 5.400,retained
+1442,Z white spade,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.480 3.650 9.750,2.480 3.650 9.750,retained
+1443,Z white insulator,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.100 4.200 6.500,2.100 4.200 6.500,retained
+1444,Z limit white,OWN,M15.sc and guesses.csv,original drawing,No external solid,,185.423 323.311 834.693,185.423 323.311 834.693,retained
+1445,Z black spade,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.480 3.650 9.750,2.480 3.650 9.750,retained
+1446,Z black insulator,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.100 4.200 6.500,2.100 4.200 6.500,retained
+1447,Z limit black,OWN,M15.sc and guesses.csv,original drawing,No external solid,,186.917 337.505 835.932,186.917 337.505 835.932,retained
+1448,Z trigger,OWN,M15.sc and guesses.csv,original drawing,No external solid,,6.860 6.860 12.700,6.860 6.860 12.700,retained
+1449,ATX vented shell,OWN,M15.sc and guesses.csv,original drawing,No external solid,,150.000 140.000 85.000,150.000 140.000 85.000,retained
+1450,ATX fan frame,OWN,M15.sc and guesses.csv,original drawing,No external solid,,119.000 119.000 24.000,119.000 119.000 24.000,retained
+1451,ATX fan impeller,OWN,M15.sc and guesses.csv,original drawing,No external solid,,104.190 105.466 20.000,104.190 105.466 20.000,retained
+1452,ATX fan guard,OWN,M15.sc and guesses.csv,original drawing,No external solid,,119.000 119.000 1.375,119.000 119.000 1.375,retained
+1453,ATX IEC inlet,OWN,M15.sc and guesses.csv,original drawing,No external solid,,40.000 16.800 26.000,40.000 16.800 26.000,retained
+1454,ATX IEC contact -1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.000 11.000 1.500,4.000 11.000 1.500,retained
+1455,ATX IEC contact 0,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.000 11.000 1.500,4.000 11.000 1.500,retained
+1456,ATX IEC contact 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.000 11.000 1.500,4.000 11.000 1.500,retained
+1457,ATX capacitor -1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,24.000 24.000 46.000,24.000 24.000 46.000,retained
+1458,ATX capacitor 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,24.000 24.000 46.000,24.000 24.000 46.000,retained
+1459,ATX circuit board,OWN,M15.sc and guesses.csv,original drawing,No external solid,,140.000 128.000 1.200,140.000 128.000 1.200,retained
+1460,ATX core -1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,25.000 28.000 31.000,25.000 28.000 31.000,retained
+1461,ATX winding -1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,20.000 13.000 14.000,20.000 13.000 14.000,retained
+1462,ATX core 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,25.000 28.000 31.000,25.000 28.000 31.000,retained
+1463,ATX winding 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,20.000 13.000 14.000,20.000 13.000 14.000,retained
+1464,Power switch bezel,OWN,M15.sc and guesses.csv,original drawing,No external solid,,27.039 27.533 22.800,27.039 27.533 22.800,retained
+1465,Power switch nut,OWN,M15.sc and guesses.csv,original drawing,No external solid,,15.291 22.685 24.000,15.291 22.685 24.000,retained
+1466,Power rocker,OWN,M15.sc and guesses.csv,original drawing,No external solid,,10.252 10.666 10.500,10.252 10.666 10.500,retained
+1467,Power blade -1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.596 3.693 4.700,5.596 3.693 4.700,retained
+1468,Power spade -1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.778 5.472 5.600,7.778 5.472 5.600,retained
+1469,PSU terminal -1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,3.000 4.000 4.000,3.000 4.000 4.000,retained
+1470,Enable -1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,123.011 123.826 13.034,123.011 123.826 13.034,retained
+1471,Power blade 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,5.596 3.693 4.700,5.596 3.693 4.700,retained
+1472,Power spade 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.778 5.472 5.600,7.778 5.472 5.600,retained
+1473,PSU terminal 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,3.000 4.000 4.000,3.000 4.000 4.000,retained
+1474,Enable 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,111.032 130.761 9.039,111.032 130.761 9.039,retained
+1475,Head PTFE fitting,OWN,M15.sc and guesses.csv,original drawing,No external solid,,12.700 10.999 8.500,12.700 10.999 8.500,retained
+1476,Head collet,OWN,M15.sc and guesses.csv,original drawing,No external solid,,9.600 9.600 2.000,9.600 9.600 2.000,retained
+1477,Feed PTFE fitting,OWN,M15.sc and guesses.csv,original drawing,No external solid,,12.700 10.999 8.500,12.700 10.999 8.500,retained
+1478,Feed collet,OWN,M15.sc and guesses.csv,original drawing,No external solid,,9.600 9.600 2.000,9.600 9.600 2.000,retained
+1479,X switch nut 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.947 3.809 5.496,4.947 3.809 5.496,retained
+1480,X switch nut 2,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.947 3.809 5.496,4.947 3.809 5.496,retained
+1481,Y switch nut 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.947 3.809 5.496,4.947 3.809 5.496,retained
+1482,Y switch nut 2,OWN,M15.sc and guesses.csv,original drawing,No external solid,,4.947 3.809 5.496,4.947 3.809 5.496,retained
+1483,Z switch nut 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.650 4.760 5.496,1.650 4.760 5.496,retained
+1484,Z switch nut 2,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.650 4.760 5.496,1.650 4.760 5.496,retained
+1485,P161 right acrylic,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Base Smoke Cover RL-2.STL,changed,Opposite panel drawn from left reference,119.556 145.500 113.500,119.556 145.500 113.500,119.556 145.500 113.500,retained
+1486,P184 right acrylic,V2,files/RostockMAXv2/CAD_FILES/STL/843XX Rostock Max v2 Assembly - Top Smoke Cover-3.STL,changed,Opposite panel drawn from left reference,116.428 183.732 53.000,116.428 183.732 53.000,116.428 183.732 53.000,retained
+1487,Roof name,NAME,round-d/model_d.py,original drawing,No external solid,,168.735 0.120 20.787,168.735 0.120 20.787,retained
+1488,Bed clip 0,OWN,M15.sc and guesses.csv,original drawing,No external solid,,19.482 18.669 9.450,19.482 18.669 9.450,retained
+1489,Bed clip 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,18.669 19.482 9.450,18.669 19.482 9.450,retained
+1490,Bed clip 2,OWN,M15.sc and guesses.csv,original drawing,No external solid,,22.026 22.026 9.450,22.026 22.026 9.450,retained
+1491,Bed clip 3,OWN,M15.sc and guesses.csv,original drawing,No external solid,,19.482 18.669 9.450,19.482 18.669 9.450,retained
+1492,Bed clip 4,OWN,M15.sc and guesses.csv,original drawing,No external solid,,18.669 19.482 9.450,18.669 19.482 9.450,retained
+1493,Bed clip 5,OWN,M15.sc and guesses.csv,original drawing,No external solid,,22.026 22.026 9.450,22.026 22.026 9.450,retained
+1494,Reel,OWN,M15.sc and guesses.csv,original drawing,No external solid,,152.560 201.241 196.000,152.560 201.241 196.000,retained
+1495,Filament,OWN,M15.sc and guesses.csv,original drawing,No external solid,,138.277 182.603 178.000,138.277 182.603 178.000,retained
+1496,Blue backlight,PIXEL,round-g/printing.py,original drawing,No external solid,,76.000 12.803 21.826,76.000 12.803 21.826,retained
+1497,Display row 0,PIXEL,round-g/printing.py,original drawing,No external solid,,72.494 2.474 4.165,72.494 2.474 4.165,retained
+1498,Display row 1,PIXEL,round-g/printing.py,original drawing,No external solid,,72.494 2.474 4.165,72.494 2.474 4.165,retained
+1499,Display row 2,PIXEL,round-g/printing.py,original drawing,No external solid,,72.494 2.474 4.165,72.494 2.474 4.165,retained
+1500,Display row 3,PIXEL,round-g/printing.py,original drawing,No external solid,,64.024 2.474 4.165,64.024 2.474 4.165,retained
+1501,X8.1 X motor,OWN,M15.sc and guesses.csv,original drawing,No external solid,,129.944 127.218 16.704,129.944 127.218 16.704,retained
+1502,X8.1 X motor sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.410 1.410 2.000,1.410 1.410 2.000,retained
+1503,X8.2 X motor,OWN,M15.sc and guesses.csv,original drawing,No external solid,,128.337 129.140 16.708,128.337 129.140 16.708,retained
+1504,X8.2 X motor sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.410 1.410 2.000,1.410 1.410 2.000,retained
+1505,X8.3 X motor,OWN,M15.sc and guesses.csv,original drawing,No external solid,,126.694 131.035 16.708,126.694 131.035 16.708,retained
+1506,X8.3 X motor sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.410 1.410 2.000,1.410 1.410 2.000,retained
+1507,X8.4 X motor,OWN,M15.sc and guesses.csv,original drawing,No external solid,,125.150 132.893 16.708,125.150 132.893 16.708,retained
+1508,X8.4 X motor sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.410 1.410 2.000,1.410 1.410 2.000,retained
+1509,X4.1 Y motor,OWN,M15.sc and guesses.csv,original drawing,No external solid,,189.289 133.192 18.757,189.289 133.192 18.757,retained
+1510,X4.1 Y motor sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.410 1.410 2.000,1.410 1.410 2.000,retained
+1511,X4.2 Y motor,OWN,M15.sc and guesses.csv,original drawing,No external solid,,192.823 133.523 16.925,192.823 133.523 16.925,retained
+1512,X4.2 Y motor sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.410 1.410 2.000,1.410 1.410 2.000,retained
+1513,X4.3 Y motor,OWN,M15.sc and guesses.csv,original drawing,No external solid,,196.357 133.860 16.720,196.357 133.860 16.720,retained
+1514,X4.3 Y motor sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.410 1.410 2.000,1.410 1.410 2.000,retained
+1515,X4.4 Y motor,OWN,M15.sc and guesses.csv,original drawing,No external solid,,199.891 135.520 16.721,199.891 135.520 16.721,retained
+1516,X4.4 Y motor sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.410 1.410 2.000,1.410 1.410 2.000,retained
+1517,X14.1 Z motor,OWN,M15.sc and guesses.csv,original drawing,No external solid,,115.156 342.653 78.997,115.156 342.653 78.997,retained
+1518,X14.1 Z motor sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.410 1.410 2.000,1.410 1.410 2.000,retained
+1519,X14.2 Z motor,OWN,M15.sc and guesses.csv,original drawing,No external solid,,119.505 341.929 80.697,119.505 341.929 80.697,retained
+1520,X14.2 Z motor sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.410 1.410 2.000,1.410 1.410 2.000,retained
+1521,X14.3 Z motor,OWN,M15.sc and guesses.csv,original drawing,No external solid,,123.911 343.702 82.456,123.911 343.702 82.456,retained
+1522,X14.3 Z motor sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.410 1.410 2.000,1.410 1.410 2.000,retained
+1523,X14.4 Z motor,OWN,M15.sc and guesses.csv,original drawing,No external solid,,128.305 343.847 84.220,128.305 343.847 84.220,retained
+1524,X14.4 Z motor sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.410 1.410 2.000,1.410 1.410 2.000,retained
+1525,X6.1 Extruder motor,OWN,M15.sc and guesses.csv,original drawing,No external solid,,251.292 217.351 864.178,251.292 217.351 864.178,retained
+1526,X6.1 Extruder motor sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.341 2.188 2.351,2.341 2.188 2.351,retained
+1527,X6.2 Extruder motor,OWN,M15.sc and guesses.csv,original drawing,No external solid,,248.831 217.089 862.031,248.831 217.089 862.031,retained
+1528,X6.2 Extruder motor sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.339 2.196 2.350,2.339 2.196 2.350,retained
+1529,X6.3 Extruder motor,OWN,M15.sc and guesses.csv,original drawing,No external solid,,246.345 217.381 859.878,246.345 217.381 859.878,retained
+1530,X6.3 Extruder motor sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.336 2.204 2.349,2.336 2.204 2.349,retained
+1531,X6.4 Extruder motor,OWN,M15.sc and guesses.csv,original drawing,No external solid,,244.293 220.067 857.710,244.293 220.067 857.710,retained
+1532,X6.4 Extruder motor sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.334 2.212 2.347,2.334 2.212 2.347,retained
+1533,X33.1 ATX DC,OWN,M15.sc and guesses.csv,original drawing,No external solid,,41.685 139.297 23.021,41.685 139.297 23.021,retained
+1534,X33.1 ATX DC sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.712 2.748 2.272,2.712 2.748 2.272,retained
+1535,X33.2 ATX DC,OWN,M15.sc and guesses.csv,original drawing,No external solid,,40.591 139.864 25.300,40.591 139.864 25.300,retained
+1536,X33.2 ATX DC sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.705 2.743 2.274,2.705 2.743 2.274,retained
+1537,X33.3 ATX DC,OWN,M15.sc and guesses.csv,original drawing,No external solid,,40.664 140.419 29.002,40.664 140.419 29.002,retained
+1538,X33.3 ATX DC sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.697 2.737 2.275,2.697 2.737 2.275,retained
+1539,X33.4 ATX DC,OWN,M15.sc and guesses.csv,original drawing,No external solid,,41.556 140.967 34.066,41.556 140.967 34.066,retained
+1540,X33.4 ATX DC sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.688 2.731 2.277,2.688 2.731 2.277,retained
+1541,X33.5 ATX DC,OWN,M15.sc and guesses.csv,original drawing,No external solid,,44.507 135.016 37.802,44.507 135.016 37.802,retained
+1542,X33.5 ATX DC sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.679 2.724 2.278,2.679 2.724 2.278,retained
+1543,X33.6 ATX DC,OWN,M15.sc and guesses.csv,original drawing,No external solid,,45.742 135.404 42.645,45.742 135.404 42.645,retained
+1544,X33.6 ATX DC sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.671 2.718 2.282,2.671 2.718 2.282,retained
+1545,X30.1 Board cooling,OWN,M15.sc and guesses.csv,original drawing,No external solid,,26.618 38.131 13.971,26.618 38.131 13.971,retained
+1546,X30.1 Board cooling sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.194 1.695 1.479,2.194 1.695 1.479,retained
+1547,X11.9 Bed,OWN,M15.sc and guesses.csv,original drawing,No external solid,,71.490 165.764 42.155,71.490 165.764 42.155,retained
+1548,X11.9 Bed sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.901 1.993 2.097,1.901 1.993 2.097,retained
+1549,X29.1 Bed sensor,OWN,M15.sc and guesses.csv,original drawing,No external solid,,75.955 164.879 77.200,75.955 164.879 77.200,retained
+1550,X29.1 Bed sensor sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.211 1.210 2.001,1.211 1.210 2.001,retained
+1551,X11.1 Heat 0,OWN,M15.sc and guesses.csv,original drawing,No external solid,,116.125 361.661 825.920,116.125 361.661 825.920,retained
+1552,X11.1 Heat 0 sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.820 1.756 2.061,1.820 1.756 2.061,retained
+1553,Heat 0 tail 0,OWN,M15.sc and guesses.csv,original drawing,No external solid,,8.182 7.052 43.961,8.182 7.052 43.961,retained
+1554,X27.1 T0,OWN,M15.sc and guesses.csv,original drawing,No external solid,,148.606 365.303 830.480,148.606 365.303 830.480,retained
+1555,X27.1 T0 sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.133 1.132 2.002,1.133 1.132 2.002,retained
+1556,T0 tail 0,OWN,M15.sc and guesses.csv,original drawing,No external solid,,8.602 15.548 44.024,8.602 15.548 44.024,retained
+1557,X11.3 Layer fan,OWN,M15.sc and guesses.csv,original drawing,No external solid,,207.318 165.586 834.328,207.318 165.586 834.328,retained
+1558,X11.3 Layer fan sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.137 1.143 2.008,1.137 1.143 2.008,retained
+1559,Layer fan tail 0,OWN,M15.sc and guesses.csv,original drawing,No external solid,,18.886 6.055 47.007,18.886 6.055 47.007,retained
+1560,X11.5 PEEK fan,OWN,M15.sc and guesses.csv,original drawing,No external solid,,196.789 162.674 839.255,196.789 162.674 839.255,retained
+1561,X11.5 PEEK fan sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.139 1.142 2.008,1.139 1.142 2.008,retained
+1562,PEEK fan tail 0,OWN,M15.sc and guesses.csv,original drawing,No external solid,,32.341 4.976 47.004,32.341 4.976 47.004,retained
+1563,X30.2 Board cooling,OWN,M15.sc and guesses.csv,original drawing,No external solid,,28.446 39.677 13.100,28.446 39.677 13.100,retained
+1564,X30.2 Board cooling sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,2.182 1.678 1.470,2.182 1.678 1.470,retained
+1565,X11.10 Bed,OWN,M15.sc and guesses.csv,original drawing,No external solid,,71.003 164.252 39.873,71.003 164.252 39.873,retained
+1566,X11.10 Bed sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.891 1.891 2.002,1.891 1.891 2.002,retained
+1567,X29.2 Bed sensor,OWN,M15.sc and guesses.csv,original drawing,No external solid,,79.496 165.021 79.678,79.496 165.021 79.678,retained
+1568,X29.2 Bed sensor sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.222 1.216 2.008,1.222 1.216 2.008,retained
+1569,X11.2 Heat 0,OWN,M15.sc and guesses.csv,original drawing,No external solid,,120.004 362.192 828.071,120.004 362.192 828.071,retained
+1570,X11.2 Heat 0 sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.810 1.755 2.052,1.810 1.755 2.052,retained
+1571,Heat 0 tail 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,8.533 5.833 41.977,8.533 5.833 41.977,retained
+1572,X27.2 T0,OWN,M15.sc and guesses.csv,original drawing,No external solid,,150.755 365.165 832.252,150.755 365.165 832.252,retained
+1573,X27.2 T0 sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.133 1.132 2.002,1.133 1.132 2.002,retained
+1574,T0 tail 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,7.844 15.225 42.021,7.844 15.225 42.021,retained
+1575,X11.4 Layer fan,OWN,M15.sc and guesses.csv,original drawing,No external solid,,201.467 163.605 837.069,201.467 163.605 837.069,retained
+1576,X11.4 Layer fan sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.149 1.163 2.021,1.149 1.163 2.021,retained
+1577,Layer fan tail 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,21.358 5.301 46.936,21.358 5.301 46.936,retained
+1578,X11.6 PEEK fan,OWN,M15.sc and guesses.csv,original drawing,No external solid,,189.836 163.734 839.808,189.836 163.734 839.808,retained
+1579,X11.6 PEEK fan sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.144 1.159 2.018,1.144 1.159 2.018,retained
+1580,PEEK fan tail 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,33.701 2.913 46.929,33.701 2.913 46.929,retained
+1581,PEEK cooler,OWN,M15.sc and guesses.csv,original drawing,No external solid,,25.000 25.000 8.000,25.000 25.000 8.000,retained
+1582,Layer cooler,OWN,M15.sc and guesses.csv,original drawing,No external solid,,25.000 25.000 8.000,25.000 25.000 8.000,retained
+1583,EXP1 pin 0,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1584,EXP1 pin 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1585,EXP1 pin 2,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1586,EXP1 pin 3,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1587,EXP1 pin 4,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1588,EXP1 pin 5,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1589,EXP1 pin 6,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1590,EXP1 pin 7,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1591,EXP1 pin 8,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1592,EXP1 pin 9,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1593,EXP1 IDC,OWN,M15.sc and guesses.csv,original drawing,No external solid,,13.800 9.870 8.290,13.800 9.870 8.290,retained
+1594,EXP header 0,OWN,M15.sc and guesses.csv,original drawing,No external solid,,16.000 8.800 9.402,16.000 8.800 9.402,retained
+1595,EXP1.1 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,17.130 26.530 27.053,17.130 26.530 27.053,retained
+1596,EXP1.1 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.122 2.015 2.289,1.122 2.015 2.289,retained
+1597,EXP1.2 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,17.071 26.530 27.074,17.071 26.530 27.074,retained
+1598,EXP1.2 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.124 2.012 2.289,1.124 2.012 2.289,retained
+1599,EXP1.3 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,17.015 26.531 27.094,17.015 26.531 27.094,retained
+1600,EXP1.3 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.129 2.009 2.290,1.129 2.009 2.290,retained
+1601,EXP1.4 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,16.961 26.532 27.113,16.961 26.532 27.113,retained
+1602,EXP1.4 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.132 2.008 2.290,1.132 2.008 2.290,retained
+1603,EXP1.5 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,16.907 26.532 27.132,16.907 26.532 27.132,retained
+1604,EXP1.5 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.135 2.007 2.290,1.135 2.007 2.290,retained
+1605,EXP1.6 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,16.881 26.532 27.150,16.881 26.532 27.150,retained
+1606,EXP1.6 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.136 2.006 2.290,1.136 2.006 2.290,retained
+1607,EXP1.7 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,16.881 26.532 27.167,16.881 26.532 27.167,retained
+1608,EXP1.7 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.136 2.006 2.290,1.136 2.006 2.290,retained
+1609,EXP1.8 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,16.881 26.531 27.183,16.881 26.531 27.183,retained
+1610,EXP1.8 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.134 2.007 2.290,1.134 2.007 2.290,retained
+1611,EXP1.9 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,16.880 26.531 27.196,16.880 26.531 27.196,retained
+1612,EXP1.9 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.132 2.008 2.290,1.132 2.008 2.290,retained
+1613,EXP1.10 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,16.885 26.529 27.207,16.885 26.529 27.207,retained
+1614,EXP1.10 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.128 2.010 2.290,1.128 2.010 2.290,retained
+1615,EXP2 pin 0,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1616,EXP2 pin 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1617,EXP2 pin 2,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1618,EXP2 pin 3,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1619,EXP2 pin 4,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1620,EXP2 pin 5,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1621,EXP2 pin 6,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1622,EXP2 pin 7,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1623,EXP2 pin 8,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1624,EXP2 pin 9,OWN,M15.sc and guesses.csv,original drawing,No external solid,,0.700 6.005 2.018,0.700 6.005 2.018,retained
+1625,EXP2 IDC,OWN,M15.sc and guesses.csv,original drawing,No external solid,,13.800 9.870 8.290,13.800 9.870 8.290,retained
+1626,EXP header 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,16.000 8.800 9.402,16.000 8.800 9.402,retained
+1627,EXP2.1 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,15.304 26.529 33.405,15.304 26.529 33.405,retained
+1628,EXP2.1 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.124 2.016 2.289,1.124 2.016 2.289,retained
+1629,EXP2.2 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,15.200 26.532 33.438,15.200 26.532 33.438,retained
+1630,EXP2.2 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.129 2.009 2.290,1.129 2.009 2.290,retained
+1631,EXP2.3 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,15.101 26.534 33.466,15.101 26.534 33.466,retained
+1632,EXP2.3 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.139 2.003 2.290,1.139 2.003 2.290,retained
+1633,EXP2.4 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,15.005 26.535 33.493,15.005 26.535 33.493,retained
+1634,EXP2.4 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.146 1.998 2.290,1.146 1.998 2.290,retained
+1635,EXP2.5 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,14.911 26.535 33.517,14.911 26.535 33.517,retained
+1636,EXP2.5 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.151 1.995 2.291,1.151 1.995 2.291,retained
+1637,EXP2.6 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,14.876 26.535 33.539,14.876 26.535 33.539,retained
+1638,EXP2.6 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.153 1.994 2.291,1.153 1.994 2.291,retained
+1639,EXP2.7 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,14.874 26.534 33.558,14.874 26.534 33.558,retained
+1640,EXP2.7 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.153 1.994 2.291,1.153 1.994 2.291,retained
+1641,EXP2.8 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,14.870 26.532 33.573,14.870 26.532 33.573,retained
+1642,EXP2.8 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.150 1.996 2.291,1.150 1.996 2.291,retained
+1643,EXP2.9 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,14.866 26.529 33.588,14.866 26.529 33.588,retained
+1644,EXP2.9 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.145 1.999 2.290,1.145 1.999 2.290,retained
+1645,EXP2.10 LCD,OWN,M15.sc and guesses.csv,original drawing,No external solid,,14.884 26.529 33.601,14.884 26.529 33.601,retained
+1646,EXP2.10 LCD sleeve,OWN,M15.sc and guesses.csv,original drawing,No external solid,,1.136 2.004 2.290,1.136 2.004 2.290,retained
+1647,LCD adapter,OWN,M15.sc and guesses.csv,original drawing,No external solid,,63.000 8.014 28.629,63.000 8.014 28.629,retained
+1648,RAMBo silk,RAMBO,rambo-from-taz-1/board.csv and board-fit.json,changed,Independent 3D package drawing from layout dimensions,,97.494 22.647 98.724,67.000 17.521 76.432,plain replacement
+1649,LCD IDC 1,OWN,M15.sc and guesses.csv,original drawing,No external solid,,16.600 7.771 8.495,16.600 7.771 8.495,retained
+1650,LCD IDC 2,OWN,M15.sc and guesses.csv,original drawing,No external solid,,16.600 7.771 8.495,16.600 7.771 8.495,retained
+595,Bowden,OWN,M15.sc and guesses.csv,original drawing,No external solid,,197.436 53.268 143.293,197.436 53.268 143.293,retained
+596,Head loom,OWN,M15.sc and guesses.csv,original drawing,No external solid,,157.964 80.699 329.149,157.964 80.699 329.149,retained

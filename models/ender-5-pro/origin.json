@@ -1,0 +1,26 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the Creality Ender-5 Pro by Creality",
+ "maker": "Creality",
+ "name": "Creality Ender-5 Pro",
+ "source": "Measurements and supplied photos",
+ "licence": "Drawn by this project. Lead screw and nut CC0.",
+ "files": [
+  "model.glb.gz",
+  "motion.json",
+  "timeline.json.gz"
+ ],
+ "check": {
+  "on": "R8 comparison with 552 placed reference solids",
+  "unchanged_parts": 0,
+  "model_sha256": "538a4f1fc80687e16f59e9e52d978390a6168b49c919fe830356f26589d5977b",
+  "differences": [
+   {
+    "part": "R9",
+    "what": "New profile sections, grooved rollers, pulley teeth, rounded motor caps, head cover and blower. Board sockets now surround the retained plug ends. Header dimensions and several other approximations require measurements.",
+    "evidence": "R9 section drawings and supplied Valley photographs"
+   }
+  ]
+ },
+ "notices": []
+}

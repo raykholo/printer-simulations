@@ -2,6 +2,7 @@ import {follow} from "./follow.mjs";
 import {path} from "./channels.mjs";
 import {bowline} from "./bowline.mjs";
 import {clampedBelt} from "./clamped.mjs";
+import {serviceBow} from "./service.mjs";
 // Grid order is outer axis first. Preserve the single-axis lerp (including
 // its floating point operation order) for existing recordings.
 export function sampleCable(c,j,Vector3,state) {
@@ -39,7 +40,7 @@ export function sampleCable(c,j,Vector3,state) {
     const f=k/c.guide, w=1-f*f*(3-2*f);
     P[k].x+=j.x*w; P[k].y+=j.y*w;
   }
-  return P;
+  return c.service?serviceBow(P,c.service,Vector3):P;
 }
 
 // A toothed belt between two clamps. The CAD supplies the pitch line at

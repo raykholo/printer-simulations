@@ -1,0 +1,62 @@
+{
+ "round_c_matching_panels": [
+  "Adjuster ear",
+  "Adjuster jaw 1",
+  "Adjuster jaw 2",
+  "Arm cap",
+  "Arm web",
+  "Base",
+  "Bed carriage",
+  "Bed motor bulkhead",
+  "Controller wall",
+  "Fan ear 211",
+  "Fan ear 213",
+  "Fan leaf",
+  "Fan pivot",
+  "Far wall",
+  "Feed cover",
+  "Feed layer 1",
+  "Feed layer 2",
+  "Feed plate",
+  "Feeder bridge",
+  "Feeder toe",
+  "Head cheek",
+  "Heater shelf",
+  "Idler arm 1",
+  "Idler arm 2",
+  "Lift plate",
+  "Nut gusset",
+  "Nut shelf",
+  "Pressure cap",
+  "Print surface",
+  "Switch bracket",
+  "Tail brace",
+  "Z deck",
+  "Z switch pad"
+ ],
+ "kind": "recreation",
+ "name": "Printrbot Simple",
+ "maker": "Printrbot",
+ "title": "Recreation of the Printrbot Simple by Printrbot",
+ "stamped": false,
+ "check": {
+  "model_sha256": "41e8fd4d0b68e66237cf81218e9be1fe96dbfbfb77c0e9405a0053c66edb0a8a",
+  "unchanged_parts": 33,
+  "differences": [
+   {
+    "part": "Board ports and rear artwork",
+    "what": "Amphenol imports, USB geometry and rear logo removed for publication",
+    "evidence": "inputs/library/Printrbot parts/NOTICE.md; round-d/measured.csv"
+   },
+   {
+    "part": "Assembly",
+    "what": "Fit unresolved. Configured purchased parts and photo estimates",
+    "evidence": "round-d/guesses.csv; round-d/contacts-m6.csv"
+   }
+  ],
+  "on": "2026-12-31"
+ },
+ "of": "Printrbot Simple V23",
+ "by": "Printer reconstruction contributors",
+ "licence": "CC BY-NC-SA 3.0"
+}
