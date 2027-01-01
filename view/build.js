@@ -526,7 +526,7 @@ export async function start(){
       return [see,answer];
     }));
     $('#missing').textContent=page.not_shown||'';
-    $('#source').textContent=page.source.map(s=>t.sources.find(x=>x.id===s.doc).by+' · '+s.doc.slice(1)+' / '+s.steps.join(', ')).join(' · ');
+    $('#source').textContent=page.source.map(s=>{const x=t.sources.find(x=>x.id===s.doc);return x.own?x.by:x.by+' · '+s.doc.slice(1)+' / '+s.steps.join(', ');}).join(' · ');
     const movements=t.frames.filter(x=>x.page===i);
     const supplies=movements.flatMap(x=>x.use||[]);
     const tools=new Set([...(page.tools||[]),...movements.map(m=>m.tool).filter(Boolean)]);
