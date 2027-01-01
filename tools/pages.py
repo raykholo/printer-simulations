@@ -35,7 +35,7 @@ def paired(s):      # the viewer's files get an address with their own fingerpri
         return hashlib.sha1(data).hexdigest()[:8]
     s=re.sub(r'(src|href)="(start\.js|theme\.js|viewer\.js|style\.css)(\?v=\w+)?"',lambda m:f'{m[1]}="{m[2]}?v={h(m[2])}"',s)
     s=re.sub(r'import\("\./viewer\.js(\?v=\w+)?"\)',lambda m:f'import("./viewer.js?v={h("viewer.js")}")',s)
-    m=re.search(r'(<script type="importmap">)(.*?)(</script>)',s); j=json.loads(m[2]); j["imports"].update({f"./{n}":f"./{n}?v={h(n)}" for n in ("screens.js","board.js","attributes.js","routes.js","delta.js","wood.js","finish.js","shade.js","thread.js","chains.mjs","channels.mjs","follow.mjs","teeth.mjs","tape.mjs","sleeve.mjs","narrow.mjs","arms.mjs","bowline.mjs","clamped.mjs","service.mjs","bigbox-idex.mjs","live/viewer.mjs","live/events.mjs","build.js","bridge.js","detail.js","framing.js","guidance.js","place.js","qr.js","rotors.js")})
+    m=re.search(r'(<script type="importmap">)(.*?)(</script>)',s); j=json.loads(m[2]); j["imports"].update({f"./{n}":f"./{n}?v={h(n)}" for n in ("screens.js","board.js","attributes.js","routes.js","delta.js","wood.js","finish.js","shade.js","thread.js","chains.mjs","channels.mjs","follow.mjs","teeth.mjs","tape.mjs","sleeve.mjs","narrow.mjs","arms.mjs","bowline.mjs","clamped.mjs","service.mjs","bigbox-idex.mjs","bigbox.mjs","live/viewer.mjs","live/events.mjs","build.js","bridge.js","detail.js","framing.js","guidance.js","place.js","qr.js","rotors.js")})
     return s[:m.start(2)]+json.dumps(j,separators=(",",":"))+s[m.end(2):]
 view=paired(view)
 put("index.html",withcard((R/"index.html").read_text(),card(*HOME))); view=withcard(view,card(*HOME))

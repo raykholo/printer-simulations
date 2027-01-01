@@ -1,0 +1,99 @@
+file,slot,part,source mm3,model mm3,position change mm,size delta mm,finding
+bigbox_v1.1.0.stp,1,Rear conduit 1,3149.74022,3149.74022,"[-1.86676, 0.05525, 17.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,2,Rear conduit 2,3149.74022,3149.74022,"[-4.36676, 0.05525, 21.63]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,3,Rear conduit 3,3149.74022,3149.74022,"[-1.86676, 0.05525, 2.38]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,4,Rear bearing retainer 4,839.49198,839.49198,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,5,Lower rod socket upper 5,1466.26886,1466.26886,"[-0.005, -0.545, 4.7]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,6,Lower rod socket lower 6,1720.18563,1720.18563,"[-0.005, -0.545, 4.7]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,7,Lower rod socket lower 7,1720.18563,1720.18563,"[-0.005, -0.545, 4.7]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,8,Lower rod socket upper 8,1466.26886,1466.26886,"[-0.005, -0.545, 4.7]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,9,Lower rod socket lower 9,1660.65902,1660.65902,"[-0.005, -0.545, 4.7]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,10,Lower rod socket upper 10,1466.26886,1466.26886,"[-0.005, -0.545, 4.7]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,11,Lower rod socket lower 11,1720.18563,1720.18563,"[-0.005, -0.545, 4.7]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,12,Lower rod socket upper 12,1406.74225,1406.74225,"[-0.005, -0.545, 4.7]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,13,Foot 13,1858.03476,1858.03476,"[-0.00474, -0.58598, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,14,Foot 14,1858.03476,1858.03476,"[-0.0046, -0.54674, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,15,Foot 15,1858.03476,1858.03476,"[-7.00466, 7.49513, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,16,Foot 16,1858.03476,1858.03476,"[-16.50467, 0.08401, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,17,Foot 17,1858.03476,1858.03476,"[-7.00466, -7.50485, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,18,Foot 18,1858.03476,1858.03476,"[5.99533, 7.4951, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,19,Foot 19,1858.03476,1858.03476,"[5.99533, -7.55716, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,20,Foot 20,1858.03476,1858.03476,"[15.49533, -0.09376, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,21,Rear bearing retainer 21,839.49198,839.49198,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,23,Cover clip 23,1386.77372,1386.77372,"[0.0, 0.0, -4.8]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,24,Cover clip 24,1386.77372,1386.77372,"[0.0, 0.0, -4.8]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,25,Cover clip 25,1386.77372,1386.77372,"[0.0, 0.0, -4.8]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,26,Cover clip 26,1386.77372,1386.77372,"[0.0, 0.0, -4.8]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,27,Spool clamp outer 27,1773.10601,1773.10601,"[-5.64, -1.334, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,28,Spool clamp inner 28,1651.32611,1651.32611,"[-5.15, -1.334, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,29,Spool clamp outer 29,1773.10601,1773.10601,"[-5.64, -1.334, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,30,Spool clamp inner 30,1651.32611,1651.32611,"[-5.15, -1.334, 0.0]","[0.0, -0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,33,Spine small 33,14650.10824,14650.10824,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,34,Spine medium 34,19137.95956,19137.95956,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,35,Spine medium 35,19137.95956,19137.95956,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,36,Spine large,22614.21535,22614.21535,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,37,Spine small 37,14650.10824,14650.10824,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,38,Spine Y 38,6223.59924,6223.59924,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,39,Spine Y 39,6223.59924,6223.59924,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,40,Y motor bracket,26623.92978,26623.92978,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,41,Y tensioner 41,7620.69721,7620.69721,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,42,Y tensioner 42,7620.69721,7620.69721,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,43,Spool outer 43,15862.7043,15862.7043,"[0.0, 0.34, 4.17]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,44,Spool outer 44,15862.7043,15862.7043,"[0.0, 0.34, 4.17]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,45,Spool outer 45,15862.7043,15862.7043,"[0.0, 0.34, 4.17]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,46,Spool outer 46,15862.7043,15862.7043,"[0.0, 0.34, 4.17]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,51,Drag anchor,6990.84026,6990.84026,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,52,Chain base,4773.39371,4773.39371,"[17.3, 0.48, 4.54]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,53,Chain bed,5077.11775,5077.11775,"[0.52147, -0.0492, 0.18]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,59,Y endstop,3895.8141,3895.8141,"[-30.526, -0.18, 0.201]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,64,Dock bracket,19728.95389,19728.95389,"[-3.121, -0.087, 0.2]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,69,Y rear 69,27273.73695,27273.73695,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,70,Y rear 70,27273.73695,27273.73695,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,71,Y front 71,21538.51702,21538.51702,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,72,Y front 72,21538.51702,21538.51702,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,74,Spool inner 74,11153.39181,11153.39181,"[0.02, 0.22, 4.17]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,75,Spool support 75,2942.37818,2942.37818,"[0.02, 0.22, 3.68]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,76,Spool inner 76,11153.39181,11153.39181,"[0.02, 0.22, 4.17]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,77,Spool inner 77,11153.39181,11153.39181,"[0.02, 0.22, 4.17]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,78,Spool inner 78,11153.39181,11153.39181,"[0.02, 0.22, 4.17]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,79,Spool support 79,2942.37818,2942.37818,"[0.02, 0.22, 3.68]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,80,Spool support 80,2942.37818,2942.37818,"[0.02, 0.22, 3.68]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,81,Spool support 81,2942.37818,2942.37818,"[0.02, 0.22, 3.68]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,83,Bed corner 83,9970.10869,9970.10869,"[-2.23, 0.83, 0.005]","[-0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,84,Bed corner 84,9970.10869,9970.10869,"[0.27, 0.83, 0.005]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,85,Bed corner 85,9970.10869,9970.10869,"[-2.23, -1.67, 0.005]","[-0.0, -0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,86,Bed corner 86,9970.10869,9970.10869,"[0.27, -1.67, 0.005]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,87,Drive support 87,13571.79583,13571.79583,"[1.32, -5.49, 0.005]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,88,Drive support 88,13571.79583,13571.79583,"[1.32, 5.01, 0.005]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,89,Top rod plate 89,2862.23837,2862.23837,"[-0.005, -0.545, 0.45]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,90,Top rod cap 90,568.26186,568.26186,"[-0.005, -0.005, 0.45]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,91,Bottom rod plate 91,2347.7739,2347.7739,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,92,Top rod cap 92,568.26186,568.26186,"[0.995, -0.005, 0.45]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,93,Top rod plate 93,2862.23837,2862.23837,"[-0.005, -0.545, 0.45]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,94,Bottom rod plate 94,2347.7739,2347.7739,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,95,Screw lower plate 95,2836.83113,2836.83113,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,96,Screw upper plate 96,4709.99759,4709.99759,"[-0.005, -0.545, 0.2]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,97,Screw lower plate 97,2836.83113,2836.83113,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,98,Top rod cap 98,568.26186,568.26186,"[0.995, -1.005, 0.45]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,99,Top rod cap 99,568.26186,568.26186,"[-0.005, -1.005, 0.45]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,100,Top rod plate 100,2862.23837,2862.23837,"[-0.005, -1.545, 0.45]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,101,Top rod plate 101,2862.23837,2862.23837,"[-0.005, -1.545, 0.45]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,102,Bottom rod plate 102,2347.7739,2347.7739,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,103,Bottom rod plate 103,2347.7739,2347.7739,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_v1.1.0.stp,104,Screw upper plate 104,4709.99759,4709.99759,"[0.995, -1.545, 0.2]","[0.0, 0.0, 0.0]",unchanged shape
+X-AXIS-MOTOR-CARRIAGE.step,1,X motor carriage,71276.13623,71276.13623,"[-62.4996, -10.17721, 678.39997]","[0.0, -0.0, 0.0]",unchanged shape
+X-AXIS-IDLER-CARRIAGE.step,1,X idler carriage,68004.71918,68004.71918,"[-62.49999, 462.13021, 678.29998]","[0.0, 0.0, 0.0]",unchanged shape
+Hybrid_v1.1.0..stp,3,X bearing clamp 50,7393.03922,7393.03922,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+Hybrid_v1.1.0..stp,4,Extruder body,56236.60059,56236.60059,"[0.0, 100.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+Hybrid_v1.1.0..stp,5,Idler arm,8775.22414,8775.22414,"[0.0, 100.0, 0.0]","[0.0, -0.0, 0.0]",unchanged shape
+Hybrid_v1.1.0..stp,6,Extruder cable bracket,7390.34013,7390.34013,"[0.0, 100.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+Hybrid_v1.1.0..stp,7,Bowden guide,3866.92528,3866.92528,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+Hybrid_v1.1.0..stp,8,Right idler,8775.22414,8775.22414,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+Hybrid_v1.1.0..stp,9,Bowden body,16729.21689,16729.21689,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+Hybrid_v1.1.0..stp,10,IR housing,8766.17364,8766.17364,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+Hybrid_v1.1.0..stp,11,Ooze wiper,14552.7422,14552.7422,"[1.265, -0.7395, -5.55]","[0.0, -0.0, 0.0]",unchanged shape
+Hybrid_v1.1.0..stp,12,X bearing clamp 82,16794.24175,16794.24175,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",unchanged shape
+Hybrid_v1.1.0..stp,16,Print duct,12960.56829,12960.56829,"[0.846, 0.0, 1.81226]","[-0.0, 0.0, 0.0]",unchanged shape
+Hybrid-X-Carriage.step,1,X carriage,66265.116,66265.116,"[-62.213, 329.02019, 681.87494]","[0.0, 0.0, 0.0]",unchanged shape
+bigbox_dual_v1.0.0.stp,7,Dump bucket,44021.33151,44021.33151,"[-1.5, -0.7395, -5.5]","[0.0, -0.0, 0.0]",unchanged shape
+hybrid_x_axis_belt_tensioner.stl,1,X tensioner,704.26762,704.26762,"[2.02312, 17.993, -24.0]","[0.0, 0.0, 0.0]",planar conversion and rotation for slot

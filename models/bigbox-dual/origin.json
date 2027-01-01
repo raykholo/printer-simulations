@@ -1,0 +1,38 @@
+{
+ "kind": "recreation",
+ "name": "BigBox Dual",
+ "maker": "E3D and Greg Holloway",
+ "base": {
+  "sha256": "d87770d6a9e2d7508adf6916311742b332c43623a28b3d87f9592128a4041408"
+ },
+ "title": "Recreation of the BigBox Dual by E3D and Greg Holloway",
+ "check": {
+  "unchanged_parts": 100,
+  "basis": "Native volume and bounding size versus the original STEP imports. See maker.csv for each fitted part.",
+  "differences": [
+   {
+    "part": "Added",
+    "what": "Added frame, purchased hardware, electronics and harness. See sources.csv and profiles.csv.",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Closed",
+    "what": "Closed carriage imports replace incomplete assembly shapes.",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Assembly",
+    "what": "Assembly positions, routes, colours and switch seats are estimated.",
+    "evidence": "CREDITS.md"
+   },
+   {
+    "part": "Original",
+    "what": "Original finned hot ends and regenerated wire jackets.",
+    "evidence": "CREDITS.md"
+   }
+  ],
+  "model_sha256": "acc294730bdd2396ef28f8c7262ce2776b387c5987916220e2c84ac49a45a589",
+  "on": "2026-12-31"
+ },
+ "licence": "CC BY-SA 4.0"
+}
