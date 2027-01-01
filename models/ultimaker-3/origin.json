@@ -3,7 +3,7 @@
  "maker": "Ultimaker",
  "title": "Recreation of the Ultimaker 3 by Ultimaker",
  "check": {
-  "model_sha256": "9514eb6cc373920852fafbb8171af69c28779d5d4679610b073e4fefa632beb4",
+  "model_sha256": "27c95d2514ee473d8427cb9f555a1459c4adc13db30cdc489ef0d1ece9ea75e2",
   "unchanged_parts": 259,
   "status": "9066 bodies matched by measurements through M2 occurrence names. Count includes only unchanged pose, closure, faces, volume, area, centre and bounds before tessellation.",
   "differences": [
