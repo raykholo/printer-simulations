@@ -1,0 +1,1097 @@
+node,name,credit,terms,source,treatment
+500,HFS5_2020x500mm,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape.brp,unchanged before display rounding
+501,HFS5_2020x500mm001,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape1.brp,unchanged before display rounding
+502,HFS5_2020x500mm002,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape2.brp,unchanged before display rounding
+503,HFS5_2020x500mm003,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape3.brp,unchanged before display rounding
+504,FrameConnectors,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape4.brp,unchanged before display rounding
+505,FrameConnectors001,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape5.brp,unchanged before display rounding
+506,FrameConnectors002,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape6.brp,unchanged before display rounding
+507,FrameConnectors003,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape7.brp,unchanged before display rounding
+508,HFS5_2020x500mm004,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape8.brp,unchanged before display rounding
+509,HFS5_2020x500mm005,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape9.brp,unchanged before display rounding
+510,Rail conduit,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+511,HFS5_2020x500mm006,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape10.brp,unchanged before display rounding
+512,HFS5_2020x500mm007,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape11.brp,unchanged before display rounding
+513,Column conduit,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+514,X loop tie,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+515,FrameConnectors004,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape12.brp,unchanged before display rounding
+516,FrameConnectors005,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape13.brp,unchanged before display rounding
+517,FrameConnectors006,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape14.brp,unchanged before display rounding
+518,FrameConnectors007,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape15.brp,unchanged before display rounding
+519,Z_top,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape16.brp,unchanged before display rounding
+520,Z_top001,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape17.brp,unchanged before display rounding
+521,Z_MotorMount,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape18.brp,unchanged before display rounding
+522,Z_MotorMount001,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape19.brp,unchanged before display rounding
+523,smooth_rod_10x500mm,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape20.brp,unchanged before display rounding
+524,smooth_rod_10x500mm001,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape21.brp,unchanged before display rounding
+525,NEMA_17_StepperMotor,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape22.brp,unchanged before display rounding
+526,NEMA_17_StepperMotor001,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape23.brp,unchanged before display rounding
+527,Z rod right,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+528,PVC coupling 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+529,Z rod left,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+530,PVC coupling 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+531,Badge base,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/name_plate/NamePlateDualTaz.amf.xml,original badge geometry
+532,Letter 1,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/name_plate/NamePlateDualTaz.amf.xml,original badge geometry
+533,Letter 2,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/name_plate/NamePlateDualTaz.amf.xml,original badge geometry
+534,Letter 3,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/name_plate/NamePlateDualTaz.amf.xml,original badge geometry
+535,Letter 4,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/name_plate/NamePlateDualTaz.amf.xml,original badge geometry
+536,Letter 5,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/name_plate/NamePlateDualTaz.amf.xml,original badge geometry
+537,Letter 6,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/name_plate/NamePlateDualTaz.amf.xml,original badge geometry
+538,Letter 7,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/name_plate/NamePlateDualTaz.amf.xml,original badge geometry
+539,Letter 8,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/name_plate/NamePlateDualTaz.amf.xml,original badge geometry
+540,Letter 9,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/name_plate/NamePlateDualTaz.amf.xml,original badge geometry
+541,Letter 10,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/name_plate/NamePlateDualTaz.amf.xml,original badge geometry
+542,HFS5_2020x500mm008,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape27.brp,unchanged before display rounding
+543,HFS5_2020x500mm009,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape28.brp,unchanged before display rounding
+544,Y_Bearing_4mmoffset,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape29.brp,unchanged before display rounding
+545,Y_Motor,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape30.brp,unchanged before display rounding
+546,smooth_rod_10x500mm002,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape31.brp,unchanged before display rounding
+547,smooth_rod_10x500mm003,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape32.brp,unchanged before display rounding
+548,NEMA_17_StepperMotor002,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape33.brp,unchanged before display rounding
+549,Y_FrameConnectorA,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape34.brp,unchanged before display rounding
+550,Y_FrameConnectorA001,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape35.brp,unchanged before display rounding
+551,Y_FrameConnectorB,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape36.brp,unchanged before display rounding
+552,Y_FrameConnectorB001,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape37.brp,unchanged before display rounding
+553,Y_FrameConnectorA002,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape38.brp,unchanged before display rounding
+554,Y_FrameConnectorA003,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape39.brp,unchanged before display rounding
+555,Y_FrameConnectorB002,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape40.brp,unchanged before display rounding
+556,Y_FrameConnectorB003,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape41.brp,unchanged before display rounding
+557,Bearing_Holder,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape42.brp,unchanged before display rounding
+558,Bearing_Holder001,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape43.brp,unchanged before display rounding
+559,Bearing_Holder002,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape44.brp,unchanged before display rounding
+560,Bearing_Holder003,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape45.brp,unchanged before display rounding
+561,LM10UU_LinearBearing,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape46.brp,unchanged before display rounding
+562,LM10UU_LinearBearing001,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape47.brp,unchanged before display rounding
+563,LM10UU_LinearBearing002,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape48.brp,unchanged before display rounding
+564,LM10UU_LinearBearing003,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape49.brp,unchanged before display rounding
+565,Y_Bed,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape50.brp,unchanged before display rounding
+566,Y_BeltMount,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape51.brp,unchanged before display rounding
+567,X_BearingForSpring,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape52.brp,unchanged before display rounding
+568,Bearing_Holder004,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape53.brp,unchanged before display rounding
+569,Bearing_Holder005,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape54.brp,unchanged before display rounding
+570,LM10UU_LinearBearing004,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape55.brp,unchanged before display rounding
+571,LM10UU_LinearBearing005,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape56.brp,unchanged before display rounding
+572,smooth_rod_10x500mm004,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape57.brp,unchanged before display rounding
+573,smooth_rod_10x500mm005,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape58.brp,unchanged before display rounding
+574,Bearing_Holder006,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape59.brp,unchanged before display rounding
+575,Bearing_Holder007,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape60.brp,unchanged before display rounding
+576,LM10UU_LinearBearing006,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape61.brp,unchanged before display rounding
+577,LM10UU_LinearBearing007,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape62.brp,unchanged before display rounding
+578,X_MotorForSpring,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape63.brp,unchanged before display rounding
+579,Bearing_Holder008,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape64.brp,unchanged before display rounding
+580,Bearing_Holder009,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape65.brp,unchanged before display rounding
+581,Bearing_Holder010,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape66.brp,unchanged before display rounding
+582,Bearing_Holder011,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape67.brp,unchanged before display rounding
+583,LM10UU_LinearBearing008,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape68.brp,unchanged before display rounding
+584,LM10UU_LinearBearing009,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape69.brp,unchanged before display rounding
+585,LM10UU_LinearBearing010,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape70.brp,unchanged before display rounding
+586,LM10UU_LinearBearing011,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape71.brp,unchanged before display rounding
+587,NEMA_17_StepperMotor003,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape72.brp,unchanged before display rounding
+588,X strain relief,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+589,X_Carriage,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape73.brp,unchanged before display rounding
+590,X_SingleExtruderMount,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape74.brp,unchanged before display rounding
+591,X_Carriage_QuickGuide,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape75.brp,unchanged before display rounding
+592,Z_NutSpring,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape76.brp,unchanged before display rounding
+593,Z_NutSpring001,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape77.brp,unchanged before display rounding
+594,ElectronicEnclosureBottom,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape78.brp,unchanged before display rounding
+595,ElectronicEnclosureStrainRelief,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape79.brp,unchanged before display rounding
+596,ElectronicEnclosureSDSlotSide,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape80.brp,unchanged before display rounding
+597,ElectronicEnclosurePowerCordSide,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape81.brp,unchanged before display rounding
+598,CPC flange,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+599,CPC receptacle,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+600,CPC insert,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+601,CPC pin -2.5 -2.5,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+602,CPC pin -2.5 2.5,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+603,CPC pin 2.5 -2.5,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+604,CPC pin 2.5 2.5,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+605,CPC plug,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+606,DC gland,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+607,Bed gland,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+608,Harness gland,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+609,Bundle strap 14,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+610,Bundle strap 32,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+611,Power strap 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+612,Power strap 30,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+613,CPC boot -1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+614,CPC boot 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+615,ElectronicEnclosureStrainReliefSide,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape82.brp,unchanged before display rounding
+616,ElectronicEnclosureSwitchSide,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape83.brp,unchanged before display rounding
+617,ElectronicEnclosureTop,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape84.brp,unchanged before display rounding
+618,rocker_switch,"Aleph Objects, Inc.",CC BY-SA 4.0,TAZ/1.0/hardware/printed_parts/FreeCAD/FCStd/TK0_Assembly.fcstd PartShape85.brp,unchanged before display rounding
+619,washer M5 1,Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+620,socket head cap screw M5x10 1,Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+621,washer M5 1 (washer M5 2:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+622,socket head cap screw M5x10 1 (socket head cap screw M5x10 2:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+623,washer M5 1 (washer M5 3:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+624,socket head cap screw M5x10 1 (socket head cap screw M5x10 3:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+625,washer M5 1 (washer M5 4:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+626,socket head cap screw M5x10 1 (socket head cap screw M5x10 4:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+627,washer M5 1 (washer M5 5:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+628,socket head cap screw M5x10 1 (socket head cap screw M5x10 5:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+629,washer M5 1 (washer M5 6:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+630,socket head cap screw M5x10 1 (socket head cap screw M5x10 6:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+631,washer M5 1 (washer M5 7:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+632,socket head cap screw M5x10 1 (socket head cap screw M5x10 7:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+633,washer M5 1 (washer M5 8:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+634,socket head cap screw M5x10 1 (socket head cap screw M5x10 8:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+635,washer M5 1 (washer M5 9:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+636,socket head cap screw M5x10 1 (socket head cap screw M5x10 9:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+637,washer M5 1 (washer M5 10:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+638,socket head cap screw M5x10 1 (socket head cap screw M5x10 10:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+639,washer M5 1 (washer M5 11:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+640,socket head cap screw M5x10 1 (socket head cap screw M5x10 11:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+641,washer M5 1 (washer M5 12:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+642,socket head cap screw M5x10 1 (socket head cap screw M5x10 12:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+643,washer M5 1 (washer M5 13:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+644,socket head cap screw M5x10 1 (socket head cap screw M5x10 13:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+645,washer M5 1 (washer M5 14:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+646,socket head cap screw M5x10 1 (socket head cap screw M5x10 14:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+647,washer M5 1 (washer M5 15:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+648,socket head cap screw M5x10 1 (socket head cap screw M5x10 15:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+649,washer M5 1 (washer M5 16:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+650,socket head cap screw M5x10 1 (socket head cap screw M5x10 16:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+651,washer M5 1 (washer M5 17:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+652,socket head cap screw M5x10 1 (socket head cap screw M5x10 17:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+653,washer M5 1 (washer M5 18:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+654,socket head cap screw M5x10 1 (socket head cap screw M5x10 18:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+655,washer M5 1 (washer M5 19:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+656,socket head cap screw M5x10 1 (socket head cap screw M5x10 19:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+657,washer M5 1 (washer M5 20:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+658,socket head cap screw M5x10 1 (socket head cap screw M5x10 20:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+659,washer M5 1 (washer M5 21:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+660,socket head cap screw M5x10 1 (socket head cap screw M5x10 21:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+661,washer M5 1 (washer M5 22:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+662,socket head cap screw M5x10 1 (socket head cap screw M5x10 22:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+663,washer M5 1 (washer M5 23:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+664,socket head cap screw M5x10 1 (socket head cap screw M5x10 23:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+665,washer M5 1 (washer M5 24:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+666,socket head cap screw M5x10 1 (socket head cap screw M5x10 24:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+667,washer M5 1 (washer M5 25:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+668,socket head cap screw M5x10 1 (socket head cap screw M5x10 25:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+669,washer M5 1 (washer M5 26:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+670,socket head cap screw M5x10 1 (socket head cap screw M5x10 26:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+671,washer M5 1 (washer M5 27:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+672,socket head cap screw M5x10 1 (socket head cap screw M5x10 27:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+673,washer M5 1 (washer M5 28:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+674,socket head cap screw M5x10 1 (socket head cap screw M5x10 28:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+675,washer M5 1 (washer M5 29:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+676,socket head cap screw M5x10 1 (socket head cap screw M5x10 29:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+677,washer M5 1 (washer M5 30:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+678,socket head cap screw M5x10 1 (socket head cap screw M5x10 30:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+679,washer M5 1 (washer M5 31:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+680,socket head cap screw M5x10 1 (socket head cap screw M5x10 31:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+681,washer M5 1 (washer M5 32:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+682,socket head cap screw M5x10 1 (socket head cap screw M5x10 32:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+683,washer M5 1 (washer M5 33:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+684,socket head cap screw M5x14 1,Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x14,native standard geometry
+685,washer M5 1 (washer M5 34:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+686,socket head cap screw M5x10 1 (socket head cap screw M5x10 33:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+687,washer M5 1 (washer M5 35:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+688,socket head cap screw M5x14 1 (socket head cap screw M5x14 2:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x14,native standard geometry
+689,washer M5 1 (washer M5 36:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+690,socket head cap screw M5x10 1 (socket head cap screw M5x10 34:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+691,washer M5 1 (washer M5 37:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+692,socket head cap screw M5x10 1 (socket head cap screw M5x10 35:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+693,washer M5 1 (washer M5 38:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+694,socket head cap screw M5x10 1 (socket head cap screw M5x10 36:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+695,washer M5 1 (washer M5 39:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+696,socket head cap screw M5x10 1 (socket head cap screw M5x10 37:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+697,washer M5 1 (washer M5 40:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+698,socket head cap screw M5x10 1 (socket head cap screw M5x10 38:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+699,washer M5 1 (washer M5 41:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+700,socket head cap screw M5x14 1 (socket head cap screw M5x14 3:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x14,native standard geometry
+701,washer M5 1 (washer M5 42:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+702,socket head cap screw M5x10 1 (socket head cap screw M5x10 39:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+703,washer M5 1 (washer M5 43:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+704,socket head cap screw M5x14 1 (socket head cap screw M5x14 4:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x14,native standard geometry
+705,washer M5 1 (washer M5 44:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+706,socket head cap screw M5x10 1 (socket head cap screw M5x10 40:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+707,washer M5 1 (washer M5 45:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+708,socket head cap screw M5x10 1 (socket head cap screw M5x10 41:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+709,washer M5 1 (washer M5 46:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+710,socket head cap screw M5x10 1 (socket head cap screw M5x10 42:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+711,washer M5 1 (washer M5 47:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+712,socket head cap screw M5x10 1 (socket head cap screw M5x10 43:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+713,washer M5 1 (washer M5 48:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+714,socket head cap screw M5x10 1 (socket head cap screw M5x10 44:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+715,washer M5 1 (washer M5 49:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+716,socket head cap screw M5x10 1 (socket head cap screw M5x10 45:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+717,washer M5 1 (washer M5 50:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+718,socket head cap screw M5x10 1 (socket head cap screw M5x10 46:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+719,washer M5 1 (washer M5 51:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+720,socket head cap screw M5x10 1 (socket head cap screw M5x10 47:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+721,washer M5 1 (washer M5 52:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+722,socket head cap screw M5x10 1 (socket head cap screw M5x10 48:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+723,washer M3 1,Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+724,socket head cap screw M3x12 1,Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+725,washer M3 1 (washer M3 2:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+726,socket head cap screw M3x12 1 (socket head cap screw M3x12 2:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+727,washer M3 1 (washer M3 3:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+728,socket head cap screw M3x12 1 (socket head cap screw M3x12 3:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+729,washer M3 1 (washer M3 4:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+730,socket head cap screw M3x12 1 (socket head cap screw M3x12 4:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+731,washer M5 1 (washer M5 53:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+732,socket head cap screw M5x10 1 (socket head cap screw M5x10 49:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+733,washer M5 1 (washer M5 54:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+734,socket head cap screw M5x10 1 (socket head cap screw M5x10 50:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+735,washer M5 1 (washer M5 55:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+736,socket head cap screw M5x10 1 (socket head cap screw M5x10 51:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+737,washer M5 1 (washer M5 56:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+738,socket head cap screw M5x10 1 (socket head cap screw M5x10 52:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+739,washer M3 1 (washer M3 5:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+740,socket head cap screw M3x12 1 (socket head cap screw M3x12 5:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+741,washer M3 1 (washer M3 6:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+742,socket head cap screw M3x12 1 (socket head cap screw M3x12 6:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+743,washer M3 1 (washer M3 7:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+744,socket head cap screw M3x12 1 (socket head cap screw M3x12 7:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+745,washer M3 1 (washer M3 8:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+746,socket head cap screw M3x12 1 (socket head cap screw M3x12 8:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+747,washer M5 1 (washer M5 57:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+748,socket head cap screw M5x10 1 (socket head cap screw M5x10 53:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+749,washer M5 1 (washer M5 58:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+750,socket head cap screw M5x10 1 (socket head cap screw M5x10 54:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+751,washer M5 1 (washer M5 59:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+752,socket head cap screw M5x10 1 (socket head cap screw M5x10 55:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+753,washer M5 1 (washer M5 60:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+754,socket head cap screw M5x10 1 (socket head cap screw M5x10 56:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+755,washer M5 1 (washer M5 61:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+756,socket head cap screw M5x10 1 (socket head cap screw M5x10 57:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+757,washer M5 1 (washer M5 62:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+758,socket head cap screw M5x10 1 (socket head cap screw M5x10 58:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+759,washer M5 1 (washer M5 63:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+760,socket head cap screw M5x10 1 (socket head cap screw M5x10 59:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+761,washer M5 1 (washer M5 64:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+762,socket head cap screw M5x10 1 (socket head cap screw M5x10 60:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+763,washer M5 1 (washer M5 65:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+764,socket head cap screw M5x10 1 (socket head cap screw M5x10 61:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+765,washer M5 1 (washer M5 66:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+766,socket head cap screw M5x10 1 (socket head cap screw M5x10 62:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+767,washer M5 1 (washer M5 67:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+768,socket head cap screw M5x10 1 (socket head cap screw M5x10 63:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+769,washer M5 1 (washer M5 68:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+770,socket head cap screw M5x10 1 (socket head cap screw M5x10 64:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+771,washer M5 1 (washer M5 69:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+772,socket head cap screw M5x10 1 (socket head cap screw M5x10 65:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+773,washer M5 1 (washer M5 70:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+774,socket head cap screw M5x10 1 (socket head cap screw M5x10 66:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+775,washer M5 1 (washer M5 71:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+776,socket head cap screw M5x10 1 (socket head cap screw M5x10 67:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+777,washer M5 1 (washer M5 72:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+778,socket head cap screw M5x10 1 (socket head cap screw M5x10 68:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+779,washer M5 1 (washer M5 73:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+780,socket head cap screw M5x10 1 (socket head cap screw M5x10 69:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+781,washer M5 1 (washer M5 74:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+782,socket head cap screw M5x10 1 (socket head cap screw M5x10 70:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+783,washer M5 1 (washer M5 75:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+784,socket head cap screw M5x10 1 (socket head cap screw M5x10 71:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+785,washer M5 1 (washer M5 76:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+786,socket head cap screw M5x10 1 (socket head cap screw M5x10 72:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+787,washer M5 1 (washer M5 77:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+788,socket head cap screw M5x10 1 (socket head cap screw M5x10 73:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+789,washer M5 1 (washer M5 78:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M5,native standard geometry
+790,socket head cap screw M5x10 1 (socket head cap screw M5x10 74:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M5x10,native standard geometry
+791,washer M3 1 (washer M3 9:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+792,socket head cap screw M3x12 1 (socket head cap screw M3x12 9:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+793,washer M3 1 (washer M3 10:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+794,socket head cap screw M3x12 1 (socket head cap screw M3x12 10:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+795,washer M3 1 (washer M3 11:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+796,socket head cap screw M3x12 1 (socket head cap screw M3x12 11:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+797,washer M3 1 (washer M3 12:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+798,socket head cap screw M3x12 1 (socket head cap screw M3x12 12:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+799,washer M3 1 (washer M3 13:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+800,socket head cap screw M3x12 1 (socket head cap screw M3x12 13:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+801,washer M3 1 (washer M3 14:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+802,socket head cap screw M3x12 1 (socket head cap screw M3x12 14:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+803,washer M3 1 (washer M3 15:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+804,socket head cap screw M3x12 1 (socket head cap screw M3x12 15:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+805,washer M3 1 (washer M3 16:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+806,socket head cap screw M3x12 1 (socket head cap screw M3x12 16:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+807,washer M3 1 (washer M3 17:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+808,socket head cap screw M3x12 1 (socket head cap screw M3x12 17:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+809,washer M3 1 (washer M3 18:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+810,socket head cap screw M3x12 1 (socket head cap screw M3x12 18:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+811,washer M3 1 (washer M3 19:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+812,socket head cap screw M3x12 1 (socket head cap screw M3x12 19:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+813,washer M3 1 (washer M3 20:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+814,socket head cap screw M3x12 1 (socket head cap screw M3x12 20:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+815,washer M3 1 (washer M3 21:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+816,socket head cap screw M3x12 1 (socket head cap screw M3x12 21:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+817,washer M3 1 (washer M3 22:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+818,socket head cap screw M3x12 1 (socket head cap screw M3x12 22:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+819,washer M3 1 (washer M3 23:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+820,socket head cap screw M3x12 1 (socket head cap screw M3x12 23:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+821,washer M3 1 (washer M3 24:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+822,socket head cap screw M3x12 1 (socket head cap screw M3x12 24:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+823,washer M3 1 (washer M3 25:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+824,socket head cap screw M3x5 1,Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x5,native standard geometry
+825,washer M3 1 (washer M3 26:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+826,socket head cap screw M3x12 1 (socket head cap screw M3x12 25:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+827,washer M3 1 (washer M3 27:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+828,socket head cap screw M3x12 1 (socket head cap screw M3x12 26:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+829,washer M3 1 (washer M3 28:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+830,socket head cap screw M3x12 1 (socket head cap screw M3x12 27:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+831,washer M3 1 (washer M3 29:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+832,socket head cap screw M3x12 1 (socket head cap screw M3x12 28:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+833,washer M3 1 (washer M3 30:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+834,socket head cap screw M3x12 1 (socket head cap screw M3x12 29:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+835,washer M3 1 (washer M3 31:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+836,socket head cap screw M3x12 1 (socket head cap screw M3x12 30:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+837,washer M3 1 (washer M3 32:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+838,socket head cap screw M3x12 1 (socket head cap screw M3x12 31:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+839,washer M3 1 (washer M3 33:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+840,socket head cap screw M3x12 1 (socket head cap screw M3x12 32:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+841,washer M3 1 (washer M3 34:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+842,socket head cap screw M3x12 1 (socket head cap screw M3x12 33:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+843,washer M3 1 (washer M3 35:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+844,socket head cap screw M3x12 1 (socket head cap screw M3x12 34:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+845,washer M3 1 (washer M3 36:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+846,socket head cap screw M3x12 1 (socket head cap screw M3x12 35:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+847,washer M3 1 (washer M3 37:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+848,socket head cap screw M3x12 1 (socket head cap screw M3x12 36:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+849,washer M3 1 (washer M3 38:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+850,socket head cap screw M3x12 1 (socket head cap screw M3x12 37:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+851,washer M3 1 (washer M3 39:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+852,socket head cap screw M3x12 1 (socket head cap screw M3x12 38:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+853,washer M3 1 (washer M3 40:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+854,socket head cap screw M3x12 1 (socket head cap screw M3x12 39:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+855,washer M3 1 (washer M3 41:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+856,socket head cap screw M3x12 1 (socket head cap screw M3x12 40:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+857,washer M3 1 (washer M3 42:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+858,socket head cap screw M3x12 1 (socket head cap screw M3x12 41:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+859,washer M3 1 (washer M3 43:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+860,socket head cap screw M3x12 1 (socket head cap screw M3x12 42:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+861,washer M3 1 (washer M3 44:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+862,socket head cap screw M3x12 1 (socket head cap screw M3x12 43:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+863,washer M3 1 (washer M3 45:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+864,socket head cap screw M3x12 1 (socket head cap screw M3x12 44:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+865,washer M3 1 (washer M3 46:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+866,socket head cap screw M3x12 1 (socket head cap screw M3x12 45:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+867,washer M3 1 (washer M3 47:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+868,socket head cap screw M3x12 1 (socket head cap screw M3x12 46:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+869,washer M3 1 (washer M3 48:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+870,socket head cap screw M3x12 1 (socket head cap screw M3x12 47:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+871,washer M3 1 (washer M3 49:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+872,socket head cap screw M3x12 1 (socket head cap screw M3x12 48:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+873,washer M3 1 (washer M3 50:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+874,socket head cap screw M3x12 1 (socket head cap screw M3x12 49:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+875,washer M3 1 (washer M3 51:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+876,socket head cap screw M3x12 1 (socket head cap screw M3x12 50:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+877,washer M3 1 (washer M3 52:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+878,socket head cap screw M3x12 1 (socket head cap screw M3x12 51:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+879,washer M3 1 (washer M3 53:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+880,socket head cap screw M3x12 1 (socket head cap screw M3x12 52:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+881,washer M3 1 (washer M3 54:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+882,socket head cap screw M3x12 1 (socket head cap screw M3x12 53:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+883,washer M3 1 (washer M3 55:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+884,socket head cap screw M3x12 1 (socket head cap screw M3x12 54:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+885,washer M3 1 (washer M3 56:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M3,native standard geometry
+886,socket head cap screw M3x12 1 (socket head cap screw M3x12 55:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+887,M6 brass 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+888,M6 brass 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+889,Glass support -1 -1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+890,Glass support -1 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+891,Glass support 1 -1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+892,Glass support 1 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+893,Silicone pad,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+894,Borosilicate,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+895,Bed Powerpole socket,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+896,Bed Powerpole socket latch,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+897,Bed Powerpole plug,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+898,Bed Powerpole plug latch,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+899,Bed Powerpole contact 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+900,Bed Powerpole contact 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+901,Bed sensor socket,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+902,Bed sensor socket latch,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+903,Bed sensor plug,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+904,Bed sensor plug latch,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+905,Bed sensor contact 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+906,Bed sensor contact 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+907,Bed conduit,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+908,Bed current 0 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+909,Sensor 0 -1 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+910,Sensor 0 1 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+911,Bed current 1 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+912,Sensor 1 -1 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+913,Sensor 1 1 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+914,PET film,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+915,Printed vase,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+916,Bed corner 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+917,Glass finger 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+918,Bed corner 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+919,Glass finger 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+920,Bed corner 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+921,Glass finger 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+922,Bed corner 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+923,Glass finger 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+924,Hob bearing,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+925,Second bearing,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+926,Tool plate,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+927,Wade base,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+928,Wade upright,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+929,Hobbed bolt,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+930,Hob head,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+931,Idler race,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+932,Idler pin,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+933,Fork -1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+934,Fork 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+935,Idler bridge,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+936,Pressure plate,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+937,Thumb wheel -6,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+938,Compression spring -6,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+939,Thumb wheel 6,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+940,Compression spring 6,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+941,Motor inline socket,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+942,Motor inline socket latch,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+943,Motor inline plug,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+944,Motor inline plug latch,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+945,Motor inline contact 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+946,Motor inline contact 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+947,Motor inline contact 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+948,Motor inline contact 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+949,Tool conduit,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+950,Feed exit,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+951,Release lever,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+952,Plug clip,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+953,Plug guide -1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+954,Plug guide 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+955,Motor wire 0 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+956,Motor return 0 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+957,Motor wire 0 tin B,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+958,Motor wire 1 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+959,Motor return 1 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+960,Motor wire 1 tin B,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+961,Motor wire 2 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+962,Motor return 2 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+963,Motor wire 2 tin B,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+964,Motor wire 3 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+965,Motor return 3 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+966,Motor wire 3 tin B,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+967,Heater wire 0 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+968,Heater wire 1 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+969,Wheel teeth,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+970,Pinion teeth,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+971,End bell,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+972,Laminations,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+973,Back cap,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+974,Feed shaft,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+975,Rear journal,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+976,Shaft end,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+977,Motor label,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+978,Heater neck,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+979,Heater block,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+980,Cartridge,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+981,Nozzle hex,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+982,Nozzle tip,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+983,Amber insulation,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+984,PEEK body,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+985,Cooling fin 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+986,Cooling fin 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+987,Cooling fin 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+988,X GT2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+989,X flange -1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+990,X flange 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+991,X boss,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+992,X shield 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+993,X shield 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+994,X spindle,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+995,X GT2 belt,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+996,Y GT2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+997,Y flange -1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+998,Y flange 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+999,Y boss,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1000,Y shield 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1001,Y shield 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1002,Y spindle,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1003,Y GT2 belt,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1004,Spool bracket,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1005,Arm shim -10,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1006,Arm shim 7,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1007,Spool boss,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1008,M8 spool rod,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1009,Reel seat 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1010,Reel seat 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1011,Reel cheek 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1012,Reel collar 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1013,Reel cheek 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1014,Reel collar 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1015,Reel barrel,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1016,Green PLA,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1017,Reel strand,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1018,Guide clamp,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1019,Guide washer -9,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1020,Guide washer 9,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1021,Guide fork -8,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1022,Guide fork 4,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1023,Guide eye,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1024,RAMBo 1.1b,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1025,X8 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1026,X8 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1027,X8 pin 2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1028,X8 pin 3,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1029,X4 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1030,X4 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1031,X4 pin 2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1032,X4 pin 3,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1033,X14 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1034,X14 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1035,X14 pin 2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1036,X14 pin 3,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1037,X6 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1038,X6 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1039,X6 pin 2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1040,X6 pin 3,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1041,X7 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1042,X7 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1043,X7 pin 2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1044,X7 pin 3,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1045,X21 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1046,X21 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1047,X21 pin 2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1048,X22 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1049,X22 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1050,X22 pin 2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1051,X23 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1052,X23 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1053,X23 pin 2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1054,X24 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1055,X24 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1056,X24 pin 2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1057,X25 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1058,X25 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1059,X25 pin 2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1060,X26 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1061,X26 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1062,X26 pin 2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1063,X27 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1064,X27 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1065,X28 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1066,X28 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1067,X29 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1068,X29 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1069,X30 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1070,X30 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1071,X1 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1072,X1 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1073,X10 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1074,X10 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1075,X10 pin 2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1076,X10 pin 3,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1077,X15 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1078,X15 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1079,X15 pin 2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1080,X15 pin 3,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1081,X5 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1082,X5 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1083,X3 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1084,X3 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1085,X9 pin 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1086,X9 pin 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1087,LED7,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1088,C6,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1089,C9,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1090,U2 ATMEGA2560-16AU,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1091,U2 index,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1092,U2 leads 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1093,U2 leads 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1094,U2 leads 2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1095,U2 leads 3,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1096,C8,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1097,C7,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1098,C1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1099,C11,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1100,LED10,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1101,LED9,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1102,USB B shell,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1103,USB B insulator,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1104,USB pin -1 -1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1105,USB pin -1 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1106,USB pin 1 -1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1107,USB pin 1 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1108,C15,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1109,LED1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1110,C10,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1111,C16,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1112,U1 ATMEGA32U2-MUR,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1113,U1 index,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1114,C13,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1115,C12,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1116,C14,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1117,X8 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1118,X8 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1119,C27,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1120,C28,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1121,C29,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1122,C30 100uF,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1123,C31,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1124,R13,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1125,R18,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1126,X4 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1127,X4 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1128,C32,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1129,C33,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1130,C34,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1131,C35 100uF,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1132,C36,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1133,R11,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1134,R12,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1135,X14 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1136,X14 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1137,C37,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1138,C38,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1139,C39,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1140,C40 100uF,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1141,C41,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1142,R16,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1143,R17,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1144,X6 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1145,X6 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1146,C42,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1147,C43,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1148,C44,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1149,C45 100uF,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1150,C46,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1151,R21,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1152,R22,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1153,X7 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1154,X7 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1155,C47,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1156,C48,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1157,C49,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1158,C50 100uF,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1159,C51,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1160,R25,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1161,R26,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1162,X21 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1163,X21 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1164,X22 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1165,X22 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1166,X23 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1167,X23 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1168,X24 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1169,X24 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1170,X25 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1171,X25 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1172,X26 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1173,X26 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1174,Q1 PSMN7R0-60YS,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1175,Q1 index,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1176,Q2 PSMN7R0-60YS,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1177,Q2 index,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1178,Q3 PSMN7R0-60YS,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1179,Q3 index,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1180,Q5 PSMN7R0-60YS,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1181,Q5 index,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1182,X27 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1183,X27 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1184,X28 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1185,X28 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1186,X29 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1187,X29 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1188,X30 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1189,X30 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1190,X33 terminal,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1191,X33 ferrule 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1192,X33 ferrule 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1193,X33 ferrule 2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1194,X33 ferrule 3,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1195,X33 ferrule 4,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1196,X33 ferrule 5,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1197,U4 AD5206,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1198,U4 index,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1199,R30,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1200,C55,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1201,R31,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1202,R32,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1203,C57,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1204,C58,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1205,C59,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1206,R33,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1207,R34,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1208,R35,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1209,R36,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1210,R37,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1211,C56,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1212,R38,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1213,R39,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1214,C64,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1215,LED2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1216,R40,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1217,R41,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1218,R42,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1219,R43,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1220,R44,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1221,R45,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1222,R46,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1223,R47,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1224,R48,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1225,R49,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1226,LED3,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1227,R50,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1228,R51,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1229,R52,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1230,LED4,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1231,R53,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1232,R54,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1233,LED5,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1234,R55,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1235,R56,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1236,R57,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1237,LED6,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1238,R58,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1239,C65 100uF,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1240,C66 100uF,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1241,R59,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1242,R60,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1243,R61,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1244,R62,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1245,R63,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1246,X1 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1247,X1 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1248,U3 TPS54332DDA,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1249,U3 index,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1250,C5,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1251,C20,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1252,C21,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1253,C22,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1254,R3,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1255,R5,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1256,R6,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1257,R9,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1258,R64,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1259,X10 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1260,X10 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1261,C2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1262,X15 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1263,X15 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1264,X5 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1265,X5 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1266,X3 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1267,X3 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1268,R27,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1269,R28,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1270,C3,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1271,C4,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1272,C17,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1273,C18,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1274,C23,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1275,C24,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1276,R29,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1277,R65,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1278,R66,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1279,R67,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1280,R68,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1281,X11 terminal,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1282,X11 ferrule 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1283,X11 ferrule 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1284,X11 ferrule 2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1285,X11 ferrule 3,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1286,X11 ferrule 4,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1287,X11 ferrule 5,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1288,X11 ferrule 6,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1289,X11 ferrule 7,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1290,X11 ferrule 8,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1291,X11 ferrule 9,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1292,U5 A4982,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1293,U5 index,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1294,U6 A4982,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1295,U6 index,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1296,U7 A4982,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1297,U7 index,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1298,U8 A4982,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1299,U8 index,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1300,U9 A4982,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1301,U9 index,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1302,C25,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1303,C26,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1304,C52,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1305,C53,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1306,C54,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1307,C60,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1308,C61,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1309,C62,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1310,X9 shroud,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1311,X9 key,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1312,LED8,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1313,R69,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1314,R70,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1315,R71,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1316,X8 motor plug,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1317,X8 crimp 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1318,X8 crimp 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1319,X8 crimp 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1320,X8 crimp 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1321,C30 jacket,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1322,C30 polarity,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1323,X4 motor plug,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1324,X4 crimp 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1325,X4 crimp 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1326,X4 crimp 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1327,X4 crimp 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1328,C35 jacket,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1329,C35 polarity,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1330,X14 motor plug,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1331,X14 crimp 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1332,X14 crimp 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1333,X14 crimp 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1334,X14 crimp 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1335,C40 jacket,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1336,C40 polarity,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1337,X6 motor plug,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1338,X6 crimp 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1339,X6 crimp 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1340,X6 crimp 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1341,X6 crimp 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1342,C45 jacket,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1343,C45 polarity,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1344,X7 motor plug,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1345,X7 crimp 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1346,X7 crimp 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1347,X7 crimp 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1348,X7 crimp 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1349,C50 jacket,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1350,C50 polarity,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1351,C65 jacket,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1352,C65 polarity,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1353,C66 jacket,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1354,C66 polarity,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1355,X11 clamp 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1356,X11 clamp 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1357,X11 clamp 2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1358,X11 clamp 3,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1359,X11 clamp 4,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1360,X11 clamp 5,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1361,X11 clamp 6,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1362,X11 clamp 7,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1363,X11 clamp 8,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1364,X11 clamp 9,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1365,X33 clamp 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1366,X33 clamp 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1367,X33 clamp 2,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1368,X33 clamp 3,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1369,X33 clamp 4,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1370,X33 clamp 5,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1371,X27 mate,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1372,X27 contact 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1373,X27 contact 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1374,X29 mate,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1375,X29 contact 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1376,X29 contact 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1377,X30 mate,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1378,X30 contact 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1379,X30 contact 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1380,X11 tin 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1381,X11 tin 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1382,X11 tin 8,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1383,X11 tin 9,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1384,X33 tin 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1385,X33 tin 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1386,X33 tin 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1387,X33 tin 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1388,X33 tin 4,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1389,X33 tin 5,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1390,X8 lead 0 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1391,X8 lead 1 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1392,X8 lead 2 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1393,X8 lead 3 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1394,X4 lead 0 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1395,X4 lead 1 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1396,X4 lead 2 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1397,X4 lead 3 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1398,X14 lead 0 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1399,X14 lead 1 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1400,X14 lead 2 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1401,X14 lead 3 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1402,X6 lead 0 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1403,X6 lead 1 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1404,X6 lead 2 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1405,X6 lead 3 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1406,X7 lead 0 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1407,X7 lead 1 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1408,X7 lead 2 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1409,X7 lead 3 tin A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1410,Case Fan frame,Printer parts contributors,CC0 1.0,Printer parts/Motion/Axial fan.sc,generic library substitute
+1411,Case Fan rotor,Printer parts contributors,CC0 1.0,Printer parts/Motion/Axial fan.sc,generic library substitute
+1412,X Case,Printer parts contributors,CC0 1.0,Printer parts/Electronics/Micro switch.sc,generic library substitute
+1413,X common,Printer parts contributors,CC0 1.0,Printer parts/Electronics/Micro switch.sc,generic library substitute
+1414,X normally open,Printer parts contributors,CC0 1.0,Printer parts/Electronics/Micro switch.sc,generic library substitute
+1415,X normally closed,Printer parts contributors,CC0 1.0,Printer parts/Electronics/Micro switch.sc,generic library substitute
+1416,X Button,Printer parts contributors,CC0 1.0,Printer parts/Electronics/Micro switch.sc,generic library substitute
+1417,X Lever,Printer parts contributors,CC0 1.0,Printer parts/Electronics/Micro switch.sc,generic library substitute
+1418,Y Case,Printer parts contributors,CC0 1.0,Printer parts/Electronics/Micro switch.sc,generic library substitute
+1419,Y common,Printer parts contributors,CC0 1.0,Printer parts/Electronics/Micro switch.sc,generic library substitute
+1420,Y normally open,Printer parts contributors,CC0 1.0,Printer parts/Electronics/Micro switch.sc,generic library substitute
+1421,Y normally closed,Printer parts contributors,CC0 1.0,Printer parts/Electronics/Micro switch.sc,generic library substitute
+1422,Y Button,Printer parts contributors,CC0 1.0,Printer parts/Electronics/Micro switch.sc,generic library substitute
+1423,Y Lever,Printer parts contributors,CC0 1.0,Printer parts/Electronics/Micro switch.sc,generic library substitute
+1424,Z Case,Printer parts contributors,CC0 1.0,Printer parts/Electronics/Micro switch.sc,generic library substitute
+1425,Z common,Printer parts contributors,CC0 1.0,Printer parts/Electronics/Micro switch.sc,generic library substitute
+1426,Z normally open,Printer parts contributors,CC0 1.0,Printer parts/Electronics/Micro switch.sc,generic library substitute
+1427,Z normally closed,Printer parts contributors,CC0 1.0,Printer parts/Electronics/Micro switch.sc,generic library substitute
+1428,Z Button,Printer parts contributors,CC0 1.0,Printer parts/Electronics/Micro switch.sc,generic library substitute
+1429,Z Lever,Printer parts contributors,CC0 1.0,Printer parts/Electronics/Micro switch.sc,generic library substitute
+1430,Supply sole,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1431,Fold -1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1432,Fold 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1433,Vent lid,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1434,Guard 6,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1435,Guard 11,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1436,Guard 16,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1437,Guard 21,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1438,Guard 26,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1439,Guard stay -1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1440,Guard stay 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1441,Powerbox,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1442,Output conduit,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1443,PF0030 flange,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1444,IEC mouth,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1445,IEC blade -1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1446,IEC blade 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1447,IEC blade 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1448,Fuse drawer,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1449,Rocker surround,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1450,Rocker,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1451,Off mark,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1452,On mark,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1453,Supply rotor,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1454,Blade 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1455,Blade 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1456,Blade 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1457,Blade 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1458,Blade 4,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1459,Blade 5,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1460,Blade 6,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1461,Ratings label,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1462,Rating 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1463,Rating 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1464,Rating V,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1465,Rating 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1466,Rating 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1467,Rating A,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1468,C13 cord end,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1469,C13 contact -1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1470,C13 contact 0,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1471,C13 contact 1,UltiMachine and reconstruction contributors,"CC BY-SA 3.0 original, CC BY-SA 4.0 adaptation",TAZ/1.0/hardware/electronics/RAMBo/board/RAMBo.brd,"layout redrawn, component bodies estimated"
+1472,5-15P grip,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1473,AC prong -1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1474,AC prong 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1475,Earth pin,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1476,Mains winding,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1477,Output ferrule,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1478,Foot 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1479,Foot 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1480,Foot 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1481,Foot 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1482,Foot 4,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1483,Foot 5,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1484,Foot 6,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1485,Foot 7,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1486,Tool mount -1,Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M4x20,native standard geometry
+1487,Tool nut -1,Reconstruction contributors,CC BY-SA 4.0,ISO 4032 M4,native standard geometry
+1488,Tool mount -1 (Tool mount 1:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M4x20,native standard geometry
+1489,Tool nut -1 (Tool nut 1:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4032 M4,native standard geometry
+1490,Hob washer 0,Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M8,native standard geometry
+1491,Hob washer 0 (Hob washer 1:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M8,native standard geometry
+1492,Hob nut,Reconstruction contributors,CC BY-SA 4.0,ISO 4032 M8,native standard geometry
+1493,Idler hinge,Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1494,Idler adjust -6,Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M4x55,native standard geometry
+1495,Tool nut -1 (Idler nut -6:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4032 M4,native standard geometry
+1496,Idler washer -6,Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M4,native standard geometry
+1497,Idler adjust -6 (Idler adjust 6:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M4x55,native standard geometry
+1498,Tool nut -1 (Idler nut 6:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4032 M4,native standard geometry
+1499,Idler washer -6 (Idler washer 6:1),Reconstruction contributors,CC BY-SA 4.0,ISO 7089 M4,native standard geometry
+1500,Idler hinge (Cap screw -15.5 -15.5:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1501,Idler hinge (Cap screw -15.5 15.5:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1502,Idler hinge (Cap screw 15.5 -15.5:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1503,Idler hinge (Cap screw 15.5 15.5:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1504,Idler hinge (X jaw -1:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1505,Belt clamp -1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1506,Idler hinge (Y jaw -1 49:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1507,Idler hinge (Y jaw -1 69:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1508,Idler hinge (X jaw 1:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1509,Belt clamp 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1510,Idler hinge (Y jaw 1 49:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1511,Idler hinge (Y jaw 1 69:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1512,Idler hinge (Bed clip 0 0:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1513,Idler hinge (Bed clip 0 1:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1514,Idler hinge (Bed clip 0 2:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1515,Idler hinge (Bed clip 1 0:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1516,Idler hinge (Bed clip 1 1:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1517,Idler hinge (Bed clip 1 2:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1518,Idler hinge (Bed clip 2 0:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1519,Idler hinge (Bed clip 2 1:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1520,Idler hinge (Bed clip 2 2:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1521,Idler hinge (Bed clip 3 0:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1522,Idler hinge (Bed clip 3 1:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1523,Idler hinge (Bed clip 3 2:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1524,Adjuster tab,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1525,Home adjust knob,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1526,Adjuster spring,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+1527,Z adjustment,Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x25,native standard geometry
+1528,Guide screw -9,Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1529,Guide screw -9 (Guide screw 9:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1530,Guide screw -9 (Arm screw -10:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+1531,Guide screw -9 (Arm screw 7:1),Reconstruction contributors,CC BY-SA 4.0,ISO 4762 M3x12,native standard geometry
+436,Filament tube,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+437,Bed loom,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+438,Supply lead,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+439,Bed current 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+440,Sensor 0 -1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+441,Sensor 0 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+442,Bed current 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+443,Sensor 1 -1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+444,Sensor 1 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+445,Mains flex 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+446,Mains flex 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+447,Motor wire 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+448,Motor return 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+449,Motor wire 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+450,Motor return 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+451,Motor wire 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+452,Motor return 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+453,Motor wire 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+454,Motor return 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+455,Heater wire 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+456,Heater wire 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+457,Rail bend,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+458,PLA feed,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+459,Heat sensor 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+460,Heat sensor 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+461,Tool loom,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+462,Case entry,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+463,X loom,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+464,X8 lead 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+465,X8 lead 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+466,X8 lead 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+467,X8 lead 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+468,X4 lead 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+469,X4 lead 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+470,X4 lead 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+471,X4 lead 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+472,X14 lead 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+473,X14 lead 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+474,X14 lead 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+475,X14 lead 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+476,X6 lead 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+477,X6 lead 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+478,X6 lead 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+479,X6 lead 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+480,X7 lead 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+481,X7 lead 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+482,X7 lead 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+483,X7 lead 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+484,X27 conductor 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+485,X27 conductor 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+486,X29 conductor 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+487,X29 conductor 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+488,X30 conductor 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+489,X30 conductor 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+490,X11 conductor 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+491,X11 conductor 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+492,X11 conductor 8,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+493,X11 conductor 9,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+494,X33 conductor 0,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+495,X33 conductor 1,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+496,X33 conductor 2,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+497,X33 conductor 3,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+498,X33 conductor 4,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry
+499,X33 conductor 5,Reconstruction contributors,CC BY-SA 4.0,TAZ/1.0/hardware/TAZ-BOM.ods and photo references in CREDITS.md,estimated geometry

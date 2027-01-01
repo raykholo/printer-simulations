@@ -1,0 +1,25 @@
+{
+ "title": "Recreation of the LulzBot TAZ 1 by LulzBot",
+ "check": {
+  "unchanged_parts": 83,
+  "differences": [
+   {
+    "part": "threaded_rod_0375_12_365mm",
+    "what": "both lift screws are M6 x 410 instead of 3/8 inch",
+    "evidence": "the release's own drawings, see CREDITS.md"
+   },
+   {
+    "part": "NamePlate",
+    "what": "the production nameplate in two colours",
+    "evidence": "NamePlateDualTaz.amf.xml in the release"
+   }
+  ],
+  "model_sha256": "5df67ee5e4b2af728aff205ee03e536fee3dea96fe9ff57aee87ed83a7adb86d",
+  "on": "2026-12-31"
+ },
+ "kind": "recreation",
+ "name": "LulzBot TAZ 1",
+ "maker": "LulzBot",
+ "source": "https://download.lulzbot.com/TAZ/1.0/hardware/",
+ "licence": "CC BY-SA 4.0"
+}
